@@ -29,12 +29,15 @@ jobs:
             python3 -c "import json; d=json.load(open('public/data/programmes-2027.json')); assert isinstance(d, (list, dict))"
           else
             echo "Ratio 2027 dataset unavailable; site will display its unavailable-data message."
-            printf '{\"propositions\":[]}' > public/data/programmes-2027.json
+            printf '{"propositions":[]}' > public/data/programmes-2027.json
           fi
       - name: Assemble static site
         run: |
           cp index.html public/index.html
-          cp -R data public/data
+          cp -R data/. public/data/
+          test -s public/data/candidatures.json
+          test -s public/data/polls-ifop.json
+          test -s public/data/declarations-orales.json
           touch public/.nojekyll
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
