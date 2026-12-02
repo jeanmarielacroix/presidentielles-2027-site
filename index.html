@@ -143,7 +143,7 @@ function drawTrend(){
 function normalize(data){
  // Ratio 2027 expose les propositions avec des référentiels candidats/thèmes.
  // Certains exports utilisent les libellés, d'autres des identifiants reliés aux référentiels.
- const asText=v=>typeof v==="object"&&v!==null?(v.name||v.nom||v.label||v.value||v.title||[v.firstName||v.prenom,v.lastName||v.nom_famille].filter(Boolean).join(" ")||""):String(v??"");
+ const asText=v=>typeof v==="object"&&v!==null?(v.name||v.fullName||v.full_name||v.label||v.value||v.title||[v.firstName||v.first_name||v.prenom,v.lastName||v.last_name||v.nom||v.nom_famille].filter(Boolean).join(" ")||""):String(v??"");
  const pick=(o,keys)=>{for(const k of keys){const v=o?.[k];if(v!==undefined&&v!==null&&String(v).trim()!=="")return v;}return "";};
  const indexById=(items)=>new Map((Array.isArray(items)?items:Object.entries(items||{}).map(([id,value])=>({id,...(value&&typeof value==="object"?value:{name:value})}))).map(x=>[String(x.id??x.key??x.slug??""),x]).filter(([k])=>k));
  const candidateIndex=indexById(data?.candidates||data?.candidats||data?.candidatesList);
