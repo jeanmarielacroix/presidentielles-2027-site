@@ -33,13 +33,13 @@ jobs:
           node --version
           test "$(node --version)" = "v26.14.0"
           npm --version
-      - name: Scan Node.js runtime image for vulnerabilities
+      - name: Scan application source and dependencies with Trivy
         uses: aquasecurity/trivy-action@v0.36.0
         with:
-          image-ref: "node:26.14.0-bookworm-slim"
-          scan-type: image
-          scanners: vuln
-          vuln-type: os,library
+          scan-type: fs
+          scan-ref: .
+          scanners: vuln,secret,misconfig
+          vuln-type: library
           severity: UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL
           ignore-unfixed: false
           exit-code: "1"
