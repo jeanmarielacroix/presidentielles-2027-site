@@ -5,7 +5,7 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: "30 6 * * 1"
+    - cron: "30 6 * * *"
 
 permissions:
   contents: read
@@ -22,22 +22,60 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Download open programme dataset
+      - name: Assemble static site and download open datasets
         run: |
+          set -euo pipefail
           mkdir -p public/data
-          if curl --fail --location --silent --show-error --retry 2 https://www.ratio2027.fr/donnees/programmes-2027.json -o public/data/programmes-2027.json; then
-            python3 -c "import json; d=json.load(open('public/data/programmes-2027.json')); assert isinstance(d, (list, dict))"
-          else
-            echo "Ratio 2027 dataset unavailable; site will display its unavailable-data message."
-            printf '{"propositions":[]}' > public/data/programmes-2027.json
-          fi
-      - name: Assemble static site
-        run: |
           cp index.html public/index.html
           cp -R data/. public/data/
+
+          # PresiTracker2027: dated candidate statuses, measures, oral statements and poll hypotheses.
+          curl --fail --location --silent --show-error --retry 3 \
+            https://raw.githubusercontent.com/fcroiseaux/presitracker2027-data/main/presitracker-data.json \
+            -o public/data/presitracker-data.json
+          python3 -c "import json; d=json.load(open('public/data/presitracker-data.json')); assert d.get('candidates') and isinstance(d.get('sources'), dict)"
+          python3 scripts/prepare_data.py public/data/presitracker-data.json public/data
+
+          # Ratio 2027: proposition-level programme comparison.
+          curl --fail --location --silent --show-error --retry 3 \
+            https://www.ratio2027.fr/donnees/programmes-2027.json \
+            -o public/data/programmes-2027.json
+          python3 -c "import json; d=json.load(open('public/data/programmes-2027.json')); assert isinstance(d, (list, dict)) and len(d) > 0"
+
+          cat > public/data/sources.json <<'JSON'
+          {
+            "generated_at": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
+            "sources": [
+              {
+                "name": "PresiTracker2027",
+                "dataset": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
+                "data": "https://raw.githubusercontent.com/fcroiseaux/presitracker2027-data/main/presitracker-data.json",
+                "license": "Licence Ouverte 2.0",
+                "attribution": "PresiTracker2027",
+                "use": ["candidatures", "statuts", "mesures", "déclarations publiques", "sondages par hypothèse"]
+              },
+              {
+                "name": "Ratio 2027",
+                "dataset": "https://www.data.gouv.fr/datasets/programmes-de-lelection-presidentielle-francaise-2027",
+                "data": "https://www.ratio2027.fr/donnees/programmes-2027.json",
+                "license": "Licence Ouverte 2.0",
+                "attribution": "Ratio 2027",
+                "use": ["propositions de programmes classées par thème"]
+              },
+              {
+                "name": "IFOP",
+                "dataset": "https://www.ifopgroup.com/article/barometre-de-lelection-presidentielle-vague-8-2/",
+                "license": "Consulter les conditions de réutilisation de la source",
+                "use": ["résultats du sondage affiché avec sa notice"]
+              }
+            ]
+          }
+          JSON
           test -s public/data/candidatures.json
-          test -s public/data/polls-ifop.json
           test -s public/data/declarations-orales.json
+          test -s public/data/sondages-presitracker.json
+          test -s public/data/programmes-2027.json
+          python3 -c "import json,pathlib; [json.load(open(p)) for p in pathlib.Path('public/data').glob('*.json')]"
           touch public/.nojekyll
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
