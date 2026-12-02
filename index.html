@@ -84,9 +84,12 @@ function normalize(data){let arr=Array.isArray(data)?data:(data.propositions||da
 function initKiviat(){
  const names=[...new Set(rows.map(x=>x.candidate).filter(name=>declaredCandidates.has(candidateKey(name))))].sort((a,b)=>a.localeCompare(b,"fr"));
  const totals=names.map(name=>{const mine=rows.filter(x=>x.candidate===name);return {name,covered:new Set(mine.map(x=>x.theme)).size,proposals:mine.length};}).sort((a,b)=>b.covered-a.covered||b.proposals-a.proposals||a.name.localeCompare(b.name,"fr"));
+ const rankedNames=[...el("candidateCards").querySelectorAll(".candidate-info strong")].map(node=>node.textContent.replace(/^#\\d+/,"").trim());
+ const byName=new Map(totals.map(item=>[item.name,item]));
+ const orderedTotals=[...rankedNames.map(name=>byName.get(name)).filter(Boolean),...totals.filter(item=>!rankedNames.includes(item.name))];
  const selects=[el("kiviatA"),el("kiviatB"),el("kiviatC")];
- selects.forEach((s,i)=>{const first=i===0?"":"<option value=\"\">Aucun</option>";s.innerHTML=first+names.map(n=>"<option value=\""+esc(n)+"\">"+esc(n)+"</option>").join("");});
- selects.forEach((s,i)=>{s.value=totals[i]?.name||"";s.addEventListener("change",drawKiviat);});
+ selects.forEach((s,i)=>{const first=i===0?"":"<option value=\\\"\\\">Aucun</option>";s.innerHTML=first+names.map(n=>"<option value=\\\""+esc(n)+"\\\">"+esc(n)+"</option>").join("");});
+ selects.forEach((s,i)=>{s.value=orderedTotals[i]?.name||"";s.addEventListener("change",drawKiviat);});
  drawKiviat();
 }
 function drawKiviat(){
