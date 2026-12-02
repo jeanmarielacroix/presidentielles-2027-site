@@ -84,7 +84,7 @@
 <script>
 const POLL={series:[],date:"2026-12-01",title:"Les intentions de vote à l'élection présidentielle 2027",source:"https://www.ifopgroup.com/article/barometre-de-lelection-presidentielle-vague-8-2/",notice:"https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",method:"1 694 inscrits sur les listes électorales (échantillon total : 1 820) ; questionnaire en ligne du 27 au 30 novembre 2026 ; méthode des quotas. Marge d’erreur : ±1,3 à ±2,7 points (1 089 inscrits certains d’aller voter ayant exprimé une intention).",results:[["Nathalie Arthaud",0.5,0.5],["Jean-Luc Mélenchon",17,17],["Fabien Roussel",1.5,1.5],["Marine Tondelier",2,2],["Raphaël Glucksmann",8,8],["Gabriel Attal",3,3],["Édouard Philippe",8,8],["Dominique de Villepin",2,2],["Bruno Retailleau",3,3],["David Lisnard",15,15],["Nicolas Dupont-Aignan",1.5,1.5],["Marine Le Pen",34,34],["Éric Zemmour",2,2],["Natacha Polony",1,1],["Teddy Riner",1.5,1.5]]};
 const themes=["Pouvoir d'achat et travail","Économie, industrie et entreprises","Budget, dette et fiscalité","Retraites","Santé et protection sociale","Éducation et jeunesse","Logement","Sécurité et justice","Immigration","Écologie et énergie","Agriculture et alimentation","Institutions et démocratie","Europe et international","Défense","Numérique et recherche"];
-let rows=[];let declaredCandidates=new Set();
+let rows=[];let declaredCandidates=new Set();let declaredCandidateNames=[];
 function candidateKey(s){return String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("fr").trim()}
 function pollScore(name){const key=candidateKey(name),entry=(POLL.results||[]).find(x=>candidateKey(x[0])===key);return entry?Number(entry[2]??entry[1]):-1}
 function sortCandidates(names){const unique=new Map();for(const name of names){const key=candidateKey(name);if(key&&!unique.has(key))unique.set(key,String(name).trim())}return [...unique.values()].sort((a,b)=>{const sa=pollScore(a),sb=pollScore(b);return (sb>=0?sb:-1)-(sa>=0?sa:-1)||a.localeCompare(b,"fr")})}
@@ -176,8 +176,8 @@ function normalize(data){
  }).filter(x=>x.proposal&&x.candidate!=="Candidat non renseigné"&&x.theme!=="Thème non renseigné");
 }
 function initKiviat(){
- const names=sortCandidates(rows.map(x=>x.candidate).filter(name=>declaredCandidates.has(candidateKey(name))));
- const totals=names.map(name=>{const mine=rows.filter(x=>x.candidate===name);return {name,score:pollScores.get(candidateKey(name)),covered:new Set(mine.map(x=>x.theme)).size,proposals:mine.length};});
+ const names=sortCandidates(declaredCandidateNames);
+ const totals=names.map(name=>{const mine=rows.filter(x=>candidateKey(x.candidate)===candidateKey(name));return {name,score:pollScores.get(candidateKey(name)),covered:new Set(mine.map(x=>x.theme)).size,proposals:mine.length};});
  const selects=["kiviatA","kiviatB"].map(el);
  selects.forEach((s,i)=>{const first=i===0?"":"<option value=\"\">Aucun</option>";s.innerHTML=first+names.map(n=>"<option value=\""+esc(n)+"\">"+esc(n)+"</option>").join("");});
  selects.forEach((s,i)=>{s.value=totals[i]?.name||"";s.addEventListener("change",drawKiviat);});
@@ -188,7 +188,7 @@ function drawKiviat(){
  const selected=["kiviatA","kiviatB"].map(id=>el(id).value).filter((v,i,a)=>v&&a.indexOf(v)===i);
  const colors=["#69d5d0","#8eb8ff","#e8c77a","#d69be8","#f29a78"],cx=450,cy=315,R=220,n=axes.length;
  if(!n){el("kiviatChart").innerHTML="";el("kiviatNote").textContent="Aucun thème n’a été trouvé dans les propositions chargées. Vérifiez le flux Ratio 2027.";el("kiviatLegend").textContent="";el("kiviatCounts").innerHTML="";return;}
- const counts=selected.map(name=>({name,values:axes.map(t=>rows.filter(x=>x.candidate===name&&x.theme===t).length)}));
+ const counts=selected.map(name=>({name,values:axes.map(t=>rows.filter(x=>candidateKey(x.candidate)===candidateKey(name)&&x.theme===t).length)}));
  const maxCount=Math.max(1,...counts.flatMap(c=>c.values));
  const point=(i,v)=>{const a=-Math.PI/2+2*Math.PI*i/n,r=R*v/maxCount;return [cx+Math.cos(a)*r,cy+Math.sin(a)*r];};
  let svg="";
@@ -269,7 +269,7 @@ function renderCandidates(data){
  const items=(data.items||[]).filter(x=>String(x.status||"").trim().toLocaleLowerCase("fr")==="candidature déclarée"&&!x.withdrawal_date).map(x=>({...x,score:scores.get(norm(x.name))})).sort((a,b)=>(b.score??-1)-(a.score??-1)||a.name.localeCompare(b.name,"fr"));
  // Ne jamais attendre Wikipédia pour initialiser le comparateur : les données de programmes
  // doivent être disponibles même si l'API des portraits est lente ou inaccessible.
- declaredCandidates=new Set(items.map(x=>candidateKey(x.name)));
+ declaredCandidateNames=items.map(x=>String(x.name).trim());declaredCandidates=new Set(declaredCandidateNames.map(candidateKey));
  host.innerHTML=items.map((x,i)=>{const initials=x.name.split(/\\s+/).slice(0,2).map(p=>p[0]).join("").toUpperCase();const score=Number.isFinite(x.score)?x.score.toLocaleString("fr-FR",{maximumFractionDigits:1})+" %":"Non testé dans ce sondage";const withdrawal=x.withdrawal_date?"Retrait : "+x.withdrawal_date:"Aucun retrait daté signalé";return '<article class="candidate-card" data-candidate="'+esc(x.name)+'"><div class="candidate-initials" aria-hidden="true">'+esc(initials)+'</div><div class="candidate-info"><strong><span class="candidate-rank">#'+(i+1)+'</span>'+esc(x.name)+'</strong><span class="candidate-status">'+esc(x.status||"Statut non renseigné")+'</span><div class="candidate-score">'+score+'</div><div class="candidate-meta">'+esc(withdrawal)+'</div><div class="candidate-meta"><a href="'+safeUrl(x.source_url||data.source_url)+'" target="_blank" rel="noopener">Source du statut ↗</a></div></div></article>'}).join("");
  el("candidateCount").textContent=items.length.toLocaleString("fr-FR");
  el("candidateDataSource").innerHTML='Statuts : <a href="'+safeUrl(data.source_url)+'" target="_blank" rel="noopener">'+esc(data.source_name||"Source des candidatures")+'</a> · données datées du '+esc(data.updated_at||"date non précisée")+'. Portraits : miniatures de Wikipédia/Wikimedia, avec repli sur les initiales si aucune image n’est disponible.';
