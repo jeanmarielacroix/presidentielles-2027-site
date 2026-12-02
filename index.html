@@ -156,8 +156,8 @@ function normalize(data){
   const themeRef=pick(x,["theme","thématique","thematique","theme_name","themeName","category","topic","theme_id","themeId"]);
   const candidateMeta=typeof candidateRef==="object"?candidateRef:candidateIndex.get(String(candidateRef))||{};
   const themeMeta=typeof themeRef==="object"?themeRef:themeIndex.get(String(themeRef))||{};
-  const candidate=asText(candidateRef)||asText(pick(candidateMeta,["name","nom","label","fullName","full_name"]))||[candidateMeta.firstName,candidateMeta.lastName].filter(Boolean).join(" ");
-  const theme=asText(themeRef)||asText(pick(themeMeta,["name","nom","label","title"]));
+  const candidate=typeof candidateRef==="object"?asText(candidateRef):(asText(pick(candidateMeta,["name","nom","label","fullName","full_name"]))||[candidateMeta.firstName,candidateMeta.lastName].filter(Boolean).join(" ")||asText(candidateRef));
+  const theme=typeof themeRef==="object"?asText(themeRef):(asText(pick(themeMeta,["name","nom","label","title"]))||asText(themeRef));
   const title=asText(pick(x,["titre","title","intitule","intitulé","measure_title","nom_mesure"]));
   const body=asText(pick(x,["texte","text","proposition","proposal","mesure","description","measure","contenu","detail","details"]));
   const effect=asText(pick(x,["effet_citoyen","effet_pour_les_citoyens","effet_annonce","effet","impact_citoyen","citizen_effect","expected_effect"]));
