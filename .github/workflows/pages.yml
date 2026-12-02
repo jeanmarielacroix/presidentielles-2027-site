@@ -62,11 +62,12 @@ jobs:
           python3 -c "import json; d=json.load(open('public/data/presitracker-data.json')); assert d.get('candidates') and isinstance(d.get('sources'), dict)"
           python3 scripts/prepare_data.py public/data/presitracker-data.json public/data
 
-          # Ratio 2027: proposition-level programme comparison.
+          # Ratio 2027: use its documented one-row-per-proposal CSV export.
           curl --fail --location --silent --show-error --retry 3 \
-            https://www.ratio2027.fr/donnees/programmes-2027.json \
-            -o public/data/programmes-2027.json
-          python3 -c "import json; d=json.load(open('public/data/programmes-2027.json')); assert isinstance(d, (list, dict)) and len(d) > 0"
+            https://www.ratio2027.fr/donnees/programmes-2027.csv \
+            -o public/data/programmes-2027.csv
+          python3 scripts/prepare_ratio.py public/data/programmes-2027.csv public/data/programmes-2027.json
+          python3 -c "import json; d=json.load(open('public/data/programmes-2027.json')); assert len(d) >= 5000 and len({x['theme'] for x in d}) == 15 and len({x['candidate'] for x in d}) >= 20"
 
           cat > public/data/sources.json <<'JSON'
           {
