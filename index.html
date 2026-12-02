@@ -190,10 +190,10 @@ el("trendCandidate").addEventListener("change",drawTrend);el("expenseTheme").add
  const moneyFmt=v=>v>=1? v.toLocaleString('fr-FR',{maximumFractionDigits:2})+' Md€':(v*1000).toLocaleString('fr-FR',{maximumFractionDigits:1})+' M€';
  function classifyBudgetNature(text){
   const t=String(text||"").toLocaleLowerCase("fr");
-  if(/\\b(économi(?:e|ser|sation)|réduction des dépenses|baisse des dépenses|diminution des dépenses|maîtrise de la dépense)\\b/.test(t))return "Économie";
-  if(/\\b(recettes fiscales|recettes publiques|impôt|taxe|cotisation|prélèvement obligatoire|fiscalité|droits de succession)\\b/.test(t))return "Recette";
-  if(/\\b(financé par|financement|emprunt|fonds européen|subvention|dotation|obligation|redéploiement)\\b/.test(t))return "Financement";
-  if(/\\b(dépense|investissement|investir|recrutement|recruter|allocation|prestation|aide financière|budget|revalorisation|augmenter)\\b/.test(t))return "Dépense";
+  if(/\b(économi(?:e|ser|sation)|réduction des dépenses|baisse des dépenses|diminution des dépenses|maîtrise de la dépense)\b/.test(t))return "Économie";
+  if(/\b(recettes fiscales|recettes publiques|impôt|taxe|cotisation|prélèvement obligatoire|fiscalité|droits de succession)\b/.test(t))return "Recette";
+  if(/\b(financé par|financement|emprunt|fonds européen|subvention|dotation|obligation|redéploiement)\b/.test(t))return "Financement";
+  if(/\b(dépense|investissement|investir|recrutement|recruter|allocation|prestation|aide financière|budget|revalorisation|augmenter)\b/.test(t))return "Dépense";
   return "À qualifier";
  }
  function splitTreemap(items,x,y,w,h,out){
