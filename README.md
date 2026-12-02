@@ -29,3 +29,10 @@ Le site est servi par GitHub Pages depuis ce dépôt public. Le dépôt de déve
 - [Notice technique IFOP n°122961 — Commission des sondages (PDF)](https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf)
 - [Commission des sondages — notices](https://www.commission-des-sondages.fr/notices/)
 - [Ratio 2027 — données ouvertes](https://www.ratio2027.fr/donnees/programmes-2027.json)
+
+## Suivi des candidatures
+
+- `data/candidatures.json` contient le statut daté des candidatures suivies et la source de chaque statut. Les retraits ne sont datés que lorsqu'une source les atteste ; une valeur `null` signifie qu'aucune date de retrait vérifiée n'est renseignée.
+- Les fiches affichent les intentions de vote du dernier sondage IFOP disponible et sont triées par score décroissant. Il s'agit d'intentions de vote, pas d'une prévision ni d'un résultat électoral.
+- Les vignettes sont récupérées depuis les miniatures des pages Wikipédia en français via l'API MediaWiki ; les initiales remplacent le portrait si aucune miniature n'est disponible. Les statuts ne valent pas validation officielle par le Conseil constitutionnel.
+- Source de référence des statuts : [Swipe Your President — candidats](https://swipeyourpresident.com/candidats), données au 30 novembre 2026 ; compléments ponctuels attribués dans le fichier JSON.
