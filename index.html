@@ -164,7 +164,8 @@ function normalize(data){
   const proposal=[title,body].filter((v,i,a)=>v&&a.indexOf(v)===i).join("\\n\\n");
   const sources=Array.isArray(x.sources)?x.sources:[];
   const first=sources[0]||{};
-  const passage=x.passageSource||x.passage_source||{};\n  const source=pick(x,["url_source","source_url","lien_source","url_programme","programme_url","source","url","lien","sourceUrl","programUrl"])||pick(passage,["url","href","lien"])||pick(first,["url","href","lien"]);
+  const passage=x.passageSource||x.passage_source||{};
+  const source=pick(x,["url_source","source_url","lien_source","url_programme","programme_url","source","url","lien","sourceUrl","programUrl"])||pick(passage,["url","href","lien"])||pick(first,["url","href","lien"]);
   const page=pick(x,["repere_source","repere","référence","reference","page","chapitre","chapter","numero_page","source_reference","sourceReference"])||pick(passage,["repere","reference","page"]);
   const party=pick(x,["parti","party","mouvement","partyName"]);
   const year=pick(x,["annee_programme","année_programme","program_year","year","programYear","programmeAnnee"]);
