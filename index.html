@@ -27,7 +27,33 @@ const POLL={series:[],date:"2026-12-01",title:"Les intentions de vote à l'élec
 const themes=["Pouvoir d'achat et travail","Économie, industrie et entreprises","Budget, dette et fiscalité","Retraites","Santé et protection sociale","Éducation et jeunesse","Logement","Sécurité et justice","Immigration","Écologie et énergie","Agriculture et alimentation","Institutions et démocratie","Europe et international","Défense","Numérique et recherche"];
 let rows=[];
 function el(id){return document.getElementById(id)}
-function drawPoll(){const max=40,w=900,h=310,left=180,right=55,top=12,bottom=28,rowH=25;let svg=el("pollChart");let html='';for(let t=0;t<=40;t+=10){let x=left+(w-left-right)*t/max;html+=`<line x1="${x}" y1="${top}" x2="${x}" y2="${h-bottom}" stroke="#283950"/><text x="${x}" y="${h-7}" fill="#9aabc0" text-anchor="middle" font-size="11">${t}%</text>`}POLL.results.forEach((c,i)=>{let y=top+i*rowH,lo=c[1],hi=c[2],ref=c[3];html+=`<text x="${left-12}" y="${y+13}" fill="#dbe6f3" text-anchor="end" font-size="12">${c[0]}</text>`;if(lo===null){let x=left+(w-left-right)*hi/max;html+=`<path d="M${x-4} ${y+7} L${x+4} ${y+15} M${x+4} ${y+7} L${x-4} ${y+15}" stroke="#e8c77a" stroke-width="2"/><text x="${x+10}" y="${y+13}" fill="#e8c77a" font-size="11">≤ ${hi}% (maximum publié)</text>`}else{let x1=left+(w-left-right)*lo/max,x2=left+(w-left-right)*hi/max;html+=`<line x1="${x1}" y1="${y+10}" x2="${x2}" y2="${y+10}" stroke="#69d5d0" stroke-width="7" stroke-linecap="round"/><line x1="${x1}" y1="${y+4}" x2="${x1}" y2="${y+16}" stroke="#d6f7f3" stroke-width="1.5"/><line x1="${x2}" y1="${y+4}" x2="${x2}" y2="${y+16}" stroke="#d6f7f3" stroke-width="1.5"/><text x="${x2+9}" y="${y+13}" fill="#edf3fb" font-size="11">${lo===hi?lo:lo+"–"+hi}%${ref?" · réf. "+ref+"%":""}</text>`}});svg.setAttribute("viewBox",`0 0 ${w} ${h}`);svg.innerHTML=html;el("pollSummary").innerHTML=`<strong>Publication du ${POLL.date.split("-").reverse().join("/")}</strong> · ${POLL.scenario||""} · ${POLL.method}`;el("pollSource").innerHTML=`Sources : <a href="${POLL.source}" target="_blank" rel="noopener">page des études IFOP</a> · <a href="${POLL.notice}" target="_blank" rel="noopener">notice officielle de la Commission des sondages</a>. Les segments représentent les fourchettes rapportées par l'IFOP selon les scénarios testés ; le symbole ≤ indique un maximum publié sans borne basse communiquée.`}
+function drawPoll(){
+ const max=40,w=900,left=180,right=55,top=12,bottom=28,rowH=25;
+ const ordered=[...(POLL.results||[])].sort((a,b)=>{
+  const av=Number(a[1]===null?a[2]:a[2]),bv=Number(b[1]===null?b[2]:b[2]);
+  return bv-av||String(a[0]).localeCompare(String(b[0]),"fr");
+ });
+ const h=Math.max(220,top+ordered.length*rowH+bottom);
+ const svg=el("pollChart");let html="";
+ for(let t=0;t<=40;t+=10){
+  const x=left+(w-left-right)*t/max;
+  html+=`<line x1="${x}" y1="${top}" x2="${x}" y2="${h-bottom}" stroke="#283950"/><text x="${x}" y="${h-7}" fill="#9aabc0" text-anchor="middle" font-size="11">${t}%</text>`;
+ }
+ ordered.forEach((c,i)=>{
+  const y=top+i*rowH,lo=c[1],hi=c[2],ref=c[3];
+  html+=`<text x="${left-12}" y="${y+13}" fill="#dbe6f3" text-anchor="end" font-size="12">${c[0]}</text>`;
+  if(lo===null){
+   const x=left+(w-left-right)*hi/max;
+   html+=`<path d="M${x-4} ${y+7} L${x+4} ${y+15} M${x+4} ${y+7} L${x-4} ${y+15}" stroke="#e8c77a" stroke-width="2"/><text x="${x+10}" y="${y+13}" fill="#e8c77a" font-size="11">≤ ${hi}% (maximum publié)</text>`;
+  }else{
+   const x1=left+(w-left-right)*lo/max,x2=left+(w-left-right)*hi/max;
+   html+=`<line x1="${x1}" y1="${y+10}" x2="${x2}" y2="${y+10}" stroke="#69d5d0" stroke-width="7" stroke-linecap="round"/><line x1="${x1}" y1="${y+4}" x2="${x1}" y2="${y+16}" stroke="#d6f7f3" stroke-width="1.5"/><line x1="${x2}" y1="${y+4}" x2="${x2}" y2="${y+16}" stroke="#d6f7f3" stroke-width="1.5"/><text x="${x2+9}" y="${y+13}" fill="#edf3fb" font-size="11">${lo===hi?lo:lo+"–"+hi}%${ref?" · réf. "+ref+"%":""}</text>`;
+  }
+ });
+ svg.setAttribute("viewBox",`0 0 ${w} ${h}`);svg.innerHTML=html;
+ el("pollSummary").innerHTML=`<strong>Publication du ${POLL.date.split("-").reverse().join("/")}</strong> · ${POLL.scenario||""} · ${POLL.method}`;
+ el("pollSource").innerHTML=`Sources : <a href="${POLL.source}" target="_blank" rel="noopener">page des études IFOP</a> · <a href="${POLL.notice}" target="_blank" rel="noopener">notice officielle de la Commission des sondages</a>. Les segments représentent les fourchettes rapportées par l'IFOP selon les scénarios testés ; le symbole ≤ indique un maximum publié sans borne basse communiquée.`;
+}
 function drawTrend(){
  const sel=el("trendCandidate"),series=POLL.series||[];
  if(!series.length){el("pollTrend").innerHTML="";return}
