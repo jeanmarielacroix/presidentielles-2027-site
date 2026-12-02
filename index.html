@@ -141,25 +141,35 @@ function drawTrend(){
  el("pollTrend").innerHTML=html;el("trendNote").textContent="Source IFOP : hypothèse « "+(pts[0]?.p.hypothesis||"") + " » (18/11) puis « "+(pts[1]?.p.hypothesis||"") + " » (01/12). Les listes et configurations ne sont pas strictement identiques : évolution indicative, pas un scénario constant.";
 }
 function normalize(data){
+ // Ratio 2027 expose les propositions avec des référentiels candidats/thèmes.
+ // Certains exports utilisent les libellés, d'autres des identifiants reliés aux référentiels.
+ const asText=v=>typeof v==="object"&&v!==null?(v.name||v.nom||v.label||v.value||v.title||""):String(v??"");
+ const pick=(o,keys)=>{for(const k of keys){const v=o?.[k];if(v!==undefined&&v!==null&&String(v).trim()!=="")return v;}return "";};
+ const indexById=(items)=>new Map((Array.isArray(items)?items:[]).map(x=>[String(x.id??x.key??x.slug??""),x]).filter(([k])=>k));
+ const candidateIndex=indexById(data?.candidates);
+ const themeIndex=indexById(data?.themes);
  let arr=Array.isArray(data)?data:(data.propositions||data.proposals||data.measures||data.items||data.rows||data.data||[]);
  if(!Array.isArray(arr)&&arr&&typeof arr==="object")arr=Object.values(arr);
- const pick=(o,keys)=>{for(const k of keys){const v=o?.[k];if(v!==undefined&&v!==null&&String(v).trim()!=="")return v;}return "";};
- const asText=v=>typeof v==="object"?(v.name||v.nom||v.label||v.value||""):String(v??"");
+ if(!Array.isArray(arr))arr=[];
  return arr.map(x=>{
-  const candidate=pick(x,["candidat","candidate","nom_candidat","candidate_name","candidateName","personne","author"]);
-  const theme=pick(x,["theme","thématique","thematique","theme_name","category","topic"]);
+  const candidateRef=pick(x,["candidat","candidate","nom_candidat","candidate_name","candidateName","personne","author","candidate_id","candidateId","candidat_id","candidatId"]);
+  const themeRef=pick(x,["theme","thématique","thematique","theme_name","themeName","category","topic","theme_id","themeId"]);
+  const candidateMeta=typeof candidateRef==="object"?candidateRef:candidateIndex.get(String(candidateRef))||{};
+  const themeMeta=typeof themeRef==="object"?themeRef:themeIndex.get(String(themeRef))||{};
+  const candidate=asText(candidateRef)||asText(pick(candidateMeta,["name","nom","label","fullName","full_name"]))||[candidateMeta.firstName,candidateMeta.lastName].filter(Boolean).join(" ");
+  const theme=asText(themeRef)||asText(pick(themeMeta,["name","nom","label","title"]));
   const title=asText(pick(x,["titre","title","intitule","intitulé","measure_title","nom_mesure"]));
-  const body=asText(pick(x,["texte","text","proposition","proposal","mesure","description","measure","contenu"]));
+  const body=asText(pick(x,["texte","text","proposition","proposal","mesure","description","measure","contenu","detail","details"]));
   const effect=asText(pick(x,["effet_citoyen","effet_pour_les_citoyens","effet_annonce","effet","impact_citoyen","citizen_effect","expected_effect"]));
-  const proposal=[title,body].filter((v,i,a)=>v&&a.indexOf(v)===i).join("\n\n");
+  const proposal=[title,body].filter((v,i,a)=>v&&a.indexOf(v)===i).join("\\n\\n");
   const sources=Array.isArray(x.sources)?x.sources:[];
   const first=sources[0]||{};
-  const source=pick(x,["url_source","source_url","lien_source","url_programme","programme_url","source","url","lien"])||pick(first,["url","href","lien"]);
-  const page=pick(x,["repere_source","repere","référence","reference","page","chapitre","chapter","numero_page","source_reference"]);
-  const party=pick(x,["parti","party","mouvement"]);
-  const year=pick(x,["annee_programme","année_programme","program_year","year"]);
-  return {candidate:asText(candidate)||"Candidat non renseigné",theme:asText(theme)||"Thème non renseigné",title,text:body,effect,proposal:proposal||effect,source:asText(source),page:asText(page),party:asText(party),year:asText(year),kind:asText(pick(x,["type_source","source_type","sourceType","kind"]))||"programme",date:asText(pick(x,["date_controle","date_verification","checked_at","date","updated_at"]))};
- }).filter(x=>x.proposal);
+  const source=pick(x,["url_source","source_url","lien_source","url_programme","programme_url","source","url","lien","sourceUrl","programUrl"])||pick(first,["url","href","lien"]);
+  const page=pick(x,["repere_source","repere","référence","reference","page","chapitre","chapter","numero_page","source_reference","sourceReference"]);
+  const party=pick(x,["parti","party","mouvement","partyName"]);
+  const year=pick(x,["annee_programme","année_programme","program_year","year","programYear"]);
+  return {candidate:candidate||"Candidat non renseigné",theme:theme||"Thème non renseigné",title,text:body,effect,proposal:proposal||effect,source:asText(source),page:asText(page),party:asText(party),year:asText(year),kind:asText(pick(x,["type_source","source_type","sourceType","kind","documentType"]))||"programme",date:asText(pick(x,["date_controle","date_verification","checked_at","date","updated_at","checkedAt"]))};
+ }).filter(x=>x.proposal&&x.candidate!=="Candidat non renseigné"&&x.theme!=="Thème non renseigné");
 }
 function initKiviat(){
  const names=sortCandidates(rows.map(x=>x.candidate).filter(name=>declaredCandidates.has(candidateKey(name))));
