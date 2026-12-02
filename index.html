@@ -186,7 +186,7 @@ function drawKiviat(){
  const axes=[...new Set(rows.map(x=>x.theme))].sort((a,b)=>a.localeCompare(b,"fr"));
  const selected=["kiviatA","kiviatB"].map(id=>el(id).value).filter((v,i,a)=>v&&a.indexOf(v)===i);
  const colors=["#69d5d0","#8eb8ff","#e8c77a","#d69be8","#f29a78"],cx=450,cy=315,R=220,n=axes.length;
- if(n!==15){el("kiviatChart").innerHTML="";el("kiviatNote").textContent="Le jeu de données contient "+n+" thèmes distincts au lieu des 15 attendus : le radar n’est pas affiché pour éviter une comparaison incomplète.";el("kiviatLegend").textContent="";el("kiviatCounts").innerHTML="";return;}
+ if(!n){el("kiviatChart").innerHTML="";el("kiviatNote").textContent="Aucun thème n’a été trouvé dans les propositions chargées. Vérifiez le flux Ratio 2027.";el("kiviatLegend").textContent="";el("kiviatCounts").innerHTML="";return;}
  const counts=selected.map(name=>({name,values:axes.map(t=>rows.filter(x=>x.candidate===name&&x.theme===t).length)}));
  const maxCount=Math.max(1,...counts.flatMap(c=>c.values));
  const point=(i,v)=>{const a=-Math.PI/2+2*Math.PI*i/n,r=R*v/maxCount;return [cx+Math.cos(a)*r,cy+Math.sin(a)*r];};
@@ -196,6 +196,7 @@ function drawKiviat(){
  const legend=[];
  counts.forEach((c,si)=>{const pts=c.values.map((v,i)=>point(i,v).join(",")).join(" ");svg+="<polygon points=\""+pts+"\" fill=\""+colors[si]+"\" fill-opacity=\".13\" stroke=\""+colors[si]+"\" stroke-width=\"2.5\"/>";c.values.forEach((v,i)=>{const [x,y]=point(i,v);svg+="<circle cx=\""+x+"\" cy=\""+y+"\" r=\"4\" fill=\""+colors[si]+"\"><title>"+esc(c.name)+" — "+esc(axes[i])+": "+v+" proposition(s)</title></circle>";});legend.push("<span><i style=\"background:"+colors[si]+"\"></i><strong>"+esc(c.name)+"</strong> · "+c.values.reduce((a,b)=>a+b,0).toLocaleString("fr-FR")+" propositions</span>");});
  el("kiviatChart").innerHTML=svg;
+ el("kiviatNote").textContent="Comparaison sur "+n+" thèmes distincts présents dans le jeu de données. Le tableau indique les nombres exacts ; les volumes mesurent la couverture documentaire, pas la qualité des programmes.";
  el("kiviatLegend").innerHTML=legend.join("")||"Sélectionnez au moins un candidat.";
  const head="<tr><th>Thème</th>"+counts.map((c,i)=>"<th>"+esc(c.name)+"</th>").join("")+"</tr>";
  const body=axes.map((t,i)=>"<tr><td>"+esc(t)+"</td>"+counts.map(c=>"<td>"+c.values[i].toLocaleString("fr-FR")+"</td>").join("")+"</tr>").join("");
