@@ -1,0 +1,52 @@
+name: Publish site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "30 6 * * 1"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Download open programme dataset
+        run: |
+          mkdir -p public/data
+          if curl --fail --location --silent --show-error --retry 2 https://www.ratio2027.fr/donnees/programmes-2027.json -o public/data/programmes-2027.json; then
+            python3 -c "import json; d=json.load(open('public/data/programmes-2027.json')); assert isinstance(d, (list, dict))"
+          else
+            echo "Ratio 2027 dataset unavailable; site will display its unavailable-data message."
+            printf '{\"propositions\":[]}' > public/data/programmes-2027.json
+          fi
+      - name: Assemble static site
+        run: |
+          cp index.html public/index.html
+          cp -R data public/data
+          touch public/.nojekyll
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
