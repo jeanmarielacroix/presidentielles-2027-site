@@ -150,7 +150,8 @@ function drawExpensePercentiles(){
 }
 
 function initProposalCompare(){
- const candidates=[...new Set(rows.map(x=>x.candidate).filter(n=>declaredCandidates.has(candidateKey(n))))].sort((a,b)=>a.localeCompare(b,"fr"));
+ const pollScores=new Map((POLL.results||[]).map(x=>[candidateKey(x[0]),Number(x[2]??x[1])]));
+ const candidates=[...new Set(rows.map(x=>x.candidate).filter(n=>declaredCandidates.has(candidateKey(n))))].sort((a,b)=>(pollScores.get(candidateKey(b))??-1)-(pollScores.get(candidateKey(a))??-1)||a.localeCompare(b,"fr"));
  const themes=[...new Set(rows.map(x=>x.theme))].sort((a,b)=>a.localeCompare(b,"fr"));
  const fill=(id,values,allLabel)=>{el(id).innerHTML=(allLabel?'<option value="">'+allLabel+'</option>':'')+values.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join('');};
  fill("proposalCompareTheme",themes,"Tous les thèmes");
