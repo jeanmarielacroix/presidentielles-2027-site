@@ -11,6 +11,49 @@
 .card{position:relative;padding-right:20px}.section-toggle{float:right;margin:0 0 8px 12px;padding:6px 10px;background:var(--panel2);color:var(--muted);border:1px solid var(--line);border-radius:8px;font-size:11px;font-weight:650}.section-toggle:hover{color:var(--text);border-color:var(--accent)}.card.is-collapsed>.section-content{display:none!important}.card.is-collapsed>.section-toggle{margin-bottom:0}
 
 .treemap-wrap{width:100%;overflow:auto;margin:12px 0}.treemap-wrap svg{display:block;width:100%;min-width:680px;height:auto;min-height:300px}.treemap-tile{stroke:#0b1220;stroke-width:3;cursor:pointer}.treemap-tile:focus{stroke:#fff;stroke-width:5;outline:none}.treemap-label{pointer-events:none;fill:#071522;font-weight:800}.treemap-sub{pointer-events:none;fill:#102337;font-weight:650}.treemap-panel .expense-controls select{min-width:210px}
+
+/* Comparateur : cartes de propositions dimensionnées sans débordement */
+.proposal-compare #proposalCompareResult{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ align-items:start;
+ gap:16px;
+}
+.proposal-compare #proposalCompareResult>.span6{
+ grid-column:auto;
+ min-width:0;
+ width:100%;
+}
+.proposal-compare #proposalCompareResult>.span6>.item{
+ min-width:0;
+ max-width:100%;
+ overflow-wrap:anywhere;
+}
+.proposal-compare #proposalCompareResult .list{
+ display:grid;
+ grid-template-columns:minmax(0,1fr);
+ align-items:stretch;
+ gap:10px;
+ min-width:0;
+}
+.proposal-compare #proposalCompareResult article.item{
+ width:100%;
+ min-width:0;
+ height:auto;
+ box-sizing:border-box;
+ white-space:normal;
+ overflow-wrap:anywhere;
+}
+.proposal-compare #proposalCompareResult article.item p{
+ margin:9px 0;
+}
+.proposal-compare #proposalCompareResult article.item a{
+ overflow-wrap:anywhere;
+}
+@media(max-width:800px){
+ .proposal-compare #proposalCompareResult{grid-template-columns:minmax(0,1fr)}
+}
+
 </style></head>
 <body><header><div class="brand">OBSERVATOIRE <span>2027</span></div><nav><a href="#candidats">Candidats</a><a href="#comparateur">Programmes</a><a href="#sondages">Sondages IFOP</a><a href="#declarations">Émissions</a><a href="#methode">Méthodologie</a><a href="#sources">Sources</a></nav></header>
 <main class="wrap"><section class="hero"><div class="eyebrow">Élection présidentielle française · 2027</div><h1>Comparer les propositions.<br><span style="color:var(--accent)">Comprendre les sources.</span></h1><p>Un observatoire documentaire indépendant : les programmes écrits sont séparés des déclarations en émissions, et les intentions de vote sont présentées avec leur méthodologie et leurs marges d'incertitude.</p><div class="meta"><span class="pill" id="updated">Sondage IFOP publié le 1er décembre 2026</span><span class="pill">Mise à jour automatisée chaque semaine</span><span class="pill">Aucun classement ni recommandation de vote</span></div></section>
@@ -42,6 +85,8 @@ const POLL={series:[],date:"2026-12-01",title:"Les intentions de vote à l'élec
 const themes=["Pouvoir d'achat et travail","Économie, industrie et entreprises","Budget, dette et fiscalité","Retraites","Santé et protection sociale","Éducation et jeunesse","Logement","Sécurité et justice","Immigration","Écologie et énergie","Agriculture et alimentation","Institutions et démocratie","Europe et international","Défense","Numérique et recherche"];
 let rows=[];let declaredCandidates=new Set();
 function candidateKey(s){return String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("fr").trim()}
+function pollScore(name){const key=candidateKey(name),entry=(POLL.results||[]).find(x=>candidateKey(x[0])===key);return entry?Number(entry[2]??entry[1]):-1}
+function sortCandidates(names){return [...new Set(names)].sort((a,b)=>pollScore(b)-pollScore(a)||a.localeCompare(b,"fr"))}
 function el(id){return document.getElementById(id)}
 function drawPoll(){
  const max=40,w=960,left=220,right=100,top=18,bottom=34,rowH=34;
@@ -84,7 +129,7 @@ function drawPoll(){
  el("pollSource").innerHTML=`Sources : <a href="${POLL.source}" target="_blank" rel="noopener">page des études IFOP</a> · <a href="${POLL.notice}" target="_blank" rel="noopener">notice officielle de la Commission des sondages</a>. Barres proportionnelles aux scores publiés ; le symbole ≤ indique un maximum publié sans borne basse communiquée.`;
 }
 function drawTrend(){
- const sel=el("trendCandidate"),series=POLL.series||[];
+ const sel=el("trendCandidate"),series=[...(POLL.series||[])].sort((a,b)=>pollScore(b.candidate)-pollScore(a.candidate)||a.candidate.localeCompare(b.candidate,"fr"));
  if(!series.length){el("pollTrend").innerHTML="";return}
  if(!sel.options.length)sel.innerHTML=series.map(x=>"<option value=\""+esc(x.candidate)+"\">"+esc(x.candidate)+"</option>").join("");
  const s=series.find(x=>x.candidate===sel.value)||series.find(x=>x.candidate==="Marine Le Pen")||series[0];sel.value=s.candidate;
@@ -117,8 +162,7 @@ function normalize(data){
  }).filter(x=>x.proposal);
 }
 function initKiviat(){
- const pollScores=new Map((POLL.results||[]).map(x=>[candidateKey(x[0]),Number(x[2]??x[1])]));
- const names=[...new Set(rows.map(x=>x.candidate).filter(name=>declaredCandidates.has(candidateKey(name))))].sort((a,b)=>(pollScores.get(candidateKey(b))??-1)-(pollScores.get(candidateKey(a))??-1)||a.localeCompare(b,"fr"));
+ const names=sortCandidates(rows.map(x=>x.candidate).filter(name=>declaredCandidates.has(candidateKey(name))));
  const totals=names.map(name=>{const mine=rows.filter(x=>x.candidate===name);return {name,score:pollScores.get(candidateKey(name)),covered:new Set(mine.map(x=>x.theme)).size,proposals:mine.length};});
  const selects=["kiviatA","kiviatB","kiviatC","kiviatD","kiviatE"].map(el);
  selects.forEach((s,i)=>{const first=i===0?"":"<option value=\"\">Aucun</option>";s.innerHTML=first+names.map(n=>"<option value=\""+esc(n)+"\">"+esc(n)+"</option>").join("");});
@@ -170,8 +214,7 @@ function drawExpensePercentiles(){
 }
 
 function initProposalCompare(){
- const pollScores=new Map((POLL.results||[]).map(x=>[candidateKey(x[0]),Number(x[2]??x[1])]));
- const candidates=[...new Set(rows.map(x=>x.candidate).filter(n=>declaredCandidates.has(candidateKey(n))))].sort((a,b)=>(pollScores.get(candidateKey(b))??-1)-(pollScores.get(candidateKey(a))??-1)||a.localeCompare(b,"fr"));
+ const candidates=sortCandidates(rows.map(x=>x.candidate).filter(n=>declaredCandidates.has(candidateKey(n))));
  const themes=[...new Set(rows.map(x=>x.theme))].sort((a,b)=>a.localeCompare(b,"fr"));
  const fill=(id,values,allLabel)=>{el(id).innerHTML=(allLabel?'<option value="">'+allLabel+'</option>':'')+values.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join('');};
  fill("proposalCompareTheme",themes,"Tous les thèmes");
@@ -201,12 +244,12 @@ function drawProposalCompare(){
  const countB=rows.filter(x=>x.candidate===b&&(!theme||x.theme===theme)&&declaredCandidates.has(candidateKey(x.candidate))).length;
  summary.textContent="Comparaison documentaire : "+countA+" proposition(s) pour "+a+" et "+countB+" pour "+b+". Les volumes reflètent le corpus indexé, pas l'ambition ou la qualité des programmes.";
 }
-function render(){const q=el("candidateFilter").value.toLocaleLowerCase("fr"),th=el("themeFilter").value;let shown=rows.filter(x=>declaredCandidates.has(candidateKey(x.candidate))&&(!q||x.candidate.toLocaleLowerCase("fr").includes(q))&&(!th||x.theme===th));el("matrix").innerHTML=shown.slice(0,600).map(x=>{let oral=/oral|émission|emission|interview|débat|debat|radio|tv/i.test(x.kind),partial=/partiel|proposition|contribution/i.test(x.kind);let cls=oral?"oral":partial?"partial":"official",label=oral?"Déclaration orale":partial?"Proposition écrite":"Programme écrit";return `<tr><td class="theme">${esc(x.theme)}</td><td class="candidate">${esc(x.candidate)}</td><td><span class="tag ${cls}">${label}</span></td><td>${x.title?`<strong>${esc(x.title)}</strong>`:""}${x.text&&x.text!==x.title?`<p>${esc(x.text)}</p>`:(!x.title?esc(x.proposal):"")}${x.effect?`<p><strong>Effet annoncé :</strong> ${esc(x.effect)}</p>`:""}<span class="source">${x.party?"Parti : "+esc(x.party)+" · ":""}${x.year?"Programme : "+esc(x.year)+" · ":""}${x.page?"Repère : "+esc(x.page):""} ${x.date?"· Contrôle : "+esc(x.date):""}</span></td><td>${x.source?`<a href="${safeUrl(x.source)}" target="_blank" rel="noopener">Consulter ↗</a>`:"<span class=empty>Source à compléter</span>"}</td></tr>`}).join("")||'<tr><td colspan="5" class="empty">Aucune proposition trouvée dans ce filtre. Cela ne signifie pas que le candidat n’a pas de position.</td></tr>'}
+function render(){const q=el("candidateFilter").value.toLocaleLowerCase("fr"),th=el("themeFilter").value;let shown=rows.filter(x=>declaredCandidates.has(candidateKey(x.candidate))&&(!q||x.candidate.toLocaleLowerCase("fr").includes(q))&&(!th||x.theme===th)).sort((a,b)=>pollScore(b.candidate)-pollScore(a.candidate)||a.candidate.localeCompare(b.candidate,"fr")||a.theme.localeCompare(b.theme,"fr"));el("matrix").innerHTML=shown.slice(0,600).map(x=>{let oral=/oral|émission|emission|interview|débat|debat|radio|tv/i.test(x.kind),partial=/partiel|proposition|contribution/i.test(x.kind);let cls=oral?"oral":partial?"partial":"official",label=oral?"Déclaration orale":partial?"Proposition écrite":"Programme écrit";return `<tr><td class="theme">${esc(x.theme)}</td><td class="candidate">${esc(x.candidate)}</td><td><span class="tag ${cls}">${label}</span></td><td>${x.title?`<strong>${esc(x.title)}</strong>`:""}${x.text&&x.text!==x.title?`<p>${esc(x.text)}</p>`:(!x.title?esc(x.proposal):"")}${x.effect?`<p><strong>Effet annoncé :</strong> ${esc(x.effect)}</p>`:""}<span class="source">${x.party?"Parti : "+esc(x.party)+" · ":""}${x.year?"Programme : "+esc(x.year)+" · ":""}${x.page?"Repère : "+esc(x.page):""} ${x.date?"· Contrôle : "+esc(x.date):""}</span></td><td>${x.source?`<a href="${safeUrl(x.source)}" target="_blank" rel="noopener">Consulter ↗</a>`:"<span class=empty>Source à compléter</span>"}</td></tr>`}).join("")||'<tr><td colspan="5" class="empty">Aucune proposition trouvée dans ce filtre. Cela ne signifie pas que le candidat n’a pas de position.</td></tr>'}
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}function safeUrl(s){try{let u=new URL(s,location.href);return ["https:","http:"].includes(u.protocol)?esc(u.href):"#"}catch{return "#"}}
 
 async function renderCandidates(data){
  const host=el("candidateCards");
- const scores=new Map((POLL.results||[]).map(x=>[String(x[0]).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("fr"),Number(x[1])]));
+ const scores=new Map((POLL.results||[]).map(x=>[candidateKey(x[0]),Number(x[2]??x[1])]));
  const norm=x=>String(x||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("fr");
  const items=(data.items||[]).filter(x=>String(x.status||"").trim().toLocaleLowerCase("fr")==="candidature déclarée"&&!x.withdrawal_date).map(x=>({...x,score:scores.get(norm(x.name))})).sort((a,b)=>(b.score??-1)-(a.score??-1)||a.name.localeCompare(b.name,"fr"));
  declaredCandidates=new Set(items.map(x=>candidateKey(x.name)));
@@ -215,7 +258,7 @@ async function renderCandidates(data){
  el("candidateCount").textContent=items.length.toLocaleString("fr-FR");
  el("candidateDataSource").innerHTML='Statuts : <a href="'+safeUrl(data.source_url)+'" target="_blank" rel="noopener">'+esc(data.source_name||"Source des candidatures")+'</a> · données datées du '+esc(data.updated_at||"date non précisée")+'. Portraits : miniatures de Wikipédia/Wikimedia, avec repli sur les initiales si aucune image n’est disponible.';
 }
-async function load(){try{const p=await fetch("data/polls-ifop.json",{cache:"no-store"});if(p.ok){const d=await p.json();POLL.date=d.publication_date||d.study_date;POLL.method=d.fieldwork.method+" Marge d’erreur : "+d.fieldwork.margin;POLL.scenario=d.scenario;POLL.source=d.source_url;POLL.notice=d.notice_url;POLL.results=d.results.map(x=>[x.candidate,x.value,x.value]);POLL.series=[];}}catch(e){}drawPoll();drawTrend();try{const cr=await fetch("data/candidatures.json",{cache:"no-store"});if(cr.ok)await renderCandidates(await cr.json());else throw Error("HTTP "+cr.status)}catch(e){declaredCandidates=new Set();el("candidateCards").innerHTML='<div class="error">Les statuts des candidatures ne sont pas accessibles : affichage des candidats suspendu.</div>'}el("lastCheck").textContent=" Vérification des sources : "+new Date().toLocaleDateString("fr-FR");try{const oral=await fetch("data/declarations-orales.json",{cache:"no-store"});if(oral.ok){const od=await oral.json();el("oralStatements").innerHTML=(od.items||[]).map(x=>`<div class="item"><strong>${esc(x.candidate)} · ${esc(x.media)} — ${esc(x.programme)}</strong><small>${esc(x.date)}${x.timestamp?" · "+esc(x.timestamp):""}</small><p>${esc(x.excerpt)}</p><a href="${safeUrl(x.source_url)}" target="_blank" rel="noopener">Source ↗</a></div>`).join("")||'<div class="empty">Aucune déclaration orale vérifiée n’est indexée pour le moment.</div>';}}catch(e){}try{let r=await fetch("data/programmes-2027.json",{cache:"no-store"}).then(r=>r.ok?r:fetch("https://www.ratio2027.fr/donnees/programmes-2027.json",{cache:"no-store"}));if(!r.ok)throw Error("HTTP "+r.status);let d=await r.json();rows=normalize(d);window.rows=rows;window.extractAnnualSpend=extractAnnualSpend;window.declaredCandidates=declaredCandidates;window.candidateKey=candidateKey;window.esc=esc;window.safeUrl=safeUrl;let ts=[...new Set(rows.map(x=>x.theme))].sort((a,b)=>a.localeCompare(b,"fr"));el("themeFilter").innerHTML='<option value="">Tous les thèmes</option>'+ts.map(t=>`<option>${esc(t)}</option>`).join("");el("measureCount").textContent=rows.length.toLocaleString("fr-FR");if(!rows.length)throw Error("Le JSON Ratio 2027 est chargé, mais aucune proposition n’a été reconnue (schéma JSON inattendu).");initKiviat();initProposalCompare();window.initBudgetTreemap&&window.initBudgetTreemap();el("expenseTheme").innerHTML='<option value="">Tous les thèmes</option>'+ts.map(t=>'<option value="'+esc(t)+'">'+esc(t)+'</option>').join("");drawExpensePercentiles();el("dataSource").innerHTML='Données de propositions : <a href="https://www.ratio2027.fr/donnees/programmes-2027.json" target="_blank" rel="noopener">Ratio 2027 — JSON</a>. Licence Ouverte 2.0 ; attribution « Ratio 2027 » et date de génération.';el("updated").textContent="Flux programmes chargé · "+new Date().toLocaleDateString("fr-FR");render()}catch(e){el("matrix").innerHTML='<tr><td colspan="5" class="error">Le flux de données n’est pas accessible pour le moment. Consultez les sources ouvertes ci-dessous ; aucune donnée manquante n’est inventée.</td></tr>';el("measureCount").textContent="0";el("dataSource").textContent="Chargement distant indisponible : "+e.message}}
+async function load(){try{const p=await fetch("data/polls-ifop.json",{cache:"no-store"});if(p.ok){const d=await p.json();POLL.date=d.publication_date||d.study_date;POLL.method=d.fieldwork.method+" Marge d’erreur : "+d.fieldwork.margin;POLL.scenario=d.scenario;POLL.source=d.source_url;POLL.notice=d.notice_url;POLL.results=d.results.map(x=>[x.candidate,x.value,x.value]);POLL.series=[];}}catch(e){}drawPoll();drawTrend();try{const cr=await fetch("data/candidatures.json",{cache:"no-store"});if(cr.ok)await renderCandidates(await cr.json());else throw Error("HTTP "+cr.status)}catch(e){declaredCandidates=new Set();el("candidateCards").innerHTML='<div class="error">Les statuts des candidatures ne sont pas accessibles : affichage des candidats suspendu.</div>'}el("lastCheck").textContent=" Vérification des sources : "+new Date().toLocaleDateString("fr-FR");try{const oral=await fetch("data/declarations-orales.json",{cache:"no-store"});if(oral.ok){const od=await oral.json();el("oralStatements").innerHTML=(od.items||[]).map(x=>`<div class="item"><strong>${esc(x.candidate)} · ${esc(x.media)} — ${esc(x.programme)}</strong><small>${esc(x.date)}${x.timestamp?" · "+esc(x.timestamp):""}</small><p>${esc(x.excerpt)}</p><a href="${safeUrl(x.source_url)}" target="_blank" rel="noopener">Source ↗</a></div>`).join("")||'<div class="empty">Aucune déclaration orale vérifiée n’est indexée pour le moment.</div>';}}catch(e){}try{let r=await fetch("data/programmes-2027.json",{cache:"no-store"}).then(r=>r.ok?r:fetch("https://www.ratio2027.fr/donnees/programmes-2027.json",{cache:"no-store"}));if(!r.ok)throw Error("HTTP "+r.status);let d=await r.json();rows=normalize(d);window.rows=rows;window.extractAnnualSpend=extractAnnualSpend;window.declaredCandidates=declaredCandidates;window.candidateKey=candidateKey;window.pollScore=pollScore;window.sortCandidates=sortCandidates;window.esc=esc;window.safeUrl=safeUrl;let ts=[...new Set(rows.map(x=>x.theme))].sort((a,b)=>a.localeCompare(b,"fr"));el("themeFilter").innerHTML='<option value="">Tous les thèmes</option>'+ts.map(t=>`<option>${esc(t)}</option>`).join("");el("measureCount").textContent=rows.length.toLocaleString("fr-FR");if(!rows.length)throw Error("Le JSON Ratio 2027 est chargé, mais aucune proposition n’a été reconnue (schéma JSON inattendu).");initKiviat();initProposalCompare();window.initBudgetTreemap&&window.initBudgetTreemap();el("expenseTheme").innerHTML='<option value="">Tous les thèmes</option>'+ts.map(t=>'<option value="'+esc(t)+'">'+esc(t)+'</option>').join("");drawExpensePercentiles();el("dataSource").innerHTML='Données de propositions : <a href="https://www.ratio2027.fr/donnees/programmes-2027.json" target="_blank" rel="noopener">Ratio 2027 — JSON</a>. Licence Ouverte 2.0 ; attribution « Ratio 2027 » et date de génération.';el("updated").textContent="Flux programmes chargé · "+new Date().toLocaleDateString("fr-FR");render()}catch(e){el("matrix").innerHTML='<tr><td colspan="5" class="error">Le flux de données n’est pas accessible pour le moment. Consultez les sources ouvertes ci-dessous ; aucune donnée manquante n’est inventée.</td></tr>';el("measureCount").textContent="0";el("dataSource").textContent="Chargement distant indisponible : "+e.message}}
 el("trendCandidate").addEventListener("change",drawTrend);el("expenseTheme").addEventListener("change",drawExpensePercentiles);el("themeFilter").addEventListener("change",render);el("candidateFilter").addEventListener("input",render);load();
 </script>
 <script>
@@ -284,7 +327,7 @@ el("trendCandidate").addEventListener("change",drawTrend);el("expenseTheme").add
   svg.querySelectorAll('g[data-index]').forEach(g=>{const show=()=>{const b=boxes[Number(g.dataset.index)];document.getElementById('treemapDetail').innerHTML='<strong>'+esc(b.nature)+' · '+esc(b.theme)+' · '+esc(b.candidate)+'</strong><p>'+esc(b.proposal)+'</p><strong>'+esc(moneyFmt(b.value))+' / an</strong>'+(b.source?'<p><a href="'+safeUrl(b.source)+'" target="_blank" rel="noopener">Consulter la source ↗</a></p>':'<p class="empty">Source à compléter</p>')};g.addEventListener('click',show);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show()}})});
  };
  window.initBudgetTreemap=function(){
-  const candidates=[...new Set(window.rows.filter(r=>!window.declaredCandidates||window.declaredCandidates.has(window.candidateKey(r.candidate))).map(r=>r.candidate))].sort((a,b)=>a.localeCompare(b,'fr'));
+   const candidates=window.sortCandidates(window.rows.filter(r=>!window.declaredCandidates||window.declaredCandidates.has(window.candidateKey(r.candidate))).map(r=>r.candidate));
   document.getElementById('treemapCandidate').innerHTML='<option value="">Tous les candidats déclarés</option>'+candidates.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('');
   const themes=[...new Set(window.rows.map(r=>r.theme))].sort((a,b)=>a.localeCompare(b,'fr'));
   document.getElementById('treemapTheme').innerHTML='<option value="">Tous les thèmes</option>'+themes.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('');
