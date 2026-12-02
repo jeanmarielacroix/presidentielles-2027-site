@@ -22,6 +22,27 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Set up Node.js LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: "26.14.0"
+          check-latest: true
+      - name: Verify Node.js runtime
+        run: |
+          set -euo pipefail
+          node --version
+          test "$(node --version)" = "v26.14.0"
+          npm --version
+      - name: Scan Node.js runtime image for vulnerabilities
+        uses: aquasecurity/trivy-action@0.33.1
+        with:
+          image-ref: "node:26.14.0-bookworm-slim"
+          scan-type: image
+          scanners: vuln
+          vuln-type: os,library
+          severity: UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL
+          ignore-unfixed: false
+          exit-code: "1"
       - name: Assemble static site and download open datasets
         run: |
           set -euo pipefail
