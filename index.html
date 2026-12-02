@@ -317,7 +317,7 @@ el("trendCandidate").addEventListener("change",drawTrend);el("expenseTheme").add
    var header=heading.closest('.statrow')||heading;
    var button=document.createElement('button');
    button.type='button';button.className='section-toggle';
-   var keepOpen=card.id==='lecture-rapide'||card.id==='sondages';var initiallyCollapsed=!keepOpen;card.classList.toggle('is-collapsed',initiallyCollapsed);
+   var keepOpen=card.id==='lecture-rapide'||card.id==='sondages'||card.id==='kiviat';var initiallyCollapsed=!keepOpen;card.classList.toggle('is-collapsed',initiallyCollapsed);
    button.textContent=initiallyCollapsed?'Développer':'Réduire';
    button.setAttribute('aria-expanded',String(!initiallyCollapsed));
    button.setAttribute('aria-label',(initiallyCollapsed?'Développer':'Réduire')+' la section '+heading.textContent.trim());
