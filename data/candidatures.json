@@ -1,0 +1,98 @@
+{
+  "updated_at": "2026-11-30",
+  "source_name": "Swipe Your President — liste des candidatures, données au 30 novembre 2026",
+  "source_url": "https://swipeyourpresident.com/candidats",
+  "methodology": "Statut éditorial de candidature, non équivalent à la liste officielle du Conseil constitutionnel. Les dates de retrait ne sont renseignées que lorsqu'un retrait est sourcé.",
+  "items": [
+    {
+      "name": "Nathalie Arthaud",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "source_url": "https://swipeyourpresident.com/candidats/nathalie-arthaud"
+    },
+    {
+      "name": "Jean-Luc Mélenchon",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "source_url": "https://swipeyourpresident.com/candidats/jean-luc-melenchon"
+    },
+    {
+      "name": "Fabien Roussel",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "source_url": "https://swipeyourpresident.com/candidats/fabien-roussel"
+    },
+    {
+      "name": "Marine Tondelier",
+      "status": "Candidature sous réserve",
+      "withdrawal_date": null,
+      "source_url": "https://hemicycle-france.fr/presidentielle-2027/"
+    },
+    {
+      "name": "Raphaël Glucksmann",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "source_url": "https://swipeyourpresident.com/candidats/raphael-glucksmann"
+    },
+    {
+      "name": "Gabriel Attal",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "source_url": "https://hemicycle-france.fr/presidentielle-2027/"
+    },
+    {
+      "name": "Édouard Philippe",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "source_url": "https://hemicycle-france.fr/presidentielle-2027/"
+    },
+    {
+      "name": "Dominique de Villepin",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "source_url": "https://panorama2027.fr/candidats"
+    },
+    {
+      "name": "Bruno Retailleau",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "source_url": "https://hemicycle-france.fr/presidentielle-2027/"
+    },
+    {
+      "name": "David Lisnard",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "source_url": "https://hemicycle-france.fr/presidentielle-2027/"
+    },
+    {
+      "name": "Nicolas Dupont-Aignan",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "source_url": "https://swipeyourpresident.com/candidats/nicolas-dupont-aignan"
+    },
+    {
+      "name": "Marine Le Pen",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "source_url": "https://swipeyourpresident.com/candidats/marine-le-pen"
+    },
+    {
+      "name": "Éric Zemmour",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "source_url": "https://swipeyourpresident.com/candidats/eric-zemmour"
+    },
+    {
+      "name": "Natacha Polony",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "source_url": "https://swipeyourpresident.com/candidats/natacha-polony"
+    },
+    {
+      "name": "Teddy Riner",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "source_url": "https://swipeyourpresident.com/candidats/teddy-riner"
+    }
+  ]
+}
