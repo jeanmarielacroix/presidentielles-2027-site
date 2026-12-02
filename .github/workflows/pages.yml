@@ -33,6 +33,9 @@ jobs:
           node --version
           test "$(node --version)" = "v26.14.0"
           npm --version
+      - name: Validate browser JavaScript syntax
+        run: node --check <(sed -n '/<script>/,/<\\/script>/p' index.html | sed '1d;$d')
+
       - name: Scan application source and dependencies with Trivy
         uses: aquasecurity/trivy-action@v0.36.0
         with:
