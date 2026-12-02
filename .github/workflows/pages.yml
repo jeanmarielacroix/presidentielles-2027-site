@@ -71,6 +71,7 @@ jobs:
             ]
           }
           JSON
+          python3 -c 'import json,datetime; p="public/data/sources.json"; d=json.load(open(p)); d["generated_at"]=datetime.datetime.now(datetime.timezone.utc).isoformat(); json.dump(d,open(p,"w",encoding="utf-8"),ensure_ascii=False,indent=2)'
           test -s public/data/candidatures.json
           test -s public/data/declarations-orales.json
           test -s public/data/sondages-presitracker.json
