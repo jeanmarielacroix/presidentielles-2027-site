@@ -75,9 +75,24 @@ candidates.sort(key=lambda x: (x["status"] == "Candidature retirée", x["name"].
 }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 polls = []
-candidate_names = {c.get("id"): " ".join(x for x in [c.get("firstName"), c.get("lastName")] if x).strip() for c in data["candidates"]}
+excluded_results_without_candidate = 0
+candidate_names = {
+    c.get("id"): " ".join(x for x in [c.get("firstName"), c.get("lastName")] if x).strip()
+    for c in data["candidates"]
+}
 for poll in data.get("polls", []) or []:
     for hypothesis in poll.get("hypotheses", []) or []:
+        results = []
+        for result in hypothesis.get("results", []) or []:
+            candidate = (
+                candidate_names.get(result.get("candidateId"))
+                or result.get("label")
+                or result.get("candidateId")
+            )
+            if not candidate or not str(candidate).strip():
+                excluded_results_without_candidate += 1
+                continue
+            results.append({"candidate": str(candidate).strip(), "value": result.get("value")})
         polls.append({
             "id": poll.get("id"),
             "institute": poll.get("institute"),
@@ -87,7 +102,7 @@ for poll in data.get("polls", []) or []:
             "published_at": poll.get("publishedAt"),
             "round": poll.get("round"),
             "hypothesis": hypothesis.get("label"),
-            "results": [{"candidate": candidate_names.get(r.get("candidateId")) or r.get("label") or r.get("candidateId"), "value": r.get("value")} for r in hypothesis.get("results", [])],
+            "results": results,
             "notice_url": poll.get("noticeUrl"),
             "report_url": poll.get("reportUrl"),
         })
@@ -95,7 +110,12 @@ for poll in data.get("polls", []) or []:
     "updated_at": updated,
     "source_name": "PresiTracker2027 — sondages publiés, hypothèses séparées",
     "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
-    "methodology": "Chaque hypothèse de candidature est conservée séparément ; les sondages ne sont ni moyennés ni transformés en prévisions.",
+    "methodology": (
+        "Chaque hypothèse de candidature est conservée séparément ; les sondages ne sont ni moyennés ni transformés en prévisions. "
+        f"{excluded_results_without_candidate} résultat(s) dépourvu(s) d'identifiant ou de libellé candidat ont été exclus, "
+        "sans attribution artificielle."
+    ),
+    "excluded_results_without_candidate": excluded_results_without_candidate,
     "items": polls,
 }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
