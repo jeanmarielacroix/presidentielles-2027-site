@@ -491,3 +491,20 @@ La notice officielle 10263 confirme cinq hypothèses d'intentions de vote au pre
 Les cinq hypothèses totalisent chacune 100 % sur les valeurs publiées. Les six duels de second tour, les évolutions historiques et les tableaux de reports de voix ne sont pas ajoutés à la série des intentions de premier tour.
 
 - Notice officielle : [Commission des sondages — notice 10263](https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf).
+
+
+## État consolidé après intégration de la notice 10263 — 3 décembre 2026
+
+Le recalcul direct de `data/sondages-archives.json` donne **31 sources distinctes et 1 073 observations**. Septembre 2026 compte dix sources et 456 observations ; octobre 2026 compte onze sources et 460 observations.
+
+| Période de publication | Sources distinctes | Observations |
+|---|---:|---:|
+| Septembre 2025 | 1 | 10 |
+| Octobre 2025 | 2 | 19 |
+| Novembre 2025 | 2 | 21 |
+| Décembre 2025 | 1 | 9 |
+| Septembre 2026 | 10 | 456 |
+| Octobre 2026 | 11 | 460 |
+| Novembre 2026 | 3 | 42 |
+| Décembre 2026 | 1 | 56 |
+| **Total** | **31** | **1 073** |
