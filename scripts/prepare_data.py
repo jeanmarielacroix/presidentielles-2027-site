@@ -62,6 +62,7 @@ for candidate in data["candidates"]:
 candidates.sort(key=lambda x: (x["status"] == "Candidature retirée", x["name"].casefold()))
 (out_dir / "candidatures.json").write_text(json.dumps({
     "updated_at": updated,
+    "source_id": "presitracker2027",
     "source_name": "PresiTracker2027 — candidatures et statuts sourcés",
     "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
     "methodology": "Statuts éditoriaux sourcés ; ils ne constituent pas la liste officielle du Conseil constitutionnel. Les dates de retrait ne sont renseignées que si l'historique les documente.",
@@ -69,6 +70,7 @@ candidates.sort(key=lambda x: (x["status"] == "Candidature retirée", x["name"].
 }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 (out_dir / "declarations-orales.json").write_text(json.dumps({
     "updated_at": updated,
+    "source_id": "presitracker2027",
     "source_name": "PresiTracker2027",
     "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
     "items": oral_items,
@@ -108,6 +110,7 @@ for poll in data.get("polls", []) or []:
         })
 (out_dir / "sondages-presitracker.json").write_text(json.dumps({
     "updated_at": updated,
+    "source_id": "presitracker2027",
     "source_name": "PresiTracker2027 — sondages publiés, hypothèses séparées",
     "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
     "methodology": (

@@ -26,6 +26,7 @@ with src.open(encoding="utf-8-sig", newline="") as f:
             continue
         sources=pick(row,"sources","source","url_source","lien_source")
         items.append({
+          "source_id":"ratio2027-programmes",
           "candidate":candidate,"theme":theme,"title":title,"text":body,
           "effect":effect,"proposal":proposal or effect,"source":sources,
           "page":pick(row,"repere_source","repere","reference","référence","page","chapitre"),
