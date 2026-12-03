@@ -1,0 +1,67 @@
+# Audit des notices de sondages — septembre à décembre 2026
+
+Date de consultation : 3 décembre 2026  
+Référentiel primaire : [Commission des sondages — notices Présidentielle 2027](https://www.commission-des-sondages.fr/notices/medias/fichiers/bytag/14/Presidentielle-2027).
+
+## Périmètre et règle de qualification
+
+Cet inventaire recense les notices identifiées dans le registre public de la Commission. Une notice n'est intégrée à l'historique qu'après lecture de ses tableaux de résultats et vérification des dates de terrain, du libellé de chaque hypothèse, des populations et bases utiles, ainsi que des valeurs effectivement publiées.
+
+- « Intention de vote » / « IV » : candidate à l'intégration, après lecture de la notice.
+- « Enquête électorale » ou « baromètre élection » : à qualifier ; le titre seul ne prouve pas qu'il s'agit d'une question de vote au premier tour.
+- Potentiel électoral, popularité, stature, primaire, duels et opinions contextuelles : corpus distinct, jamais converti en intentions de vote.
+- Une hypothèse de candidature forme un groupe autonome. Les personnes non testées restent absentes/nulles, jamais à 0.
+- Les notices de republication ou vagues identiques ne créent pas une nouvelle observation.
+
+## Notices explicitement libellées « IV » repérées
+
+| Mois de publication | Notice | Institut / commanditaire | État dans l'archive au 03/12/2026 |
+|---|---:|---|---|
+| Septembre | 10251 — 5 septembre | Cluster17 / Le Point | À intégrer après extraction des hypothèses |
+| Septembre | 10250 — 5 septembre | Ipsos BVA / Le Parisien | À intégrer après extraction des hypothèses |
+| Septembre | 10252 — 7 septembre | OpinionWay / JDD | À intégrer après extraction des hypothèses |
+| Septembre | 10260 — 11 septembre | OpinionWay / CNews | Notice officielle consultée ; hypothèses à extraire |
+| Septembre | 10263 — 14 septembre | Toluna Harris Interactive / RTL | À intégrer après extraction des hypothèses |
+| Septembre | 10270 — 23 septembre | YouGov / Le HuffPost | Notice officielle consultée ; hypothèses à extraire |
+| Septembre | 10273 — 24 septembre | Cluster17 / Politico | À intégrer après extraction des hypothèses |
+| Octobre | 10305 — 12 octobre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
+| Octobre | 10310 — 14 octobre | Odoxa | À intégrer après extraction des hypothèses |
+| Octobre | 10319 — 15 octobre | OpinionWay / CNews | À intégrer après extraction des hypothèses |
+| Octobre | 10323 — 18 octobre | YouGov / Le HuffPost | À intégrer après extraction des hypothèses |
+| Octobre | 10324 — 17 octobre | Elabe / BFMTV, La Tribune Dimanche | À intégrer après extraction des hypothèses |
+| Octobre | 10332 — 23 octobre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
+| Octobre | 10333 — 22 octobre | OpinionWay / CNews | Notice officielle consultée ; résultats publiés repérés |
+| Octobre | 10338 — 24 octobre | Ipsos BVA / Le Parisien | Notice officielle consultée ; résultats à extraire |
+| Octobre | 10339 — 26 octobre | Cluster17 / Politico | À intégrer après extraction des hypothèses |
+| Novembre | 10351 — 3 novembre | IFOP / LCI | À intégrer après extraction des hypothèses |
+| Novembre | 10362 — 9 novembre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
+| Novembre | 10375 — 14 novembre | Elabe / BFMTV, La Tribune Dimanche | Intégrée : première configuration Q3 |
+| Novembre | 10384 — 18 novembre | IFOP-Fiducial / TF1-LCI, Le Figaro, Sud Radio | Intégrée : hypothèse élargie avec Teddy Riner |
+| Novembre | 10392 — 20 novembre | IFOP / Sud Radio | À intégrer après extraction des hypothèses |
+| Novembre | 10393 — 23 novembre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
+| Novembre | 10400 — 26 novembre | OpinionWay / CNews | À intégrer après extraction des hypothèses |
+| Novembre | 10404 — 30 novembre | Cluster17 / Politico | Intégrée : scénario 1, page 14 |
+| Décembre | 10405 — 1er décembre | IFOP-Fiducial / LCI, Le Figaro, Sud Radio | Intégrée : six hypothèses séparées |
+
+Les identifiants et intitulés sont issus du registre officiel de la Commission. La qualification finale et les valeurs doivent être établies à partir de chaque PDF officiel, et non extrapolées depuis un agrégateur.
+
+## Notices connexes à qualifier séparément
+
+- 10262 (13 septembre, Ipsos BVA / Le Monde, « enquête électorale ») : vérifier si les questions contiennent une mesure explicite du premier tour.
+- 10259 (10 septembre, OpinionWay / Les Échos, PrésiTrack V2) et 10318 (15 octobre, OpinionWay, PrésiTrack V3) : vérifier la question, les configurations et les bases avant classement.
+- 10284 (30 septembre, IFOP, baromètre de l'élection V6) et 10327 (20 octobre, IFOP, baromètre de l'élection V7) : distinguer intentions de vote et autres indicateurs du baromètre.
+- 10309 (14 octobre, IFOP) : identifier précisément l'objet de l'enquête avant toute intégration.
+
+## État quantifié de l'archive
+
+Au 3 décembre 2026, le jeu `data/sondages-archives.json` contient 9 groupes de mesure publiés depuis septembre 2026 : trois vagues multi-instituts de novembre (Cluster17, Elabe, IFOP), six hypothèses distinctes de la notice IFOP du 1er décembre, et aucun groupe de septembre ou octobre 2026. Le total de neuf groupes compte donc les six hypothèses IFOP séparément, et non neuf enquêtes indépendantes.
+
+Cette couverture est insuffisante pour un historique multi-instituts complet. La suite doit prioriser les notices de septembre et octobre, puis les vagues manquantes de novembre, sans combler les trous par des valeurs secondaires non vérifiées.
+
+## Sources primaires consultées
+
+- [Commission des sondages — registre Présidentielle 2027](https://www.commission-des-sondages.fr/notices/medias/fichiers/bytag/14/Presidentielle-2027)
+- [Notice 10260 — OpinionWay / CNews, 11 septembre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf)
+- [Notice 10270 — YouGov / Le HuffPost, 23 septembre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf)
+- [Notice 10333 — OpinionWay / CNews, 22 octobre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf)
+- [Notice 10338 — Ipsos BVA / Le Parisien, 24 octobre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf)
