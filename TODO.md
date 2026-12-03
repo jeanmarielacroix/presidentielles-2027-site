@@ -36,6 +36,10 @@ Mise à jour : 3 décembre 2026
 - [ ] Ajouter des contrôles automatiques entre le solde général, le solde du budget général et les soldes des comptes spéciaux/budgets annexes, en respectant les périmètres comptables de chaque rapport.
 - [ ] Ajouter une comparaison à périmètre constant et distinguer explicitement exécution, LFI et prévision.
 
+
+## Ajustements d’interface — 3 décembre 2026
+- [x] Retirer les termes techniques « diagramme de Kiviat » et « treemaps » des titres, légendes et libellés visibles ; conserver les visualisations et leurs fonctions.
+
 ## Priorité 5 — Qualité et publication
 - [ ] Renforcer les tests automatiques de cohérence des données historiques : identifiants de sources, doublons, dates, bases, valeurs et scénarios.
 - [ ] Vérifier le rendu mobile et l'accessibilité des graphiques après chaque évolution.
