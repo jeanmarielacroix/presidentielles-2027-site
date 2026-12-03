@@ -1153,6 +1153,28 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Karim Bouamrane est publié à « <1 % » et reste une valeur d'affichage textuelle ; la base candidate est 596 votes exprimés parmi 632 inscrits certains d'aller voter. La marge varie selon le score et l'effectif."
+              },
+              {
+                "id": "opinionway-presidentielle-2026-12-02",
+                "name": "OpinionWay pour RCF-La Vie — Baromètre élection présidentielle 2027, vague 1",
+                "provider": "OpinionWay / RCF-La Vie",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
+                "publication_date": "2026-12-02",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-12-02",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Une hypothèse de premier tour intégrée ; 14 candidatures ; base exprimée 578",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à OpinionWay et à la Commission des sondages",
+                "attribution": "OpinionWay pour RCF-La Vie ; notice déposée à la Commission des sondages",
+                "scope": "Une configuration de premier tour, 14 candidatures ; base exprimée 578",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Même dates de terrain et mêmes tailles d'échantillon que la notice OpinionWay 10400 / CNews, mais commanditaire et résultats distincts. Les deux notices restent séparées et ne sont ni moyennées ni présumées indépendantes."
               }
             ]
           }
