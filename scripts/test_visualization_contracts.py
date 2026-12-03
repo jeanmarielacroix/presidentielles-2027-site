@@ -65,7 +65,7 @@ else:
     )
     require(
         "historique : traits affinés pour le lissage et la projection",
-        r'stroke-width="1\.4".*?stroke-width="1\.3"',
+        r'stroke-width="1\.4".*?stroke-width="1\.8"',
     )
 
     require(
