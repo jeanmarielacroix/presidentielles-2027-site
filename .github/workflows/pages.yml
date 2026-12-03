@@ -371,6 +371,7 @@ jobs:
           test -s public/data/programmes-2027.json
           python3 -c "import json,pathlib; [json.load(open(p)) for p in pathlib.Path('public/data').glob('*.json')]"
           python3 scripts/validate_site_data.py public/data
+          python3 scripts/test_poll_data_integrity.py public/data
           touch public/.nojekyll
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

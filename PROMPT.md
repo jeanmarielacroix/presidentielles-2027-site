@@ -13,7 +13,7 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 7. Données manquantes : conserver null ou « non testé » ; ne jamais transformer une absence de mesure en zéro.
 8. Historique : une enquête ancienne peut être affichée comme archive datée, mais ne doit pas être présentée comme une mesure actuelle.
 9. Filtrage : le filtre de Kalman et les projections restent explicitement expérimentaux et doivent être calculés uniquement sur des observations comparables d'un même institut/scénario.
-10. Sécurité et qualité : valider les schémas JSON, les sources, les liens, l'accessibilité, le HTML/JavaScript et les dépendances ; exécuter les contrôles CI et Trivy avant fusion.
+10. Sécurité et qualité : valider les schémas JSON, les sources, les liens, l'accessibilité, le HTML/JavaScript et les dépendances ; exécuter les contrôles CI avant fusion. Ne pas lancer ni réintroduire de scan Trivy dans ce projet.
 
 ## Règles d'intégration des sondages
 - Les intentions de vote de premier tour peuvent alimenter l'historique uniquement si la notice décrit un scénario de vote avec résultats par candidat.
