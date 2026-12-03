@@ -86,4 +86,4 @@ Mise à jour : 3 décembre 2026
 - [x] Déclarer les sources 10323 et 10339 dans le registre de provenance généré par `.github/workflows/pages.yml`.
 
 - [x] Intégrer partiellement Ipsos BVA / Le Parisien 10338 du 24 octobre 2026 : première configuration Attal + Philippe, 11 résultats publiés, base exprimée 1 057 et marges individuelles.
-- [ ] Extraire les trois autres configurations de la notice Ipsos BVA 10338, pages 11 à 13, sans les agréger à l'hypothèse 1.
+- [x] Extraire les trois autres configurations de la notice Ipsos BVA 10338 (Philippe seul, Attal seul, Philippe + Lisnard), avec leurs bases et marges individuelles ; conserver quatre groupes distincts.
