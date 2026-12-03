@@ -35,6 +35,10 @@ else:
         r"function drawPollArchive\\(\\).*?POLL\\.archive.*?pollArchiveCount.*?pollArchiveTable",
     )
     require(
+        "archives des sondages : rendu déclenché après chargement",
+        r"drawPoll\\(\\);drawPollArchive\\(\\);",
+    )
+    require(
         "historique des sondages : sélection des cinq premières séries",
         r"const ordered=\[\.\.\.series\]\.sort\(.*?\)\.slice\(0,5\)",
     )
