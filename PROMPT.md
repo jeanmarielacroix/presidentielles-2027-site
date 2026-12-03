@@ -22,7 +22,7 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Toujours documenter le libellé exact de l'hypothèse retenue, sa page de notice, les dates de terrain/publication et la base statistique.
 - Pour une enquête à plusieurs hypothèses, stocker chaque hypothèse dans un groupe distinct. Ne jamais choisir arbitrairement une hypothèse comme si elle représentait toutes les autres ; si une seule est affichée dans une première itération, indiquer explicitement laquelle et garder les autres dans la TODO.
 - Détecter les republications d'une même vague à partir des dates de terrain, de l'échantillon et des résultats ; ne pas compter deux fois une enquête republiée.
-- Contrôler automatiquement que chaque source du registre correspond à au moins une observation, qu'aucune observation ne référence une source inconnue et que chaque groupe source/hypothèse totalise 100 % à l'arrondi près.
+- Contrôler automatiquement que chaque source du registre correspond à au moins une observation et qu'aucune observation ne référence une source inconnue. Les écarts dus aux arrondis de publication doivent être documentés : ne jamais normaliser artificiellement les pourcentages. Pour les tableaux YouGov publiés en entiers, une tolérance maximale de 2,5 points peut être nécessaire ; pour les tableaux au dixième, conserver la tolérance adaptée à leur précision.
 - Les marqueurs d'archives multi-instituts doivent rester visuellement distincts des points IFOP récents et ne jamais entrer dans le calcul du filtre de Kalman.
 - Les marges d'incertitude sont spécifiques à la taille de base et au score : reprendre les valeurs de la notice/du rapport, ne jamais afficher une marge générique inventée.
 - La date/heure de génération du site doit être issue du manifeste de build, rendue en heure de Paris.
@@ -142,5 +142,7 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Avant d'importer une vague, lire les tableaux de résultats du PDF primaire : candidats, hypothèses, colonne publiée, bases brutes/pondérées, marges et dates de terrain.
 - Les agrégateurs et sites de suivi servent à repérer les notices et à préparer la lecture ; ne pas en recopier les scores comme s'ils provenaient du PDF officiel.
 - Si le PDF primaire est inaccessible, mettre à jour l'audit et la TODO, mais ne pas créer de données numériques. Distinguer explicitement enquête identifiée, extraction en cours et intégration validée.
-- Pour YouGov 10270 (23 septembre 2026), six hypothèses sont annoncées ; vérifier séparément les pages 10 à 15 et les bases propres à chaque hypothèse avant import.
+- YouGov 10270 (23 septembre 2026) est intégrée : six hypothèses de premier tour, pages de résultats 21 à 26, bases pondérées 646, 653, 641, 636, 658 et 669 ; les scénarios de second tour restent exclus.
+- Cluster17 10273 (24 septembre 2026) est intégrée : trois hypothèses de premier tour, résultats redressés pages 14 à 16, bases utiles 1 337, 1 342 et 1 341.
+- Les résultats YouGov sont publiés en pourcentages entiers : conserver les valeurs officielles même si la somme d'un scénario s'écarte de 100 % par arrondi ; ne pas corriger ou renormaliser les chiffres.
 - Pour Cluster17 10273 (24 septembre 2026), vérifier les trois listes, résultats, bases utiles pondérées et marges dans le PDF primaire ; ne pas confondre nombre d'inscrits, répondants exprimés et effectif utile pondéré.
