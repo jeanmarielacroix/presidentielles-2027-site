@@ -113,3 +113,4 @@ Mise à jour : 3 décembre 2026
 - [x] Intégrer Ifop-Fiducial 10327 : huit hypothèses de premier tour, 85 résultats numériques et bases exprimées propres à chaque hypothèse ; le tiret publié pour Nathalie Arthaud reste absent, sans score nul.
 - [x] Intégrer OpinionWay PrésiTrack V2 (10259) : trois hypothèses de premier tour, 30 scores numériques publiés, base utile 699 ; signaler sans les corriger les valeurs atypiques de l'hypothèse 1.
 - [x] Déclarer Ifop-Fiducial 10284 dans le registre de provenance généré par `.github/workflows/pages.yml`.
+- [x] Recalculer l'archive après l'intégration de 10284 : 30 sources distinctes et 1 022 observations ; septembre 2026 compte 9 sources et 405 observations.
