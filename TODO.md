@@ -138,3 +138,4 @@ Mise à jour : 3 décembre 2026
 - [x] Intégrer Verian 10225 (10 juillet 2026) : scénario de premier tour, huit scores publiés, base utile de 818 exprimés et marges officielles.
 - [x] Intégrer Toluna Harris Interactive 10223 (8 juillet 2026) : cinq hypothèses de premier tour, 51 résultats numériques ; ne pas déduire les bases exprimées par scénario, absentes des tableaux.
 - [x] Intégrer OpinionWay PrésiTrack 10224 (9 juillet 2026) : trois hypothèses de premier tour, 27 résultats numériques, base utile de 696 certains d'aller voter ; conserver « <1 % » sans conversion en zéro.
+- [x] Intégrer OpinionWay 10205 (13 juin 2026) : trois hypothèses de premier tour, 28 résultats, base utile de 683 certains d'aller voter ; conserver le candidat RN comme catégorie alternative « Marine Le Pen ou Jordan Bardella ».
