@@ -205,3 +205,58 @@ La notice 10338 est intégrée depuis le PDF officiel pour sa première configur
 - Les marges individuelles sont conservées au niveau de chaque observation.
 
 Source : [notice officielle 10338 — Ipsos BVA / Le Parisien](https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf).
+
+
+## Intégration vérifiée — OpinionWay / CNews, 15 octobre 2026
+
+La notice 10319 est intégrée depuis le PDF officiel. Une configuration de premier tour est conservée avec les 12 candidats disposant d'un résultat dans la colonne publiée ; les cellules non publiées ne sont pas converties en zéros.
+
+- Terrain : 13 au 14 octobre 2026 ; publication : 15 octobre 2026.
+- Échantillon : 1 043 personnes, dont 978 inscrites ; base de référence des personnes certaines d'aller voter : 731.
+- Résultats publiés, page 12 ; marge variable selon le score, environ ±1,6 à ±3,7 points.
+
+Source : [notice officielle 10319 — OpinionWay / CNews](https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf).
+
+## Intégration vérifiée — Elabe / BFMTV / La Tribune Dimanche, 17 octobre 2026
+
+La notice 10324 est intégrée avec les six configurations de premier tour Q3 à Q8, soit 66 observations. Les listes sont conservées séparément ; les candidats absents d'une configuration ne reçoivent aucun score nul.
+
+- Terrain : 14 au 16 octobre 2026 ; publication : 17 octobre 2026.
+- Échantillon : 1 701 personnes, dont 1 553 inscrites.
+- Résultats publiés : pages 6 et 7 ; les scénarios de second tour sont exclus.
+- La notice ne détaille pas une base exprimée propre à chaque question ; aucune base n'est inventée.
+- Marge annoncée : ±1,2 à ±2,8 points selon le score et la base.
+
+Source : [notice officielle 10324 — Elabe](https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf).
+
+## Intégration vérifiée — Toluna Harris Interactive / M6 / RTL, 23 octobre 2026
+
+La notice 10332 est intégrée avec cinq hypothèses de premier tour, soit 55 observations. Les cinq configurations sont conservées séparément avec leurs bases exprimées propres : 1 372, 1 357, 1 360, 1 343 et 1 323.
+
+- Terrain : 19 au 21 octobre 2026 ; publication : 23 octobre 2026.
+- Échantillon : 2 500 personnes, dont 2 094 inscrites.
+- Résultats publiés : pages 34, 36, 38, 41 et 44 ; les scénarios de second tour sont exclus.
+- Marge globale annoncée : ±1,4 à ±2,9 points selon le score.
+
+Source : [notice officielle 10332 — Toluna Harris Interactive / M6 / RTL](https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf).
+
+## Intégration vérifiée — OpinionWay / CNews, 22 octobre 2026
+
+La notice 10333 est intégrée avec une configuration de premier tour et 13 candidats. Les valeurs de la colonne publiée sont reprises, y compris les zéros explicitement affichés ; les candidats dont la cellule publiée est absente ne sont pas ajoutés.
+
+- Terrain : 21 au 22 octobre 2026 ; publication : 22 octobre 2026.
+- Échantillon : 1 033 personnes, dont 973 inscrites ; 731 certaines d'aller voter et 680 exprimant un vote dans la colonne publiée.
+- Résultats publiés : page 12 ; marge variable selon le score.
+
+Source : [notice officielle 10333 — OpinionWay / CNews](https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf).
+
+## Complément d'intégration vérifiée — Ipsos BVA / Le Parisien, 24 octobre 2026
+
+La notice 10338 comporte désormais quatre configurations distinctes de premier tour : la configuration Attal + Philippe déjà archivée, puis Édouard Philippe seul, Gabriel Attal seul et Édouard Philippe avec David Lisnard. Les trois configurations complémentaires ajoutent 31 observations ; l'ensemble de la notice compte 42 observations.
+
+- Terrain : 21 au 22 octobre 2026 ; publication : 24 octobre 2026.
+- Échantillon : 1 500 inscrits ; bases exprimées des quatre configurations : 1 057, 1 060, 1 048 et 1 069.
+- Résultats publiés : pages 10, 12, 14 et 16 ; marges individuelles conservées.
+- Les configurations ne sont ni agrégées ni utilisées comme une série temporelle homogène.
+
+Source : [notice officielle 10338 — Ipsos BVA / Le Parisien](https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf).
