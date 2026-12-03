@@ -36,10 +36,19 @@ jobs:
           node --version
           test "$(node --version)" = "v26.14.0"
           npm --version
-      - name: Validate browser JavaScript syntax
+      - name: Validate all inline browser JavaScript blocks
         run: |
-          python3 -c "from pathlib import Path; s=Path('index.html').read_text(encoding='utf-8'); Path('/tmp/site.js').write_text(s.split('<script>', 1)[1].split('</script>', 1)[0], encoding='utf-8')"
-          node --check /tmp/site.js
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          source = Path("index.html").read_text(encoding="utf-8")
+          scripts = re.findall(r"<script\\b[^>]*>(.*?)</script\\s*>", source, flags=re.IGNORECASE | re.DOTALL)
+          if not scripts:
+              raise SystemExit("No inline JavaScript blocks found")
+          for index, script in enumerate(scripts):
+              Path(f"/tmp/site-{index}.js").write_text(script, encoding="utf-8")
+          PY
+          for script in /tmp/site-*.js; do node --check "$script"; done
       - name: Validate Python scripts and static site structure
         run: |
           python3 -m py_compile scripts/*.py
