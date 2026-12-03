@@ -176,3 +176,5 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 
 - OpinionWay PrésiTrack V2, notice 10259 (10 septembre 2026) : trois hypothèses de premier tour, 30 scores numériques repris de la colonne « Publié » ; conserver « <1 % » comme valeur non ponctuelle et signaler sans correction les valeurs atypiques de la première hypothèse (Marine Le Pen 4 %, Éric Zemmour 34 %).
 - Ifop 10309 (14 octobre 2026) : enquête sur Alain Soral, sans intention de vote présidentielle ; classer comme contexte et exclure des séries de scores.
+
+- Ifop-Fiducial 10284 (30 septembre 2026) est intégrée : dix hypothèses de premier tour, 105 résultats numériques ; conserver séparément les bases d'expression parmi les inscrits et parmi les certains d'aller voter. Les marges restent descriptives de la table de confiance officielle, sans marge uniforme inventée.
