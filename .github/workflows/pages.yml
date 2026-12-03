@@ -863,6 +863,28 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "La notice ne fournit pas de base exprimée par scénario dans les tableaux publiés ; le champ expressed_base reste non renseigné. Les résultats du second tour et les questions de contexte ne sont pas ajoutés."
+              },
+              {
+                "id": "ifop-fiducial-presidentielle-2026-08-26",
+                "name": "Ifop-Fiducial — Baromètre de l’élection présidentielle, vague 5, août 2026",
+                "provider": "Ifop-Fiducial",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf",
+                "publication_date": "2026-08-26",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-08-26",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Sept hypothèses de premier tour intégrées ; bases exprimées et bases de certains d'aller voter conservées par hypothèse.",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "Ifop-Fiducial ; notice déposée à la Commission des sondages",
+                "scope": "Sept configurations de premier tour ; 65 résultats numériques.",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les bases d'expression sont distinctes selon les hypothèses. Les marges ne sont pas uniformisées ; la notice fournit un tableau de confiance selon le score et l'effectif."
               }
             ]
           }
