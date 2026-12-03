@@ -34,10 +34,8 @@ else:
         "horodatage : manifeste de génération affiché dans la page",
         r'id="pageGenerated".*?data/build-info\.json',
     )
-    require(
-        "historique : filtres de période appliqués aux observations IFOP",
-        r'archiveDateFrom.*?archiveDateTo.*?p\.date>=selectedDateFrom.*?p\.date<=selectedDateTo',
-    )
+    if "archiveDateFrom" in source or "archiveDateTo" in source:
+        errors.append("Kalman : les sélecteurs de date doivent être absents")
 
     require(
         "historique : axe temporel commençant au 1er novembre 2026",
