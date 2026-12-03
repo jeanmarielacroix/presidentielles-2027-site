@@ -122,3 +122,4 @@ Mise à jour : 3 décembre 2026
 - [x] Recalculer l'archive après l'intégration d'Ifop 10242 : 33 sources distinctes et 1 203 observations ; août 2026 compte deux sources et 130 observations.
 - [x] Intégrer Toluna Harris Interactive 10239 (24 août 2026) : cinq hypothèses de premier tour, 51 résultats numériques ; ne pas déduire les bases exprimées par scénario, absentes des tableaux.
 - [x] Recalculer l'archive après l'intégration de Toluna 10239 : 34 sources distinctes et 1 254 observations ; août 2026 compte trois sources et 181 observations.
+- [x] Recalculer l'archive après l'intégration de Cluster17 10246 : 35 sources distinctes et 1 276 observations ; août 2026 compte quatre sources et 203 observations.
