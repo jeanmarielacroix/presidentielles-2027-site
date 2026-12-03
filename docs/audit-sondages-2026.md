@@ -3,7 +3,7 @@
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_START -->
 ## Synthèse courante de l’archive des intentions de vote
 
-État des données : **45 sources distinctes et 1 869 observations** (mise à jour des données : 2026-12-04).
+État des données : **45 sources distinctes et 1 910 observations** (mise à jour des données : 2026-12-04).
 
 | Mois de publication | Sources distinctes | Observations |
 |---|---:|---:|
@@ -17,9 +17,9 @@
 | 2026-08 | 4 | 203 |
 | 2026-09 | 10 | 507 |
 | 2026-10 | 11 | 460 |
-| 2026-11 | 5 | 197 |
+| 2026-11 | 5 | 238 |
 | 2026-12 | 2 | 127 |
-| **Total** | **45** | **1 869** |
+| **Total** | **45** | **1 910** |
 
 Les volumes sont recalculés depuis `data/sondages-archives.json` en comptant les `source_id` distincts. Les instantanés plus anciens conservés dans ce document sont historiques et ne remplacent pas cette synthèse.
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_END -->
@@ -64,7 +64,7 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Novembre | 10392 — 20 novembre | IFOP / Sud Radio | À intégrer après extraction des hypothèses |
 | Novembre | 10393 — 23 novembre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
 | Novembre | 10400 — 26 novembre | OpinionWay / CNews | À intégrer après extraction des hypothèses |
-| Novembre | 10404 — 30 novembre | Cluster17 / Politico | Intégrée : scénario 1, page 14 |
+| Novembre | 10404 — 30 novembre | Cluster17 / Politico | Intégrée : cinq hypothèses de premier tour, 57 résultats numériques ; bases utiles pondérées 1 092, 1 065, 1 031, 995 et 1 014 |
 | Décembre | 10405 — 1er décembre | IFOP-Fiducial / LCI, Le Figaro, Sud Radio | Intégrée : sept hypothèses de premier tour, 71 résultats numériques ; bases des certains d’aller voter conservées par hypothèse |
 
 Les identifiants et intitulés sont issus du registre officiel de la Commission. La qualification finale et les valeurs doivent être établies à partir de chaque PDF officiel, et non extrapolées depuis un agrégateur.
@@ -827,3 +827,12 @@ La notice officielle du 14 novembre 2026 présente six configurations de premier
 Les résultats Q4 à Q8 ont été extraits des tableaux « Résultats publiés » des pages 7 à 9 du PDF primaire. La notice ne donne pas une marge propre à chaque candidat : la marge générale annoncée est de 1,1 à 3,5 points selon le score et l'effectif utile ; aucune marge individuelle n'est calculée ou extrapolée.
 
 Source primaire : [notice Elabe 10375 — 14 novembre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf).
+
+
+## Intégration complète — Cluster17 / Politico, notice 10404 du 30 novembre 2026
+
+Les cinq hypothèses de premier tour de la notice sont désormais archivées séparément : 16, 13, 10, 9 et 9 candidatures testées, soit 57 résultats numériques. Les bases utiles pondérées après redressement sont respectivement 1 092, 1 065, 1 031, 995 et 1 014. Chaque scénario totalise 100 %.
+
+Les valeurs retenues sont celles de la colonne « Publié » des tableaux des pages 15 à 19. La notice fournit un tableau de marges à 95 % qui dépend du score et de l'effectif utile ; les bases et les marges ne sont donc pas remplacées par une valeur générique unique.
+
+Source primaire : [notice Cluster17 10404 — 30 novembre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf).
