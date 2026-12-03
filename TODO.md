@@ -9,6 +9,8 @@ Mise à jour : 3 décembre 2026
 - [x] Auditer l'ensemble des notices présidentielles 2027 recensées par la Commission pour septembre à décembre 2025 ; distinguer intentions de vote, enquêtes contextuelles et republications.
 - [x] Ajouter cinq vagues distinctes de septembre à novembre 2025 (IFOP, Cluster17, Toluna Harris Interactive, Elabe et Odoxa), avec une hypothèse précisément identifiée par vague.
 - [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes.
+- [x] Intégrer la notice Cluster17 du 5 septembre 2026 : trois hypothèses, bases utiles distinctes et résultats redressés sourcés.
+- [x] Déclarer la source Cluster17 de septembre dans le registre généré par le workflow Pages, pour assurer la traçabilité à la publication.
 - [x] Première extension 2026 : ajouter trois vagues vérifiées (Cluster17 30/11, Elabe 14/11, IFOP 18/11) avec bases et hypothèses documentées.
 - [x] Archiver séparément les six hypothèses alternatives de premier tour de la notice IFOP du 1er décembre 2026, sans les agréger.
 - [x] Ajouter une vue d’archives filtrable par institut, hypothèse et période de publication ; conserver les liens officiels et les bases statistiques.
