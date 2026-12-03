@@ -76,7 +76,7 @@ Les identifiants et intitulés sont issus du registre officiel de la Commission.
 - 10284 (30 septembre, IFOP V6) et 10327 (20 octobre, IFOP V7) : intentions de vote de premier tour intégrées séparément ; les autres indicateurs et duels sont exclus.
 - 10309 (14 octobre, IFOP) : classée comme enquête contextuelle sur Alain Soral, sans intention de vote présidentielle ; exclue des séries de scores.
 
-## État quantifié de l'archive — recalcul du 3 décembre 2026
+## Instantané historique de l'archive — 3 décembre 2026 (avant les intégrations ultérieures)
 
 Le recalcul direct de `data/sondages-archives.json` après les dernières intégrations donne **34 sources distinctes et 1 305 observations** : six enquêtes de 2025 (59 observations) et 28 enquêtes de 2026 (1 246 observations). Chaque hypothèse est conservée comme un groupe autonome ; les personnes non testées restent absentes et ne reçoivent aucun score nul.
 
@@ -120,12 +120,12 @@ Source : [notice officielle 10251 — Cluster17 / Le Point](`https://www.commiss
 
 ## Première hypothèse intégrée — Ipsos BVA / Le Parisien, 5 septembre 2026
 
-La notice 10250 comporte six configurations de premier tour. La première est intégrée séparément à ce stade : 11 candidats, résultats publiés page 12, base exprimée de 1 020 inscrits certains d'aller voter. Les marges individuelles (±0,4 à ±2,9 points) sont conservées sur chaque observation.
+La notice 10250 comporte six configurations de premier tour, désormais toutes intégrées séparément : la première hypothèse (11 candidats, page 12) et les cinq suivantes extraites des pages 11, 13, 15, 17 et 19. Les 62 résultats et les bases exprimées (1 020, 1 005, 999, 1 004, 992 et 979) sont conservés avec les marges individuelles.
 
 - Terrain : 31 août au 2 septembre 2026 ; publication : 5 septembre 2026.
 - Échantillon : 1 500 inscrits sur les listes électorales.
 - Hypothèse : Raphaël Glucksmann, Gabriel Attal et Édouard Philippe.
-- Les cinq autres configurations restent explicitement à extraire ; elles ne sont ni agrégées ni présentées comme absentes du sondage.
+- Les six groupes restent distincts ; les candidats non testés ne sont jamais transformés en scores nuls.
 
 Source : [notice officielle 10250 — Ipsos BVA / Le Parisien](`https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf`).
 
@@ -218,7 +218,7 @@ Source : [notice officielle 10339 — Cluster17 / Politico](https://www.commissi
 
 ## Intégration complète vérifiée — Ipsos BVA / Le Parisien, 24 octobre 2026
 
-La notice 10338 est intégrée depuis le PDF officiel pour sa première configuration de premier tour, intitulée « Gabriel Attal et Édouard Philippe ». Les 11 candidats testés sont conservés avec les résultats publiés et les marges individuelles indiquées dans le tableau de la page 10. Les trois autres configurations (Philippe seul, Attal seul, Philippe et Lisnard) restent à extraire et ne sont pas assimilées à cette hypothèse.
+La notice 10338 est intégrée depuis le PDF officiel pour ses quatre configurations de premier tour, archivées séparément : Gabriel Attal + Édouard Philippe (page 10), Édouard Philippe seul (page 12), Gabriel Attal seul (page 14) et Édouard Philippe + David Lisnard (page 16). Les 42 résultats publiés sont conservés avec leurs marges individuelles. Les bases exprimées sont respectivement de 1 057, 1 060, 1 048 et 1 069.
 
 - Terrain : 21 au 22 octobre 2026 ; publication : 24 octobre 2026.
 - Échantillon : 1 500 personnes inscrites ; base des inscrits certains d'aller voter ayant exprimé une intention : 1 057.
