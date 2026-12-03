@@ -139,3 +139,4 @@ Mise à jour : 3 décembre 2026
 - [x] Intégrer Toluna Harris Interactive 10223 (8 juillet 2026) : cinq hypothèses de premier tour, 51 résultats numériques ; ne pas déduire les bases exprimées par scénario, absentes des tableaux.
 - [x] Intégrer OpinionWay PrésiTrack 10224 (9 juillet 2026) : trois hypothèses de premier tour, 27 résultats numériques, base utile de 696 certains d'aller voter ; conserver « <1 % » sans conversion en zéro.
 - [x] Intégrer OpinionWay 10205 (13 juin 2026) : trois hypothèses de premier tour, 28 résultats, base utile de 683 certains d'aller voter ; conserver le candidat RN comme catégorie alternative « Marine Le Pen ou Jordan Bardella ».
+- [x] Intégrer Ifop-Fiducial 10211 (25 juin 2026) : sept hypothèses de premier tour, 67 résultats ; conserver les bases exprimées parmi les inscrits et parmi les certains d'aller voter séparément.
