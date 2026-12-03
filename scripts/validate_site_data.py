@@ -9,7 +9,7 @@ from __future__ import annotations
 import json
 import math
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -97,7 +97,7 @@ if isinstance(sources, dict):
                 fail(f"{label}: identifiant de source dupliqué ({source_id})")
             else:
                 source_ids.add(source_id)
-            for field in ("name", "provider", "license", "attribution", "scope", "publication_date_status"):
+            for field in ("name", "provider", "license", "attribution", "scope", "publication_date_status", "freshness_policy", "freshness_status"):
                 if not str(record.get(field) or "").strip():
                     fail(f"{label}: métadonnée {field} absente")
             check_url(record.get("dataset"), f"{label}.dataset")
@@ -105,6 +105,22 @@ if isinstance(sources, dict):
             check_url(record.get("notice"), f"{label}.notice", required=False)
             check_date(record.get("retrieved_at"), f"{label}.retrieved_at", required=True)
             check_date(record.get("publication_date"), f"{label}.publication_date")
+            check_date(record.get("last_updated_at"), f"{label}.last_updated_at")
+            max_age_days = record.get("max_age_days")
+            if max_age_days is not None:
+                check_number(max_age_days, f"{label}.max_age_days")
+                if record.get("last_updated_at"):
+                    try:
+                        source_date = datetime.fromisoformat(str(record["last_updated_at"]).replace("Z", "+00:00"))
+                        if source_date.tzinfo is None:
+                            source_date = source_date.replace(tzinfo=timezone.utc)
+                        age_days = (datetime.now(timezone.utc) - source_date).days
+                        if age_days > float(max_age_days):
+                            warn(f"{label}: source ancienne de {age_days} jours (seuil : {max_age_days} jours)")
+                    except (TypeError, ValueError):
+                        pass
+                else:
+                    warn(f"{label}: fraîcheur non vérifiable, date de mise à jour source absente")
 
 def require_source_ref(document, label: str) -> None:
     if not isinstance(document, dict):

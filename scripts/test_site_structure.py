@@ -12,7 +12,7 @@ HTML_FILE = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("index.html")
 REQUIRED_IDS = {
     "sondages", "candidats", "comparateur", "kiviat", "expenses",
     "budget-table", "treemaps", "liste-propositions", "declarations",
-    "methode", "sources", "proofBreakdown", "candidateCards", "matrix",
+    "methode", "sources", "sourceFreshness", "proofBreakdown", "candidateCards", "matrix",
     "oralStatements", "pollChart", "pollBarChart", "kiviatChart",
     "expenseChart", "budgetTreemap",
 }

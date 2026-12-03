@@ -90,6 +90,10 @@ jobs:
                 "publication_date": null,
                 "publication_date_status": "Date de publication distincte non fournie dans le flux",
                 "retrieved_at": null,
+                "last_updated_at": null,
+                "max_age_days": 7,
+                "freshness_policy": "Actualisation fréquente",
+                "freshness_status": "Date source extraite du jeu PresiTracker",
                 "license": "Licence Ouverte 2.0",
                 "attribution": "PresiTracker2027",
                 "scope": "Candidatures, statuts, mesures, déclarations publiques et sondages par hypothèse",
@@ -105,6 +109,10 @@ jobs:
                 "publication_date": null,
                 "publication_date_status": "Date de publication distincte non fournie dans l'export CSV",
                 "retrieved_at": null,
+                "last_updated_at": null,
+                "max_age_days": 30,
+                "freshness_policy": "Actualisation périodique",
+                "freshness_status": "Date de mise à jour non fournie dans l’export CSV",
                 "license": "Licence Ouverte 2.0",
                 "attribution": "Ratio 2027",
                 "scope": "Propositions de programmes classées par thème",
@@ -121,6 +129,10 @@ jobs:
                 "publication_date": "2026-12-01",
                 "publication_date_status": "Date de publication indiquée dans le jeu de données",
                 "retrieved_at": null,
+                "last_updated_at": "2026-12-01",
+                "max_age_days": 45,
+                "freshness_policy": "Actualisation à chaque nouvelle vague",
+                "freshness_status": "Date de publication de la vague",
                 "license": "Consulter les conditions de réutilisation de la source",
                 "attribution": "IFOP ; notice technique de la Commission des sondages",
                 "scope": "Résultats de la vague 8 et scénario de premier tour correspondant",
@@ -130,7 +142,7 @@ jobs:
             ]
           }
           JSON
-          python3 -c 'import json,datetime; p="public/data/sources.json"; d=json.load(open(p)); now=datetime.datetime.now(datetime.timezone.utc).isoformat(); d["generated_at"]=now; [s.update({"retrieved_at":now}) for s in d["sources"]]; json.dump(d,open(p,"w",encoding="utf-8"),ensure_ascii=False,indent=2)'
+          python3 -c 'import json,datetime; p="public/data/sources.json"; d=json.load(open(p)); now=datetime.datetime.now(datetime.timezone.utc).isoformat(); d["generated_at"]=now; [s.update({"retrieved_at":now}) for s in d["sources"]]; c=json.load(open("public/data/candidatures.json")); i=json.load(open("public/data/polls-ifop.json")); d["sources"][0]["last_updated_at"]=c.get("updated_at"); d["sources"][2]["last_updated_at"]=i.get("publication_date"); json.dump(d,open(p,"w",encoding="utf-8"),ensure_ascii=False,indent=2)'
           test -s public/data/candidatures.json
           test -s public/data/declarations-orales.json
           test -s public/data/sondages-presitracker.json
