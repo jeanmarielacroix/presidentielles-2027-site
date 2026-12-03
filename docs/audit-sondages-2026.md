@@ -1,5 +1,26 @@
 # Audit des notices de sondages — septembre à décembre 2026
 
+<!-- AUTO_POLL_ARCHIVE_SUMMARY_START -->
+## Synthèse courante de l’archive des intentions de vote
+
+État des données : **35 sources distinctes et 1 327 observations** (mise à jour des données : 2026-12-03).
+
+| Mois de publication | Sources distinctes | Observations |
+|---|---:|---:|
+| 2025-09 | 1 | 10 |
+| 2025-10 | 2 | 19 |
+| 2025-11 | 2 | 21 |
+| 2025-12 | 1 | 9 |
+| 2026-08 | 4 | 203 |
+| 2026-09 | 10 | 507 |
+| 2026-10 | 11 | 460 |
+| 2026-11 | 3 | 42 |
+| 2026-12 | 1 | 56 |
+| **Total** | **35** | **1 327** |
+
+Les volumes sont recalculés depuis `data/sondages-archives.json` en comptant les `source_id` distincts. Les instantanés plus anciens conservés dans ce document sont historiques et ne remplacent pas cette synthèse.
+<!-- AUTO_POLL_ARCHIVE_SUMMARY_END -->
+
 Date de consultation : 3 décembre 2026  
 Référentiel primaire : [Commission des sondages — notices Présidentielle 2027](https://www.commission-des-sondages.fr/notices/medias/fichiers/bytag/14/Presidentielle-2027).
 
