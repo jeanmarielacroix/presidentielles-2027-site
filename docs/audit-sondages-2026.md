@@ -3,7 +3,7 @@
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_START -->
 ## Synthèse courante de l’archive des intentions de vote
 
-État des données : **35 sources distinctes et 1 327 observations** (mise à jour des données : 2026-12-03).
+État des données : **36 sources distinctes et 1 382 observations** (mise à jour des données : 2026-12-03).
 
 | Mois de publication | Sources distinctes | Observations |
 |---|---:|---:|
@@ -14,9 +14,9 @@
 | 2026-08 | 4 | 203 |
 | 2026-09 | 10 | 507 |
 | 2026-10 | 11 | 460 |
-| 2026-11 | 3 | 42 |
+| 2026-11 | 4 | 97 |
 | 2026-12 | 1 | 56 |
-| **Total** | **35** | **1 327** |
+| **Total** | **36** | **1 382** |
 
 Les volumes sont recalculés depuis `data/sondages-archives.json` en comptant les `source_id` distincts. Les instantanés plus anciens conservés dans ce document sont historiques et ne remplacent pas cette synthèse.
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_END -->
@@ -683,3 +683,24 @@ Le recalcul direct de `data/sondages-archives.json` donne **35 sources distincte
 | Novembre 2026 | 3 | 42 |
 | Décembre 2026 | 1 | 56 |
 | **Total** | **35** | **1 327** |
+
+
+## Intégration complète — Toluna Harris Interactive 10362, 9 novembre 2026
+
+La notice 10362 contient cinq hypothèses de premier tour, archivées séparément à partir du récapitulatif et des tableaux détaillés des pages 37, 39, 41, 44 et 47. **55 résultats numériques** sont intégrés. Les bases exprimées sont respectivement **1 370, 1 367, 1 351, 1 339 et 1 336** ; chaque scénario totalise 100 %.
+
+| Hypothèse | Candidats testés | Base exprimée | Page de résultats |
+|---|---:|---:|---:|
+| Édouard Philippe, Dominique de Villepin et David Lisnard | 12 | 1 370 | 37 |
+| Gabriel Attal, Dominique de Villepin et David Lisnard | 12 | 1 367 | 39 |
+| Gabriel Attal et Édouard Philippe | 11 | 1 351 | 41 |
+| Édouard Philippe candidat unique du centre | 10 | 1 339 | 44 |
+| Gabriel Attal candidat unique du centre | 10 | 1 336 | 47 |
+
+- Terrain : 3–5 novembre 2026 ; publication : 9 novembre 2026.
+- Échantillon : 2 436 personnes, dont 2 101 inscrites sur les listes électorales.
+- Méthode : questionnaire en ligne, quotas et redressement selon sexe, âge, catégorie socioprofessionnelle, région et comportement électoral antérieur.
+- Marge d'erreur globale annoncée : ±1,4 à ±2,9 points selon le score. Aucune marge individuelle par candidat n'est publiée ; aucune n'a été fabriquée.
+- Les duels de second tour, les évolutions historiques et les questions contextuelles sont exclus de l'archive du premier tour.
+
+Source primaire : [notice 10362 — Commission des sondages](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf).
