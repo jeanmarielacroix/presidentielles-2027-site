@@ -998,6 +998,28 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Les bases exprimées propres aux hypothèses ne sont pas publiées dans les tableaux de résultats ; expressed_base reste non renseigné. Les résultats de second tour ne sont pas mélangés à l'historique du premier tour."
+              },
+              {
+                "id": "opinionway-presitrack-2026-07-09",
+                "name": "OpinionWay — Baromètre PrésiTrack 2027, juillet 2026",
+                "provider": "OpinionWay",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10224-pres-presitrack-opinionway-les-echos-9-juillet.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10224-pres-presitrack-opinionway-les-echos-9-juillet.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10224-pres-presitrack-opinionway-les-echos-9-juillet.pdf",
+                "publication_date": "2026-07-09",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-07-09",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Trois hypothèses de premier tour intégrées depuis la colonne « Publié ».",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "OpinionWay ; notice déposée à la Commission des sondages",
+                "scope": "Trois configurations alternatives de premier tour ; 28 résultats numériques. Le score publié à 0 % reste explicite.",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les résultats publiés reposent sur la base des certains d'aller voter (n=696). Le score 0 % de Nathalie Arthaud dans l'hypothèse 1 est conservé comme valeur numérique publiée, et non comme donnée absente."
               }
             ]
           }
