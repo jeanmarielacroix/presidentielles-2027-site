@@ -78,6 +78,7 @@ def check_number(value, label: str, *, allow_null: bool = False) -> None:
 
 
 sources = load_json("sources.json")
+source_ids: set[str] = set()
 if isinstance(sources, dict):
     check_date(sources.get("generated_at"), "sources.generated_at", required=True)
     records = sources.get("sources")
@@ -86,15 +87,38 @@ if isinstance(sources, dict):
     else:
         for i, record in enumerate(records):
             label = f"sources[{i}]"
-            if not isinstance(record, dict) or not record.get("name"):
-                fail(f"{label}: nom de source absent")
+            if not isinstance(record, dict):
+                fail(f"{label}: entrée non objet")
                 continue
-            check_url(record.get("dataset"), f"{label}.dataset", required=False)
+            source_id = str(record.get("id") or "").strip()
+            if not source_id:
+                fail(f"{label}: identifiant stable 'id' absent")
+            elif source_id in source_ids:
+                fail(f"{label}: identifiant de source dupliqué ({source_id})")
+            else:
+                source_ids.add(source_id)
+            for field in ("name", "provider", "license", "attribution", "scope", "publication_date_status"):
+                if not str(record.get(field) or "").strip():
+                    fail(f"{label}: métadonnée {field} absente")
+            check_url(record.get("dataset"), f"{label}.dataset")
             check_url(record.get("data"), f"{label}.data", required=False)
+            check_url(record.get("notice"), f"{label}.notice", required=False)
+            check_date(record.get("retrieved_at"), f"{label}.retrieved_at", required=True)
+            check_date(record.get("publication_date"), f"{label}.publication_date")
+
+def require_source_ref(document, label: str) -> None:
+    if not isinstance(document, dict):
+        return
+    source_id = str(document.get("source_id") or "").strip()
+    if not source_id:
+        fail(f"{label}: identifiant de source absent")
+    elif source_id not in source_ids:
+        fail(f"{label}: source_id inconnu ({source_id})")
 
 candidates = load_json("candidatures.json")
 candidate_names: set[str] = set()
 if isinstance(candidates, dict):
+    require_source_ref(candidates, "candidatures.json")
     check_date(candidates.get("updated_at"), "candidatures.updated_at", required=True)
     check_url(candidates.get("source_url"), "candidatures.source_url")
     items = candidates.get("items")
@@ -121,6 +145,7 @@ if isinstance(candidates, dict):
 
 oral = load_json("declarations-orales.json")
 if isinstance(oral, dict):
+    require_source_ref(oral, "declarations-orales.json")
     check_date(oral.get("updated_at"), "declarations-orales.updated_at", required=True)
     oral_items = oral.get("items")
     if not isinstance(oral_items, list):
@@ -144,6 +169,7 @@ if isinstance(oral, dict):
 
 ifop = load_json("polls-ifop.json")
 if isinstance(ifop, dict):
+    require_source_ref(ifop, "polls-ifop.json")
     check_date(ifop.get("updated_at"), "polls-ifop.updated_at", required=True)
     check_url(ifop.get("source_url"), "polls-ifop.source_url")
     check_url(ifop.get("notice_url"), "polls-ifop.notice_url")
@@ -177,6 +203,7 @@ if isinstance(ifop, dict):
 
 tracker_polls = load_json("sondages-presitracker.json")
 if isinstance(tracker_polls, dict):
+    require_source_ref(tracker_polls, "sondages-presitracker.json")
     check_date(tracker_polls.get("updated_at"), "sondages-presitracker.updated_at", required=True)
     items = tracker_polls.get("items")
     if not isinstance(items, list):
@@ -218,9 +245,11 @@ if isinstance(programmes, list):
         if not isinstance(item, dict):
             fail(f"{label}: entrée non objet")
             continue
-        for field in ("candidate", "theme", "proposal"):
+        for field in ("candidate", "theme", "proposal", "source_id"):
             if not str(item.get(field) or "").strip():
                 fail(f"{label}: champ {field} absent")
+        if item.get("source_id") and item.get("source_id") not in source_ids:
+            fail(f"{label}: source_id inconnu ({item.get('source_id')})")
         source = item.get("source")
         if not source:
             missing_programme_source += 1
