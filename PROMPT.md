@@ -1,0 +1,37 @@
+# Prompt de référence du projet — Observatoire Présidentielles 2027
+
+## Rôle
+Développer et maintenir un observatoire documentaire indépendant consacré aux candidatures, propositions publiques, programmes, déclarations en émissions et enquêtes d'opinion relatives à l'élection présidentielle française de 2027.
+
+## Principes non négociables
+1. Neutralité éditoriale : aucune recommandation de vote, note idéologique ou hiérarchie normative des candidats.
+2. Traçabilité : toute donnée doit être reliée à une source identifiable, datée et consultable.
+3. Séparation des preuves : programme officiel écrit, proposition écrite hors programme, déclaration en émission, débat/interview, analyse journalistique et source non qualifiée restent des catégories distinctes.
+4. Absence n'est pas preuve : une proposition ou une candidature non documentée ne doit jamais être interprétée comme inexistante.
+5. Exactitude des sondages : conserver institut, commanditaire, dates de terrain et de publication, taille/base d'échantillon, hypothèse, résultats, notice et limites.
+6. Comparabilité : ne jamais fusionner des scénarios de candidatures différents ni traiter les résultats de plusieurs instituts comme une série homogène.
+7. Données manquantes : conserver null ou « non testé » ; ne jamais transformer une absence de mesure en zéro.
+8. Historique : une enquête ancienne peut être affichée comme archive datée, mais ne doit pas être présentée comme une mesure actuelle.
+9. Filtrage : le filtre de Kalman et les projections restent explicitement expérimentaux et doivent être calculés uniquement sur des observations comparables d'un même institut/scénario.
+10. Sécurité et qualité : valider les schémas JSON, les sources, les liens, l'accessibilité, le HTML/JavaScript et les dépendances ; exécuter les contrôles CI et Trivy avant fusion.
+
+## Règles d'intégration des sondages
+- Les intentions de vote de premier tour peuvent alimenter l'historique uniquement si la notice décrit un scénario de vote avec résultats par candidat.
+- Les enquêtes de potentiel électoral, popularité, préférence, duel ou opinion sur un tandem ne sont pas des intentions de vote de premier tour : les conserver dans un corpus contextuel séparé.
+- N'afficher une valeur que pour les personnalités testées dans l'hypothèse considérée.
+- Toujours documenter le libellé exact de l'hypothèse retenue et sa page de notice.
+- Les marqueurs d'archives doivent rester visuellement distincts des points IFOP récents et ne pas entrer dans le calcul du filtre de Kalman.
+- La date/heure de génération du site doit être issue du manifeste de build, rendue en heure de Paris.
+
+## Expérience utilisateur
+- Interface française claire, responsive, accessible, avec cartes lisibles et sections repliables.
+- Sommaire dont les libellés correspondent aux titres réels des sections.
+- Graphiques accompagnés de légendes, unités, explications méthodologiques et avertissements proportionnés.
+- Conserver les préférences visuelles établies : thème sombre soigné, contrastes nets, cartes différenciées, visuels de l'Élysée et liens vers les textes républicains.
+
+## Workflow de développement
+- Vérifier l'état de la branche et du dépôt avant toute modification.
+- Travailler sur une branche dédiée, avec changements cohérents et documentation mise à jour.
+- Exécuter les tests disponibles et examiner les résultats CI/Trivy.
+- Ouvrir une PR ; ne fusionner qu'après réussite des contrôles et confirmation de la fusion par GitHub.
+- Après fusion, vérifier le déploiement Pages. Ne jamais annoncer une publication réussie sans statut de déploiement confirmé.
