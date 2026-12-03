@@ -1153,6 +1153,72 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Même dates de terrain et mêmes tailles d'échantillon que la notice OpinionWay 10400 / CNews, mais commanditaire et résultats distincts. Les deux notices restent séparées et ne sont ni moyennées ni présumées indépendantes."
+              },
+              {
+                "id": "cluster17-presidentielle-2026-11-11",
+                "name": "Cluster17 pour Politico — intentions de vote présidentielle, 11 novembre 2026",
+                "provider": "Cluster17",
+                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
+                "publication_date": "2026-11-11",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-11-11",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Toutes les hypothèses de premier tour intégrées séparément",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "Cluster17 ; notice déposée à la Commission des sondages",
+                "scope": "Quatre hypothèses de premier tour, 51 résultats ; effectifs utiles pondérés 899, 888, 883 et 899.",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Valeurs reprises exclusivement de la colonne « Publié » des tableaux des pages 15 à 18. Les bases brutes d'expression et effectifs utiles pondérés sont distincts et sont conservés par hypothèse."
+              },
+              {
+                "id": "opinionway-presidentielle-2026-11-12",
+                "name": "OpinionWay pour CNews — intentions de vote présidentielle, 12 novembre 2026",
+                "provider": "OpinionWay",
+                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
+                "publication_date": "2026-11-12",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-11-12",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Toutes les hypothèses de premier tour intégrées séparément",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "OpinionWay ; notice déposée à la Commission des sondages",
+                "scope": "Deux hypothèses de premier tour, 27 candidatures testées au total ; bases des votes exprimés 611 et 600. Trois scénarios de second tour exclus.",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "La première hypothèse contient Karim Bouamrane à « <1 % », conservé comme valeur textuelle et exclu des calculs numériques. Trois hypothèses de second tour ne sont pas incluses."
+              },
+              {
+                "id": "yougov-presidentielle-2026-11-19",
+                "name": "YouGov pour Le HuffPost — intentions de vote présidentielle, 19 novembre 2026",
+                "provider": "YouGov",
+                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+                "publication_date": "2026-11-19",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-11-19",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Toutes les hypothèses de premier tour intégrées séparément",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "YouGov ; notice déposée à la Commission des sondages",
+                "scope": "Cinq hypothèses de premier tour, 56 résultats ; bases pondérées 656, 653, 652, 608 et 661. Cinq scénarios de second tour exclus.",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Valeurs reprises de la colonne « Pondérés » des tableaux des pages 21 à 25. Les sommes publiées de 101 % et 102 % dans certains scénarios sont conservées sans renormalisation (arrondis). Les scénarios de second tour sont exclus."
               }
             ]
           }

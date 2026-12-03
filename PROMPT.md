@@ -245,3 +245,9 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 
 ## Marge d'incertitude — OpinionWay 10406
 - La notice 10406 présente des marges à 95 % pour les bases de 912 et 632, mais les résultats publiés des candidats portent sur 578 votes exprimés. Ne pas appliquer les marges des bases 912 ou 632 à la base 578 ; signaler l'absence de marge publiée pour cette base et ne pas extrapoler de marge individuelle.
+
+
+## Notices de novembre ajoutées à l'archive
+- Cluster17 10368 : quatre scénarios, colonne « Publié », bases utiles pondérées 899/888/883/899, marges 1,4–3,3 points.
+- OpinionWay 10371 : deux scénarios de premier tour uniquement, bases exprimées 611/600 ; Karim Bouamrane « <1 % » reste textuel ; exclure les trois duels de second tour.
+- YouGov 10382 : cinq scénarios de premier tour, colonne « Pondérés », bases 656/653/652/608/661 ; conserver les sommes publiées 101–102 % sans renormalisation et reprendre obligatoirement la mention de marge ±1,4–3,1 points ; exclure les cinq scénarios de second tour.
