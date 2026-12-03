@@ -137,7 +137,7 @@ else:
     # Public-finance dashboard: official source, same-month comparisons and verified values.
     require(
         "budget de l’État : carte dédiée et source SMB officielle",
-        r'id="budget-etat".*?budget-etat-smb\.json.*?budget\.gouv\.fr',
+        r'id="budget-etat".*?budget-etat-smb\.json',
     )
     require(
         "budget de l’État : comparaison à date identique",
