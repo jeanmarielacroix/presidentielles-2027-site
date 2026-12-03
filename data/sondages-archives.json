@@ -28554,7 +28554,8 @@
       "notice_url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10351-pres-iv-ifop-lci-3-novembre.pdf",
       "methodology": "Enquête en ligne par questionnaire auto-administré du 27 au 29 octobre 2026 auprès de 1 650 personnes représentatives de la population française âgée de 18 ans et plus, dont 1 501 inscrites sur les listes électorales. Méthode des quotas (sexe, âge, profession), stratification par région et catégorie d’agglomération ; redressements sociodémographique et politique. Les résultats publiés portent sur les électeurs tout à fait certains d’aller voter.",
       "margin": "La notice publie les intervalles de confiance à 95 % par taille d’échantillon et score (page 3) ; aucune marge individuelle n’est extrapolée ici.",
-      "scope": "4 hypothèses de premier tour ; 43 résultats numériques. Bases des exprimés certains d’aller voter : 956, 943, 944 et 955 selon l’hypothèse."
+      "scope": "4 hypothèses de premier tour ; 43 résultats numériques. Bases des exprimés certains d’aller voter : 956, 943, 944 et 955 selon l’hypothèse.",
+      "rounding_tolerance": 0.5
     }
   ]
 }
