@@ -153,11 +153,11 @@ jobs:
               },
               {
                 "id": "ifop-presidentielle-2027-v8",
-                "name": "IFOP — baromètre présidentielle, vague 8",
+                "name": "Ifop-Fiducial pour LCI, Le Figaro et Sud Radio — présidentielle 2027, vague 8",
                 "provider": "IFOP",
                 "dataset": "https://www.ifopgroup.com/article/barometre-de-lelection-presidentielle-vague-8-2/",
                 "data": "https://www.ifopgroup.com/article/barometre-de-lelection-presidentielle-vague-8-2/",
-                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
                 "publication_date": "2026-12-01",
                 "publication_date_status": "Date de publication indiquée dans le jeu de données",
                 "retrieved_at": null,
@@ -167,11 +167,11 @@ jobs:
                 "freshness_status": "Date de publication de la vague",
                 "license": "Consulter les conditions de réutilisation de la source",
                 "attribution": "IFOP ; notice technique de la Commission des sondages",
-                "scope": "Résultats de la vague 8 et scénario de premier tour correspondant",
+                "scope": "Sept hypothèses de premier tour ; les bases utiles et marges publiées sont conservées séparément",
                 "evidence_types": [
                   "sondage"
                 ],
-                "limitations": "Résultat lié à un scénario précis ; ne pas agréger avec des hypothèses non comparables."
+                "limitations": "Ne pas agréger les sept configurations de premier tour entre elles ; les six duels de second tour sont conservés hors de l’archive du premier tour."
               },
               {
                 "id": "verian-presidentielle-2025-12",
