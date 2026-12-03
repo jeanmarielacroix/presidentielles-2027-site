@@ -307,10 +307,10 @@ jobs:
                 "retrieved_at": null,
                 "last_updated_at": "2026-09-05",
                 "freshness_policy": "Archive historique, conservée comme référence",
-                "freshness_status": "Première des six hypothèses intégrée ; cinq autres restent à extraire",
+                "freshness_status": "Six hypothèses de premier tour intégrées ; 62 résultats et marges individuelles conservés",
                 "license": "Données factuelles extraites d’une notice publique ; attribution à Ipsos BVA et à la Commission des sondages",
                 "attribution": "Ipsos BVA pour CESI école d’ingénieurs et Le Parisien ; notice déposée à la Commission des sondages",
-                "scope": "Hypothèse 1, base exprimée 1 020, résultats page 12",
+                "scope": "Six hypothèses de premier tour ; 62 résultats. Bases exprimées : 1 020, 1 005, 999, 1 004, 992 et 979 ; marges individuelles conservées.",
                 "evidence_types": [
                   "sondage historique",
                   "hypothèse de premier tour"

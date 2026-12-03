@@ -18,20 +18,20 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Mois de publication | Notice | Institut / commanditaire | État dans l'archive au 03/12/2026 |
 |---|---:|---|---|
 | Septembre | 10251 — 5 septembre | Cluster17 / Le Point | Intégrée : trois hypothèses distinctes, pages 18 à 20 |
-| Septembre | 10250 — 5 septembre | Ipsos BVA / Le Parisien | Intégrée partiellement : hypothèse 1, page 12 ; cinq hypothèses restantes à extraire |
+| Septembre | 10250 — 5 septembre | Ipsos BVA / Le Parisien | Intégrée : six hypothèses distinctes, 62 résultats ; bases exprimées 1 020, 1 005, 999, 1 004, 992 et 979 ; marges individuelles conservées |
 | Septembre | 10252 — 7 septembre | OpinionWay / JDD | Intégrée : trois hypothèses distinctes, pages 11 à 13 |
 | Septembre | 10260 — 11 septembre | OpinionWay / CNews | Intégrée : trois hypothèses distinctes, pages 12 à 14 |
-| Septembre | 10263 — 14 septembre | Toluna Harris Interactive / RTL | À intégrer après extraction des hypothèses |
+| Septembre | 10263 — 14 septembre | Toluna Harris Interactive / RTL | Intégrée : résultats de premier tour extraits et archivés par hypothèse |
 | Septembre | 10270 — 23 septembre | YouGov / Le HuffPost | Intégrée : six hypothèses de premier tour, 68 observations, bases pondérées propres à chaque hypothèse (pages 21 à 26) |
 | Septembre | 10273 — 24 septembre | Cluster17 / Politico | Intégrée : trois hypothèses de premier tour, 30 observations redressées, bases utiles 1 337, 1 342 et 1 341 (pages 14 à 16) |
-| Octobre | 10305 — 12 octobre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
-| Octobre | 10310 — 14 octobre | Odoxa | À intégrer après extraction des hypothèses |
-| Octobre | 10319 — 15 octobre | OpinionWay / CNews | À intégrer après extraction des hypothèses |
+| Octobre | 10305 — 12 octobre | Toluna Harris Interactive | Intégrée : cinq hypothèses de premier tour, 51 résultats numériques |
+| Octobre | 10310 — 14 octobre | Odoxa | Intégrée : deux hypothèses de premier tour, 20 résultats numériques |
+| Octobre | 10319 — 15 octobre | OpinionWay / CNews | Intégrée : une hypothèse publiée de premier tour, 12 résultats numériques |
 | Octobre | 10323 — 18 octobre | YouGov / Le HuffPost | Intégrée : cinq hypothèses de premier tour, 55 observations, bases pondérées 689, 680, 683, 666 et 696 (pages 20 à 24) |
-| Octobre | 10324 — 17 octobre | Elabe / BFMTV, La Tribune Dimanche | À intégrer après extraction des hypothèses |
-| Octobre | 10332 — 23 octobre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
-| Octobre | 10333 — 22 octobre | OpinionWay / CNews | Notice officielle consultée ; résultats publiés repérés |
-| Octobre | 10338 — 24 octobre | Ipsos BVA / Le Parisien | Intégrée partiellement : hypothèse 1 (Attal + Philippe), 11 candidats, base 1 057, marges individuelles ; trois configurations restantes à extraire |
+| Octobre | 10324 — 17 octobre | Elabe / BFMTV, La Tribune Dimanche | Intégrée : six configurations de premier tour Q3 à Q8, 66 résultats numériques |
+| Octobre | 10332 — 23 octobre | Toluna Harris Interactive | Intégrée : cinq configurations de premier tour, 55 résultats numériques |
+| Octobre | 10333 — 22 octobre | OpinionWay / CNews | Intégrée : hypothèse publiée de premier tour et résultats numériques archivés |
+| Octobre | 10338 — 24 octobre | Ipsos BVA / Le Parisien | Intégrée : quatre hypothèses de premier tour, 42 résultats ; bases exprimées 1 057, 1 060, 1 048 et 1 069 |
 | Octobre | 10339 — 26 octobre | Cluster17 / Politico | Intégrée : trois hypothèses de premier tour, 31 observations publiées, bases utiles 1 920, 1 889 et 1 917 (pages 18 à 20) |
 | Novembre | 10351 — 3 novembre | IFOP / LCI | À intégrer après extraction des hypothèses |
 | Novembre | 10362 — 9 novembre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
@@ -47,32 +47,29 @@ Les identifiants et intitulés sont issus du registre officiel de la Commission.
 
 ## Notices connexes à qualifier séparément
 
-- 10262 (13 septembre, Ipsos BVA / Le Monde, « enquête électorale ») : vérifier si les questions contiennent une mesure explicite du premier tour.
-- 10259 (10 septembre, OpinionWay / Les Échos, PrésiTrack V2) et 10318 (15 octobre, OpinionWay, PrésiTrack V3) : vérifier la question, les configurations et les bases avant classement.
-- 10284 (30 septembre, IFOP, baromètre de l'élection V6) et 10327 (20 octobre, IFOP, baromètre de l'élection V7) : distinguer intentions de vote et autres indicateurs du baromètre.
-- 10309 (14 octobre, IFOP) : identifier précisément l'objet de l'enquête avant toute intégration.
+- 10262 (13 septembre, Ipsos BVA / Le Monde, « enquête électorale ») : intégrée après vérification des six hypothèses de premier tour ; 62 résultats numériques, duels et tableaux contextuels exclus.
+- 10259 (10 septembre) et 10318 (15 octobre), OpinionWay / Les Échos, PrésiTrack V2 et V3 : intégrées séparément, trois hypothèses chacune ; valeurs « <1 % » conservées comme libellés et non converties en nombres.
+- 10284 (30 septembre, IFOP V6) et 10327 (20 octobre, IFOP V7) : intentions de vote de premier tour intégrées séparément ; les autres indicateurs et duels sont exclus.
+- 10309 (14 octobre, IFOP) : classée comme enquête contextuelle sur Alain Soral, sans intention de vote présidentielle ; exclue des séries de scores.
 
-## État quantifié de l'archive
+## État quantifié de l'archive — recalcul du 3 décembre 2026
 
-Au 3 décembre 2026, `data/sondages-archives.json` contient **19 enquêtes enregistrées et 462 observations**, réparties entre six enquêtes de 2025 (59 observations) et treize enquêtes de 2026 (403 observations).
+Le recalcul direct de `data/sondages-archives.json` après les dernières intégrations donne **34 sources distinctes et 1 305 observations** : six enquêtes de 2025 (59 observations) et 28 enquêtes de 2026 (1 246 observations). Chaque hypothèse est conservée comme un groupe autonome ; les personnes non testées restent absentes et ne reçoivent aucun score nul.
 
-| Période de publication | Enquêtes intégrées | Observations |
+| Période de publication | Sources intégrées | Observations |
 |---|---:|---:|
 | Septembre 2025 | 1 | 10 |
 | Octobre 2025 | 2 | 19 |
 | Novembre 2025 | 2 | 21 |
 | Décembre 2025 | 1 | 9 |
-| Septembre 2026 | 6 | 208 |
-| Octobre 2026 | 3 | 97 |
+| Août 2026 | 3 | 181 |
+| Septembre 2026 | 10 | 507 |
+| Octobre 2026 | 11 | 460 |
 | Novembre 2026 | 3 | 42 |
 | Décembre 2026 | 1 | 56 |
-| **Total** | **19** | **462** |
+| **Total** | **34** | **1 305** |
 
-Les six enquêtes de septembre 2026 sont Cluster17 / Le Point (10251, trois hypothèses, 34 observations), Ipsos BVA / Le Parisien (10250, première hypothèse seulement, 11 observations), OpinionWay / JDD (10252, trois hypothèses, 28 observations), OpinionWay / CNews (10260, trois hypothèses, 37 observations), YouGov / Le HuffPost (10270, six hypothèses, 68 observations) et Cluster17 / Politico (10273, trois hypothèses, 30 observations). Les trois enquêtes d'octobre intégrées sont YouGov / Le HuffPost (10323, cinq hypothèses, 55 observations), Cluster17 / Politico (10339, trois hypothèses, 31 observations) et Ipsos BVA / Le Parisien (10338, première hypothèse sur quatre, 11 observations). Les trois vagues de novembre intégrées sont Elabe (10375, 11 observations), IFOP-Fiducial (10384, 15 observations) et Cluster17 (10404, 16 observations). La vague IFOP du 1er décembre (10405) contient six hypothèses distinctes et 56 observations.
-
-**Deux enquêtes d'octobre 2026 sont intégrées ; les autres notices du mois restent à qualifier ou à extraire.** Les notices 10270 et 10273 sont maintenant extraites directement depuis les PDF officiels de la Commission. Pour YouGov, les pourcentages publiés sont entiers et les totaux de certains scénarios varient de 98 à 102 % en raison des arrondis ; les valeurs sont conservées telles quelles, sans normalisation artificielle. Pour Cluster17, les valeurs redressées sont publiées au dixième et les trois scénarios totalisent 100 %.
-
-La suite doit prioriser les enquêtes comparables d'octobre (10305, 10310, 10319, 10323, 10324, 10332, 10333, 10338, 10339), puis qualifier les autres notices de septembre, novembre et décembre. Les notices de novembre et décembre encore absentes du registre doivent ensuite être qualifiées. Ne pas combler les lacunes par des valeurs secondaires non vérifiées.
+La notice Ipsos BVA 10250 est désormais complète : six hypothèses de premier tour et 62 observations. Les bases exprimées sont 1 020, 1 005, 999, 1 004, 992 et 979 ; les marges individuelles sont conservées. Les cinq hypothèses ajoutées totalisent chacune 100 %.
 
 ## Sources primaires consultées
 
@@ -605,7 +602,7 @@ Les cinq hypothèses totalisent chacune 100 % sur les valeurs publiées. Les due
 - Notice officielle : [Commission des sondages — notice 10239](https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf).
 
 
-## État consolidé après intégration de la notice 10239 — 3 décembre 2026
+## État consolidé après intégration de la notice 10239 (instantané historique avant la notice 10250) — 3 décembre 2026
 
 Le recalcul direct de `data/sondages-archives.json` donne **34 sources distinctes et 1 254 observations**. Août 2026 compte trois sources et 181 observations ; septembre 2026 dix sources et 456 observations ; octobre 2026 onze sources et 460 observations.
 
@@ -621,3 +618,15 @@ Le recalcul direct de `data/sondages-archives.json` donne **34 sources distincte
 | Novembre 2026 | 3 | 42 |
 | Décembre 2026 | 1 | 56 |
 | **Total** | **34** | **1 254** |
+
+
+## Intégration complète vérifiée — Ipsos BVA / Le Parisien, notice 10250
+
+Les six hypothèses de premier tour sont archivées séparément. La première hypothèse était déjà présente ; cinq hypothèses supplémentaires ont été ajoutées à partir des tableaux détaillés du rapport Ipsos, pages 11, 13, 15, 17 et 19. Les bases exprimées sont respectivement 1 020, 1 005, 999, 1 004, 992 et 979. Les marges individuelles de chaque candidat sont conservées ; les cinq nouveaux groupes totalisent chacun 100 %.
+
+- Terrain : 31 août au 2 septembre 2026 ; publication : 5 septembre 2026.
+- Échantillon : 1 500 personnes inscrites sur les listes électorales.
+- Les tableaux de transferts, indicateurs d'image et autres questions contextuelles sont exclus.
+- Les tirets et candidats non testés ne sont pas convertis en zéros.
+
+Sources primaires : [rapport complet Ipsos BVA / CESI / Le Parisien](https://www.ipsos.com/sites/default/files/ct/news/documents/2026-09/presidentielle-2027-intention-vote-ipsos-bva-cesi-le-parisien-09-26-rapport-complet.pdf) ; [notice 10250 — Commission des sondages](https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf).
