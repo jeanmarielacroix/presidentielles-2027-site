@@ -32,7 +32,7 @@ else:
     )
     require(
         "archives des sondages : rendu du tableau filtré",
-        r"function drawPollArchive\\(\\).*?POLL\\.archive.*?pollArchiveCount.*?pollArchiveTable",
+        r"function drawPollArchive\(\).*?POLL\.archive.*?pollArchiveCount.*?pollArchiveTable",
     )
     require(
         "archives des sondages : rendu déclenché après chargement",
