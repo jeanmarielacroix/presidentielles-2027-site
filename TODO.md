@@ -127,3 +127,5 @@ Mise à jour : 3 décembre 2026
 ## Intégration complémentaire — 3 décembre 2026
 - [x] Compléter la notice Ipsos BVA 10250 du 5 septembre : intégrer les cinq hypothèses de premier tour restantes (51 résultats), conserver les six bases exprimées (1 020, 1 005, 999, 1 004, 992 et 979) et les marges individuelles publiées ; les six scénarios totalisent chacun 100 %.
 - [x] Recalculer l'archive après intégration de la notice 10250 : 34 sources distinctes et 1 305 observations ; septembre 2026 compte 10 sources et 507 observations.
+- [x] Intégrer Cluster17 10246 (31 août 2026) : deux hypothèses de premier tour, 22 résultats numériques ; distinguer bases brutes exprimées (1 207 / 1 209) et effectifs utiles pondérés (1 032 / 1 052).
+- [x] Recalculer l'archive après l'intégration de Cluster17 10246 : 35 sources distinctes et 1 327 observations ; août 2026 compte quatre sources et 203 observations.
