@@ -103,3 +103,5 @@ Mise à jour : 3 décembre 2026
 
 - [x] Déclarer Toluna 10305 dans le registre de provenance généré par `.github/workflows/pages.yml`.
 - [x] Déclarer Odoxa 10310 dans le registre de provenance généré par `.github/workflows/pages.yml`.
+
+- [x] Réconcilier l'archive après intégration de Toluna 10305 et Odoxa 10310 : 25 sources et 710 observations au total ; octobre 2026 compte 9 sources et 345 observations.
