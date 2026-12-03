@@ -289,3 +289,19 @@ Le rapport officiel Toluna Harris Interactive pour M6 et RTL, publié le 12 octo
 - Notice officielle : [Commission des sondages — notice 10305](https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf).
 - Rapport de résultats : [Toluna Harris Interactive — baromètre présidentielle, vague 7](https://tolunacorporate.com/wp-content/uploads/2026/10/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-7-M6-RTL-12-octobre-2026.pdf).
 - Les cinq hypothèses restent distinctes ; aucun candidat absent d'une hypothèse n'est ajouté avec un score nul.
+
+
+## Intégration Odoxa 10310 — 3 décembre 2026
+
+Le rapport officiel Odoxa pour Backbone, Public Sénat, la Presse régionale et Le Nouvel Obs, publié le 15 octobre 2026 (première publication annoncée dans la notice le 14 octobre à 18 h), a été exploité pour intégrer les deux hypothèses de premier tour : **20 observations**.
+
+| Hypothèse | Base utile | Résultats intégrés |
+|---|---:|---:|
+| Édouard Philippe candidat | 7 599 | 10 |
+| Gabriel Attal candidat | 7 374 | 10 |
+
+Terrain du 24 septembre au 7 octobre 2026 ; échantillon de 12 005 personnes, dont 11 103 inscrites sur les listes électorales. Marges annoncées : ±0,6 à ±1,2 point selon le score et la base utile. Les décimales publiées (0,5 %, 9,5 %, 18,5 %, etc.) sont conservées sans arrondi.
+
+- Notice officielle : [Commission des sondages — notice 10310](https://www.commission-des-sondages.fr/files/notices/2026/octobre/10310-pres-iv-odoxa-14-octobre.pdf).
+- Rapport de résultats : [Odoxa — intentions de vote, vague d'octobre 2026](https://www.odoxa.fr/wp-content/uploads/2026/10/Odoxa-Backbone-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-IV-a-lelection-presidentielle-de-2027.pdf).
+- Seuls les résultats du premier tour sont intégrés dans cette série ; les résultats de second tour restent hors de l'historique des intentions de premier tour.
