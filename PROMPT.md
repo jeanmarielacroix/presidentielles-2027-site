@@ -218,3 +218,10 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Bases exprimées utiles : Q3 1 050, Q4 1 028, Q5 1 046, Q6 1 046, Q7 1 048, Q8 1 076.
 - Les marges annoncées sont générales (1,1 à 3,5 points selon score et effectif) ; ne pas fabriquer de marges individuelles.
 - Les valeurs des tableaux « Résultats publiés » des pages 7 à 9 sont conservées exactement ; chaque scénario totalise 100 %.
+
+
+## Couverture complète Cluster17 10404 — novembre 2026
+- La notice Cluster17 10404 contient cinq scénarios de premier tour, archivés séparément : 16, 13, 10, 9 et 9 candidats (57 résultats).
+- Effectifs utiles pondérés : 1 092, 1 065, 1 031, 995 et 1 014.
+- Reprendre exclusivement la colonne « Publié » des pages 15 à 19 ; ne pas substituer les colonnes brutes ou redressées.
+- Les marges à 95 % dépendent du score et de l'effectif utile ; conserver le tableau de la notice et ne pas attribuer une marge fixe unique.
