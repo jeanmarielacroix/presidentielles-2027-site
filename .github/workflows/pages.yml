@@ -797,6 +797,28 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Dans l'hypothèse 1, les valeurs Marine Le Pen 4 % et Éric Zemmour 34 % sont reproduites comme imprimées dans la notice et signalées comme atypiques ; ne pas les corriger sans erratum officiel."
+              },
+              {
+                "id": "ifop-fiducial-presidentielle-2026-09-30",
+                "name": "Ifop-Fiducial — Baromètre de l’élection présidentielle, vague 6, septembre 2026",
+                "provider": "Ifop-Fiducial",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-v6-ifop-30-septembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-v6-ifop-30-septembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-v6-ifop-30-septembre.pdf",
+                "publication_date": "2026-09-30",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-09-30",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Dix hypothèses de premier tour intégrées ; bases exprimées et bases de certains d'aller voter conservées par hypothèse.",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "Ifop-Fiducial ; notice déposée à la Commission des sondages",
+                "scope": "Dix configurations de premier tour ; 105 résultats numériques.",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les bases d'expression sont distinctes selon les hypothèses. Les marges ne sont pas uniformisées ; la notice fournit un tableau de confiance selon le score et l'effectif."
               }
             ]
           }
