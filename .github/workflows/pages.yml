@@ -665,6 +665,28 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Les scénarios sont conservés séparément ; les candidats absents ou non publiés ne reçoivent aucun score nul."
+              },
+              {
+                "id": "toluna-presidentielle-2026-10-12",
+                "name": "Toluna Harris Interactive pour M6 et RTL — intentions de vote présidentielle, octobre 2026",
+                "provider": "Toluna Harris Interactive",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
+                "data": "https://tolunacorporate.com/wp-content/uploads/2026/10/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-7-M6-RTL-12-octobre-2026.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
+                "publication_date": "2026-10-12",
+                "publication_date_status": "Date de publication du rapport officiel",
+                "retrieved_at": null,
+                "last_updated_at": "2026-10-12",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Cinq hypothèses de premier tour intégrées depuis le rapport officiel ; bases exprimées non renseignées lorsqu'elles ne sont pas vérifiées.",
+                "license": "Données factuelles extraites d’un rapport public ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "Toluna Harris Interactive ; notice déposée à la Commission des sondages",
+                "scope": "Cinq configurations alternatives de premier tour ; 51 résultats publiés.",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les scénarios sont conservés séparément ; les candidats absents ou non publiés ne reçoivent aucun score nul. Les bases utiles propres aux scénarios ne sont pas renseignées faute de valeur vérifiée."
               }
             ]
           }
