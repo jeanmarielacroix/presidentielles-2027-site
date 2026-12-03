@@ -576,7 +576,7 @@ jobs:
                   "sondage historique",
                   "hypothèse de premier tour"
                 ],
-                "limitations": "Trois autres configurations de premier tour figurent dans la notice et restent à extraire séparément ; aucune valeur n'est extrapolée entre scénarios."
+                "limitations": "Les quatre configurations sont conservées séparément ; aucune valeur n'est extrapolée entre scénarios."
               },
               {
                 "id": "opinionway-presidentielle-2026-10-15",
