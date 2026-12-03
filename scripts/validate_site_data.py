@@ -265,7 +265,15 @@ if isinstance(archive, dict):
                 fail(f"{label}: source_id inconnu ({item.get('source_id')})")
             check_date(item.get("date"), f"{label}.date", required=True)
             check_date(item.get("published_at"), f"{label}.published_at", required=True)
-            check_number(item.get("value"), f"{label}.value")
+            if item.get("value") is None:
+                if not isinstance(item.get("value_display"), str) or not item["value_display"].strip():
+                    fail(f"{label}.value: valeur absente ; utiliser value_display pour une valeur textuelle publiée")
+                else:
+                    check_number(item.get("value"), f"{label}.value", allow_null=True)
+            else:
+                if item.get("value_display"):
+                    fail(f"{label}: ne pas renseigner simultanément une valeur numérique et value_display")
+                check_number(item.get("value"), f"{label}.value")
             check_url(item.get("source_url"), f"{label}.source_url")
 
 programmes = load_json("programmes-2027.json")

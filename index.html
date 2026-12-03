@@ -310,7 +310,7 @@ function drawPollArchive(){
  count.textContent=rows.length+" observation(s) affichée(s) sur "+items.length+" · "+new Set(rows.map(x=>x.source_id)).size+" enquête(s)";
  if(!rows.length){table.innerHTML='<p class="empty" style="padding:14px">Aucun résultat ne correspond à ces filtres.</p>';return;}
  const dateLabel=v=>{if(!v)return"—";const p=v.split("-");return p.length===3?p[2]+"/"+p[1]+"/"+p[0]:v;};
- const body=rows.map(x=>'<tr><td>'+dateLabel(x.published_at||x.date)+'</td><td>'+esc(x.institute)+'</td><td>'+esc(x.hypothesis)+'</td><td>'+esc(x.candidate)+'</td><td class="score">'+(x.value===null||x.value===undefined?'Non testé':Number(x.value).toLocaleString("fr-FR")+' %')+'</td><td>'+(x.expressed_base??"Non précisée")+'</td><td title="'+esc(x.margin||"")+'">'+esc(x.margin||"Non précisée")+'</td><td><a href="'+safeUrl(x.source_url)+'" target="_blank" rel="noopener">Notice officielle</a></td></tr>').join("");
+ const body=rows.map(x=>'<tr><td>'+dateLabel(x.published_at||x.date)+'</td><td>'+esc(x.institute)+'</td><td>'+esc(x.hypothesis)+'</td><td>'+esc(x.candidate)+'</td><td class="score">'+(x.value_display?esc(x.value_display):(x.value===null||x.value===undefined?'Non testé':Number(x.value).toLocaleString("fr-FR")+' %'))+'</td><td>'+(x.expressed_base??"Non précisée")+'</td><td title="'+esc(x.margin||"")+'">'+esc(x.margin||"Non précisée")+'</td><td><a href="'+safeUrl(x.source_url)+'" target="_blank" rel="noopener">Notice officielle</a></td></tr>').join("");
  table.innerHTML='<table><thead><tr><th>Publication</th><th>Institut</th><th>Hypothèse</th><th>Candidat</th><th>Score</th><th>Base exprimée</th><th>Marge indiquée</th><th>Source</th></tr></thead><tbody>'+body+'</tbody></table>';
 }
 

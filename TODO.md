@@ -8,7 +8,7 @@ Mise à jour : 4 décembre 2026
 - [x] Compléter l'enquête Verian / L'Hémicycle du 12 décembre 2025 avec les neuf personnalités testées dans l'hypothèse de référence.
 - [x] Auditer l'ensemble des notices présidentielles 2027 recensées par la Commission pour septembre à décembre 2025 ; distinguer intentions de vote, enquêtes contextuelles et republications.
 - [x] Ajouter cinq vagues distinctes de septembre à novembre 2025 (IFOP, Cluster17, Toluna Harris Interactive, Elabe et Odoxa), avec une hypothèse précisément identifiée par vague.
-- [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes ; l'archive vérifiée compte 45 sources et 1 910 observations (recalcul depuis `data/sondages-archives.json` au 4 décembre 2026) ; restent notamment les notices 10392 et 10393 soumises à autorisation de reproduction, ainsi que l'import de 10400 à finaliser avec gestion de la valeur « <1 % » et de sa base publiée.
+- [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes ; l'archive vérifiée compte 46 sources et 1 925 observations (recalcul depuis `data/sondages-archives.json` au 4 décembre 2026) ; restent notamment les notices 10392 et 10393 soumises à autorisation de reproduction, ainsi que l'import de 10400 à finaliser avec gestion de la valeur « <1 % » et de sa base publiée.
 - [x] Récupérer et lire les PDF primaires 10270 (YouGov / Le HuffPost) et 10273 (Cluster17 / Politico) ; intégrer les six et trois hypothèses de premier tour avec leurs bases utiles, marges et liens par page.
 - [x] Intégrer la notice OpinionWay / CNews 10260 du 11 septembre 2026 : trois hypothèses distinctes, 37 résultats publiés, base utile 690 ; tests de cohérence et registre de provenance mis à jour.
 - [x] Intégrer la notice Cluster17 du 5 septembre 2026 : trois hypothèses, bases utiles distinctes et résultats redressés sourcés.
@@ -149,7 +149,7 @@ Mise à jour : 4 décembre 2026
 - [x] Mettre à jour le tableau d'audit pour distinguer les notices intégrées des notices encore à traiter ; conserver les bases propres à chaque hypothèse et ne pas assimiler une intégration partielle à une couverture exhaustive.
 - [x] Qualifier les restrictions des notices 10392 (IFOP) et 10393 (Toluna) : pas de reproduction des chiffres sans autorisation écrite ; les conserver comme références documentaires uniquement.
 - [x] Qualifier la notice OpinionWay 10400 : une hypothèse de premier tour seulement ; quatre scénarios de second tour exclus ; identifier la valeur textuelle « <1 % » et la distinction entre 632 certains d'aller voter et 596 exprimant un vote.
-- [ ] Adapter le schéma d'archive et l'affichage pour conserver les résultats textuels (par exemple « <1 % ») sans les transformer en zéro ou les faire entrer artificiellement dans les séries numériques ; puis intégrer 10400 avec la base explicitement vérifiée.
+- [x] Adapter le schéma d'archive et l'affichage pour conserver les résultats textuels (par exemple « <1 % ») sans les transformer en zéro ; intégrer la première hypothèse OpinionWay 10400 avec la base exprimée 596.
 - [x] Compléter les six configurations de premier tour de la notice Elabe 10375 (14 novembre) : 68 résultats, bases utiles Q3 à Q8 conservées séparément ; marges générales de la notice documentées sans extrapolation individuelle.
 - [x] Compléter les cinq configurations de premier tour de la notice Cluster17 10404 (30 novembre) : 57 résultats publiés, bases utiles pondérées 1 092, 1 065, 1 031, 995 et 1 014, marges de la notice préservées par effectif et score.
 
@@ -158,3 +158,5 @@ Mise à jour : 4 décembre 2026
 - [x] Ajouter les contrôles automatisés de couverture des six scénarios Elabe 10375 : effectifs, bases, sommes publiées et pages de la notice primaire.
 
 - [x] Ajouter les contrôles automatisés de couverture des cinq scénarios Cluster17 10404 : effectifs, bases pondérées, sommes publiées, marges et liens par page.
+
+- [x] Ajouter un test de non-régression pour les valeurs textuelles, la base 596 et l'exclusion des quatre scénarios de second tour de la notice 10400.

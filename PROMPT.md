@@ -232,3 +232,5 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Les notices IFOP 10392 et Toluna Harris Interactive 10393 comportent de telles restrictions : aucune donnée numérique ne doit être publiée sans autorisation.
 - Pour OpinionWay 10400, distinguer la seule hypothèse de premier tour des quatre scénarios de second tour. La valeur « <1 % » doit rester textuelle, sans conversion en zéro ou en estimation ; le schéma et l'interface doivent pouvoir afficher cette valeur tout en excluant ce point des calculs numériques.
 - Distinguer strictement les bases de 632 inscrits certains d'aller voter et de 596 ayant exprimé un vote ; ne pas choisir une base par supposition.
+
+- La valeur OpinionWay 10400 de Karim Bouamrane est « <1 % » : l’archive utilise `value: null` et `value_display: "<1 %"` pour l’affichage, sans inventer de score numérique ; les séries et sommes numériques excluent ce point.
