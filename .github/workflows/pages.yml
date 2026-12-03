@@ -687,6 +687,28 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Les scénarios sont conservés séparément ; les candidats absents ou non publiés ne reçoivent aucun score nul. Les bases utiles propres aux scénarios ne sont pas renseignées faute de valeur vérifiée."
+              },
+              {
+                "id": "odoxa-presidentielle-2026-10-14",
+                "name": "Odoxa — intentions de vote présidentielle, octobre 2026",
+                "provider": "Odoxa",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10310-pres-iv-odoxa-14-octobre.pdf",
+                "data": "https://www.odoxa.fr/wp-content/uploads/2026/10/Odoxa-Backbone-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-IV-a-lelection-presidentielle-de-2027.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10310-pres-iv-odoxa-14-octobre.pdf",
+                "publication_date": "2026-10-14",
+                "publication_date_status": "Première publication officielle annoncée dans la notice (14 octobre 2026 à 18 h)",
+                "retrieved_at": null,
+                "last_updated_at": "2026-10-14",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Deux hypothèses de premier tour intégrées depuis le rapport officiel ; bases utiles distinctes conservées.",
+                "license": "Données factuelles extraites d’un rapport public ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "Odoxa ; notice déposée à la Commission des sondages",
+                "scope": "Deux configurations de premier tour : Édouard Philippe et Gabriel Attal ; 20 résultats publiés.",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les deux scénarios et leurs bases utiles restent distincts ; les candidats absents d'une hypothèse ne reçoivent aucun score nul."
               }
             ]
           }
