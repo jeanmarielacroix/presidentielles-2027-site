@@ -163,7 +163,13 @@ def validate_archive():
             end = check_date(row["fieldwork_end"], f"{label}.fieldwork_end")
             if start and end and start > end:
                 errors.append(f"{label}: début de terrain postérieur à sa fin")
-        check_score(row.get("value"), f"{label}.value")
+        if row.get("value") is None:
+            if not str(row.get("value_display") or "").strip():
+                errors.append(f"{label}.value: valeur absente ; utiliser value_display pour une valeur textuelle publiée")
+        else:
+            check_score(row.get("value"), f"{label}.value")
+            if row.get("value_display"):
+                errors.append(f"{label}: ne pas renseigner simultanément une valeur numérique et value_display")
         for key in ("sample_size", "total_sample", "expressed_base"):
             if row.get(key) is not None and (not isinstance(row[key], int) or row[key] <= 0):
                 errors.append(f"{label}.{key}: base statistique invalide")
@@ -471,6 +477,24 @@ def validate_archive():
                 errors.append(f"Cluster17 novembre 2026 : total publié incohérent ({hypothesis})")
             if any(not row.get("margin") or f"#page={page}" not in str(row.get("source_url") or "") for row in rows):
                 errors.append(f"Cluster17 novembre 2026 : marge ou lien de page absent ({hypothesis})")
+
+        opinionway_nov26_source = "opinionway-presidentielle-2026-11-26"
+        opinionway_nov26_items = [row for row in items if row.get("source_id") == opinionway_nov26_source]
+        if len(opinionway_nov26_items) != 15:
+            errors.append("OpinionWay / CNews 26 novembre 2026 : 15 candidatures de premier tour attendues")
+        opinionway_nov26_groups = {row.get("hypothesis") for row in opinionway_nov26_items}
+        if len(opinionway_nov26_groups) != 1:
+            errors.append("OpinionWay 26 novembre 2026 : une seule hypothèse de premier tour attendue")
+        if any(row.get("expressed_base") != 596 for row in opinionway_nov26_items):
+            errors.append("OpinionWay 26 novembre 2026 : base des votes exprimés (596) incohérente")
+        numeric_rows = [row for row in opinionway_nov26_items if isinstance(row.get("value"), (int, float))]
+        display_rows = [row for row in opinionway_nov26_items if row.get("value") is None]
+        if len(numeric_rows) != 14 or round(sum(row.get("value", 0) for row in numeric_rows), 1) != 100:
+            errors.append("OpinionWay 26 novembre 2026 : 14 scores numériques attendus, totalisant 100 %")
+        if len(display_rows) != 1 or display_rows[0].get("candidate") != "Karim Bouamrane" or display_rows[0].get("value_display") != "<1 %":
+            errors.append("OpinionWay 26 novembre 2026 : Karim Bouamrane doit rester affiché textuellement « <1 % »")
+        if any("#page=12" not in str(row.get("source_url") or "") or "10400-pres-iv-vague-5-opinionway-26-novembre.pdf" not in str(row.get("source_url") or "") for row in opinionway_nov26_items):
+            errors.append("OpinionWay 26 novembre 2026 : lien vers le tableau primaire de premier tour absent")
 
         ifop_nov3_source = "ifop-presidentielle-2026-11-03"
         ifop_nov3_items = [row for row in items if row.get("source_id") == ifop_nov3_source]
