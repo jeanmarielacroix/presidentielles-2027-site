@@ -646,9 +646,9 @@ Les bases brutes et les effectifs utiles après pondération sont conservés dis
 - Terrain : 22–24 juillet 2026 ; publication : août 2026 (31 août selon le registre de la Commission).
 - Notice officielle : [Commission des sondages — notice 10246](https://www.commission-des-sondages.fr/files/notices/2026/aout/10246-pres-cluster17-le-grand-continent-31-aout.pdf).
  
-## État consolidé après intégration de Cluster17 10246 et des scénarios Ipsos 10250 — 3 décembre 2026
+## État consolidé après intégration de Cluster17 10246, Ipsos 10250 et Toluna 10362 — 3 décembre 2026
 
-Le recalcul direct de `data/sondages-archives.json` donne **36 sources distinctes et 1 382 observations**. Août 2026 compte quatre sources et 203 observations ; septembre 2026 dix sources et 507 observations ; octobre 2026 onze sources et 460 observations.
+Le recalcul direct de `data/sondages-archives.json` donne **36 sources distinctes et 1 382 observations**. Août 2026 compte quatre sources et 203 observations ; septembre 2026 dix sources et 507 observations ; octobre 2026 onze sources et 460 observations ; novembre 2026 quatre sources et 97 observations.
 
 | Période de publication | Sources distinctes | Observations |
 |---|---:|---:|
@@ -659,10 +659,9 @@ Le recalcul direct de `data/sondages-archives.json` donne **36 sources distincte
 | Août 2026 | 4 | 203 |
 | Septembre 2026 | 10 | 507 |
 | Octobre 2026 | 11 | 460 |
-| Novembre 2026 | 3 | 42 |
+| Novembre 2026 | 4 | 97 |
 | Décembre 2026 | 1 | 56 |
 | **Total** | **36** | **1 382** |
-
 
 ## Intégration complète — Toluna Harris Interactive 10362, 9 novembre 2026
 
