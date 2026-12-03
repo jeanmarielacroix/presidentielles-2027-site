@@ -183,7 +183,7 @@ function drawPoll(){
  const observedDates=[...new Set([...ordered.flatMap(s=>s.points.filter(p=>p.value!==null&&p.value!==undefined).map(p=>p.date)),...archivePoints.map(p=>p.date)])].sort();
  const lastDate=observedDates[observedDates.length-1]||POLL.date||"2026-11-30",endDate="2027-05-02";
  const parse=d=>new Date(d+"T12:00:00Z").getTime(),fmt=d=>{const z=new Date(d+"T12:00:00Z");return String(z.getUTCDate()).padStart(2,"0")+"/"+String(z.getUTCMonth()+1).padStart(2,"0");};
- const monthDates=["2025-12-01","2026-01-01","2026-02-01","2026-03-01","2026-04-01","2026-05-01","2026-06-01","2026-07-01","2026-08-01","2026-09-01","2026-10-01","2026-11-01","2026-12-01","2027-01-01","2027-02-01","2027-03-01","2027-04-01","2027-05-02"];
+ const monthDates=["2025-09-01","2025-10-01","2025-11-01","2025-12-01","2026-01-01","2026-02-01","2026-03-01","2026-04-01","2026-05-01","2026-06-01","2026-07-01","2026-08-01","2026-09-01","2026-10-01","2026-11-01","2026-12-01","2027-01-01","2027-02-01","2027-03-01","2027-04-01","2027-05-02"];
  const dates=[...new Set([...observedDates,...monthDates, ...events.map(e=>e.date),endDate])].filter(d=>parse(d)>=parse(observedDates[0]||lastDate)&&parse(d)<=parse(endDate)).sort();
  const w=960,h=500,left=65,right=28,top=30,bottom=72,max=40,plotH=h-top-bottom,plotW=w-left-right;
  const x=d=>left+(parse(d)-parse(dates[0]))/(parse(dates[dates.length-1])-parse(dates[0]))*plotW;
