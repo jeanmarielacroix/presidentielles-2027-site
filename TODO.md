@@ -71,7 +71,7 @@ Mise à jour : 3 décembre 2026
 
 ## Audit des sondages 2026 — 3 décembre 2026
 - [ ] Poursuivre l'extraction séparée des hypothèses des notices de premier tour 2025–2026 encore absentes de `data/sondages-archives.json`, en commençant par les notices connexes qualifiées.
-- [ ] Extraire et intégrer séparément les dix hypothèses de premier tour de l'Ifop 10284.
+- [x] Intégrer Ifop-Fiducial 10284 : dix hypothèses de premier tour, 105 résultats numériques ; bases exprimées et bases de certains d'aller voter conservées séparément.
 - [x] Classer l'Ifop 10309 comme enquête contextuelle (étude sur Alain Soral), sans intentions de vote présidentielle ; exclure des séries de scores.
 - [x] Établir l'inventaire initial des notices 2026 et comparer sa couverture à `data/sondages-archives.json` ; documenter les lacunes sans inventer de valeurs.
 - [x] [instantané historique, obsolète au 03/12] Ancien état : 16 enquêtes, 365 observations ; état intermédiaire : 23 sources, 639 observations. L'état courant vérifié est de 25 sources et 710 observations.
@@ -112,3 +112,4 @@ Mise à jour : 3 décembre 2026
 - [x] Intégrer Ipsos BVA 10262 : six hypothèses de premier tour, 62 résultats numériques, bases utiles et marges individuelles vérifiées dans la notice officielle.
 - [x] Intégrer Ifop-Fiducial 10327 : huit hypothèses de premier tour, 85 résultats numériques et bases exprimées propres à chaque hypothèse ; le tiret publié pour Nathalie Arthaud reste absent, sans score nul.
 - [x] Intégrer OpinionWay PrésiTrack V2 (10259) : trois hypothèses de premier tour, 30 scores numériques publiés, base utile 699 ; signaler sans les corriger les valeurs atypiques de l'hypothèse 1.
+- [x] Déclarer Ifop-Fiducial 10284 dans le registre de provenance généré par `.github/workflows/pages.yml`.
