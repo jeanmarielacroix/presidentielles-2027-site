@@ -137,3 +137,4 @@ Mise à jour : 3 décembre 2026
 - [x] Recalculer l'archive après Cluster17 10246 et Toluna 10362 : 36 sources distinctes et 1 382 observations ; août 2026 compte quatre sources et 203 observations ; novembre 2026 compte quatre sources et 97 observations.
 - [x] Intégrer Verian 10225 (10 juillet 2026) : scénario de premier tour, huit scores publiés, base utile de 818 exprimés et marges officielles.
 - [x] Intégrer Toluna Harris Interactive 10223 (8 juillet 2026) : cinq hypothèses de premier tour, 51 résultats numériques ; ne pas déduire les bases exprimées par scénario, absentes des tableaux.
+- [x] Intégrer OpinionWay PrésiTrack 10224 (9 juillet 2026) : trois hypothèses de premier tour, 28 résultats numériques, base utile de 696 certains d'aller voter ; conserver le score explicite de 0 %.
