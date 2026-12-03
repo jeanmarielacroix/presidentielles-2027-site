@@ -8,7 +8,7 @@ Mise à jour : 4 décembre 2026
 - [x] Compléter l'enquête Verian / L'Hémicycle du 12 décembre 2025 avec les neuf personnalités testées dans l'hypothèse de référence.
 - [x] Auditer l'ensemble des notices présidentielles 2027 recensées par la Commission pour septembre à décembre 2025 ; distinguer intentions de vote, enquêtes contextuelles et republications.
 - [x] Ajouter cinq vagues distinctes de septembre à novembre 2025 (IFOP, Cluster17, Toluna Harris Interactive, Elabe et Odoxa), avec une hypothèse précisément identifiée par vague.
-- [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes ; l'archive vérifiée compte 45 sources et 1 812 observations (recalcul depuis `data/sondages-archives.json` au 4 décembre 2026) ; restent notamment les notices 10392, 10393 et 10400 à qualifier/exploiter, ainsi que les hypothèses non extraites intégralement des notices 10375 et 10404.
+- [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes ; l'archive vérifiée compte 45 sources et 1 869 observations (recalcul depuis `data/sondages-archives.json` au 4 décembre 2026) ; restent notamment les notices 10392, 10393 et 10400 à qualifier/exploiter, ainsi que les hypothèses non extraites intégralement de la notice 10404.
 - [x] Récupérer et lire les PDF primaires 10270 (YouGov / Le HuffPost) et 10273 (Cluster17 / Politico) ; intégrer les six et trois hypothèses de premier tour avec leurs bases utiles, marges et liens par page.
 - [x] Intégrer la notice OpinionWay / CNews 10260 du 11 septembre 2026 : trois hypothèses distinctes, 37 résultats publiés, base utile 690 ; tests de cohérence et registre de provenance mis à jour.
 - [x] Intégrer la notice Cluster17 du 5 septembre 2026 : trois hypothèses, bases utiles distinctes et résultats redressés sourcés.
@@ -148,6 +148,9 @@ Mise à jour : 4 décembre 2026
 - [x] Réconcilier l'audit des notices avec l'archive réellement publiée : IFOP / LCI 10351 (3 novembre) est intégrée avec quatre hypothèses de premier tour et 43 résultats ; IFOP-Fiducial 10405 (1er décembre) est intégrée avec sept hypothèses et 71 résultats.
 - [x] Mettre à jour le tableau d'audit pour distinguer les notices intégrées des notices encore à traiter ; conserver les bases propres à chaque hypothèse et ne pas assimiler une intégration partielle à une couverture exhaustive.
 - [ ] Extraire et qualifier les notices 10392 (IFOP / Sud Radio), 10393 (Toluna Harris Interactive) et 10400 (OpinionWay / CNews) ; vérifier les tableaux de premier tour, les bases et les hypothèses dans les PDF primaires.
-- [ ] Compléter toutes les configurations des notices 10375 (Elabe) et 10404 (Cluster17) ; l'archive ne doit pas présenter une intégration partielle comme une couverture complète.
+- [x] Compléter les six configurations de premier tour de la notice Elabe 10375 (14 novembre) : 68 résultats, bases utiles Q3 à Q8 conservées séparément ; marges générales de la notice documentées sans extrapolation individuelle.
+- [ ] Compléter les cinq configurations de premier tour de la notice Cluster17 10404 (30 novembre) ; seule la première est actuellement intégrée.
 
 - [x] Réconcilier l'audit documentaire avec l'archive : le statut IFOP 10351 était resté « à intégrer » alors que les 43 observations figuraient déjà dans les données ; statut corrigé et contrôle automatique dédié ajouté.
+
+- [x] Ajouter les contrôles automatisés de couverture des six scénarios Elabe 10375 : effectifs, bases, sommes publiées et pages de la notice primaire.
