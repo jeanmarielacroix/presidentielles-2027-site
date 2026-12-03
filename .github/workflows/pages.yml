@@ -568,15 +568,103 @@ jobs:
                 "retrieved_at": null,
                 "last_updated_at": "2026-10-24",
                 "freshness_policy": "Archive historique, conservée comme référence",
-                "freshness_status": "Hypothèse 1 intégrée partiellement ; trois configurations restantes à extraire",
+                "freshness_status": "Quatre configurations de premier tour intégrées séparément ; aucune comparaison inter-scénarios",
                 "license": "Données factuelles extraites d’une notice publique ; attribution à Ipsos BVA et à la Commission des sondages",
                 "attribution": "Ipsos BVA / CESI école d’ingénieurs pour Le Parisien ; notice déposée à la Commission des sondages",
-                "scope": "Hypothèse 1 de premier tour (Gabriel Attal et Édouard Philippe), page 10 ; base exprimée 1 057",
+                "scope": "Quatre hypothèses de premier tour, 42 résultats publiés ; bases exprimées 1 057, 1 060, 1 048 et 1 069 (pages 10, 12, 14 et 16)",
                 "evidence_types": [
                   "sondage historique",
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Trois autres configurations de premier tour figurent dans la notice et restent à extraire séparément ; aucune valeur n'est extrapolée entre scénarios."
+              },
+              {
+                "id": "opinionway-presidentielle-2026-10-15",
+                "name": "OpinionWay — intentions de vote présidentielle, octobre 2026",
+                "provider": "OpinionWay",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
+                "publication_date": "2026-10-15",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-10-15",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Résultats du premier tour intégrés depuis la notice officielle ; hypothèses conservées séparément",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "OpinionWay ; notice déposée à la Commission des sondages",
+                "scope": "Hypothèse unique publiée de premier tour, redressement sociodémographique + vote présidentiel 2022 + vote législatif 2024 (page 12).",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les scénarios sont conservés séparément ; les candidats absents ou non publiés ne reçoivent aucun score nul."
+              },
+              {
+                "id": "elabe-presidentielle-2026-10-17",
+                "name": "Elabe — intentions de vote présidentielle, octobre 2026",
+                "provider": "Elabe",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
+                "publication_date": "2026-10-17",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-10-17",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Résultats du premier tour intégrés depuis la notice officielle ; hypothèses conservées séparément",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "Elabe ; notice déposée à la Commission des sondages",
+                "scope": "Six configurations alternatives de premier tour Q3 à Q8 (pages 6 et 7).",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les scénarios sont conservés séparément ; les candidats absents ou non publiés ne reçoivent aucun score nul."
+              },
+              {
+                "id": "toluna-presidentielle-2026-10-23",
+                "name": "Toluna Harris Interactive — intentions de vote présidentielle, octobre 2026",
+                "provider": "Toluna Harris Interactive",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
+                "publication_date": "2026-10-23",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-10-23",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Résultats du premier tour intégrés depuis la notice officielle ; hypothèses conservées séparément",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "Toluna Harris Interactive ; notice déposée à la Commission des sondages",
+                "scope": "Cinq configurations alternatives de premier tour (pages 34, 36, 38, 41 et 44).",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les scénarios sont conservés séparément ; les candidats absents ou non publiés ne reçoivent aucun score nul."
+              },
+              {
+                "id": "opinionway-presidentielle-2026-10-22",
+                "name": "OpinionWay — intentions de vote présidentielle, octobre 2026",
+                "provider": "OpinionWay",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf",
+                "publication_date": "2026-10-22",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-10-22",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Résultats du premier tour intégrés depuis la notice officielle ; hypothèses conservées séparément",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "OpinionWay ; notice déposée à la Commission des sondages",
+                "scope": "Hypothèse unique publiée de premier tour, redressement sociodémographique + vote présidentiel 2022 + vote législatif 2024 (page 12).",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les scénarios sont conservés séparément ; les candidats absents ou non publiés ne reçoivent aucun score nul."
               }
             ]
           }
