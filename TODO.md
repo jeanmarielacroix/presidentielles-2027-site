@@ -60,3 +60,10 @@ Mise à jour : 3 décembre 2026
 
 - [x] Supprimer les sélecteurs de date du graphique historique de Kalman ; afficher toutes les observations de la période définie et conserver les filtres de candidats/événements.
 - [x] Retirer les scans Trivy du workflow automatisé ; conserver les validations JavaScript, Python, structure et données.
+
+
+## Audit des sondages 2026 — 3 décembre 2026
+- [ ] Extraire et intégrer séparément les hypothèses des notices de premier tour recensées dans `docs/audit-sondages-2026.md`, en commençant par septembre et octobre 2026.
+- [ ] Qualifier les notices connexes 10262, 10259, 10284, 10318, 10327 et 10309 avant de les classer comme intentions de vote ou enquêtes contextuelles.
+- [x] Établir l'inventaire initial des notices 2026 et comparer sa couverture à `data/sondages-archives.json` ; documenter les lacunes sans inventer de valeurs.
+- [ ] Ajouter un contrôle automatique de couverture entre les notices qualifiées et le registre des sources/observations.

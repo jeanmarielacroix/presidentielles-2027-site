@@ -97,3 +97,12 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Les bases exprimées et marges peuvent varier d’une hypothèse à l’autre au sein d’une même enquête ; les stocker au niveau de chaque observation et ne pas recopier une valeur générique.
 - Les enquêtes contextuelles, duels et intentions de second tour restent hors de l’historique des intentions de vote du premier tour.
 - Les archives multi-instituts et hypothèses alternatives ne sont jamais injectées dans le filtre de Kalman IFOP.
+
+
+## Audit de couverture des sondages 2026
+- Maintenir `docs/audit-sondages-2026.md` comme inventaire de travail des notices officielles identifiées, avec leur statut (à qualifier, à extraire, intégrée).
+- L'inventaire initial au 3 décembre 2026 montre que l'archive contient des groupes de novembre/décembre mais aucun groupe de septembre ou octobre 2026. Ne pas présenter l'archive comme exhaustive.
+- Prioriser l'extraction des notices officielles explicitement libellées « IV » de septembre et octobre, puis les vagues de novembre non encore intégrées.
+- Lire les tableaux PDF de chaque hypothèse : ne pas reprendre une moyenne secondaire ni une liste tronquée de candidats ; enregistrer les résultats exacts, la base exprimée par scénario, les marges, le terrain, la publication et la page source.
+- Qualifier séparément les intitulés ambigus (« enquête électorale », « baromètre élection », « PrésiTrack ») en vérifiant la question réellement posée.
+- Ajouter chaque hypothèse multi-scénarios dans son propre groupe et préserver les absences de test. Vérifier les republications avant création d'une nouvelle vague.
