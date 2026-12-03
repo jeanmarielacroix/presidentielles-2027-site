@@ -66,6 +66,8 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Novembre | 10400 — 26 novembre | OpinionWay / CNews | Intégrée : une hypothèse de premier tour, 15 candidatures ; base exprimée 596 ; « <1 % » conservé en texte ; quatre scénarios de second tour exclus |
 | Novembre | 10404 — 30 novembre | Cluster17 / Politico | Intégrée : cinq hypothèses de premier tour, 57 résultats numériques ; bases utiles pondérées 1 092, 1 065, 1 031, 995 et 1 014 |
 | Décembre | 10405 — 1er décembre | IFOP-Fiducial / LCI, Le Figaro, Sud Radio | Intégrée : sept hypothèses de premier tour, 71 résultats numériques ; bases des certains d’aller voter conservées par hypothèse |
+| Décembre | 10406 — 2 décembre | OpinionWay / RCF-La Vie | À qualifier sur le PDF primaire : le relevé secondaire indique une hypothèse de premier tour ; aucune valeur n'est importée avant lecture et vérification de la notice officielle |
+| Décembre | 10407 — 2 décembre | Verian / Le Figaro Magazine | À qualifier sur le PDF primaire ; intitulé de baromètre politique, à distinguer d'une intention de vote |
 
 Les identifiants et intitulés sont issus du registre officiel de la Commission. La qualification finale et les valeurs doivent être établies à partir de chaque PDF officiel, et non extrapolées depuis un agrégateur.
 
@@ -75,6 +77,12 @@ Les identifiants et intitulés sont issus du registre officiel de la Commission.
 - 10259 (10 septembre) et 10318 (15 octobre), OpinionWay / Les Échos, PrésiTrack V2 et V3 : intégrées séparément, trois hypothèses chacune ; valeurs « <1 % » conservées comme libellés et non converties en nombres.
 - 10284 (30 septembre, IFOP V6) et 10327 (20 octobre, IFOP V7) : intentions de vote de premier tour intégrées séparément ; les autres indicateurs et duels sont exclus.
 - 10309 (14 octobre, IFOP) : classée comme enquête contextuelle sur Alain Soral, sans intention de vote présidentielle ; exclue des séries de scores.
+
+## Nouvelles notices de décembre à qualifier — consultation du 4 décembre 2026
+
+Le registre officiel de la Commission recense les notices 10406 (OpinionWay pour RCF-La Vie, « Baromètre de l'élection », 2 décembre) et 10407 (Verian pour Le Figaro Magazine, baromètre politique, 2 décembre). Les relevés secondaires consultés décrivent 10406 comme comportant une hypothèse de premier tour ; cette qualification reste provisoire tant que le PDF primaire n'a pas été lu directement. Aucun score de ces notices n'est ajouté à l'archive à ce stade. Pour 10407, le titre indique un baromètre politique ; vérifier dans le PDF primaire qu'il ne comporte pas de question d'intention de vote avant de le classer définitivement hors de la série.
+
+Sources de repérage : [registre officiel de la Commission des sondages](https://www.commission-des-sondages.fr/notices/medias/fichiers/bytag/14/Presidentielle-2027) ; [relevé secondaire de la notice 10406](https://presitracker2027.fr/sondages/opinionway-2026-12-02-rcf-la-vie). Ces sources de repérage ne remplacent pas la notice primaire pour l'extraction des résultats.
 
 ## Instantané historique de l'archive — 3 décembre 2026 (avant les intégrations ultérieures)
 
