@@ -97,7 +97,11 @@ jobs:
                 "license": "Licence Ouverte 2.0",
                 "attribution": "PresiTracker2027",
                 "scope": "Candidatures, statuts, mesures, déclarations publiques et sondages par hypothèse",
-                "evidence_types": ["statut de candidature", "déclaration publique", "sondage"],
+                "evidence_types": [
+                  "statut de candidature",
+                  "déclaration publique",
+                  "sondage"
+                ],
                 "limitations": "Le statut éditorial n'est pas une validation du Conseil constitutionnel ; les sondages conservent leurs hypothèses séparées."
               },
               {
@@ -116,7 +120,10 @@ jobs:
                 "license": "Licence Ouverte 2.0",
                 "attribution": "Ratio 2027",
                 "scope": "Propositions de programmes classées par thème",
-                "evidence_types": ["proposition écrite", "programme"],
+                "evidence_types": [
+                  "proposition écrite",
+                  "programme"
+                ],
                 "limitations": "Certaines lignes ne contiennent pas de lien source individuel ; le corpus source est référencé au niveau du jeu de données."
               },
               {
@@ -136,7 +143,9 @@ jobs:
                 "license": "Consulter les conditions de réutilisation de la source",
                 "attribution": "IFOP ; notice technique de la Commission des sondages",
                 "scope": "Résultats de la vague 8 et scénario de premier tour correspondant",
-                "evidence_types": ["sondage"],
+                "evidence_types": [
+                  "sondage"
+                ],
                 "limitations": "Résultat lié à un scénario précis ; ne pas agréger avec des hypothèses non comparables."
               },
               {
@@ -155,7 +164,9 @@ jobs:
                 "license": "Données factuelles extraites d’une notice publique ; attribution à Verian et à la Commission des sondages",
                 "attribution": "Verian pour L’Hémicycle ; notice déposée à la Commission des sondages",
                 "scope": "Scénario de référence du sondage publié le 12 décembre 2025",
-                "evidence_types": ["sondage historique"],
+                "evidence_types": [
+                  "sondage historique"
+                ],
                 "limitations": "Terrain du 18 au 20 novembre 2025 ; les personnalités non testées ne reçoivent aucune valeur ; les hypothèses alternatives ne sont pas fusionnées."
               },
               {
@@ -262,6 +273,69 @@ jobs:
                   "sondage historique"
                 ],
                 "limitations": "Base de 874 inscrits comptant voter et ayant exprimé une intention ; l'hypothèse 2 (Gabriel Attal) reste distincte."
+              },
+              {
+                "id": "cluster17-presidentielle-2026-11-30",
+                "name": "Cluster17 — intentions de vote présidentielle, novembre 2026",
+                "provider": "Cluster17 / Politico",
+                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+                "publication_date": "2026-11-30",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-11-30",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Mesure historique ponctuelle ; ne représente pas une mesure récente",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "Cluster17 / Politico ; notice déposée à la Commission des sondages",
+                "scope": "Hypothèse 1 : résultats publiés, effectif utile 1 092",
+                "evidence_types": [
+                  "sondage historique"
+                ],
+                "limitations": "Une seule hypothèse est archivée ; les autres scénarios de la notice restent distincts et ne sont pas agrégés."
+              },
+              {
+                "id": "elabe-presidentielle-2026-11-14",
+                "name": "Elabe — intentions de vote présidentielle, novembre 2026",
+                "provider": "Elabe / BFMTV / La Tribune Dimanche",
+                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+                "publication_date": "2026-11-14",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-11-14",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Mesure historique ponctuelle ; ne représente pas une mesure récente",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "Elabe / BFMTV / La Tribune Dimanche ; notice déposée à la Commission des sondages",
+                "scope": "Configuration Q3, effectif utile exprimé 1 050",
+                "evidence_types": [
+                  "sondage historique"
+                ],
+                "limitations": "Une seule hypothèse est archivée ; les autres scénarios de la notice restent distincts et ne sont pas agrégés."
+              },
+              {
+                "id": "ifop-presidentielle-2026-11-18",
+                "name": "IFOP — intentions de vote présidentielle, novembre 2026",
+                "provider": "IFOP-Fiducial / TF1-LCI / Le Figaro / Sud Radio",
+                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
+                "publication_date": "2026-11-18",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-11-18",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Mesure historique ponctuelle ; ne représente pas une mesure récente",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "IFOP-Fiducial / TF1-LCI / Le Figaro / Sud Radio ; notice déposée à la Commission des sondages",
+                "scope": "Hypothèse élargie avec Teddy Riner, 1 314 inscrits exprimés",
+                "evidence_types": [
+                  "sondage historique"
+                ],
+                "limitations": "Une seule hypothèse est archivée ; les autres scénarios de la notice restent distincts et ne sont pas agrégés."
               }
             ]
           }
