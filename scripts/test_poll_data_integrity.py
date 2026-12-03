@@ -210,10 +210,13 @@ def validate_archive():
                 errors.append(f"archives.sources: source sans observation ({source_id})")
         for (source_id, hypothesis), scores in scenario_scores.items():
             total = sum(scores)
-            if not math.isclose(total, 100.0, abs_tol=0.2):
+            # Published integer percentages may sum to 98–102 because of rounding.
+            # Keep official values unchanged; never normalize them to force 100.
+            tolerance = 2.5 if source_id == "yougov-presidentielle-2026-09-23" else 0.2
+            if not math.isclose(total, 100.0, abs_tol=tolerance):
                 errors.append(
                     f"archives: les scores du scénario {source_id} / {hypothesis} "
-                    f"totalisent {total:.2f} % au lieu de 100 %"
+                    f"totalisent {total:.2f} % (tolérance {tolerance:.1f} point(s))"
                 )
 
         cluster_source = "cluster17-presidentielle-2026-09-05"
@@ -263,6 +266,40 @@ def validate_archive():
                 errors.append(f"OpinionWay / CNews septembre 2026 : base 690 incohérente ({hypothesis})")
             if round(sum(row.get("value", 0) for row in hypothesis_rows), 1) != 100:
                 errors.append(f"OpinionWay / CNews septembre 2026 : les scores ne totalisent pas 100 ({hypothesis})")
+        yougov_source = "yougov-presidentielle-2026-09-23"
+        yougov_items = [row for row in items if row.get("source_id") == yougov_source]
+        yougov_groups = {}
+        for row in yougov_items:
+            yougov_groups.setdefault(row.get("hypothesis"), []).append(row)
+        expected_yougov_bases = {646, 653, 641, 636, 658, 669}
+        if len(yougov_groups) != 6 or len(yougov_items) != 68:
+            errors.append("YouGov / Le HuffPost 23 septembre 2026 : six hypothèses distinctes et 68 résultats attendus")
+        if {rows[0].get("expressed_base") for rows in yougov_groups.values() if rows} != expected_yougov_bases:
+            errors.append("YouGov septembre 2026 : les six bases pondérées attendues sont absentes ou incohérentes")
+        for hypothesis, rows in yougov_groups.items():
+            if len({row.get("expressed_base") for row in rows}) != 1:
+                errors.append(f"YouGov septembre 2026 : base incohérente dans {hypothesis}")
+            if any("#page=" not in str(row.get("source_url") or "") for row in rows):
+                errors.append(f"YouGov septembre 2026 : lien de page absent dans {hypothesis}")
+            if abs(sum(row.get("value", 0) for row in rows) - 100) > 2.5:
+                errors.append(f"YouGov septembre 2026 : écart d'arrondi supérieur à 2,5 points dans {hypothesis}")
+
+        cluster_politico_source = "cluster17-presidentielle-2026-09-24"
+        cluster_politico_items = [row for row in items if row.get("source_id") == cluster_politico_source]
+        cluster_politico_groups = {}
+        for row in cluster_politico_items:
+            cluster_politico_groups.setdefault(row.get("hypothesis"), []).append(row)
+        expected_cluster_bases = {1337, 1342, 1341}
+        if len(cluster_politico_groups) != 3 or len(cluster_politico_items) != 30:
+            errors.append("Cluster17 / Politico 24 septembre 2026 : trois hypothèses distinctes et 30 résultats attendus")
+        if {rows[0].get("expressed_base") for rows in cluster_politico_groups.values() if rows} != expected_cluster_bases:
+            errors.append("Cluster17 / Politico septembre 2026 : les trois bases utiles attendues sont absentes ou incohérentes")
+        for hypothesis, rows in cluster_politico_groups.items():
+            if len(rows) != 10 or abs(sum(row.get("value", 0) for row in rows) - 100) > 0.2:
+                errors.append(f"Cluster17 / Politico septembre 2026 : groupe incomplet ou total incohérent ({hypothesis})")
+            if any("#page=" not in str(row.get("source_url") or "") for row in rows):
+                errors.append(f"Cluster17 / Politico septembre 2026 : lien de page absent ({hypothesis})")
+
         scenario_source = "ifop-presidentielle-2026-12-01"
         scenario_items = [row for row in items if row.get("source_id") == scenario_source]
         scenario_names = {row.get("hypothesis") for row in scenario_items}
