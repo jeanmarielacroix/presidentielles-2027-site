@@ -3,7 +3,7 @@
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_START -->
 ## Synthèse courante de l’archive des intentions de vote
 
-État des données : **45 sources distinctes et 1 910 observations** (mise à jour des données : 2026-12-04).
+État des données : **46 sources distinctes et 1 925 observations** (mise à jour des données : 2026-12-04).
 
 | Mois de publication | Sources distinctes | Observations |
 |---|---:|---:|
@@ -17,9 +17,9 @@
 | 2026-08 | 4 | 203 |
 | 2026-09 | 10 | 507 |
 | 2026-10 | 11 | 460 |
-| 2026-11 | 5 | 238 |
+| 2026-11 | 6 | 253 |
 | 2026-12 | 2 | 127 |
-| **Total** | **45** | **1 910** |
+| **Total** | **46** | **1 925** |
 
 Les volumes sont recalculés depuis `data/sondages-archives.json` en comptant les `source_id` distincts. Les instantanés plus anciens conservés dans ce document sont historiques et ne remplacent pas cette synthèse.
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_END -->
@@ -63,7 +63,7 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Novembre | 10384 — 18 novembre | IFOP-Fiducial / TF1-LCI, Le Figaro, Sud Radio | Intégrée : hypothèse élargie avec Teddy Riner |
 | Novembre | 10392 — 20 novembre | IFOP / Sud Radio | Non intégrée : la notice interdit toute publication totale ou partielle sans accord exprès de l’IFOP ; autorisation écrite requise |
 | Novembre | 10393 — 23 novembre | Toluna Harris Interactive | Non intégrée : mention de droits réservés et interdiction de reproduction électronique sans autorisation écrite ; permission requise |
-| Novembre | 10400 — 26 novembre | OpinionWay / CNews | Une hypothèse de premier tour (page 12) ; quatre scénarios de second tour exclus ; import à finaliser après prise en charge explicite de la valeur « <1 % » et confirmation de la base publiée |
+| Novembre | 10400 — 26 novembre | OpinionWay / CNews | Intégrée : une hypothèse de premier tour, 15 candidatures ; base exprimée 596 ; « <1 % » conservé en texte ; quatre scénarios de second tour exclus |
 | Novembre | 10404 — 30 novembre | Cluster17 / Politico | Intégrée : cinq hypothèses de premier tour, 57 résultats numériques ; bases utiles pondérées 1 092, 1 065, 1 031, 995 et 1 014 |
 | Décembre | 10405 — 1er décembre | IFOP-Fiducial / LCI, Le Figaro, Sud Radio | Intégrée : sept hypothèses de premier tour, 71 résultats numériques ; bases des certains d’aller voter conservées par hypothèse |
 
@@ -843,3 +843,12 @@ Source primaire : [notice Cluster17 10404 — 30 novembre 2026](https://www.comm
 - **10392 — IFOP / Sud Radio (20 novembre 2026)** : la notice contient bien des tableaux d'intentions de vote, mais son avertissement méthodologique indique qu'aucune publication totale ou partielle ne peut être faite sans l'accord exprès de l'IFOP. Les chiffres ne sont donc pas recopiés dans l'archive tant qu'une autorisation écrite n'est pas obtenue. [Notice officielle 10392](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf).
 - **10393 — Toluna Harris Interactive (23 novembre 2026)** : la notice présente trois hypothèses de premier tour, mais comporte une mention « All rights reserved » interdisant la reproduction électronique sans autorisation écrite de Toluna. Les résultats restent référencés, sans copie des valeurs dans l'archive en l'absence de permission. [Notice officielle 10393](https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf).
 - **10400 — OpinionWay / CNews (26 novembre 2026)** : une seule configuration de premier tour est publiée (page 12) ; les quatre hypothèses suivantes concernent le second tour et ne doivent pas être mélangées à l'historique du premier tour. Le tableau comprend une valeur textuelle « <1 % » pour Karim Bouamrane, qui ne doit pas être convertie en zéro ni en valeur numérique arbitraire. La notice distingue 632 inscrits certains d'aller voter et 596 personnes ayant exprimé un vote ; la base exacte à associer à la colonne « Publié » doit être explicitée avant import. [Notice officielle 10400](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf).
+
+
+## Intégration du premier tour — OpinionWay / CNews, notice 10400 du 26 novembre 2026
+
+La notice publie une seule configuration de premier tour (page 12) et quatre scénarios de second tour, qui ne sont pas inclus dans l'historique du premier tour. Les 15 candidatures testées sont archivées. La notice distingue 632 inscrits certains d'aller voter et 596 ayant exprimé un vote ; la base associée aux pourcentages des candidats, exprimés en % des suffrages exprimés, est donc 596. Les 14 scores numériques totalisent 100 %. Karim Bouamrane est publié à « <1 % » : cette valeur reste textuelle (value_display) et n'est convertie ni en zéro ni en estimation numérique.
+
+La marge d'erreur est variable selon le score et l'effectif utile ; le tableau officiel à 95 % est conservé comme référence, sans attribuer une marge fixe à chaque candidat.
+
+Source primaire : [notice OpinionWay 10400 — 26 novembre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf).
