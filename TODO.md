@@ -8,7 +8,7 @@ Mise à jour : 3 décembre 2026
 - [x] Compléter l'enquête Verian / L'Hémicycle du 12 décembre 2025 avec les neuf personnalités testées dans l'hypothèse de référence.
 - [x] Auditer l'ensemble des notices présidentielles 2027 recensées par la Commission pour septembre à décembre 2025 ; distinguer intentions de vote, enquêtes contextuelles et republications.
 - [x] Ajouter cinq vagues distinctes de septembre à novembre 2025 (IFOP, Cluster17, Toluna Harris Interactive, Elabe et Odoxa), avec une hypothèse précisément identifiée par vague.
-- [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes ; l'archive vérifiée compte désormais 34 sources et 1 305 observations ; plusieurs notices connexes restent à qualifier.
+- [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes ; l'archive vérifiée compte désormais 36 sources et 1 382 observations ; plusieurs notices connexes restent à qualifier.
 - [x] Récupérer et lire les PDF primaires 10270 (YouGov / Le HuffPost) et 10273 (Cluster17 / Politico) ; intégrer les six et trois hypothèses de premier tour avec leurs bases utiles, marges et liens par page.
 - [x] Intégrer la notice OpinionWay / CNews 10260 du 11 septembre 2026 : trois hypothèses distinctes, 37 résultats publiés, base utile 690 ; tests de cohérence et registre de provenance mis à jour.
 - [x] Intégrer la notice Cluster17 du 5 septembre 2026 : trois hypothèses, bases utiles distinctes et résultats redressés sourcés.
@@ -128,4 +128,9 @@ Mise à jour : 3 décembre 2026
 - [x] Compléter la notice Ipsos BVA 10250 du 5 septembre : intégrer les cinq hypothèses de premier tour restantes (51 résultats), conserver les six bases exprimées (1 020, 1 005, 999, 1 004, 992 et 979) et les marges individuelles publiées ; les six scénarios totalisent chacun 100 %.
 - [x] Recalculer l'archive après intégration de la notice 10250 : 34 sources distinctes et 1 305 observations ; septembre 2026 compte 10 sources et 507 observations.
 - [x] Intégrer Cluster17 10246 (31 août 2026) : deux hypothèses de premier tour, 22 résultats numériques ; distinguer bases brutes exprimées (1 207 / 1 209) et effectifs utiles pondérés (1 032 / 1 052).
-- [x] Recalculer l'archive après l'intégration de Cluster17 10246 : 35 sources distinctes et 1 327 observations ; août 2026 compte quatre sources et 203 observations.
+- [x] Recalculer l'archive après l'intégration de Cluster17 10246 : 36 sources distinctes et 1 382 observations ; août 2026 compte quatre sources et 203 observations.
+
+
+## Intégration complémentaire — Toluna 10362, 3 décembre 2026
+- [x] Intégrer cinq hypothèses de premier tour de la notice Toluna Harris Interactive 10362 du 9 novembre : 55 résultats, bases exprimées 1 370 / 1 367 / 1 351 / 1 339 / 1 336 et marge globale publiée conservée.
+- [x] Recalculer l'archive après l'intégration de Cluster17 10246 : 36 sources distinctes et 1 382 observations ; août 2026 compte 4 sources et 203 observations ; novembre 2026 compte 4 sources et 97 observations.
