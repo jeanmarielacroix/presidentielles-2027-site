@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "metadata": {
+    "source_name": "Direction du Budget — Situation mensuelle budgétaire (SMB)",
+    "period": "2026-10-31",
+    "period_label": "au 31 octobre 2026",
+    "publication_date": "2026-12-02",
+    "publication_date_fr": "2 décembre 2026",
+    "unit": "Md€",
+    "basis": "Cumul d’exécution du 1er janvier au 31 octobre, sauf soldes indiqués par le rapport",
+    "source_url": "https://www.budget.gouv.fr/documentation/file-download/34607#page=3",
+    "archive_url": "https://www.budget.gouv.fr/documentation/situation-mensuelle-budget-letat/smb-2026",
+    "notes": [
+      "Les dépenses et recettes sont les totaux nets des remboursements et dégrèvements d’impôts d’État, avec fonds de concours et attributions de produits lorsque précisé par le tableau.",
+      "Le solde général inclut les comptes spéciaux et les budgets annexes ; le solde du budget général est présenté séparément.",
+      "Les comparaisons portent sur le même mois de chaque exercice. Les montants sont repris des tableaux officiels en millions d’euros puis convertis en milliards.",
+      "Les catégories de recettes sont des agrégats exclusifs ; les détails fiscaux ne sont pas ajoutés au graphique afin d’éviter tout double comptage."
+    ]
+  },
+  "snapshots": [
+    {
+      "year": 2024,
+      "month": 10,
+      "total_expenses": 427.939,
+      "total_revenues": 280.88,
+      "general_budget_balance": -147.06,
+      "special_accounts_balance": -10.331,
+      "overall_balance": -157.391
+    },
+    {
+      "year": 2025,
+      "month": 10,
+      "total_expenses": 426.68,
+      "total_revenues": 299.247,
+      "general_budget_balance": -127.433,
+      "special_accounts_balance": -8.738,
+      "overall_balance": -136.172
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "total_expenses": 445.398,
+      "total_revenues": 316.791,
+      "general_budget_balance": -128.607,
+      "special_accounts_balance": -5.565,
+      "overall_balance": -134.172
+    }
+  ],
+  "revenue_categories": [
+    {
+      "label": "Recettes fiscales nettes",
+      "values": {
+        "2025": 274.816,
+        "2026": 285.189
+      }
+    },
+    {
+      "label": "Recettes non fiscales",
+      "values": {
+        "2025": 18.412,
+        "2026": 26.286
+      }
+    },
+    {
+      "label": "Fonds de concours et attributions de produits",
+      "values": {
+        "2025": 6.018,
+        "2026": 5.317
+      }
+    }
+  ],
+  "expense_categories": [
+    {
+      "label": "Personnel",
+      "values": {
+        "2025": 129.895,
+        "2026": 133.318
+      }
+    },
+    {
+      "label": "Fonctionnement",
+      "values": {
+        "2025": 58.637,
+        "2026": 61.24
+      }
+    },
+    {
+      "label": "Charges de la dette",
+      "values": {
+        "2025": 45.443,
+        "2026": 52.533
+      }
+    },
+    {
+      "label": "Investissement",
+      "values": {
+        "2025": 17.372,
+        "2026": 20.122
+      }
+    },
+    {
+      "label": "Intervention",
+      "values": {
+        "2025": 114.628,
+        "2026": 114.813
+      }
+    },
+    {
+      "label": "Opérations financières",
+      "values": {
+        "2025": 1.426,
+        "2026": 0.688
+      }
+    },
+    {
+      "label": "PSR aux collectivités territoriales",
+      "values": {
+        "2025": 39.292,
+        "2026": 38.25
+      }
+    },
+    {
+      "label": "PSR à l’Union européenne",
+      "values": {
+        "2025": 18.85,
+        "2026": 23.295
+      }
+    }
+  ],
+  "source_pages": {
+    "overview": "https://www.budget.gouv.fr/documentation/file-download/34607#page=3",
+    "revenues": "https://www.budget.gouv.fr/documentation/file-download/34607#page=4",
+    "expenses": "https://www.budget.gouv.fr/documentation/file-download/34607#page=5"
+  }
+}
