@@ -8,8 +8,8 @@ Mise à jour : 3 décembre 2026
 - [x] Compléter l'enquête Verian / L'Hémicycle du 12 décembre 2025 avec les neuf personnalités testées dans l'hypothèse de référence.
 - [x] Auditer l'ensemble des notices présidentielles 2027 recensées par la Commission pour septembre à décembre 2025 ; distinguer intentions de vote, enquêtes contextuelles et republications.
 - [x] Ajouter cinq vagues distinctes de septembre à novembre 2025 (IFOP, Cluster17, Toluna Harris Interactive, Elabe et Odoxa), avec une hypothèse précisément identifiée par vague.
-- [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes.
-- [ ] Récupérer les PDF primaires 10270 (YouGov / Le HuffPost) et 10273 (Cluster17 / Politico) ; extraire tous les scénarios, bases utiles et marges avant import. Les agrégateurs ne servent qu'au repérage.
+- [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes, en priorité celles d'octobre.
+- [x] Récupérer et lire les PDF primaires 10270 (YouGov / Le HuffPost) et 10273 (Cluster17 / Politico) ; intégrer les six et trois hypothèses de premier tour avec leurs bases utiles, marges et liens par page.
 - [x] Intégrer la notice OpinionWay / CNews 10260 du 11 septembre 2026 : trois hypothèses distinctes, 37 résultats publiés, base utile 690 ; tests de cohérence et registre de provenance mis à jour.
 - [x] Intégrer la notice Cluster17 du 5 septembre 2026 : trois hypothèses, bases utiles distinctes et résultats redressés sourcés.
 - [x] Intégrer la première hypothèse de la notice Ipsos BVA du 5 septembre 2026 avec 11 candidats, base exprimée 1 020 et marges individuelles ; conserver les cinq autres hypothèses en attente d'extraction.
@@ -69,9 +69,13 @@ Mise à jour : 3 décembre 2026
 
 
 ## Audit des sondages 2026 — 3 décembre 2026
-- [ ] Extraire et intégrer séparément les hypothèses des notices de premier tour recensées dans `docs/audit-sondages-2026.md`, en commençant par septembre et octobre 2026.
+- [ ] Extraire et intégrer séparément les hypothèses des notices de premier tour recensées dans `docs/audit-sondages-2026.md`, en poursuivant par octobre 2026.
 - [ ] Qualifier les notices connexes 10262, 10259, 10284, 10318, 10327 et 10309 avant de les classer comme intentions de vote ou enquêtes contextuelles.
 - [x] Établir l'inventaire initial des notices 2026 et comparer sa couverture à `data/sondages-archives.json` ; documenter les lacunes sans inventer de valeurs.
-- [x] Recalculer l'état réel de l'archive après les PR #76 à #78 : 14 enquêtes, 267 observations ; quatre enquêtes de septembre déjà intégrées (dont une partielle), trois enquêtes de novembre et une de décembre ; aucune enquête d'octobre.
-- [x] Ajouter un contrôle automatique de couverture entre le registre des sources et les observations : aucune source orpheline, chaque scénario totalise 100 % à l'arrondi près.
+- [x] Recalculer l'état réel de l'archive après les intégrations de septembre : 16 enquêtes, 365 observations ; six enquêtes de septembre, trois de novembre et une de décembre ; aucune enquête d'octobre.
+- [x] Ajouter un contrôle automatique de couverture entre le registre des sources et les observations : aucune source orpheline ; tolérer les écarts d'arrondi explicitement publiés (jusqu'à 2,5 points pour les tableaux YouGov en pourcentages entiers), sans renormaliser les scores.
 - [x] Intégrer la notice OpinionWay / CNews 10260 du 11 septembre : trois hypothèses, base utile 690, résultats publiés des pages 12 à 14.
+
+- [x] Intégrer YouGov / Le HuffPost 10270 : six hypothèses de premier tour, 68 résultats et bases pondérées distinctes (646, 653, 641, 636, 658, 669).
+- [x] Intégrer Cluster17 / Politico 10273 : trois hypothèses de premier tour, 30 résultats redressés et bases utiles 1 337, 1 342 et 1 341.
+- [ ] Extraire les notices d'octobre 10305, 10310, 10319, 10323, 10324, 10332, 10333, 10338 et 10339 depuis les PDF officiels.
