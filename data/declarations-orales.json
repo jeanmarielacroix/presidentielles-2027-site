@@ -5,7 +5,7 @@
   "source_file": "https://github.com/2027etmoi/2027etmoi/blob/main/data/prises-de-parole.json",
   "methodology_url": "https://github.com/2027etmoi/2027etmoi/blob/main/docs/methode-prises-de-parole.md",
   "license": "Licence Ouverte / Open Licence 2.0",
-  "scope": "Interviews et débats uniquement ; les discours, tribunes et communiqués ne sont pas inclus dans ce registre des émissions.",
+  "scope": "Interviews diffusées par des médias audiovisuels et débats ; les interviews de presse écrite non diffusées, discours, tribunes et communiqués sont exclus.",
   "items": [
     {
       "candidate_id": "le-pen",
@@ -24,23 +24,6 @@
       "checked_at": "2026-09-30"
     },
     {
-      "candidate_id": "le-pen",
-      "candidate": "Marine Le Pen",
-      "date": "2026-09-24",
-      "type": "interview",
-      "type_label": "Interview",
-      "media": "Sommet Playbook de Politico, Paris",
-      "programme": "",
-      "title": "Présidentielle 2027 : Attal, Le Pen et Mélenchon, trois manières de parler à un pays « exaspéré »",
-      "excerpt": "Déclare : « Nous ne pouvons plus aider financièrement l'Ukraine », tout en maintenant son soutien au pays, et souhaite que la France « ne fasse la guerre à aucun pays nucléaire ».\nSur les carburants, réclame une baisse de la TVA, qu'elle chiffre à une douzaine de milliards d'euros, et rejette « la politique des chèques, inefficace et onéreuse ».",
-      "themes": [
-        "international",
-        "economie"
-      ],
-      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-attal-le-pen-et-melenchon-trois-manieres-de-parler-a-un-pays-exaspere",
-      "checked_at": "2026-09-30"
-    },
-    {
       "candidate_id": "melenchon",
       "candidate": "Jean-Luc Mélenchon",
       "date": "2026-08-27",
@@ -54,23 +37,6 @@
         "economie"
       ],
       "source_url": "https://www.franceinfo.fr/elections/presidentielle/direct-attal-le-pen-melenchon-philippe-suivez-le-premier-debat-de-la-presidentielle-organise-par-le-medef-entre-sept-candidats-declares_8162033.html",
-      "checked_at": "2026-09-30"
-    },
-    {
-      "candidate_id": "melenchon",
-      "candidate": "Jean-Luc Mélenchon",
-      "date": "2026-09-24",
-      "type": "interview",
-      "type_label": "Interview",
-      "media": "Sommet Playbook de Politico, Paris",
-      "programme": "",
-      "title": "Présidentielle 2027 : Attal, Le Pen et Mélenchon, trois manières de parler à un pays « exaspéré »",
-      "excerpt": "Déclare que « le pays est en état d'exaspération » et propose de « bloquer le litre à 1,70 euro ».\nSur l'Ukraine, se dit favorable à « la stratégie des petits pas » et maintient la sortie de l'OTAN.",
-      "themes": [
-        "economie",
-        "international"
-      ],
-      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-attal-le-pen-et-melenchon-trois-manieres-de-parler-a-un-pays-exaspere",
       "checked_at": "2026-09-30"
     },
     {
@@ -104,23 +70,6 @@
         "societe"
       ],
       "source_url": "https://www.franceinfo.fr/politique/gabriel-attal/pour-moi-l-ecole-ce-n-est-pas-un-sujet-de-campagne-presidentielle-c-est-juste-le-c-ur-de-mon-engagement-en-politique-declare-gabriel-attal-candidat-de-renaissance-a-la-presidentielle_8172782.html",
-      "checked_at": "2026-09-30"
-    },
-    {
-      "candidate_id": "attal",
-      "candidate": "Gabriel Attal",
-      "date": "2026-09-24",
-      "type": "interview",
-      "type_label": "Interview",
-      "media": "Sommet Playbook de Politico, Paris",
-      "programme": "",
-      "title": "Présidentielle 2027 : Attal, Le Pen et Mélenchon, trois manières de parler à un pays « exaspéré »",
-      "excerpt": "Déclare que « le soutien à l'Ukraine, ce n'est pas une aide humanitaire, c'est un investissement pour nous ».\nChiffre à 150 milliards d'euros les économies nécessaires sur cinq ans, avec un déficit sous 3 % avant 2032, et appelle à une régulation internationale de l'intelligence artificielle sur le modèle du nucléaire.",
-      "themes": [
-        "international",
-        "economie"
-      ],
-      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-attal-le-pen-et-melenchon-trois-manieres-de-parler-a-un-pays-exaspere",
       "checked_at": "2026-09-30"
     },
     {
@@ -571,22 +520,6 @@
       ],
       "source_url": "https://www.franceinfo.fr/politique/francois-hollande/francois-hollande-sur-france-2/je-ne-vais-pas-entraver-qui-que-ce-soit-pour-l-election-presidentielle-2027-assure-francois-hollande_8180591.html",
       "checked_at": "2026-09-30"
-    },
-    {
-      "candidate_id": "hollande",
-      "candidate": "François Hollande",
-      "date": "2026-09-28",
-      "type": "interview",
-      "type_label": "Interview",
-      "media": "la Repubblica (entretien rapporté par Reuters, dépêche reprise par Internazionale)",
-      "programme": "",
-      "title": "France's Hollande says may run in 2027 if victory looks attainable, paper says",
-      "excerpt": "Déclare qu'il ne se présenterait qu'en cas de circonstances exceptionnelles et s'il existait une chance réelle d'atteindre le second tour et de l'emporter.\nAjoute que, pour un ancien chef de l'État, une candidature ne se décide pas à la légère.",
-      "themes": [
-        "campagne"
-      ],
-      "source_url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/28/france-s-hollande-says-may-run-in-2027-if-victory-looks-attainable-paper-says",
-      "checked_at": "2026-11-01"
     },
     {
       "candidate_id": "bouamrane",
