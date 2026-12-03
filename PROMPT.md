@@ -42,8 +42,8 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 ## Workflow de développement
 - Vérifier l'état de la branche et du dépôt avant toute modification.
 - Travailler sur une branche dédiée, avec changements cohérents et documentation mise à jour.
-- Exécuter les tests disponibles et examiner les résultats CI/Trivy.
-- Ouvrir une PR ; ne fusionner qu'après réussite des contrôles et confirmation de la fusion par GitHub.
+- Exécuter les tests automatisés disponibles et examiner les résultats CI ; ne pas lancer de scan Trivy.
+- Ouvrir une PR ; ne fusionner qu'après réussite des validations CI (sans Trivy) et confirmation de la fusion par GitHub.
 - Après fusion, vérifier le déploiement Pages. Ne jamais annoncer une publication réussie sans statut de déploiement confirmé.
 
 
@@ -76,3 +76,9 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Tracer la trajectoire filtrée et sa projection jusqu’à mai 2027 en traits continus, sans pointillés ni tirets pour les segments ou marqueurs projetés.
 - Conserver les enveloppes d’incertitude (intervalle indicatif à 95 %) autour de la projection.
 - Garder les repères calendaires et la distinction entre observations IFOP, valeurs filtrées et projections dans les infobulles.
+
+
+## Filtres du graphique historique de Kalman
+- Ne pas afficher de sélecteurs de date dans le graphique historique/filtre de Kalman ; afficher l’ensemble des observations IFOP depuis le début de la fenêtre définie dans le code.
+- Conserver les filtres de candidats et les contrôles d’événements hypothétiques ; ne pas modifier la période de projection ni les enveloppes d’incertitude.
+- Afficher la trajectoire projetée et ses marqueurs en traits continus/pleins, avec les enveloppes d’incertitude à 95 %.
