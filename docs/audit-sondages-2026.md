@@ -48,9 +48,9 @@ Les identifiants et intitulés sont issus du registre officiel de la Commission.
 ## Notices connexes à qualifier séparément
 
 - 10262 (13 septembre, Ipsos BVA / Le Monde, « enquête électorale ») : intégrée après vérification des six hypothèses de premier tour ; 62 résultats numériques, duels et tableaux contextuels exclus.
-- 10259 (10 septembre, OpinionWay / Les Échos, PrésiTrack V2) et 10318 (15 octobre, OpinionWay, PrésiTrack V3) : vérifier la question, les configurations et les bases avant classement.
-- 10284 (30 septembre, IFOP, baromètre de l'élection V6) et 10327 (20 octobre, IFOP, baromètre de l'élection V7) : distinguer intentions de vote et autres indicateurs du baromètre.
-- 10309 (14 octobre, IFOP) : identifier précisément l'objet de l'enquête avant toute intégration.
+- 10259 (10 septembre) et 10318 (15 octobre), OpinionWay / Les Échos, PrésiTrack V2 et V3 : intégrées séparément, trois hypothèses chacune ; valeurs « <1 % » conservées comme libellés et non converties en nombres.
+- 10284 (30 septembre, IFOP V6) et 10327 (20 octobre, IFOP V7) : intentions de vote de premier tour intégrées séparément ; les autres indicateurs et duels sont exclus.
+- 10309 (14 octobre, IFOP) : classée comme enquête contextuelle sur Alain Soral, sans intention de vote présidentielle ; exclue des séries de scores.
 
 ## État quantifié de l'archive — recalcul du 3 décembre 2026
 
