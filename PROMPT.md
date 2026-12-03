@@ -186,3 +186,6 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Ifop-Fiducial 10242 (26 août 2026) est intégrée : sept hypothèses de premier tour, 65 résultats numériques ; bases exprimées parmi les inscrits et parmi les certains d'aller voter conservées séparément ; aucune marge individuelle extrapolée.
 
 - Toluna Harris Interactive 10239 (24 août 2026) est intégrée : cinq hypothèses de premier tour, 51 résultats numériques. Les bases exprimées propres à chaque scénario ne sont pas publiées dans les tableaux et restent null ; exclure les duels de second tour.
+
+- Après chaque ajout ou correction de `data/sondages-archives.json`, exécuter `python scripts/update_poll_archive_summary.py` pour recalculer la synthèse dans l'audit, puis vérifier avec `python scripts/update_poll_archive_summary.py --check`. La CI exécute ce contrôle et doit échouer si les compteurs du rapport sont périmés.
+- Ne pas intégrer à la série des intentions de vote les notices qui ne mesurent que la popularité, la confiance, la stature ou la préférence déclarée pour voir gagner un candidat sans question de vote au premier tour (ex. 10246a, 10238, 10237, 10236, 10235, 10234, 10233).
