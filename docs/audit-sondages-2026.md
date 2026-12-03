@@ -395,3 +395,24 @@ Les hypothèses sont conservées séparément. Le tiret de Nathalie Arthaud dans
 - Terrain : 17–19 octobre 2026 ; publication : 20 octobre 2026.
 - Notice officielle : [Commission des sondages — notice 10327](https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf).
 - Rapport de résultats : [Ifop — baromètre de l'élection présidentielle, vague 7](https://www.ifop.com/wp-content/uploads/2026/10/122853-barometre-de-lelection-presidentielle-vague-7-resultats-densemble.pdf).
+
+
+## Qualification de la notice Ifop 10309 — 3 décembre 2026
+
+La notice 10309 est intitulée « Le regard des Français sur Alain Soral », réalisée par l'Ifop pour Franc-Tireur. L'enquête a été menée du 2 au 5 octobre 2026 auprès de 3 092 adultes. Elle porte sur la notoriété, la proximité d'idées et la consommation de contenus liés à Alain Soral ; elle ne contient pas de scénario d'intention de vote à la présidentielle. **Elle est donc classée comme enquête contextuelle et exclue de l'archive des scores du premier tour.** Notice officielle : [Commission des sondages — notice 10309](https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10309-pres-ifop-14-octobre.pdf).
+
+## Intégration OpinionWay PrésiTrack V2 — notice 10259 — 3 décembre 2026
+
+La notice officielle 10259 confirme trois hypothèses d'intentions de vote au premier tour. Terrain du 8 au 9 septembre 2026 ; échantillon de 1 001 personnes, dont 948 inscrites sur les listes électorales ; base publiée des certains d'aller voter : 699 personnes. **30 valeurs numériques** sont intégrées depuis la colonne « Publié », qui correspond au redressement sociodémographique et politique sur les certains d'aller voter.
+
+| Hypothèse | Résultats numériques |
+|---|---:|
+| Gabriel Attal et Édouard Philippe | 10 |
+| Gabriel Attal seul | 10 |
+| Édouard Philippe seul | 10 |
+
+Dans l'hypothèse 1, Nathalie Arthaud est indiquée « <1 % » et n'est pas convertie en score ponctuel. La même colonne « Publié » imprime Marine Le Pen à 4 % et Éric Zemmour à 34 % ; ces valeurs atypiques sont conservées à l'identique et signalées, sans correction éditoriale. Les autres hypothèses affichent des valeurs usuelles (Marine Le Pen 34 %, Éric Zemmour 4 %).
+
+- Marges à 95 % : table fournie pour une base de 700 personnes, de ±1,6 à ±3,7 points selon le score.
+- Notice officielle : [Commission des sondages — notice 10259](${notice}).
+- Les autres questions du PrésiTrack (intérêt pour la campagne, thèmes de vote et primaire PS-PP) ne sont pas ajoutées à l'historique des intentions de vote.
