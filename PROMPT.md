@@ -59,3 +59,7 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Les catégories détaillées et leurs sous-totaux ne doivent jamais être additionnés ensemble : éviter le double comptage.
 - Les valeurs SMB décrivent l’exécution du budget de l’État, et non l’ensemble des administrations publiques (collectivités, sécurité sociale et ODAC).
 - Toute donnée doit pointer vers le rapport officiel, sa page et la date de consultation/publication ; toute automatisation d’extraction doit inclure validation de cohérence et revue des changements de structure PDF.
+
+
+## Terminologie de l’interface
+- Employer des intitulés descriptifs et compréhensibles sans jargon graphique dans les titres, le sommaire, les légendes et les textes accessibles. Pour le comparateur indépendant, parler d’« analyse des propositions par thème et candidat » ; pour les cartes budgétaires, parler de « répartition budgétaire par thème ». Les noms techniques internes peuvent rester dans le code.
