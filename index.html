@@ -465,7 +465,7 @@ async function renderSourceFreshness(){
    const ageDays=hasDate?Math.max(0,Math.floor((Date.now()-parsed.getTime())/86400000)):null;
    const maxAge=source.max_age_days===null||source.max_age_days===undefined?null:Number(source.max_age_days);
    const stale=ageDays!==null&&Number.isFinite(maxAge)&&ageDays>maxAge;
-   const status=stale?"À revalider":ageDays===null?"Fraîcheur non vérifiable":"Date connue";
+   const status=stale?"À revalider":ageDays===null?"Fraîcheur non vérifiable":"À jour selon le seuil indicatif";
    const dateLabel=hasDate?parsed.toLocaleDateString("fr-FR"):"Non communiquée";
    const retrieved=source.retrieved_at?new Date(source.retrieved_at).toLocaleString("fr-FR"):"Non disponible";
    const threshold=Number.isFinite(maxAge)?" · seuil indicatif : "+maxAge+" jours":"";
