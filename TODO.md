@@ -79,11 +79,15 @@ Mise à jour : 3 décembre 2026
 - [x] Intégrer YouGov / Le HuffPost 10270 : six hypothèses de premier tour, 68 résultats et bases pondérées distinctes (646, 653, 641, 636, 658, 669).
 - [x] Intégrer Cluster17 / Politico 10273 : trois hypothèses de premier tour, 30 résultats redressés et bases utiles 1 337, 1 342 et 1 341.
 - [x] Déclarer YouGov 10270 et Cluster17 10273 dans le registre de provenance généré par `pages.yml`, afin que la validation du site reconnaisse les 98 nouvelles observations.
-- [ ] Extraire les notices d'octobre 10305, 10310, 10319, 10323, 10324, 10332, 10333, 10338 et 10339 depuis les PDF officiels.
+- [ ] Extraire et qualifier les notices d'octobre 10305 et 10310 ; conserver les autres références déjà traitées séparément.
 
 - [x] Intégrer YouGov / Le HuffPost 10323 du 18 octobre 2026 : cinq hypothèses de premier tour, 55 résultats et bases pondérées distinctes (689, 680, 683, 666, 696).
 - [x] Intégrer Cluster17 / Politico 10339 du 26 octobre 2026 : trois hypothèses de premier tour, 31 résultats publiés et bases utiles 1 920, 1 889 et 1 917.
 - [x] Déclarer les sources 10323 et 10339 dans le registre de provenance généré par `.github/workflows/pages.yml`.
 
-- [x] Intégrer partiellement Ipsos BVA / Le Parisien 10338 du 24 octobre 2026 : première configuration Attal + Philippe, 11 résultats publiés, base exprimée 1 057 et marges individuelles.
-- [x] Extraire les trois autres configurations de la notice Ipsos BVA 10338 (Philippe seul, Attal seul, Philippe + Lisnard), avec leurs bases et marges individuelles ; conserver quatre groupes distincts.
+- [x] Intégrer Ipsos BVA / Le Parisien 10338 du 24 octobre 2026 : quatre configurations, 42 résultats publiés, bases exprimées 1 057, 1 060, 1 048 et 1 069, marges individuelles.
+
+- [x] Intégrer OpinionWay / CNews 10319 du 15 octobre : une configuration publiée, 12 résultats, base de référence 731.
+- [x] Intégrer Elabe 10324 du 17 octobre : six configurations Q3 à Q8, 66 résultats ; aucune base exprimée n'est inventée.
+- [x] Intégrer Toluna Harris Interactive 10332 du 23 octobre : cinq configurations, 55 résultats et bases 1 372, 1 357, 1 360, 1 343 et 1 323.
+- [x] Intégrer OpinionWay / CNews 10333 du 22 octobre : une configuration publiée, 13 résultats, base exprimée 680.

@@ -146,7 +146,17 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - YouGov 10270 (23 septembre 2026) est intégrée : six hypothèses de premier tour, pages de résultats 21 à 26, bases pondérées 646, 653, 641, 636, 658 et 669 ; les scénarios de second tour restent exclus.
 - YouGov 10323 (18 octobre 2026) est intégrée : cinq hypothèses de premier tour, pages 20 à 24, bases pondérées 689, 680, 683, 666 et 696 ; les six scénarios de second tour restent exclus.
 - Cluster17 10339 (26 octobre 2026) est intégrée : trois hypothèses de premier tour, pages 18 à 20, résultats publiés et bases utiles 1 920, 1 889 et 1 917.
-- Ipsos BVA 10338 (24 octobre 2026) est intégrée intégralement : quatre configurations de premier tour (Attal + Philippe, Philippe seul, Attal seul, Philippe + Lisnard), 42 résultats, bases exprimées 1 057, 1 060, 1 048 et 1 069, marges individuelles pages 10, 12, 14 et 16.
+- Ipsos BVA 10338 (24 octobre 2026) est intégrée partiellement : première configuration de premier tour (Attal + Philippe), 11 candidats, base exprimée 1 057 et marges individuelles page 10 ; trois autres configurations restent à extraire.
 - Cluster17 10273 (24 septembre 2026) est intégrée : trois hypothèses de premier tour, résultats redressés pages 14 à 16, bases utiles 1 337, 1 342 et 1 341.
 - Les résultats YouGov sont publiés en pourcentages entiers : conserver les valeurs officielles même si la somme d'un scénario s'écarte de 100 % par arrondi ; ne pas corriger ou renormaliser les chiffres.
 - Pour Cluster17 10273 (24 septembre 2026), vérifier les trois listes, résultats, bases utiles pondérées et marges dans le PDF primaire ; ne pas confondre nombre d'inscrits, répondants exprimés et effectif utile pondéré.
+
+## Import des sondages officiels d'octobre 2026 — règles et état au 3 décembre
+
+- OpinionWay / CNews 10319 : une configuration publiée, 12 résultats, terrain 13–14 octobre, base de référence 731.
+- Elabe 10324 : six configurations Q3 à Q8, 66 résultats ; terrain 14–16 octobre. Les bases exprimées par configuration ne sont pas publiées séparément et restent nulles.
+- Toluna Harris Interactive 10332 : cinq configurations, 55 résultats, bases utiles 1 372, 1 357, 1 360, 1 343 et 1 323.
+- OpinionWay / CNews 10333 : une configuration publiée, 13 résultats, terrain 21–22 octobre, base exprimée 680.
+- Ipsos BVA 10338 : quatre configurations au total, 42 résultats ; bases exprimées 1 057, 1 060, 1 048 et 1 069, avec marges individuelles.
+- Conserver les scénarios séparés, les valeurs publiées sans renormalisation et les absences de résultat comme des absences ; ne jamais convertir un tiret ou une cellule non publiée en zéro.
+- Les PDF officiels de la Commission des sondages sont la source de vérité ; le registre de provenance de .github/workflows/pages.yml, le registre sources de data/sondages-archives.json, l'audit et les tests doivent rester synchronisés.
