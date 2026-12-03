@@ -305,3 +305,22 @@ Terrain du 24 septembre au 7 octobre 2026 ; échantillon de 12 005 personnes, do
 - Notice officielle : [Commission des sondages — notice 10310](https://www.commission-des-sondages.fr/files/notices/2026/octobre/10310-pres-iv-odoxa-14-octobre.pdf).
 - Rapport de résultats : [Odoxa — intentions de vote, vague d'octobre 2026](https://www.odoxa.fr/wp-content/uploads/2026/10/Odoxa-Backbone-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-IV-a-lelection-presidentielle-de-2027.pdf).
 - Seuls les résultats du premier tour sont intégrés dans cette série ; les résultats de second tour restent hors de l'historique des intentions de premier tour.
+
+
+## État consolidé après intégration des notices 10305 et 10310 — 3 décembre 2026
+
+Le dernier recalcul de `data/sondages-archives.json`, après les intégrations Toluna 10305 et Odoxa 10310, donne **25 sources distinctes et 710 observations**. L'instantané antérieur de 23 sources et 639 observations, indiqué plus haut, reste un point de contrôle historique correspondant à l'état antérieur à ces deux intégrations.
+
+| Période de publication | Sources distinctes | Observations |
+|---|---:|---:|
+| Septembre 2025 | 1 | 10 |
+| Octobre 2025 | 2 | 19 |
+| Novembre 2025 | 2 | 21 |
+| Décembre 2025 | 1 | 9 |
+| Septembre 2026 | 6 | 208 |
+| Octobre 2026 | 9 | 345 |
+| Novembre 2026 | 3 | 42 |
+| Décembre 2026 | 1 | 56 |
+| **Total** | **25** | **710** |
+
+Les deux ajouts d'octobre sont Toluna 10305 (51 observations sur cinq hypothèses) et Odoxa 10310 (20 observations sur deux hypothèses). Le total d'octobre passe ainsi de 274 à 345 observations. Les bases propres aux hypothèses Odoxa sont conservées séparément (7 599 et 7 374) ; celles de Toluna ne sont pas renseignées faute de valeur vérifiée.
