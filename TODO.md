@@ -10,13 +10,16 @@ Mise à jour : 3 décembre 2026
 - [x] Ajouter cinq vagues distinctes de septembre à novembre 2025 (IFOP, Cluster17, Toluna Harris Interactive, Elabe et Odoxa), avec une hypothèse précisément identifiée par vague.
 - [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes.
 - [x] Première extension 2026 : ajouter trois vagues vérifiées (Cluster17 30/11, Elabe 14/11, IFOP 18/11) avec bases et hypothèses documentées.
-- [ ] Compléter les autres hypothèses des enquêtes multi-scénarios sans les agréger ; permettre leur sélection indépendante dans l'interface.
+- [x] Archiver séparément les six hypothèses alternatives de premier tour de la notice IFOP du 1er décembre 2026, sans les agréger.
+- [x] Ajouter une vue d’archives filtrable par institut, hypothèse et période de publication ; conserver les liens officiels et les bases statistiques.
+- [ ] Compléter les autres hypothèses multi-scénarios des notices 2025–2026 sans les agréger.
 - [x] Ajouter des contrôles automatiques sur les doublons d'observations, les chronologies, les scénarios et les scores ; préserver les valeurs nulles pour les candidats non testés.
-- [ ] Étendre les contrôles de cohérence aux autres hypothèses multi-scénarios et à leurs bases statistiques.
+- [x] Contrôler les identifiants de source des archives, les bases statistiques et les liens vers les notices officielles.
+- [ ] Étendre les contrôles de cohérence aux autres hypothèses multi-scénarios des notices 2025–2026.
 
 ## Priorité 2 — Comparabilité et visualisation
 - [x] Ajouter un filtre par institut aux archives de l'historique.
-- [ ] Ajouter un filtre par période à l'historique.
+- [x] Ajouter un filtre par période à la vue des archives historiques.
 - [x] Ajouter un filtre par hypothèse/scénario aux archives.
 - [ ] Afficher la composition complète de chaque liste de candidats et intégrer séparément les autres hypothèses des notices.
 - [x] Distinguer visuellement les marqueurs d'archives des observations IFOP récentes.
