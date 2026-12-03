@@ -141,3 +141,4 @@ Mise à jour : 3 décembre 2026
 - [x] Intégrer OpinionWay 10205 (13 juin 2026) : trois hypothèses de premier tour, 28 résultats, base utile de 683 certains d'aller voter ; conserver le candidat RN comme catégorie alternative « Marine Le Pen ou Jordan Bardella ».
 - [x] Intégrer Ifop-Fiducial 10211 (25 juin 2026) : sept hypothèses de premier tour, 67 résultats ; conserver les bases exprimées parmi les inscrits et parmi les certains d'aller voter séparément.
 - [x] Intégrer Ipsos BVA 10195 (1er juin 2026) : huit hypothèses de premier tour, 84 scores et marges d'erreur individuelles publiées, bases exprimées distinctes.
+- [x] Intégrer Toluna Harris Interactive 10192 (29 mai 2026) : cinq hypothèses de premier tour, 51 résultats numériques ; ne pas déduire les bases exprimées propres aux scénarios.
