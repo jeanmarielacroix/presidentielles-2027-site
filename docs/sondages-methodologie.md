@@ -125,3 +125,8 @@ La priorité est d'extraire les tableaux des notices officielles, hypothèse par
 ### Notice Cluster17 / Le Point du 5 septembre 2026
 
 La notice 10251 est intégrée avec trois hypothèses séparées (pages 18 à 20), leurs bases utiles pondérées respectives (1 150, 1 131 et 1 211), les scores redressés et les marges propres à chaque base. Terrain : 31 août–1er septembre ; 1 711 répondants dont 1 628 inscrits. La source officielle est liée à chaque observation. Les candidats absents d'une hypothèse ne sont pas créés avec un score nul.
+
+
+### Notice Ipsos BVA / Le Parisien du 5 septembre 2026 — première hypothèse
+
+La notice 10250 comporte six hypothèses. La première est archivée séparément avec les 11 scores redressés du tableau de la page 12, une base exprimée de 1 020 inscrits certains d'aller voter et les marges individuelles publiées. Les cinq autres hypothèses restent à extraire avant d'être présentées comme couvertes. Terrain : 31 août–2 septembre ; échantillon de 1 500 inscrits.

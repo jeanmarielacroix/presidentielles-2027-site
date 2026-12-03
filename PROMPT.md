@@ -113,3 +113,9 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Enregistrer les résultats redressés du tableau publié et la base utile pondérée propre au scénario.
 - Pour la notice 10251 Cluster17 (5 septembre 2026), vérifier les trois scénarios et leurs bases respectives 1 150, 1 131 et 1 211, pages 18 à 20.
 - Ne pas créer de zéro pour un candidat absent d'une hypothèse.
+
+
+## Règle de couverture partielle des notices multi-hypothèses
+- Ne pas déclarer une notice entièrement intégrée lorsqu'une partie de ses scénarios seulement est archivée.
+- Pour Ipsos BVA / Le Parisien du 5 septembre 2026 (notice 10250), seule l'hypothèse 1 (Raphaël Glucksmann, Gabriel Attal, Édouard Philippe) est actuellement intégrée : 11 candidats, base exprimée 1 020, marges individuelles page 12. Les cinq autres hypothèses restent à extraire.
+- Maintenir un statut explicite « intégrée partiellement » dans l'audit jusqu'à extraction des autres tableaux.

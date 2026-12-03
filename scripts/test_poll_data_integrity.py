@@ -212,6 +212,15 @@ def validate_archive():
                 errors.append(f"Cluster17 septembre 2026 : hypothèse absente ({hypothesis})")
             if any(row.get("expressed_base") != base for row in hypothesis_rows):
                 errors.append(f"Cluster17 septembre 2026 : base utile incohérente ({hypothesis})")
+        ipsos_source = "ipsos-bva-presidentielle-2026-09-05"
+        ipsos_items = [row for row in items if row.get("source_id") == ipsos_source]
+        ipsos_hypotheses = {row.get("hypothesis") for row in ipsos_items}
+        if len(ipsos_hypotheses) != 1 or len(ipsos_items) != 11:
+            errors.append("Ipsos BVA 5 septembre 2026 : la première hypothèse doit contenir exactement 11 candidats")
+        if any(row.get("expressed_base") != 1020 for row in ipsos_items):
+            errors.append("Ipsos BVA septembre 2026 : base exprimée 1 020 incohérente")
+        if ipsos_items and round(sum(row.get("value", 0) for row in ipsos_items), 1) != 100:
+            errors.append("Ipsos BVA septembre 2026 : les scores redressés de l'hypothèse 1 ne totalisent pas 100")
         scenario_source = "ifop-presidentielle-2026-12-01"
         scenario_items = [row for row in items if row.get("source_id") == scenario_source]
         scenario_names = {row.get("hypothesis") for row in scenario_items}
