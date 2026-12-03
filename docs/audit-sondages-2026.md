@@ -61,9 +61,9 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Novembre | 10362 — 9 novembre | Toluna Harris Interactive / M6, RTL | Intégrée : cinq hypothèses de premier tour, 55 résultats numériques ; bases exprimées 1 370, 1 367, 1 351, 1 339 et 1 336 |
 | Novembre | 10375 — 14 novembre | Elabe / BFMTV, La Tribune Dimanche | Intégrée : six configurations de premier tour Q3 à Q8, 68 résultats numériques ; bases utiles 1 050, 1 028, 1 046, 1 046, 1 048 et 1 076 |
 | Novembre | 10384 — 18 novembre | IFOP-Fiducial / TF1-LCI, Le Figaro, Sud Radio | Intégrée : hypothèse élargie avec Teddy Riner |
-| Novembre | 10392 — 20 novembre | IFOP / Sud Radio | À intégrer après extraction des hypothèses |
-| Novembre | 10393 — 23 novembre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
-| Novembre | 10400 — 26 novembre | OpinionWay / CNews | À intégrer après extraction des hypothèses |
+| Novembre | 10392 — 20 novembre | IFOP / Sud Radio | Non intégrée : la notice interdit toute publication totale ou partielle sans accord exprès de l’IFOP ; autorisation écrite requise |
+| Novembre | 10393 — 23 novembre | Toluna Harris Interactive | Non intégrée : mention de droits réservés et interdiction de reproduction électronique sans autorisation écrite ; permission requise |
+| Novembre | 10400 — 26 novembre | OpinionWay / CNews | Une hypothèse de premier tour (page 12) ; quatre scénarios de second tour exclus ; import à finaliser après prise en charge explicite de la valeur « <1 % » et confirmation de la base publiée |
 | Novembre | 10404 — 30 novembre | Cluster17 / Politico | Intégrée : cinq hypothèses de premier tour, 57 résultats numériques ; bases utiles pondérées 1 092, 1 065, 1 031, 995 et 1 014 |
 | Décembre | 10405 — 1er décembre | IFOP-Fiducial / LCI, Le Figaro, Sud Radio | Intégrée : sept hypothèses de premier tour, 71 résultats numériques ; bases des certains d’aller voter conservées par hypothèse |
 
@@ -836,3 +836,10 @@ Les cinq hypothèses de premier tour de la notice sont désormais archivées sé
 Les valeurs retenues sont celles de la colonne « Publié » des tableaux des pages 15 à 19. La notice fournit un tableau de marges à 95 % qui dépend du score et de l'effectif utile ; les bases et les marges ne sont donc pas remplacées par une valeur générique unique.
 
 Source primaire : [notice Cluster17 10404 — 30 novembre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf).
+
+
+## Qualification des notices de novembre soumises à des restrictions ou à un format particulier
+
+- **10392 — IFOP / Sud Radio (20 novembre 2026)** : la notice contient bien des tableaux d'intentions de vote, mais son avertissement méthodologique indique qu'aucune publication totale ou partielle ne peut être faite sans l'accord exprès de l'IFOP. Les chiffres ne sont donc pas recopiés dans l'archive tant qu'une autorisation écrite n'est pas obtenue. [Notice officielle 10392](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf).
+- **10393 — Toluna Harris Interactive (23 novembre 2026)** : la notice présente trois hypothèses de premier tour, mais comporte une mention « All rights reserved » interdisant la reproduction électronique sans autorisation écrite de Toluna. Les résultats restent référencés, sans copie des valeurs dans l'archive en l'absence de permission. [Notice officielle 10393](https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf).
+- **10400 — OpinionWay / CNews (26 novembre 2026)** : une seule configuration de premier tour est publiée (page 12) ; les quatre hypothèses suivantes concernent le second tour et ne doivent pas être mélangées à l'historique du premier tour. Le tableau comprend une valeur textuelle « <1 % » pour Karim Bouamrane, qui ne doit pas être convertie en zéro ni en valeur numérique arbitraire. La notice distingue 632 inscrits certains d'aller voter et 596 personnes ayant exprimé un vote ; la base exacte à associer à la colonne « Publié » doit être explicitée avant import. [Notice officielle 10400](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf).
