@@ -32,7 +32,7 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - L'enquête Verian / L'Hémicycle publiée le 12 décembre 2025 est conservée séparément.
 - La notice Verian du 27 novembre 2025 reprend la même période de terrain et les mêmes résultats que celle du 12 décembre : la traiter comme republication/doublon documentaire, pas comme une nouvelle vague.
 - L'étude Ipsos BVA / L'Opinion du 4 décembre 2025 porte sur le potentiel électoral d'un tandem et reste exclue de l'historique des intentions de vote du premier tour.
-- L'archive actuelle n'intègre qu'une hypothèse identifiée par enquête multi-scénarios ; les autres hypothèses doivent être ajoutées séparément et restent dans la TODO. Le filtre d'hypothèse permet déjà d'isoler les scénarios archivés.
+- L'archive conserve plusieurs hypothèses par enquête lorsqu'elles sont publiées ; chaque scénario reste distinct, et le filtre d'hypothèse permet de les isoler.
 
 ## Expérience utilisateur
 - Interface française claire, responsive, accessible, avec cartes lisibles et sections repliables.
@@ -144,6 +144,8 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Les agrégateurs et sites de suivi servent à repérer les notices et à préparer la lecture ; ne pas en recopier les scores comme s'ils provenaient du PDF officiel.
 - Si le PDF primaire est inaccessible, mettre à jour l'audit et la TODO, mais ne pas créer de données numériques. Distinguer explicitement enquête identifiée, extraction en cours et intégration validée.
 - YouGov 10270 (23 septembre 2026) est intégrée : six hypothèses de premier tour, pages de résultats 21 à 26, bases pondérées 646, 653, 641, 636, 658 et 669 ; les scénarios de second tour restent exclus.
+- YouGov 10323 (18 octobre 2026) est intégrée : cinq hypothèses de premier tour, pages 20 à 24, bases pondérées 689, 680, 683, 666 et 696 ; les six scénarios de second tour restent exclus.
+- Cluster17 10339 (26 octobre 2026) est intégrée : trois hypothèses de premier tour, pages 18 à 20, résultats publiés et bases utiles 1 920, 1 889 et 1 917.
 - Cluster17 10273 (24 septembre 2026) est intégrée : trois hypothèses de premier tour, résultats redressés pages 14 à 16, bases utiles 1 337, 1 342 et 1 341.
 - Les résultats YouGov sont publiés en pourcentages entiers : conserver les valeurs officielles même si la somme d'un scénario s'écarte de 100 % par arrondi ; ne pas corriger ou renormaliser les chiffres.
 - Pour Cluster17 10273 (24 septembre 2026), vérifier les trois listes, résultats, bases utiles pondérées et marges dans le PDF primaire ; ne pas confondre nombre d'inscrits, répondants exprimés et effectif utile pondéré.
