@@ -40,6 +40,7 @@ Le site est servi par GitHub Pages depuis ce dépôt public. Le dépôt de déve
 - [Archives et méthodologie détaillée des sondages 2025](docs/sondages-methodologie.md)
 - [Commission des sondages — notices](https://www.commission-des-sondages.fr/notices/)
 - [Ratio 2027 — données ouvertes](https://www.ratio2027.fr/donnees/programmes-2027.json)
+- [Direction du Budget — Situations mensuelles budgétaires (SMB)](https://www.budget.gouv.fr/documentation/situation-mensuelle-budget-letat/smb-2026)
 
 ## Suivi des candidatures
 
