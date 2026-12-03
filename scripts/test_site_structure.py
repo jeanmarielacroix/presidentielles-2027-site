@@ -14,11 +14,11 @@ REQUIRED_IDS = {
     "budget-table", "budget-etat", "treemaps", "liste-propositions", "declarations",
     "methode", "sources", "sourceFreshness", "proofBreakdown", "candidateCards", "matrix",
     "oralStatements", "pollChart", "pollBarChart", "kiviatChart",
-    "expenseChart", "budgetTreemap", "budgetSmbCompare", "budgetSmbRevenue", "budgetSmbExpense", "pageGenerated",
+    "expenseChart", "budgetTreemap", "budgetSmbCompare", "budgetSmbMonthly", "budgetSmbRevenue", "budgetSmbExpense", "pageGenerated",
 }
 ACCESSIBLE_SVGS = {
     "pollChart", "pollBarChart", "kiviatChart", "expenseChart", "budgetTreemap",
-    "budgetSmbCompare", "budgetSmbRevenue", "budgetSmbExpense",
+    "budgetSmbCompare", "budgetSmbMonthly", "budgetSmbRevenue", "budgetSmbExpense",
 }
 
 
