@@ -373,3 +373,25 @@ La notice officielle 10262 confirme une enquête d'intentions de vote au premier
 - Terrain : 3–9 septembre 2026 ; publication : 13 septembre 2026.
 - Les six duels de second tour et les tableaux socio-démographiques/contextuels sont exclus de la série des intentions de premier tour.
 - Notice officielle : [Commission des sondages — notice 10262](https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf).
+
+
+## Intégration Ifop-Fiducial 10327 — vague 7 — 3 décembre 2026
+
+La notice officielle 10327 confirme huit hypothèses d'intentions de vote au premier tour. Terrain du 17 octobre à partir de 20 h au 19 octobre 2026 ; échantillon de 2 081 adultes, dont 1 928 inscrits sur les listes électorales. **85 résultats numériques** sont intégrés. Les effectifs ayant exprimé une intention dans la base des inscrits sont conservés par hypothèse. La notice publie une table d'intervalles de confiance à 95 % selon le score et la taille de l'échantillon ; aucune marge uniforme n'est inventée.
+
+| Hypothèse | Base exprimée parmi les inscrits | Résultats intégrés |
+|---|---:|---:|
+| Philippe + Attal | 1 431 | 11 |
+| Philippe seul | 1 421 | 10 |
+| Attal seul | 1 402 | 10 |
+| Mélenchon + Glucksmann seuls à gauche | 1 408 | 8 |
+| Mélenchon + Hollande seuls à gauche | 1 360 | 9 |
+| Ruffin + de Villepin + Lisnard | 1 463 | 13 |
+| Lisnard seul candidat de droite | 1 439 | 11 |
+| Ruffin + Polony | 1 451 | 13 |
+
+Les hypothèses sont conservées séparément. Le tiret de Nathalie Arthaud dans l'hypothèse 6 n'est pas converti en zéro. Les quatre duels de second tour présents dans la notice ne sont pas ajoutés à l'historique du premier tour.
+
+- Terrain : 17–19 octobre 2026 ; publication : 20 octobre 2026.
+- Notice officielle : [Commission des sondages — notice 10327](https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf).
+- Rapport de résultats : [Ifop — baromètre de l'élection présidentielle, vague 7](https://www.ifop.com/wp-content/uploads/2026/10/122853-barometre-de-lelection-presidentielle-vague-7-resultats-densemble.pdf).
