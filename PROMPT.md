@@ -22,6 +22,7 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Toujours documenter le libellé exact de l'hypothèse retenue, sa page de notice, les dates de terrain/publication et la base statistique.
 - Pour une enquête à plusieurs hypothèses, stocker chaque hypothèse dans un groupe distinct. Ne jamais choisir arbitrairement une hypothèse comme si elle représentait toutes les autres ; si une seule est affichée dans une première itération, indiquer explicitement laquelle et garder les autres dans la TODO.
 - Détecter les republications d'une même vague à partir des dates de terrain, de l'échantillon et des résultats ; ne pas compter deux fois une enquête republiée.
+- Contrôler automatiquement que chaque source du registre correspond à au moins une observation, qu'aucune observation ne référence une source inconnue et que chaque groupe source/hypothèse totalise 100 % à l'arrondi près.
 - Les marqueurs d'archives multi-instituts doivent rester visuellement distincts des points IFOP récents et ne jamais entrer dans le calcul du filtre de Kalman.
 - Les marges d'incertitude sont spécifiques à la taille de base et au score : reprendre les valeurs de la notice/du rapport, ne jamais afficher une marge générique inventée.
 - La date/heure de génération du site doit être issue du manifeste de build, rendue en heure de Paris.

@@ -72,6 +72,6 @@ Mise à jour : 3 décembre 2026
 - [ ] Extraire et intégrer séparément les hypothèses des notices de premier tour recensées dans `docs/audit-sondages-2026.md`, en commençant par septembre et octobre 2026.
 - [ ] Qualifier les notices connexes 10262, 10259, 10284, 10318, 10327 et 10309 avant de les classer comme intentions de vote ou enquêtes contextuelles.
 - [x] Établir l'inventaire initial des notices 2026 et comparer sa couverture à `data/sondages-archives.json` ; documenter les lacunes sans inventer de valeurs.
-- [x] Recalculer l'état réel de l'archive après les PR #76 à #78 : 14 enquêtes, 267 observations ; quatre enquêtes de septembre déjà intégrées (dont une partielle), aucune enquête d'octobre.
-- [ ] Ajouter un contrôle automatique de couverture entre les notices qualifiées et le registre des sources/observations.
+- [x] Recalculer l'état réel de l'archive après les PR #76 à #78 : 14 enquêtes, 267 observations ; quatre enquêtes de septembre déjà intégrées (dont une partielle), trois enquêtes de novembre et une de décembre ; aucune enquête d'octobre.
+- [x] Ajouter un contrôle automatique de couverture entre le registre des sources et les observations : aucune source orpheline, chaque scénario totalise 100 % à l'arrondi près.
 - [x] Intégrer la notice OpinionWay / CNews 10260 du 11 septembre : trois hypothèses, base utile 690, résultats publiés des pages 12 à 14.

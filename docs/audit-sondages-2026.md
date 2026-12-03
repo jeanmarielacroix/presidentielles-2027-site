@@ -54,11 +54,25 @@ Les identifiants et intitulés sont issus du registre officiel de la Commission.
 
 ## État quantifié de l'archive
 
-Au 3 décembre 2026, `data/sondages-archives.json` contient **14 enquêtes enregistrées et 267 observations**. Parmi celles-ci, quatre enquêtes sont publiées en septembre 2026 : Cluster17 / Le Point (10251, trois hypothèses, 34 observations), Ipsos BVA / Le Parisien (10250, première hypothèse seulement, 11 observations), OpinionWay / JDD (10252, trois hypothèses, 28 observations) et OpinionWay / CNews (10260, trois hypothèses, 37 observations). Les vagues de novembre (Cluster17, Elabe, IFOP) et les six hypothèses IFOP du 1er décembre sont également présentes. Les archives antérieures 2025 sont conservées.
+Au 3 décembre 2026, `data/sondages-archives.json` contient **14 enquêtes enregistrées et 267 observations**, réparties entre six enquêtes de 2025 (59 observations) et huit enquêtes de 2026 (208 observations).
+
+| Période de publication | Enquêtes intégrées | Observations |
+|---|---:|---:|
+| Septembre 2025 | 1 | 10 |
+| Octobre 2025 | 2 | 19 |
+| Novembre 2025 | 2 | 21 |
+| Décembre 2025 | 1 | 9 |
+| Septembre 2026 | 4 | 110 |
+| Octobre 2026 | 0 | 0 |
+| Novembre 2026 | 3 | 42 |
+| Décembre 2026 | 1 | 56 |
+| **Total** | **14** | **267** |
+
+Les quatre enquêtes de septembre 2026 sont Cluster17 / Le Point (10251, trois hypothèses, 34 observations), Ipsos BVA / Le Parisien (10250, première hypothèse seulement, 11 observations), OpinionWay / JDD (10252, trois hypothèses, 28 observations) et OpinionWay / CNews (10260, trois hypothèses, 37 observations). Les trois vagues de novembre intégrées sont Elabe (10375, 11 observations), IFOP-Fiducial (10384, 15 observations) et Cluster17 (10404, 16 observations). La vague IFOP du 1er décembre (10405) contient six hypothèses distinctes et 56 observations.
 
 **Aucune enquête d'octobre 2026 n'est encore intégrée.** Les notices 10270 (YouGov / Le HuffPost, 23 septembre) et 10273 (Cluster17 / Politico, 24 septembre) sont identifiées dans le registre officiel, mais leurs résultats ne sont pas importés dans cette passe : l'accès direct aux PDF primaires a échoué. Les tableaux trouvés dans des sources secondaires servent uniquement à orienter l'extraction, pas à certifier les valeurs.
 
-La suite doit prioriser l'extraction des notices 10270 et 10273 depuis leurs PDF primaires, puis les enquêtes comparables d'octobre (10223, 10305, 10319, 10323, 10324, 10332, 10333, 10338, 10339). Ne pas combler les lacunes par des valeurs secondaires non vérifiées.
+La suite doit prioriser l'extraction des notices 10270 et 10273 depuis leurs PDF primaires, puis les enquêtes comparables d'octobre (10223, 10305, 10319, 10323, 10324, 10332, 10333, 10338, 10339). Les notices de novembre et décembre encore absentes du registre doivent ensuite être qualifiées. Ne pas combler les lacunes par des valeurs secondaires non vérifiées.
 
 ## Sources primaires consultées
 
