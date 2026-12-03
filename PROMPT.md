@@ -150,3 +150,13 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Cluster17 10273 (24 septembre 2026) est intégrée : trois hypothèses de premier tour, résultats redressés pages 14 à 16, bases utiles 1 337, 1 342 et 1 341.
 - Les résultats YouGov sont publiés en pourcentages entiers : conserver les valeurs officielles même si la somme d'un scénario s'écarte de 100 % par arrondi ; ne pas corriger ou renormaliser les chiffres.
 - Pour Cluster17 10273 (24 septembre 2026), vérifier les trois listes, résultats, bases utiles pondérées et marges dans le PDF primaire ; ne pas confondre nombre d'inscrits, répondants exprimés et effectif utile pondéré.
+
+## Import des sondages officiels d'octobre 2026 — règles et état au 3 décembre
+
+- OpinionWay / CNews 10319 : une configuration publiée, 12 résultats, terrain 13–14 octobre, base de référence 731.
+- Elabe 10324 : six configurations Q3 à Q8, 66 résultats ; terrain 14–16 octobre. Les bases exprimées par configuration ne sont pas publiées séparément et restent nulles.
+- Toluna Harris Interactive 10332 : cinq configurations, 55 résultats, bases utiles 1 372, 1 357, 1 360, 1 343 et 1 323.
+- OpinionWay / CNews 10333 : une configuration publiée, 13 résultats, terrain 21–22 octobre, base exprimée 680.
+- Ipsos BVA 10338 : quatre configurations au total, 42 résultats ; bases exprimées 1 057, 1 060, 1 048 et 1 069, avec marges individuelles.
+- Conserver les scénarios séparés, les valeurs publiées sans renormalisation et les absences de résultat comme des absences ; ne jamais convertir un tiret ou une cellule non publiée en zéro.
+- Les PDF officiels de la Commission des sondages sont la source de vérité ; le registre de provenance de .github/workflows/pages.yml, le registre sources de data/sondages-archives.json, l'audit et les tests doivent rester synchronisés.
