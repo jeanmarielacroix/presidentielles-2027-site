@@ -3,7 +3,7 @@
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_START -->
 ## Synthèse courante de l’archive des intentions de vote
 
-État des données : **41 sources distinctes et 1 563 observations** (mise à jour des données : 2026-12-03).
+État des données : **42 sources distinctes et 1 647 observations** (mise à jour des données : 2026-12-03).
 
 | Mois de publication | Sources distinctes | Observations |
 |---|---:|---:|
@@ -11,14 +11,14 @@
 | 2025-10 | 2 | 19 |
 | 2025-11 | 2 | 21 |
 | 2025-12 | 1 | 9 |
-| 2026-06 | 2 | 95 |
+| 2026-06 | 3 | 179 |
 | 2026-07 | 3 | 86 |
 | 2026-08 | 4 | 203 |
 | 2026-09 | 10 | 507 |
 | 2026-10 | 11 | 460 |
 | 2026-11 | 4 | 97 |
 | 2026-12 | 1 | 56 |
-| **Total** | **41** | **1 563** |
+| **Total** | **42** | **1 647** |
 
 Les volumes sont recalculés depuis `data/sondages-archives.json` en comptant les `source_id` distincts. Les instantanés plus anciens conservés dans ce document sont historiques et ne remplacent pas cette synthèse.
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_END -->
@@ -772,3 +772,24 @@ La notice officielle 10211 confirme sept hypothèses d'intentions de vote au pre
 Les sept hypothèses totalisent 100 %. Les marges ne sont pas extrapolées candidat par candidat : la notice publie une table d'intervalles de confiance dépendant du score et de la taille de l'échantillon.
 
 - Notice officielle : [Commission des sondages — notice 10211](https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf).
+
+
+## Intégration Ipsos BVA 10195 — 1er juin 2026
+
+La notice officielle 10195 contient huit hypothèses d'intentions de vote au premier tour. Terrain du 27 au 28 mai 2026 ; échantillon de 1 500 personnes inscrites sur les listes électorales. **84 résultats numériques** sont intégrés. Les bases exprimées varient selon l'hypothèse (1 079, 1 073, 1 060, 1 065, 1 050, 1 057, 1 037 et 1 041). La notice publie une marge d'erreur à 95 % pour chaque candidat dans chaque scénario ; ces marges individuelles sont conservées dans les observations.
+
+| Hypothèse | Base exprimée | Résultats |
+|---|---:|---:|
+| Glucksmann + Attal + Philippe + Bardella | 1 079 | 11 |
+| Glucksmann + Attal + Philippe + Le Pen | 1 073 | 11 |
+| Hollande + Attal + Philippe + Bardella | 1 060 | 11 |
+| Hollande + Attal + Philippe + Le Pen | 1 065 | 11 |
+| Glucksmann + Attal + Bardella | 1 050 | 10 |
+| Glucksmann + Philippe + Bardella | 1 057 | 10 |
+| Hollande + Attal + Bardella | 1 037 | 10 |
+| Hollande + Philippe + Bardella | 1 041 | 10 |
+
+Les huit hypothèses totalisent 100 %. Les candidats RN restent distincts selon les scénarios : Jordan Bardella ou Marine Le Pen. Les marges individuelles ne sont pas remplacées par une marge globale.
+
+- Terrain : 27–28 mai 2026 ; diffusion annoncée : 1er juin 2026 à 18 h.
+- Notice officielle : [Commission des sondages — notice 10195](https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf).
