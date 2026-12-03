@@ -54,7 +54,7 @@ Les identifiants et intitulés sont issus du registre officiel de la Commission.
 
 ## État quantifié de l'archive — recalcul du 3 décembre 2026
 
-Le recalcul direct de `data/sondages-archives.json` après les dernières intégrations donne **34 sources distinctes et 1 305 observations** : six enquêtes de 2025 (59 observations) et 28 enquêtes de 2026 (1 246 observations). Chaque hypothèse est conservée comme un groupe autonome ; les personnes non testées restent absentes et ne reçoivent aucun score nul.
+Le recalcul direct de `data/sondages-archives.json` après les dernières intégrations donne **36 sources distinctes et 1 382 observations** : six enquêtes de 2025 (59 observations) et 30 enquêtes de 2026 (1 323 observations). Chaque hypothèse est conservée comme un groupe autonome ; les personnes non testées restent absentes et ne reçoivent aucun score nul.
 
 | Période de publication | Sources intégrées | Observations |
 |---|---:|---:|
@@ -67,7 +67,7 @@ Le recalcul direct de `data/sondages-archives.json` après les dernières intég
 | Octobre 2026 | 11 | 460 |
 | Novembre 2026 | 4 | 97 |
 | Décembre 2026 | 1 | 56 |
-| **Total** | **34** | **1 305** |
+| **Total** | **36** | **1 382** |
 
 La notice Ipsos BVA 10250 est désormais complète : six hypothèses de premier tour et 62 observations. Les bases exprimées sont 1 020, 1 005, 999, 1 004, 992 et 979 ; les marges individuelles sont conservées. Les cinq hypothèses ajoutées totalisent chacune 100 %.
 
