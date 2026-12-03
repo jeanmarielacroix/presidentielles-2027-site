@@ -29,9 +29,11 @@ Mise à jour : 3 décembre 2026
 ## Priorité 4 — Finances publiques et exécution budgétaire
 - [x] Créer une carte dédiée à l’exécution du budget de l’État à partir des rapports SMB de la Direction du Budget.
 - [x] Comparer les cumuls à fin octobre 2024, 2025 et 2026 pour les recettes, dépenses et solde général.
+- [x] Ajouter la trajectoire mensuelle du solde général 2025–2026 à partir des valeurs exactes des rapports SMB de janvier à octobre ; relier chaque point au PDF source.
 - [x] Ajouter la composition des recettes et dépenses par grands postes, avec filtres d’exercice.
-- [ ] Étendre l’historique aux autres mois et exercices en reprenant les valeurs exactes des rapports SMB, sans interpolation des données manquantes.
+- [ ] Étendre l’historique mensuel aux recettes et dépenses détaillées, puis aux exercices antérieurs, en reprenant les valeurs exactes des rapports SMB, sans interpolation des données manquantes.
 - [ ] Automatiser la détection et l’import des nouveaux rapports SMB ; conserver PDF, date de publication, périmètre et contrôles de cohérence.
+- [ ] Ajouter des contrôles automatiques entre le solde général, le solde du budget général et les soldes des comptes spéciaux/budgets annexes, en respectant les périmètres comptables de chaque rapport.
 - [ ] Ajouter une comparaison à périmètre constant et distinguer explicitement exécution, LFI et prévision.
 
 ## Priorité 5 — Qualité et publication
