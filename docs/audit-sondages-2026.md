@@ -59,6 +59,9 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Octobre | 10339 — 26 octobre | Cluster17 / Politico | Intégrée : trois hypothèses de premier tour, 31 observations publiées, bases utiles 1 920, 1 889 et 1 917 (pages 18 à 20) |
 | Novembre | 10351 — 3 novembre | IFOP / LCI | Intégrée : quatre hypothèses de premier tour, 43 résultats numériques ; bases exprimées 956, 943, 944 et 955 |
 | Novembre | 10362 — 9 novembre | Toluna Harris Interactive / M6, RTL | Intégrée : cinq hypothèses de premier tour, 55 résultats numériques ; bases exprimées 1 370, 1 367, 1 351, 1 339 et 1 336 |
+| Novembre | 10368 — 11 novembre | Cluster17 / Politico | Intégrée : quatre hypothèses de premier tour, 51 résultats ; bases utiles pondérées 899, 888, 883 et 899 |
+| Novembre | 10371 — 12 novembre | OpinionWay / CNews | Intégrée : deux hypothèses de premier tour, 27 résultats ; bases exprimées 611 et 600 ; « <1 % » conservé en texte ; trois scénarios de second tour exclus |
+| Novembre | 10382 — 19 novembre | YouGov / Le HuffPost | Intégrée : cinq hypothèses de premier tour, 56 résultats ; bases pondérées 656, 653, 652, 608 et 661 ; sommes publiées de 101–102 % conservées sans renormalisation |
 | Novembre | 10375 — 14 novembre | Elabe / BFMTV, La Tribune Dimanche | Intégrée : six configurations de premier tour Q3 à Q8, 68 résultats numériques ; bases utiles 1 050, 1 028, 1 046, 1 046, 1 048 et 1 076 |
 | Novembre | 10384 — 18 novembre | IFOP-Fiducial / TF1-LCI, Le Figaro, Sud Radio | Intégrée : hypothèse élargie avec Teddy Riner |
 | Novembre | 10392 — 20 novembre | IFOP / Sud Radio | Non intégrée : la notice interdit toute publication totale ou partielle sans accord exprès de l’IFOP ; autorisation écrite requise |
@@ -78,11 +81,15 @@ Les identifiants et intitulés sont issus du registre officiel de la Commission.
 - 10284 (30 septembre, IFOP V6) et 10327 (20 octobre, IFOP V7) : intentions de vote de premier tour intégrées séparément ; les autres indicateurs et duels sont exclus.
 - 10309 (14 octobre, IFOP) : classée comme enquête contextuelle sur Alain Soral, sans intention de vote présidentielle ; exclue des séries de scores.
 
-## Nouvelles notices de décembre à qualifier — consultation du 4 décembre 2026
+## Qualification des notices de décembre — vérification au 4 décembre 2026
 
-Le registre officiel de la Commission recense les notices 10406 (OpinionWay pour RCF-La Vie, « Baromètre de l'élection », 2 décembre) et 10407 (Verian pour Le Figaro Magazine, baromètre politique, 2 décembre). Les relevés secondaires consultés décrivent 10406 comme comportant une hypothèse de premier tour ; cette qualification reste provisoire tant que le PDF primaire n'a pas été lu directement. Aucun score de ces notices n'est ajouté à l'archive à ce stade. Pour 10407, le titre indique un baromètre politique ; vérifier dans le PDF primaire qu'il ne comporte pas de question d'intention de vote avant de le classer définitivement hors de la série.
+- **10405 — IFOP-Fiducial, 1er décembre : intégrée.** Sept hypothèses de premier tour, 71 résultats numériques ; les bases et marges disponibles sont conservées par hypothèse.
+- **10406 — OpinionWay pour RCF-La Vie, 2 décembre : intégrée.** Une hypothèse de premier tour, 14 candidatures, base exprimée 578 ; résultats repris du tableau publié page 10. La notice est distincte de la notice OpinionWay/CNews 10400 : elles ne sont ni fusionnées ni supposées indépendantes.
+- **10407 — Verian pour Le Figaro Magazine, 2 décembre : exclue de l'archive d'intentions de vote.** Il s'agit d'un baromètre politique/de confiance et d'opinion, sans question d'intention de vote au premier tour. Aucun score n'est importé.
 
-Sources de repérage : [registre officiel de la Commission des sondages](https://www.commission-des-sondages.fr/notices/medias/fichiers/bytag/14/Presidentielle-2027) ; [relevé secondaire de la notice 10406](https://presitracker2027.fr/sondages/opinionway-2026-12-02-rcf-la-vie). Ces sources de repérage ne remplacent pas la notice primaire pour l'extraction des résultats.
+Le registre officiel confirme les identifiants, intitulés et dates de dépôt. La qualification des notices et les données intégrées sont suivies dans les PR de données correspondantes ; une notice de baromètre ne doit pas être convertie en intention de vote sur la seule présence de personnalités politiques.
+
+Source primaire de repérage : [registre officiel de la Commission des sondages — Présidentielle 2027](https://www.commission-des-sondages.fr/notices/medias/fichiers/bytag/14/Presidentielle-2027).
 
 ## Instantané historique de l'archive — 3 décembre 2026 (avant les intégrations ultérieures)
 
