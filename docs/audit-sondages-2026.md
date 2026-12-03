@@ -3,7 +3,7 @@
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_START -->
 ## Synthèse courante de l’archive des intentions de vote
 
-État des données : **35 sources distinctes et 1 327 observations** (mise à jour des données : 2026-12-03).
+État des données : **36 sources distinctes et 1 382 observations** (mise à jour des données : 2026-12-03).
 
 | Mois de publication | Sources distinctes | Observations |
 |---|---:|---:|
@@ -14,9 +14,9 @@
 | 2026-08 | 4 | 203 |
 | 2026-09 | 10 | 507 |
 | 2026-10 | 11 | 460 |
-| 2026-11 | 3 | 42 |
+| 2026-11 | 4 | 97 |
 | 2026-12 | 1 | 56 |
-| **Total** | **35** | **1 327** |
+| **Total** | **36** | **1 382** |
 
 Les volumes sont recalculés depuis `data/sondages-archives.json` en comptant les `source_id` distincts. Les instantanés plus anciens conservés dans ce document sont historiques et ne remplacent pas cette synthèse.
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_END -->
@@ -55,7 +55,7 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Octobre | 10338 — 24 octobre | Ipsos BVA / Le Parisien | Intégrée : quatre hypothèses de premier tour, 42 résultats ; bases exprimées 1 057, 1 060, 1 048 et 1 069 |
 | Octobre | 10339 — 26 octobre | Cluster17 / Politico | Intégrée : trois hypothèses de premier tour, 31 observations publiées, bases utiles 1 920, 1 889 et 1 917 (pages 18 à 20) |
 | Novembre | 10351 — 3 novembre | IFOP / LCI | À intégrer après extraction des hypothèses |
-| Novembre | 10362 — 9 novembre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
+| Novembre | 10362 — 9 novembre | Toluna Harris Interactive / M6, RTL | Intégrée : cinq hypothèses de premier tour, 55 résultats numériques ; bases exprimées 1 370, 1 367, 1 351, 1 339 et 1 336 |
 | Novembre | 10375 — 14 novembre | Elabe / BFMTV, La Tribune Dimanche | Intégrée : première configuration Q3 |
 | Novembre | 10384 — 18 novembre | IFOP-Fiducial / TF1-LCI, Le Figaro, Sud Radio | Intégrée : hypothèse élargie avec Teddy Riner |
 | Novembre | 10392 — 20 novembre | IFOP / Sud Radio | À intégrer après extraction des hypothèses |
