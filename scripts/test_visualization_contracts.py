@@ -168,4 +168,4 @@ if errors:
         print(f"  - {error}")
     raise SystemExit(1)
 
-print("VISUALISATIONS OK : 20 contrats de non-régression vérifiés.")
+print("VISUALISATIONS OK : contrats de non-régression vérifiés.")
