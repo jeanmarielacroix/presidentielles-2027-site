@@ -119,3 +119,10 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Ne pas déclarer une notice entièrement intégrée lorsqu'une partie de ses scénarios seulement est archivée.
 - Pour Ipsos BVA / Le Parisien du 5 septembre 2026 (notice 10250), seule l'hypothèse 1 (Raphaël Glucksmann, Gabriel Attal, Édouard Philippe) est actuellement intégrée : 11 candidats, base exprimée 1 020, marges individuelles page 12. Les cinq autres hypothèses restent à extraire.
 - Maintenir un statut explicite « intégrée partiellement » dans l'audit jusqu'à extraction des autres tableaux.
+
+
+## Notice OpinionWay / JDD — septembre 2026
+- Archiver séparément les trois hypothèses de premier tour de la notice 10252 (7 septembre 2026), en reprenant la colonne « publié » des pages 11 à 13.
+- Base de référence indiquée : 680 personnes certaines d'aller voter ; échantillon total 1 003 dont 929 inscrits.
+- Exclure les trois hypothèses de second tour des pages 14 à 16 de l'historique du premier tour.
+- Contrôler que chaque groupe de scores publiés totalise 100 %.

@@ -221,6 +221,17 @@ def validate_archive():
             errors.append("Ipsos BVA septembre 2026 : base exprimée 1 020 incohérente")
         if ipsos_items and round(sum(row.get("value", 0) for row in ipsos_items), 1) != 100:
             errors.append("Ipsos BVA septembre 2026 : les scores redressés de l'hypothèse 1 ne totalisent pas 100")
+        opinionway_source = "opinionway-presidentielle-2026-09-07"
+        opinionway_items = [row for row in items if row.get("source_id") == opinionway_source]
+        opinionway_hypotheses = {row.get("hypothesis") for row in opinionway_items}
+        if len(opinionway_hypotheses) != 3 or len(opinionway_items) != 28:
+            errors.append("OpinionWay 7 septembre 2026 : trois hypothèses distinctes et 28 résultats attendus")
+        for hypothesis in opinionway_hypotheses:
+            hypothesis_rows = [row for row in opinionway_items if row.get("hypothesis") == hypothesis]
+            if any(row.get("expressed_base") != 680 for row in hypothesis_rows):
+                errors.append(f"OpinionWay septembre 2026 : base 680 incohérente ({hypothesis})")
+            if round(sum(row.get("value", 0) for row in hypothesis_rows), 1) != 100:
+                errors.append(f"OpinionWay septembre 2026 : les scores ne totalisent pas 100 ({hypothesis})")
         scenario_source = "ifop-presidentielle-2026-12-01"
         scenario_items = [row for row in items if row.get("source_id") == scenario_source]
         scenario_names = {row.get("hypothesis") for row in scenario_items}

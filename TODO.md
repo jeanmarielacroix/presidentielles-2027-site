@@ -11,6 +11,7 @@ Mise à jour : 3 décembre 2026
 - [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes.
 - [x] Intégrer la notice Cluster17 du 5 septembre 2026 : trois hypothèses, bases utiles distinctes et résultats redressés sourcés.
 - [x] Intégrer la première hypothèse de la notice Ipsos BVA du 5 septembre 2026 avec 11 candidats, base exprimée 1 020 et marges individuelles ; conserver les cinq autres hypothèses en attente d'extraction.
+- [x] Intégrer les trois hypothèses de premier tour de la notice OpinionWay / JDD du 7 septembre 2026, en excluant les scénarios de second tour.
 - [x] Déclarer la source Cluster17 de septembre dans le registre généré par le workflow Pages, pour assurer la traçabilité à la publication.
 - [x] Première extension 2026 : ajouter trois vagues vérifiées (Cluster17 30/11, Elabe 14/11, IFOP 18/11) avec bases et hypothèses documentées.
 - [x] Archiver séparément les six hypothèses alternatives de premier tour de la notice IFOP du 1er décembre 2026, sans les agréger.
