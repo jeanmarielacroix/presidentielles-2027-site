@@ -87,7 +87,7 @@ for poll in data.get("polls", []) or []:
             "published_at": poll.get("publishedAt"),
             "round": poll.get("round"),
             "hypothesis": hypothesis.get("label"),
-            "results": [{"candidate": candidate_names.get(r.get("candidateId"), r.get("candidateId")), "value": r.get("value")} for r in hypothesis.get("results", [])],
+            "results": [{"candidate": candidate_names.get(r.get("candidateId")) or r.get("label") or r.get("candidateId"), "value": r.get("value")} for r in hypothesis.get("results", [])],
             "notice_url": poll.get("noticeUrl"),
             "report_url": poll.get("reportUrl"),
         })

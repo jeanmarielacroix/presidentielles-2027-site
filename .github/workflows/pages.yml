@@ -3,6 +3,8 @@ name: Publish site to GitHub Pages
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
   schedule:
     - cron: "30 6 * * *"
@@ -104,12 +106,14 @@ jobs:
           test -s public/data/sondages-presitracker.json
           test -s public/data/programmes-2027.json
           python3 -c "import json,pathlib; [json.load(open(p)) for p in pathlib.Path('public/data').glob('*.json')]"
+          python3 scripts/validate_site_data.py public/data
           touch public/.nojekyll
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: public
   deploy:
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
