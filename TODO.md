@@ -85,11 +85,9 @@ Mise à jour : 3 décembre 2026
 - [x] Intégrer Cluster17 / Politico 10339 du 26 octobre 2026 : trois hypothèses de premier tour, 31 résultats publiés et bases utiles 1 920, 1 889 et 1 917.
 - [x] Déclarer les sources 10323 et 10339 dans le registre de provenance généré par `.github/workflows/pages.yml`.
 
-- [x] Intégrer partiellement Ipsos BVA / Le Parisien 10338 du 24 octobre 2026 : première configuration Attal + Philippe, 11 résultats publiés, base exprimée 1 057 et marges individuelles.
-- [x] Compléter Ipsos BVA 10338 : quatre configurations de premier tour, 42 observations au total et bases exprimées distinctes (1 057, 1 060, 1 048 et 1 069).
+- [x] Intégrer Ipsos BVA / Le Parisien 10338 du 24 octobre 2026 : quatre configurations, 42 résultats publiés, bases exprimées 1 057, 1 060, 1 048 et 1 069, marges individuelles.
 
 - [x] Intégrer OpinionWay / CNews 10319 du 15 octobre : une configuration publiée, 12 résultats, base de référence 731.
 - [x] Intégrer Elabe 10324 du 17 octobre : six configurations Q3 à Q8, 66 résultats ; aucune base exprimée n'est inventée.
 - [x] Intégrer Toluna Harris Interactive 10332 du 23 octobre : cinq configurations, 55 résultats et bases 1 372, 1 357, 1 360, 1 343 et 1 323.
 - [x] Intégrer OpinionWay / CNews 10333 du 22 octobre : une configuration publiée, 13 résultats, base exprimée 680.
-- [x] Compléter Ipsos BVA 10338 avec les trois autres configurations de premier tour ; conserver les quatre scénarios et les marges individuelles.
