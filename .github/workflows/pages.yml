@@ -907,6 +907,28 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "La notice ne publie pas les bases exprimées propres à chaque hypothèse dans les tableaux de résultats ; expressed_base reste non renseigné. Les résultats du second tour ne sont pas mélangés à l'historique du premier tour."
+              },
+              {
+                "id": "toluna-presidentielle-2026-11-09",
+                "name": "Toluna Harris Interactive — intentions de vote présidentielle, novembre 2026",
+                "provider": "Toluna Harris Interactive pour M6 et RTL",
+                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+                "publication_date": "2026-11-09",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-11-09",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Cinq hypothèses de premier tour intégrées ; 55 résultats, bases exprimées et marges globales conservées",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "Toluna Harris Interactive pour M6 et RTL ; notice déposée à la Commission des sondages",
+                "scope": "Cinq hypothèses distinctes de premier tour ; 55 résultats numériques. Les duels de second tour et les questions contextuelles sont exclus.",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Bases exprimées propres à chaque hypothèse : 1 370, 1 367, 1 351, 1 339 et 1 336. La notice annonce une marge globale de ±1,4 à ±2,9 points selon le score, sans marge individuelle par candidat."
               }
             ]
           }
