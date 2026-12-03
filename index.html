@@ -437,7 +437,7 @@ async function load(){try{const p=await fetch("data/polls-ifop.json",{cache:"no-
  try{const oralData=await fetch("data/declarations-orales.json",{cache:"no-store"}).then(r=>r.ok?r.json():null);if(oralData)rows.push(...normalizeOralProposals(oralData));}catch(err){console.warn("Import des prises de parole:",err)}
  // Les propositions collectives restent attribuées au parti, jamais à un candidat individuel.
  try{const pr=await fetch("https://politicorama.com/jeu-de-donnees/politicorama-propositions.csv",{cache:"no-store"});if(pr.ok){const partyRows=normalizePartyProposals(await pr.text());rows.push(...partyRows);window.partyProposalCount=partyRows.length;}else window.partyProposalCount=0;}catch(err){window.partyProposalCount=0;console.warn("Import Politicorama indisponible:",err)}
- window.rows=rows;window.extractAnnualSpend=extractAnnualSpend;window.declaredCandidates=declaredCandidates;window.candidateKey=candidateKey;window.pollScore=pollScore;window.sortCandidates=sortCandidates;window.esc=esc;window.safeUrl=safeUrl;let ts=[...new Set(rows.map(x=>x.theme))].sort((a,b)=>a.localeCompare(b,"fr"));el("themeFilter").innerHTML='<option value="">Tous les thèmes</option>'+ts.map(t=>`<option>${esc(t)}</option>`).join("");el("measureCount").textContent=rows.length.toLocaleString("fr-FR");renderProofBreakdown();if(!rows.length)throw Error("Le JSON Ratio 2027 est chargé, mais aucune proposition n’a été reconnue (schéma JSON inattendu).");
+ window.rows=rows;window.extractAnnualSpend=extractAnnualSpend;window.declaredCandidates=declaredCandidates;window.declaredCandidateNames=declaredCandidateNames;window.candidateKey=candidateKey;window.pollScore=pollScore;window.sortCandidates=sortCandidates;window.esc=esc;window.safeUrl=safeUrl;let ts=[...new Set(rows.map(x=>x.theme))].sort((a,b)=>a.localeCompare(b,"fr"));el("themeFilter").innerHTML='<option value="">Tous les thèmes</option>'+ts.map(t=>`<option>${esc(t)}</option>`).join("");el("measureCount").textContent=rows.length.toLocaleString("fr-FR");renderProofBreakdown();if(!rows.length)throw Error("Le JSON Ratio 2027 est chargé, mais aucune proposition n’a été reconnue (schéma JSON inattendu).");
  // Le tableau et le comparateur sont prioritaires : un graphique défaillant ne doit
  // jamais remettre le compteur à zéro ni empêcher l’affichage des propositions.
  render();
@@ -504,8 +504,9 @@ el("expenseTheme").addEventListener("change",drawExpensePercentiles);el("themeFi
   const svg=document.getElementById('budgetTreemap');if(!svg||!window.rows)return;
   const candidate=document.getElementById('treemapCandidate').value,theme=document.getElementById('treemapTheme').value,nature=document.getElementById('treemapNature').value;
   const data=[];window.rows.forEach(r=>{
-   if(window.declaredCandidates&&!window.declaredCandidates.has(window.candidateKey(r.candidate)))return;
-   if(candidate&&r.candidate!==candidate||theme&&r.theme!==theme)return;
+   // La treemap est strictement limitée aux personnes dont la candidature est déclarée.
+   if(!window.declaredCandidates||!window.declaredCandidates.has(window.candidateKey(r.candidate)))return;
+   if(candidate&&window.candidateKey(r.candidate)!==window.candidateKey(candidate)||theme&&r.theme!==theme)return;
    const vals=window.extractAnnualSpend(r.proposal);vals.forEach(v=>{const kind=classifyBudgetNature(r.proposal);if(!nature||nature===kind)data.push({value:v,theme:r.theme,candidate:r.candidate,nature:kind,proposal:r.proposal,source:r.source,page:r.page})});
   });
   data.sort((a,b)=>b.value-a.value);const total=data.reduce((s,x)=>s+x.value,0);
@@ -516,7 +517,7 @@ el("expenseTheme").addEventListener("change",drawExpensePercentiles);el("themeFi
   svg.querySelectorAll('g[data-index]').forEach(g=>{const show=()=>{const b=boxes[Number(g.dataset.index)];document.getElementById('treemapDetail').innerHTML='<strong>'+esc(b.nature)+' · '+esc(b.theme)+' · '+esc(b.candidate)+'</strong><p>'+esc(b.proposal)+'</p><strong>'+esc(moneyFmt(b.value))+' / an</strong>'+(b.source?'<p><a href="'+safeUrl(b.source)+'" target="_blank" rel="noopener">Consulter la source ↗</a></p>':'<p class="empty">Source à compléter</p>')};g.addEventListener('click',show);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show()}})});
  };
  window.initBudgetTreemap=function(){
-   const candidates=window.sortCandidates(window.rows.filter(r=>!window.declaredCandidates||window.declaredCandidates.has(window.candidateKey(r.candidate))).map(r=>r.candidate));
+   const candidates=window.sortCandidates(window.declaredCandidates?[...window.declaredCandidates].map(key=>window.declaredCandidateNames.find(name=>window.candidateKey(name)===key)||key):[]);
   document.getElementById('treemapCandidate').innerHTML='<option value="">Tous les candidats déclarés</option>'+candidates.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('');
   const themes=[...new Set(window.rows.map(r=>r.theme))].sort((a,b)=>a.localeCompare(b,'fr'));
   document.getElementById('treemapTheme').innerHTML='<option value="">Tous les thèmes</option>'+themes.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('');
