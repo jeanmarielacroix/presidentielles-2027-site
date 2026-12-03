@@ -130,3 +130,8 @@ La notice 10251 est intégrée avec trois hypothèses séparées (pages 18 à 20
 ### Notice Ipsos BVA / Le Parisien du 5 septembre 2026 — première hypothèse
 
 La notice 10250 comporte six hypothèses. La première est archivée séparément avec les 11 scores redressés du tableau de la page 12, une base exprimée de 1 020 inscrits certains d'aller voter et les marges individuelles publiées. Les cinq autres hypothèses restent à extraire avant d'être présentées comme couvertes. Terrain : 31 août–2 septembre ; échantillon de 1 500 inscrits.
+
+
+### Notice OpinionWay / JDD du 7 septembre 2026
+
+Les trois hypothèses de premier tour sont intégrées séparément avec les résultats de la colonne « publié » (pages 11 à 13). La notice indique 1 003 répondants, 929 inscrits et 680 personnes certaines d'aller voter, base utilisée pour les marges. Les scores de chaque hypothèse totalisent 100 %. Les scénarios de second tour des pages 14 à 16 sont exclus de cette archive. Terrain : 2–3 septembre 2026.
