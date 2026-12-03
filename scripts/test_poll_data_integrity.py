@@ -78,10 +78,10 @@ def validate_ifop():
             for key in ("min", "max", "value"):
                 if key in row:
                     check_score(row[key], f"{label}.{key}", nullable=True)
-            if row.get("min") is not None and row.get("max") is not None:
+            if isinstance(row.get("min"), (int, float)) and isinstance(row.get("max"), (int, float)):
                 if float(row["min"]) > float(row["max"]):
                     errors.append(f"{label}: min supérieur à max")
-            if row.get("value") is not None and row.get("min") is not None and row.get("max") is not None:
+            if all(isinstance(row.get(key), (int, float)) for key in ("min", "max", "value")):
                 if not float(row["min"]) <= float(row["value"]) <= float(row["max"]):
                     errors.append(f"{label}: valeur hors de l'intervalle min/max")
 
