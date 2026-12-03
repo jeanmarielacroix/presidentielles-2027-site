@@ -19,6 +19,12 @@ Site statique indépendant pour comparer les propositions documentées et suivre
 - **Programmes** : flux ouvert Ratio 2027, avec attribution à la source et respect de la Licence Ouverte 2.0.
 - **Déclarations orales** : registre séparé dans data/declarations-orales.json. Seules les entrées sourcées et vérifiées doivent y être ajoutées.
 
+## Exécution du budget de l’État
+
+La carte « Évolution du budget de l’État » présente les données des Situations mensuelles budgétaires (SMB) de la Direction du Budget. Le jeu `data/budget-etat-smb.json` compare les cumuls d’exécution à fin octobre 2024, 2025 et 2026, et détaille les principaux postes de recettes et de dépenses. Les montants sont exprimés en milliards d’euros et restent liés au rapport PDF source. Les cumuls ne doivent pas être interprétés comme des flux mensuels ; les soldes du budget général et le solde général d’exécution sont distincts.
+
+Source : [Direction du Budget — SMB 2026](https://www.budget.gouv.fr/documentation/situation-mensuelle-budget-letat/smb-2026), [rapport au 31 octobre 2026](https://www.budget.gouv.fr/documentation/file-download/34607#page=3).
+
 ## Actualisation
 
 Les données de sondage sont éditorialisées et doivent être vérifiées manuellement à partir du rapport de l'institut et de la notice de la Commission des sondages. Le site ne prétend pas extraire automatiquement les résultats des sondages.
