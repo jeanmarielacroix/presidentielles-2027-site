@@ -170,7 +170,7 @@ else:
         history = budget["monthly_balance_history"]["series"]
         if len(history) != 10 or [row["month"] for row in history] != list(range(1, 11)):
             errors.append("SMB : historique mensuel janvier-octobre incomplet ou désordonné")
-        if history[0]["2025"] != -17.3 or history[0]["2026"] != -9.7:
+        if history[0]["2025"] != -17.291 or history[0]["2026"] != -9.724:
             errors.append("SMB : soldes de janvier différents des rapports officiels")
         if history[-1]["2025"] != -136.172 or history[-1]["2026"] != -134.172:
             errors.append("SMB : soldes d’octobre différents des rapports officiels")
