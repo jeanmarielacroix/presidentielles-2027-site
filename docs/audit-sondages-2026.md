@@ -21,7 +21,7 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Septembre | 10250 — 5 septembre | Ipsos BVA / Le Parisien | Intégrée : six hypothèses distinctes, 62 résultats ; bases exprimées 1 020, 1 005, 999, 1 004, 992 et 979 ; marges individuelles conservées |
 | Septembre | 10252 — 7 septembre | OpinionWay / JDD | Intégrée : trois hypothèses distinctes, pages 11 à 13 |
 | Septembre | 10260 — 11 septembre | OpinionWay / CNews | Intégrée : trois hypothèses distinctes, pages 12 à 14 |
-| Septembre | 10263 — 14 septembre | Toluna Harris Interactive / RTL | À intégrer après extraction des hypothèses |
+| Septembre | 10263 — 14 septembre | Toluna Harris Interactive / RTL | Intégrée : résultats de premier tour extraits et archivés par hypothèse |
 | Septembre | 10270 — 23 septembre | YouGov / Le HuffPost | Intégrée : six hypothèses de premier tour, 68 observations, bases pondérées propres à chaque hypothèse (pages 21 à 26) |
 | Septembre | 10273 — 24 septembre | Cluster17 / Politico | Intégrée : trois hypothèses de premier tour, 30 observations redressées, bases utiles 1 337, 1 342 et 1 341 (pages 14 à 16) |
 | Octobre | 10305 — 12 octobre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
@@ -30,8 +30,8 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Octobre | 10323 — 18 octobre | YouGov / Le HuffPost | Intégrée : cinq hypothèses de premier tour, 55 observations, bases pondérées 689, 680, 683, 666 et 696 (pages 20 à 24) |
 | Octobre | 10324 — 17 octobre | Elabe / BFMTV, La Tribune Dimanche | À intégrer après extraction des hypothèses |
 | Octobre | 10332 — 23 octobre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
-| Octobre | 10333 — 22 octobre | OpinionWay / CNews | Notice officielle consultée ; résultats publiés repérés |
-| Octobre | 10338 — 24 octobre | Ipsos BVA / Le Parisien | Intégrée partiellement : hypothèse 1 (Attal + Philippe), 11 candidats, base 1 057, marges individuelles ; trois configurations restantes à extraire |
+| Octobre | 10333 — 22 octobre | OpinionWay / CNews | Intégrée : hypothèse publiée de premier tour et résultats numériques archivés |
+| Octobre | 10338 — 24 octobre | Ipsos BVA / Le Parisien | Intégrée : quatre hypothèses de premier tour, 42 résultats ; bases exprimées 1 057, 1 060, 1 048 et 1 069 |
 | Octobre | 10339 — 26 octobre | Cluster17 / Politico | Intégrée : trois hypothèses de premier tour, 31 observations publiées, bases utiles 1 920, 1 889 et 1 917 (pages 18 à 20) |
 | Novembre | 10351 — 3 novembre | IFOP / LCI | À intégrer après extraction des hypothèses |
 | Novembre | 10362 — 9 novembre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
@@ -47,7 +47,7 @@ Les identifiants et intitulés sont issus du registre officiel de la Commission.
 
 ## Notices connexes à qualifier séparément
 
-- 10262 (13 septembre, Ipsos BVA / Le Monde, « enquête électorale ») : vérifier si les questions contiennent une mesure explicite du premier tour.
+- 10262 (13 septembre, Ipsos BVA / Le Monde, « enquête électorale ») : intégrée après vérification des six hypothèses de premier tour ; 62 résultats numériques, duels et tableaux contextuels exclus.
 - 10259 (10 septembre, OpinionWay / Les Échos, PrésiTrack V2) et 10318 (15 octobre, OpinionWay, PrésiTrack V3) : vérifier la question, les configurations et les bases avant classement.
 - 10284 (30 septembre, IFOP, baromètre de l'élection V6) et 10327 (20 octobre, IFOP, baromètre de l'élection V7) : distinguer intentions de vote et autres indicateurs du baromètre.
 - 10309 (14 octobre, IFOP) : identifier précisément l'objet de l'enquête avant toute intégration.
