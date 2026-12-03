@@ -447,6 +447,31 @@ def validate_archive():
             if page is not None and any(f"#page={page}" not in str(row.get("source_url") or "") for row in rows):
                 errors.append(f"Elabe novembre 2026 : lien de page absent ({hypothesis})")
 
+        cluster17_nov30_source = "cluster17-presidentielle-2026-11-30"
+        cluster17_nov30_items = [row for row in items if row.get("source_id") == cluster17_nov30_source]
+        cluster17_nov30_groups = {}
+        for row in cluster17_nov30_items:
+            cluster17_nov30_groups.setdefault(row.get("hypothesis"), []).append(row)
+        expected_cluster17_nov30 = {
+            "Hypothèse 1 — scénario 1 publié (tableau des résultats, page 15)": (16, 1092, 15),
+            "Hypothèse 2 — scénario 2 publié (tableau des résultats, page 16)": (13, 1065, 16),
+            "Hypothèse 3 — scénario 3 publié (tableau des résultats, page 17)": (10, 1031, 17),
+            "Hypothèse 4 — scénario 4 publié (tableau des résultats, page 18)": (9, 995, 18),
+            "Hypothèse 5 — scénario 5 publié (tableau des résultats, page 19)": (9, 1014, 19),
+        }
+        if len(cluster17_nov30_groups) != 5 or len(cluster17_nov30_items) != 57:
+            errors.append("Cluster17 30 novembre 2026 : cinq hypothèses distinctes et 57 résultats attendus")
+        if set(cluster17_nov30_groups) != set(expected_cluster17_nov30):
+            errors.append("Cluster17 30 novembre 2026 : libellés des cinq hypothèses incohérents")
+        for hypothesis, (expected_count, expected_base, page) in expected_cluster17_nov30.items():
+            rows = cluster17_nov30_groups.get(hypothesis, [])
+            if len(rows) != expected_count or any(row.get("expressed_base") != expected_base for row in rows):
+                errors.append(f"Cluster17 novembre 2026 : effectif ou base pondérée incohérent ({hypothesis})")
+            if abs(sum(row.get("value", 0) for row in rows) - 100) > 0.01:
+                errors.append(f"Cluster17 novembre 2026 : total publié incohérent ({hypothesis})")
+            if any(not row.get("margin") or f"#page={page}" not in str(row.get("source_url") or "") for row in rows):
+                errors.append(f"Cluster17 novembre 2026 : marge ou lien de page absent ({hypothesis})")
+
         ifop_nov3_source = "ifop-presidentielle-2026-11-03"
         ifop_nov3_items = [row for row in items if row.get("source_id") == ifop_nov3_source]
         ifop_nov3_groups = {}
