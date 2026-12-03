@@ -3,7 +3,7 @@
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_START -->
 ## Synthèse courante de l’archive des intentions de vote
 
-État des données : **40 sources distinctes et 1 496 observations** (mise à jour des données : 2026-12-03).
+État des données : **41 sources distinctes et 1 563 observations** (mise à jour des données : 2026-12-03).
 
 | Mois de publication | Sources distinctes | Observations |
 |---|---:|---:|
@@ -11,14 +11,14 @@
 | 2025-10 | 2 | 19 |
 | 2025-11 | 2 | 21 |
 | 2025-12 | 1 | 9 |
-| 2026-06 | 1 | 28 |
+| 2026-06 | 2 | 95 |
 | 2026-07 | 3 | 86 |
 | 2026-08 | 4 | 203 |
 | 2026-09 | 10 | 507 |
 | 2026-10 | 11 | 460 |
 | 2026-11 | 4 | 97 |
 | 2026-12 | 1 | 56 |
-| **Total** | **40** | **1 496** |
+| **Total** | **41** | **1 563** |
 
 Les volumes sont recalculés depuis `data/sondages-archives.json` en comptant les `source_id` distincts. Les instantanés plus anciens conservés dans ce document sont historiques et ne remplacent pas cette synthèse.
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_END -->
@@ -753,3 +753,22 @@ La notice officielle 10205 contient trois hypothèses d'intentions de vote au pr
 Le candidat du RN est libellé dans la notice comme « Marine Le Pen ou Jordan Bardella » ; le score est conservé sous cette catégorie alternative et n'est pas attribué individuellement à l'un des deux. Les trois hypothèses totalisent 100 %. La marge d'erreur à 95 % pour la base de 683 est de ±1,6 à ±3,7 points selon le score.
 
 - Notice officielle : [Commission des sondages — notice 10205](https://www.commission-des-sondages.fr/files/notices/2026/juin/10205-pres-iv-opinionway-jdd-13-juin.pdf).
+
+
+## Intégration Ifop-Fiducial 10211 — 25 juin 2026
+
+La notice officielle 10211 confirme sept hypothèses d'intentions de vote au premier tour. Terrain du 22 au 24 juin 2026 ; échantillon de 1 539 adultes, dont 1 415 inscrits sur les listes électorales. **67 résultats numériques** sont intégrés depuis les tableaux « Résultats publiés ». Les effectifs exprimant une intention sont conservés séparément pour la base de l'ensemble des inscrits et pour celle des certains d'aller voter.
+
+| Hypothèse | Base exprimée (inscrits) | Base exprimée (certains d'aller voter) | Résultats |
+|---|---:|---:|---:|
+| Attal + Philippe | 1 027 | 825 | 11 |
+| Philippe seul | 1 027 | 823 | 10 |
+| Attal seul | 1 012 | 817 | 10 |
+| Le Pen face à Philippe | 992 | 802 | 10 |
+| Le Pen face à Attal | 1 011 | 808 | 10 |
+| Hollande, gauche hors LFI unie | 1 008 | 810 | 8 |
+| Glucksmann, gauche hors LFI unie | 1 041 | 827 | 8 |
+
+Les sept hypothèses totalisent 100 %. Les marges ne sont pas extrapolées candidat par candidat : la notice publie une table d'intervalles de confiance dépendant du score et de la taille de l'échantillon.
+
+- Notice officielle : [Commission des sondages — notice 10211](https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf).
