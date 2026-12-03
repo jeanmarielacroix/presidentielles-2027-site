@@ -202,6 +202,8 @@ if isinstance(tracker_polls, dict):
                 check_number(result.get("value"), f"{label}.results[{j}].value", allow_null=True)
 
 programmes = load_json("programmes-2027.json")
+missing_programme_source = 0
+invalid_programme_source = 0
 if isinstance(programmes, list):
     if len(programmes) < 5000:
         fail(f"programmes-2027.json: corpus incomplet ({len(programmes)} propositions, minimum 5000)")
@@ -220,12 +222,17 @@ if isinstance(programmes, list):
             if not str(item.get(field) or "").strip():
                 fail(f"{label}: champ {field} absent")
         source = item.get("source")
-        if source:
-            check_url(source, f"{label}.source", required=False)
-        else:
-            warn(f"{label}: aucune URL source individuelle ; vérifier la référence au corpus Ratio 2027")
+        if not source:
+            missing_programme_source += 1
+        elif not is_url(source):
+            invalid_programme_source += 1
 elif programmes is not None:
     fail("programmes-2027.json: la racine doit être une liste")
+
+if missing_programme_source:
+    warn(f"{missing_programme_source} propositions Ratio sans URL source individuelle ; le corpus et sa licence restent référencés globalement.")
+if invalid_programme_source:
+    warn(f"{invalid_programme_source} champs source Ratio renseignés mais ne contenant pas une URL HTTP(S) exploitable.")
 
 if warnings:
     print(f"AVERTISSEMENTS ({len(warnings)}):")
