@@ -39,6 +39,10 @@ jobs:
         run: |
           python3 -c "from pathlib import Path; s=Path('index.html').read_text(encoding='utf-8'); Path('/tmp/site.js').write_text(s.split('<script>', 1)[1].split('</script>', 1)[0], encoding='utf-8')"
           node --check /tmp/site.js
+      - name: Validate Python scripts and static site structure
+        run: |
+          python3 -m py_compile scripts/*.py
+          python3 scripts/test_site_structure.py index.html
 
       - name: Scan application source and dependencies with Trivy
         uses: aquasecurity/trivy-action@v0.36.0
