@@ -70,3 +70,9 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 
 ## Terminologie de l’interface
 - Employer des intitulés descriptifs et compréhensibles sans jargon graphique dans les titres, le sommaire, les légendes et les textes accessibles. Pour le comparateur indépendant, parler d’« analyse des propositions par thème et candidat » ; pour les cartes budgétaires, parler de « répartition budgétaire par thème ». Les noms techniques internes peuvent rester dans le code.
+
+
+## Présentation du graphe de Kalman
+- Tracer la trajectoire filtrée et sa projection jusqu’à mai 2027 en traits continus, sans pointillés ni tirets pour les segments ou marqueurs projetés.
+- Conserver les enveloppes d’incertitude (intervalle indicatif à 95 %) autour de la projection.
+- Garder les repères calendaires et la distinction entre observations IFOP, valeurs filtrées et projections dans les infobulles.
