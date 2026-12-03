@@ -1,0 +1,51 @@
+{
+  "updated_at": "2026-12-03",
+  "source_id": "verian-presidentielle-2025-12",
+  "source_name": "Verian pour L’Hémicycle — notice officielle de la Commission des sondages",
+  "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf",
+  "methodology": "Terrain du 18 au 20 novembre 2025, échantillon de 1 000 répondants dont 938 inscrits sur les listes électorales ; base des exprimés pour l’hypothèse de référence : 696. Valeurs reprises de la page 6 de la notice officielle.",
+  "items": [
+    {
+      "candidate": "Jean-Luc Mélenchon",
+      "date": "2025-11-20",
+      "fieldwork_start": "2025-11-18",
+      "fieldwork_end": "2025-11-20",
+      "published_at": "2025-12-12",
+      "value": 12,
+      "institute": "Verian",
+      "hypothesis": "Scénario de référence — candidats testés dans la notice",
+      "source_id": "verian-presidentielle-2025-12",
+      "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf",
+      "sample_size": 938,
+      "expressed_base": 696
+    },
+    {
+      "candidate": "Raphaël Glucksmann",
+      "date": "2025-11-20",
+      "fieldwork_start": "2025-11-18",
+      "fieldwork_end": "2025-11-20",
+      "published_at": "2025-12-12",
+      "value": 13,
+      "institute": "Verian",
+      "hypothesis": "Scénario de référence — candidats testés dans la notice",
+      "source_id": "verian-presidentielle-2025-12",
+      "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf",
+      "sample_size": 938,
+      "expressed_base": 696
+    },
+    {
+      "candidate": "Édouard Philippe",
+      "date": "2025-11-20",
+      "fieldwork_start": "2025-11-18",
+      "fieldwork_end": "2025-11-20",
+      "published_at": "2025-12-12",
+      "value": 17,
+      "institute": "Verian",
+      "hypothesis": "Scénario de référence — candidats testés dans la notice",
+      "source_id": "verian-presidentielle-2025-12",
+      "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf",
+      "sample_size": 938,
+      "expressed_base": 696
+    }
+  ]
+}
