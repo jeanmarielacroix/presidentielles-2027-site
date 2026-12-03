@@ -17,7 +17,8 @@
       "source_id": "verian-presidentielle-2025-12",
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf",
       "sample_size": 938,
-      "expressed_base": 696
+      "expressed_base": 696,
+      "margin": "Pour la base de 696 exprimés : environ ±1,6 à ±3,8 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Jean-Luc Mélenchon",
@@ -31,7 +32,8 @@
       "source_id": "verian-presidentielle-2025-12",
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf",
       "sample_size": 938,
-      "expressed_base": 696
+      "expressed_base": 696,
+      "margin": "Pour la base de 696 exprimés : environ ±1,6 à ±3,8 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Marine Tondelier",
@@ -45,7 +47,8 @@
       "source_id": "verian-presidentielle-2025-12",
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf",
       "sample_size": 938,
-      "expressed_base": 696
+      "expressed_base": 696,
+      "margin": "Pour la base de 696 exprimés : environ ±1,6 à ±3,8 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Raphaël Glucksmann",
@@ -59,7 +62,8 @@
       "source_id": "verian-presidentielle-2025-12",
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf",
       "sample_size": 938,
-      "expressed_base": 696
+      "expressed_base": 696,
+      "margin": "Pour la base de 696 exprimés : environ ±1,6 à ±3,8 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Édouard Philippe",
@@ -73,7 +77,8 @@
       "source_id": "verian-presidentielle-2025-12",
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf",
       "sample_size": 938,
-      "expressed_base": 696
+      "expressed_base": 696,
+      "margin": "Pour la base de 696 exprimés : environ ±1,6 à ±3,8 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Bruno Retailleau",
@@ -87,7 +92,8 @@
       "source_id": "verian-presidentielle-2025-12",
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf",
       "sample_size": 938,
-      "expressed_base": 696
+      "expressed_base": 696,
+      "margin": "Pour la base de 696 exprimés : environ ±1,6 à ±3,8 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Nicolas Dupont-Aignan",
@@ -101,7 +107,8 @@
       "source_id": "verian-presidentielle-2025-12",
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf",
       "sample_size": 938,
-      "expressed_base": 696
+      "expressed_base": 696,
+      "margin": "Pour la base de 696 exprimés : environ ±1,6 à ±3,8 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Jordan Bardella",
@@ -115,7 +122,8 @@
       "source_id": "verian-presidentielle-2025-12",
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf",
       "sample_size": 938,
-      "expressed_base": 696
+      "expressed_base": 696,
+      "margin": "Pour la base de 696 exprimés : environ ±1,6 à ±3,8 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Éric Zemmour",
@@ -129,7 +137,8 @@
       "source_id": "verian-presidentielle-2025-12",
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf",
       "sample_size": 938,
-      "expressed_base": 696
+      "expressed_base": 696,
+      "margin": "Pour la base de 696 exprimés : environ ±1,6 à ±3,8 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Nathalie Arthaud",
@@ -144,7 +153,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf",
       "sample_size": 1451,
       "total_sample": 1531,
-      "expressed_base": 924
+      "expressed_base": 924,
+      "margin": "Marge variable selon score et base utile ; pour la base utile 924, environ ±1,4 à ±3,3 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Fabien Roussel",
@@ -159,7 +169,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf",
       "sample_size": 1451,
       "total_sample": 1531,
-      "expressed_base": 924
+      "expressed_base": 924,
+      "margin": "Marge variable selon score et base utile ; pour la base utile 924, environ ±1,4 à ±3,3 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Nicolas Dupont-Aignan",
@@ -174,7 +185,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf",
       "sample_size": 1451,
       "total_sample": 1531,
-      "expressed_base": 924
+      "expressed_base": 924,
+      "margin": "Marge variable selon score et base utile ; pour la base utile 924, environ ±1,4 à ±3,3 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Éric Zemmour",
@@ -189,7 +201,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf",
       "sample_size": 1451,
       "total_sample": 1531,
-      "expressed_base": 924
+      "expressed_base": 924,
+      "margin": "Marge variable selon score et base utile ; pour la base utile 924, environ ±1,4 à ±3,3 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Bruno Retailleau",
@@ -204,7 +217,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf",
       "sample_size": 1451,
       "total_sample": 1531,
-      "expressed_base": 924
+      "expressed_base": 924,
+      "margin": "Marge variable selon score et base utile ; pour la base utile 924, environ ±1,4 à ±3,3 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Jean-Luc Mélenchon",
@@ -219,7 +233,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf",
       "sample_size": 1451,
       "total_sample": 1531,
-      "expressed_base": 924
+      "expressed_base": 924,
+      "margin": "Marge variable selon score et base utile ; pour la base utile 924, environ ±1,4 à ±3,3 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Raphaël Glucksmann",
@@ -234,7 +249,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf",
       "sample_size": 1451,
       "total_sample": 1531,
-      "expressed_base": 924
+      "expressed_base": 924,
+      "margin": "Marge variable selon score et base utile ; pour la base utile 924, environ ±1,4 à ±3,3 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Édouard Philippe",
@@ -249,7 +265,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf",
       "sample_size": 1451,
       "total_sample": 1531,
-      "expressed_base": 924
+      "expressed_base": 924,
+      "margin": "Marge variable selon score et base utile ; pour la base utile 924, environ ±1,4 à ±3,3 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Jordan Bardella",
@@ -264,7 +281,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf",
       "sample_size": 1451,
       "total_sample": 1531,
-      "expressed_base": 924
+      "expressed_base": 924,
+      "margin": "Marge variable selon score et base utile ; pour la base utile 924, environ ±1,4 à ±3,3 points selon le score (notice, tableau des marges)."
     },
     {
       "candidate": "Nathalie Arthaud",
@@ -279,7 +297,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
       "sample_size": 1124,
       "total_sample": 1289,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1,8 à ±3,8 points selon le score (notice, niveau global)."
     },
     {
       "candidate": "Fabien Roussel",
@@ -294,7 +313,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
       "sample_size": 1124,
       "total_sample": 1289,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1,8 à ±3,8 points selon le score (notice, niveau global)."
     },
     {
       "candidate": "Jean-Luc Mélenchon",
@@ -309,7 +329,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
       "sample_size": 1124,
       "total_sample": 1289,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1,8 à ±3,8 points selon le score (notice, niveau global)."
     },
     {
       "candidate": "Raphaël Glucksmann",
@@ -324,7 +345,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
       "sample_size": 1124,
       "total_sample": 1289,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1,8 à ±3,8 points selon le score (notice, niveau global)."
     },
     {
       "candidate": "Marine Tondelier",
@@ -339,7 +361,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
       "sample_size": 1124,
       "total_sample": 1289,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1,8 à ±3,8 points selon le score (notice, niveau global)."
     },
     {
       "candidate": "Édouard Philippe",
@@ -354,7 +377,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
       "sample_size": 1124,
       "total_sample": 1289,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1,8 à ±3,8 points selon le score (notice, niveau global)."
     },
     {
       "candidate": "Bruno Retailleau",
@@ -369,7 +393,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
       "sample_size": 1124,
       "total_sample": 1289,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1,8 à ±3,8 points selon le score (notice, niveau global)."
     },
     {
       "candidate": "Nicolas Dupont-Aignan",
@@ -384,7 +409,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
       "sample_size": 1124,
       "total_sample": 1289,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1,8 à ±3,8 points selon le score (notice, niveau global)."
     },
     {
       "candidate": "Jordan Bardella",
@@ -399,7 +425,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
       "sample_size": 1124,
       "total_sample": 1289,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1,8 à ±3,8 points selon le score (notice, niveau global)."
     },
     {
       "candidate": "Éric Zemmour",
@@ -414,7 +441,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
       "sample_size": 1124,
       "total_sample": 1289,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1,8 à ±3,8 points selon le score (notice, niveau global)."
     },
     {
       "candidate": "Nathalie Arthaud",
@@ -429,7 +457,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
       "sample_size": 1396,
       "total_sample": 1501,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1 à ±3,1 points selon le score (notice, échantillon de 1 396 inscrits)."
     },
     {
       "candidate": "Fabien Roussel",
@@ -444,7 +473,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
       "sample_size": 1396,
       "total_sample": 1501,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1 à ±3,1 points selon le score (notice, échantillon de 1 396 inscrits)."
     },
     {
       "candidate": "Jean-Luc Mélenchon",
@@ -459,7 +489,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
       "sample_size": 1396,
       "total_sample": 1501,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1 à ±3,1 points selon le score (notice, échantillon de 1 396 inscrits)."
     },
     {
       "candidate": "Marine Tondelier",
@@ -474,7 +505,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
       "sample_size": 1396,
       "total_sample": 1501,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1 à ±3,1 points selon le score (notice, échantillon de 1 396 inscrits)."
     },
     {
       "candidate": "Raphaël Glucksmann",
@@ -489,7 +521,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
       "sample_size": 1396,
       "total_sample": 1501,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1 à ±3,1 points selon le score (notice, échantillon de 1 396 inscrits)."
     },
     {
       "candidate": "Édouard Philippe",
@@ -504,7 +537,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
       "sample_size": 1396,
       "total_sample": 1501,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1 à ±3,1 points selon le score (notice, échantillon de 1 396 inscrits)."
     },
     {
       "candidate": "Dominique de Villepin",
@@ -519,7 +553,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
       "sample_size": 1396,
       "total_sample": 1501,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1 à ±3,1 points selon le score (notice, échantillon de 1 396 inscrits)."
     },
     {
       "candidate": "Bruno Retailleau",
@@ -534,7 +569,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
       "sample_size": 1396,
       "total_sample": 1501,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1 à ±3,1 points selon le score (notice, échantillon de 1 396 inscrits)."
     },
     {
       "candidate": "Nicolas Dupont-Aignan",
@@ -549,7 +585,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
       "sample_size": 1396,
       "total_sample": 1501,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1 à ±3,1 points selon le score (notice, échantillon de 1 396 inscrits)."
     },
     {
       "candidate": "Jordan Bardella",
@@ -564,7 +601,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
       "sample_size": 1396,
       "total_sample": 1501,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1 à ±3,1 points selon le score (notice, échantillon de 1 396 inscrits)."
     },
     {
       "candidate": "Éric Zemmour",
@@ -579,7 +617,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
       "sample_size": 1396,
       "total_sample": 1501,
-      "expressed_base": null
+      "expressed_base": null,
+      "margin": "±1 à ±3,1 points selon le score (notice, échantillon de 1 396 inscrits)."
     },
     {
       "candidate": "Nathalie Arthaud",
@@ -594,7 +633,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10023-pres-odoxa-25-novembre.pdf",
       "sample_size": 1206,
       "total_sample": 1300,
-      "expressed_base": 874
+      "expressed_base": 874,
+      "margin": "±1,5 à ±3,5 points selon le score (rapport de l'institut, base 874)."
     },
     {
       "candidate": "Fabien Roussel",
@@ -609,7 +649,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10023-pres-odoxa-25-novembre.pdf",
       "sample_size": 1206,
       "total_sample": 1300,
-      "expressed_base": 874
+      "expressed_base": 874,
+      "margin": "±1,5 à ±3,5 points selon le score (rapport de l'institut, base 874)."
     },
     {
       "candidate": "Jean-Luc Mélenchon",
@@ -624,7 +665,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10023-pres-odoxa-25-novembre.pdf",
       "sample_size": 1206,
       "total_sample": 1300,
-      "expressed_base": 874
+      "expressed_base": 874,
+      "margin": "±1,5 à ±3,5 points selon le score (rapport de l'institut, base 874)."
     },
     {
       "candidate": "Marine Tondelier",
@@ -639,7 +681,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10023-pres-odoxa-25-novembre.pdf",
       "sample_size": 1206,
       "total_sample": 1300,
-      "expressed_base": 874
+      "expressed_base": 874,
+      "margin": "±1,5 à ±3,5 points selon le score (rapport de l'institut, base 874)."
     },
     {
       "candidate": "Raphaël Glucksmann",
@@ -654,7 +697,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10023-pres-odoxa-25-novembre.pdf",
       "sample_size": 1206,
       "total_sample": 1300,
-      "expressed_base": 874
+      "expressed_base": 874,
+      "margin": "±1,5 à ±3,5 points selon le score (rapport de l'institut, base 874)."
     },
     {
       "candidate": "Édouard Philippe",
@@ -669,7 +713,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10023-pres-odoxa-25-novembre.pdf",
       "sample_size": 1206,
       "total_sample": 1300,
-      "expressed_base": 874
+      "expressed_base": 874,
+      "margin": "±1,5 à ±3,5 points selon le score (rapport de l'institut, base 874)."
     },
     {
       "candidate": "Bruno Retailleau",
@@ -684,7 +729,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10023-pres-odoxa-25-novembre.pdf",
       "sample_size": 1206,
       "total_sample": 1300,
-      "expressed_base": 874
+      "expressed_base": 874,
+      "margin": "±1,5 à ±3,5 points selon le score (rapport de l'institut, base 874)."
     },
     {
       "candidate": "Nicolas Dupont-Aignan",
@@ -699,7 +745,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10023-pres-odoxa-25-novembre.pdf",
       "sample_size": 1206,
       "total_sample": 1300,
-      "expressed_base": 874
+      "expressed_base": 874,
+      "margin": "±1,5 à ±3,5 points selon le score (rapport de l'institut, base 874)."
     },
     {
       "candidate": "Jordan Bardella",
@@ -714,7 +761,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10023-pres-odoxa-25-novembre.pdf",
       "sample_size": 1206,
       "total_sample": 1300,
-      "expressed_base": 874
+      "expressed_base": 874,
+      "margin": "±1,5 à ±3,5 points selon le score (rapport de l'institut, base 874)."
     },
     {
       "candidate": "Éric Zemmour",
@@ -729,7 +777,8 @@
       "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10023-pres-odoxa-25-novembre.pdf",
       "sample_size": 1206,
       "total_sample": 1300,
-      "expressed_base": 874
+      "expressed_base": 874,
+      "margin": "±1,5 à ±3,5 points selon le score (rapport de l'institut, base 874)."
     },
     {
       "candidate": "Nathalie Arthaud",
@@ -920,7 +969,8 @@
       "expressed_base": 924,
       "hypothesis": "Hypothèse 1 — scénario de référence publié (page 19)",
       "notice_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf",
-      "methodology": "Enquête en ligne par quotas ; 1 451 inscrits sur les listes électorales. Effectif utile pondéré annoncé pour le scénario 1 : 924."
+      "methodology": "Enquête en ligne par quotas ; 1 451 inscrits sur les listes électorales. Effectif utile pondéré annoncé pour le scénario 1 : 924.",
+      "margin": "Marge variable selon score et base utile ; pour la base utile 924, environ ±1,4 à ±3,3 points selon le score (notice, tableau des marges)."
     },
     {
       "id": "toluna-presidentielle-2025-10",
@@ -934,7 +984,8 @@
       "expressed_base": null,
       "hypothesis": "Hypothèse 1 — Édouard Philippe et Jordan Bardella (page 21)",
       "notice_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
-      "methodology": "Enquête en ligne par quotas ; 1 289 répondants dont 1 124 inscrits sur les listes électorales. La notice ne donne pas une base d’exprimés distincte pour chaque scénario."
+      "methodology": "Enquête en ligne par quotas ; 1 289 répondants dont 1 124 inscrits sur les listes électorales. La notice ne donne pas une base d’exprimés distincte pour chaque scénario.",
+      "margin": "±1,8 à ±3,8 points selon le score (notice, niveau global)."
     },
     {
       "id": "elabe-presidentielle-2025-11",
@@ -948,7 +999,8 @@
       "expressed_base": null,
       "hypothesis": "Configuration 1 publiée — scénario Q3 (page 6)",
       "notice_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
-      "methodology": "Enquête en ligne par quotas ; 1 501 personnes dont 1 396 inscrits. Cinq configurations distinctes ont été testées ; seule la configuration 1 est intégrée ici et reste identifiée comme telle."
+      "methodology": "Enquête en ligne par quotas ; 1 501 personnes dont 1 396 inscrits. Cinq configurations distinctes ont été testées ; seule la configuration 1 est intégrée ici et reste identifiée comme telle.",
+      "margin": "±1 à ±3,1 points selon le score (notice, échantillon de 1 396 inscrits)."
     },
     {
       "id": "odoxa-presidentielle-2025-11",
@@ -963,7 +1015,8 @@
       "hypothesis": "Hypothèse 1 — Édouard Philippe candidat (page 24 du rapport)",
       "notice_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10023-pres-odoxa-25-novembre.pdf",
       "report_url": "https://www.odoxa.fr/wp-content/uploads/2025/11/Barometre-Politique-Odoxa-Novembre-2025.pdf",
-      "methodology": "Enquête en ligne par quotas ; 1 300 répondants dont 1 206 inscrits. Base des intentions de vote exprimées pour l’hypothèse 1 : 874."
+      "methodology": "Enquête en ligne par quotas ; 1 300 répondants dont 1 206 inscrits. Base des intentions de vote exprimées pour l’hypothèse 1 : 874.",
+      "margin": "±1,5 à ±3,5 points selon le score (rapport de l'institut, base 874)."
     },
     {
       "id": "verian-presidentielle-2025-12",
@@ -977,7 +1030,8 @@
       "expressed_base": 696,
       "hypothesis": "Hypothèse 1 — scénario de référence (page 6)",
       "notice_url": "https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf",
-      "methodology": "Enquête en ligne par quotas ; 1 000 répondants dont 938 inscrits. Base des intentions exprimées : 696."
+      "methodology": "Enquête en ligne par quotas ; 1 000 répondants dont 938 inscrits. Base des intentions exprimées : 696.",
+      "margin": "Pour la base de 696 exprimés : environ ±1,6 à ±3,8 points selon le score (notice, tableau des marges)."
     }
   ]
 }
