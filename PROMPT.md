@@ -211,3 +211,10 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - La notice IFOP / LCI 10351 du 3 novembre 2026 est déjà intégrée : quatre hypothèses, 43 résultats, bases exprimées 956, 943, 944 et 955.
 - Autoriser explicitement les totaux de 99,5 % lorsqu'ils résultent de l'arrondi publié (tolérance de la notice), sans renormaliser les scores ni inventer une valeur manquante.
 - Les intervalles de confiance généraux de la notice ne doivent pas être convertis en marges individuelles par candidat.
+
+
+## Couverture complète Elabe 10375 — novembre 2026
+- La notice Elabe 10375 contient six configurations de premier tour Q3 à Q8, archivées séparément (68 résultats au total).
+- Bases exprimées utiles : Q3 1 050, Q4 1 028, Q5 1 046, Q6 1 046, Q7 1 048, Q8 1 076.
+- Les marges annoncées sont générales (1,1 à 3,5 points selon score et effectif) ; ne pas fabriquer de marges individuelles.
+- Les valeurs des tableaux « Résultats publiés » des pages 7 à 9 sont conservées exactement ; chaque scénario totalise 100 %.
