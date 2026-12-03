@@ -3,7 +3,7 @@
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_START -->
 ## Synthèse courante de l’archive des intentions de vote
 
-État des données : **42 sources distinctes et 1 647 observations** (mise à jour des données : 2026-12-03).
+État des données : **43 sources distinctes et 1 698 observations** (mise à jour des données : 2026-12-03).
 
 | Mois de publication | Sources distinctes | Observations |
 |---|---:|---:|
@@ -11,6 +11,7 @@
 | 2025-10 | 2 | 19 |
 | 2025-11 | 2 | 21 |
 | 2025-12 | 1 | 9 |
+| 2026-05 | 1 | 51 |
 | 2026-06 | 3 | 179 |
 | 2026-07 | 3 | 86 |
 | 2026-08 | 4 | 203 |
@@ -18,7 +19,7 @@
 | 2026-10 | 11 | 460 |
 | 2026-11 | 4 | 97 |
 | 2026-12 | 1 | 56 |
-| **Total** | **42** | **1 647** |
+| **Total** | **43** | **1 698** |
 
 Les volumes sont recalculés depuis `data/sondages-archives.json` en comptant les `source_id` distincts. Les instantanés plus anciens conservés dans ce document sont historiques et ne remplacent pas cette synthèse.
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_END -->
@@ -793,3 +794,20 @@ Les huit hypothèses totalisent 100 %. Les candidats RN restent distincts selon 
 
 - Terrain : 27–28 mai 2026 ; diffusion annoncée : 1er juin 2026 à 18 h.
 - Notice officielle : [Commission des sondages — notice 10195](https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf).
+
+
+## Intégration Toluna Harris Interactive 10192 — 29 mai 2026
+
+La notice officielle 10192 contient cinq hypothèses d'intentions de vote au premier tour. Terrain du 25 au 27 mai 2026 ; échantillon de 2 068 personnes, dont 1 744 inscrites sur les listes électorales. **51 résultats numériques** sont intégrés depuis les tableaux de résultats par hypothèse. La notice ne donne pas les bases exprimées propres à chaque hypothèse dans ces tableaux : `expressed_base` reste non renseigné. La marge d'erreur globale annoncée varie de ±1,4 à ±3,1 points selon le score.
+
+| Hypothèse | Résultats intégrés |
+|---|---:|
+| Philippe + Attal | 11 |
+| Philippe + Bardella | 10 |
+| Attal + Bardella | 10 |
+| Philippe + Le Pen | 10 |
+| Attal + Le Pen | 10 |
+
+Les cinq hypothèses totalisent chacune 100 %. Les six duels de second tour, les évolutions et les tableaux de reports de voix sont exclus de la série du premier tour.
+
+- Notice officielle : [Commission des sondages — notice 10192](https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf).
