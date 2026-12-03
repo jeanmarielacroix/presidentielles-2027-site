@@ -241,3 +241,7 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Verian 10407 / Le Figaro Magazine : baromètre de confiance et d'opinion, sans question d'intention de vote ; ne pas intégrer ses scores à l'archive des intentions de vote.
 
 - Une notice doit avoir un seul identifiant source canonique. Avant chaque import, comparer les couples (hypothèse, candidat, valeur) avec les sources existantes ; ne pas créer un second source_id pour des scénarios déjà archivés sous un autre identifiant de la même notice.
+
+
+## Marge d'incertitude — OpinionWay 10406
+- La notice 10406 présente des marges à 95 % pour les bases de 912 et 632, mais les résultats publiés des candidats portent sur 578 votes exprimés. Ne pas appliquer les marges des bases 912 ou 632 à la base 578 ; signaler l'absence de marge publiée pour cette base et ne pas extrapoler de marge individuelle.
