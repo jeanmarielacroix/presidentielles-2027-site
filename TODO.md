@@ -101,7 +101,7 @@ Mise à jour : 3 décembre 2026
 - [x] Extraire les cinq hypothèses de premier tour de Toluna 10305 depuis le rapport officiel : 51 résultats intégrés ; bases utiles propres aux hypothèses laissées non renseignées faute de valeur vérifiée.
 - [x] Intégrer Odoxa 10310 depuis le rapport officiel : deux hypothèses (Philippe / Attal), 20 résultats, bases utiles 7 599 et 7 374.
 - [ ] Réconcilier la liste exhaustive des notices de la Commission avec les `source_id` réellement présents ; distinguer explicitement « notice repérée », « PDF vérifié », « hypothèses extraites » et « intégration validée ».
-- [ ] Actualiser automatiquement les compteurs du rapport d'audit à partir du JSON pour éviter les instantanés contradictoires.
+- [x] Générer automatiquement la synthèse courante du rapport d'audit depuis le JSON et vérifier sa fraîcheur en CI via `scripts/update_poll_archive_summary.py --check`.
 
 - [x] Déclarer Toluna 10305 dans le registre de provenance généré par `.github/workflows/pages.yml`.
 - [x] Déclarer Odoxa 10310 dans le registre de provenance généré par `.github/workflows/pages.yml`.
@@ -122,3 +122,4 @@ Mise à jour : 3 décembre 2026
 - [x] Recalculer l'archive après l'intégration d'Ifop 10242 : 33 sources distinctes et 1 203 observations ; août 2026 compte deux sources et 130 observations.
 - [x] Intégrer Toluna Harris Interactive 10239 (24 août 2026) : cinq hypothèses de premier tour, 51 résultats numériques ; ne pas déduire les bases exprimées par scénario, absentes des tableaux.
 - [x] Recalculer l'archive après l'intégration de Toluna 10239 : 34 sources distinctes et 1 254 observations ; août 2026 compte trois sources et 181 observations.
+- [x] Classer les notices de contexte sans intentions de vote (10246a, 10238, 10237, 10236, 10235, 10234 et 10233) hors de la série historique des scores.
