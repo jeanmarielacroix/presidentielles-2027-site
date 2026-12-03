@@ -478,6 +478,19 @@ def validate_archive():
             if any(not row.get("margin") or f"#page={page}" not in str(row.get("source_url") or "") for row in rows):
                 errors.append(f"Cluster17 novembre 2026 : marge ou lien de page absent ({hypothesis})")
 
+        opinionway_dec2_source = "opinionway-presidentielle-2026-12-02"
+        opinionway_dec2_items = [row for row in items if row.get("source_id") == opinionway_dec2_source]
+        if len(opinionway_dec2_items) != 14:
+            errors.append("OpinionWay / RCF-La Vie 2 décembre 2026 : 14 candidatures de premier tour attendues")
+        if len({row.get("hypothesis") for row in opinionway_dec2_items}) != 1:
+            errors.append("OpinionWay / RCF-La Vie 2 décembre 2026 : une seule hypothèse de premier tour attendue")
+        if any(row.get("expressed_base") != 578 for row in opinionway_dec2_items):
+            errors.append("OpinionWay / RCF-La Vie 2 décembre 2026 : base des votes exprimés (578) incohérente")
+        if abs(sum(row.get("value", 0) for row in opinionway_dec2_items) - 100) > 0.01:
+            errors.append("OpinionWay / RCF-La Vie 2 décembre 2026 : scores publiés non totalisés à 100 %")
+        if any("#page=10" not in str(row.get("source_url") or "") or "10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf" not in str(row.get("source_url") or "") for row in opinionway_dec2_items):
+            errors.append("OpinionWay / RCF-La Vie 2 décembre 2026 : lien vers le tableau primaire absent")
+
         opinionway_nov26_source = "opinionway-presidentielle-2026-11-26"
         opinionway_nov26_items = [row for row in items if row.get("source_id") == opinionway_nov26_source]
         if len(opinionway_nov26_items) != 15:
