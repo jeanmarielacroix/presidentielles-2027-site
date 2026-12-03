@@ -521,7 +521,7 @@ def validate_archive():
         if len(opinionway_nov12_text) != 1 or opinionway_nov12_text[0].get("candidate") != "Karim Bouamrane" or opinionway_nov12_text[0].get("value_display") != "<1 %":
             errors.append("OpinionWay novembre 2026 : valeur « <1 % » de Karim Bouamrane doit rester textuelle")
         for hypothesis, rows in opinionway_nov12_groups.items():
-            if abs(sum(row.get("value", 0) for row in rows) - 100) > 0.01:
+            if abs(sum(row.get("value", 0) or 0 for row in rows) - 100) > 0.01:
                 errors.append(f"OpinionWay novembre 2026 : total numérique incohérent ({hypothesis})")
 
         yougov_nov19_source = "yougov-presidentielle-2026-11-19"
