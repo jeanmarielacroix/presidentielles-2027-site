@@ -34,7 +34,7 @@ else:
         r'id="pageGenerated".*?data/build-info\.json',
     )
     require(
-        "historique : filtres de période des archives par date de publication",
+        "historique : filtres de période appliqués aux observations IFOP",
         r'archiveDateFrom.*?archiveDateTo.*?p\.date>=selectedDateFrom.*?p\.date<=selectedDateTo',
     )
 
@@ -47,8 +47,16 @@ else:
         r'pts=s\.points\.filter\(.*?p\.date>="2026-11-01"',
     )
     require(
-        "historique : archives limitées au 1er novembre 2026 et après",
-        r'archivePoints=.*?p\.date>="2026-11-01"',
+        "historique : périmètre explicitement limité à IFOP et à l’offre élargie",
+        r'Institut : IFOP.*?offre élargie.*?notice IFOP, page 8',
+    )
+    require(
+        "historique : points IFOP observés reliés entre eux",
+        r'if\(pts\.length>1\)out\+=[\s\S]*?Intentions IFOP observées reliées',
+    )
+    require(
+        "historique : filtre de Kalman recalculé sur les seules observations IFOP",
+        r'Filtre de Kalman scalaire[\s\S]*?for\(let i=1;i<pts\.length;i\+\+\)',
     )
     require(
         "historique : traits affinés pour le lissage et la projection",
@@ -56,8 +64,8 @@ else:
     )
 
     require(
-        "historique : archive Verian distincte des observations IFOP",
-        r'(?=.*data/sondages-archives\.json)(?=.*archivePoints.*?archivePoints\.forEach)',
+        "historique : les archives multi-instituts ne sont pas injectées dans la série IFOP",
+        r'const archivePoints=\[\];[\s\S]*?observedDates=.*?ordered\.flatMap',
     )
     require(
         "classement des candidats : score IFOP décroissant",
@@ -131,4 +139,4 @@ if errors:
         print(f"  - {error}")
     raise SystemExit(1)
 
-print("VISUALISATIONS OK : 18 contrats de non-régression vérifiés.")
+print("VISUALISATIONS OK : 20 contrats de non-régression vérifiés.")
