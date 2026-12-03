@@ -457,3 +457,20 @@ La notice officielle 10284 confirme dix hypothèses d'intentions de vote au prem
 Les dix hypothèses totalisent chacune 100 % sur les valeurs publiées. Les questions de contexte (intention d'aller voter, reconstitution de votes antérieurs) ne sont pas ajoutées à la série d'intentions de vote.
 
 - Notice officielle : [Commission des sondages — notice 10284](https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-v6-ifop-30-septembre.pdf).
+
+
+## État consolidé après intégration de la notice 10284 — 3 décembre 2026
+
+Le recalcul direct de `data/sondages-archives.json` donne **30 sources distinctes et 1 022 observations**. Septembre 2026 compte désormais neuf sources et 405 observations ; octobre 2026 compte onze sources et 460 observations.
+
+| Période de publication | Sources distinctes | Observations |
+|---|---:|---:|
+| Septembre 2025 | 1 | 10 |
+| Octobre 2025 | 2 | 19 |
+| Novembre 2025 | 2 | 21 |
+| Décembre 2025 | 1 | 9 |
+| Septembre 2026 | 9 | 405 |
+| Octobre 2026 | 11 | 460 |
+| Novembre 2026 | 3 | 42 |
+| Décembre 2026 | 1 | 56 |
+| **Total** | **30** | **1 022** |
