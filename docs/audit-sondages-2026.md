@@ -34,7 +34,7 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Octobre | 10338 — 24 octobre | Ipsos BVA / Le Parisien | Intégrée : quatre hypothèses de premier tour, 42 résultats ; bases exprimées 1 057, 1 060, 1 048 et 1 069 |
 | Octobre | 10339 — 26 octobre | Cluster17 / Politico | Intégrée : trois hypothèses de premier tour, 31 observations publiées, bases utiles 1 920, 1 889 et 1 917 (pages 18 à 20) |
 | Novembre | 10351 — 3 novembre | IFOP / LCI | À intégrer après extraction des hypothèses |
-| Novembre | 10362 — 9 novembre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
+| Novembre | 10362 — 9 novembre | Toluna Harris Interactive / M6, RTL | Intégrée : cinq hypothèses de premier tour, 55 résultats numériques ; bases exprimées 1 370, 1 367, 1 351, 1 339 et 1 336 |
 | Novembre | 10375 — 14 novembre | Elabe / BFMTV, La Tribune Dimanche | Intégrée : première configuration Q3 |
 | Novembre | 10384 — 18 novembre | IFOP-Fiducial / TF1-LCI, Le Figaro, Sud Radio | Intégrée : hypothèse élargie avec Teddy Riner |
 | Novembre | 10392 — 20 novembre | IFOP / Sud Radio | À intégrer après extraction des hypothèses |
@@ -54,7 +54,7 @@ Les identifiants et intitulés sont issus du registre officiel de la Commission.
 
 ## État quantifié de l'archive — recalcul du 3 décembre 2026
 
-Le recalcul direct de `data/sondages-archives.json` après les dernières intégrations donne **34 sources distinctes et 1 305 observations** : six enquêtes de 2025 (59 observations) et 28 enquêtes de 2026 (1 246 observations). Chaque hypothèse est conservée comme un groupe autonome ; les personnes non testées restent absentes et ne reçoivent aucun score nul.
+Le recalcul direct de `data/sondages-archives.json` après les dernières intégrations donne **35 sources distinctes et 1 360 observations** : six enquêtes de 2025 (59 observations) et 29 enquêtes de 2026 (1 301 observations). Chaque hypothèse est conservée comme un groupe autonome ; les personnes non testées restent absentes et ne reçoivent aucun score nul.
 
 | Période de publication | Sources intégrées | Observations |
 |---|---:|---:|
@@ -65,9 +65,9 @@ Le recalcul direct de `data/sondages-archives.json` après les dernières intég
 | Août 2026 | 3 | 181 |
 | Septembre 2026 | 10 | 507 |
 | Octobre 2026 | 11 | 460 |
-| Novembre 2026 | 3 | 42 |
+| Novembre 2026 | 4 | 97 |
 | Décembre 2026 | 1 | 56 |
-| **Total** | **34** | **1 305** |
+| **Total** | **35** | **1 360** |
 
 La notice Ipsos BVA 10250 est désormais complète : six hypothèses de premier tour et 62 observations. Les bases exprimées sont 1 020, 1 005, 999, 1 004, 992 et 979 ; les marges individuelles sont conservées. Les cinq hypothèses ajoutées totalisent chacune 100 %.
 
@@ -630,3 +630,24 @@ Les six hypothèses de premier tour sont archivées séparément. La première h
 - Les tirets et candidats non testés ne sont pas convertis en zéros.
 
 Sources primaires : [rapport complet Ipsos BVA / CESI / Le Parisien](https://www.ipsos.com/sites/default/files/ct/news/documents/2026-09/presidentielle-2027-intention-vote-ipsos-bva-cesi-le-parisien-09-26-rapport-complet.pdf) ; [notice 10250 — Commission des sondages](https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf).
+
+
+## Intégration complète — Toluna Harris Interactive 10362, 9 novembre 2026
+
+La notice 10362 contient cinq hypothèses de premier tour, archivées séparément à partir du récapitulatif et des tableaux détaillés des pages 37, 39, 41, 44 et 47. **55 résultats numériques** sont intégrés. Les bases exprimées sont respectivement **1 370, 1 367, 1 351, 1 339 et 1 336** ; chaque scénario totalise 100 %.
+
+| Hypothèse | Candidats testés | Base exprimée | Page de résultats |
+|---|---:|---:|---:|
+| Édouard Philippe, Dominique de Villepin et David Lisnard | 12 | 1 370 | 37 |
+| Gabriel Attal, Dominique de Villepin et David Lisnard | 12 | 1 367 | 39 |
+| Gabriel Attal et Édouard Philippe | 11 | 1 351 | 41 |
+| Édouard Philippe candidat unique du centre | 10 | 1 339 | 44 |
+| Gabriel Attal candidat unique du centre | 10 | 1 336 | 47 |
+
+- Terrain : 3–5 novembre 2026 ; publication : 9 novembre 2026.
+- Échantillon : 2 436 personnes, dont 2 101 inscrites sur les listes électorales.
+- Méthode : questionnaire en ligne, quotas et redressement selon sexe, âge, catégorie socioprofessionnelle, région et comportement électoral antérieur.
+- Marge d'erreur globale annoncée : ±1,4 à ±2,9 points selon le score. Aucune marge individuelle par candidat n'est publiée ; aucune n'a été fabriquée.
+- Les duels de second tour, les évolutions historiques et les questions contextuelles sont exclus de l'archive du premier tour.
+
+Source primaire : [notice 10362 — Commission des sondages](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf).
