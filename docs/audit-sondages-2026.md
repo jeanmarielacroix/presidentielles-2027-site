@@ -52,27 +52,24 @@ Les identifiants et intitulés sont issus du registre officiel de la Commission.
 - 10284 (30 septembre, IFOP, baromètre de l'élection V6) et 10327 (20 octobre, IFOP, baromètre de l'élection V7) : distinguer intentions de vote et autres indicateurs du baromètre.
 - 10309 (14 octobre, IFOP) : identifier précisément l'objet de l'enquête avant toute intégration.
 
-## État quantifié de l'archive
+## État quantifié de l'archive — recalcul du 3 décembre 2026
 
-Au 3 décembre 2026, `data/sondages-archives.json` contient **19 enquêtes enregistrées et 462 observations**, réparties entre six enquêtes de 2025 (59 observations) et treize enquêtes de 2026 (403 observations).
+Le recalcul direct de `data/sondages-archives.json` après les dernières intégrations donne **34 sources distinctes et 1 305 observations** : six enquêtes de 2025 (59 observations) et 28 enquêtes de 2026 (1 246 observations). Chaque hypothèse est conservée comme un groupe autonome ; les personnes non testées restent absentes et ne reçoivent aucun score nul.
 
-| Période de publication | Enquêtes intégrées | Observations |
+| Période de publication | Sources intégrées | Observations |
 |---|---:|---:|
 | Septembre 2025 | 1 | 10 |
 | Octobre 2025 | 2 | 19 |
 | Novembre 2025 | 2 | 21 |
 | Décembre 2025 | 1 | 9 |
-| Septembre 2026 | 6 | 208 |
-| Octobre 2026 | 3 | 97 |
+| Août 2026 | 3 | 181 |
+| Septembre 2026 | 10 | 507 |
+| Octobre 2026 | 11 | 460 |
 | Novembre 2026 | 3 | 42 |
 | Décembre 2026 | 1 | 56 |
-| **Total** | **19** | **462** |
+| **Total** | **34** | **1 305** |
 
-Les six enquêtes de septembre 2026 sont Cluster17 / Le Point (10251, trois hypothèses, 34 observations), Ipsos BVA / Le Parisien (10250, première hypothèse seulement, 11 observations), OpinionWay / JDD (10252, trois hypothèses, 28 observations), OpinionWay / CNews (10260, trois hypothèses, 37 observations), YouGov / Le HuffPost (10270, six hypothèses, 68 observations) et Cluster17 / Politico (10273, trois hypothèses, 30 observations). Les trois enquêtes d'octobre intégrées sont YouGov / Le HuffPost (10323, cinq hypothèses, 55 observations), Cluster17 / Politico (10339, trois hypothèses, 31 observations) et Ipsos BVA / Le Parisien (10338, première hypothèse sur quatre, 11 observations). Les trois vagues de novembre intégrées sont Elabe (10375, 11 observations), IFOP-Fiducial (10384, 15 observations) et Cluster17 (10404, 16 observations). La vague IFOP du 1er décembre (10405) contient six hypothèses distinctes et 56 observations.
-
-**Deux enquêtes d'octobre 2026 sont intégrées ; les autres notices du mois restent à qualifier ou à extraire.** Les notices 10270 et 10273 sont maintenant extraites directement depuis les PDF officiels de la Commission. Pour YouGov, les pourcentages publiés sont entiers et les totaux de certains scénarios varient de 98 à 102 % en raison des arrondis ; les valeurs sont conservées telles quelles, sans normalisation artificielle. Pour Cluster17, les valeurs redressées sont publiées au dixième et les trois scénarios totalisent 100 %.
-
-La suite doit prioriser les enquêtes comparables d'octobre (10305, 10310, 10319, 10323, 10324, 10332, 10333, 10338, 10339), puis qualifier les autres notices de septembre, novembre et décembre. Les notices de novembre et décembre encore absentes du registre doivent ensuite être qualifiées. Ne pas combler les lacunes par des valeurs secondaires non vérifiées.
+La notice Ipsos BVA 10250 est désormais complète : six hypothèses de premier tour et 62 observations. Les bases exprimées sont 1 020, 1 005, 999, 1 004, 992 et 979 ; les marges individuelles sont conservées. Les cinq hypothèses ajoutées totalisent chacune 100 %.
 
 ## Sources primaires consultées
 
