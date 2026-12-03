@@ -546,3 +546,41 @@ Le recalcul direct de `data/sondages-archives.json` donne **32 sources distincte
 | Novembre 2026 | 3 | 42 |
 | Décembre 2026 | 1 | 56 |
 | **Total** | **32** | **1 138** |
+
+
+## Intégration Ifop-Fiducial 10242 — vague 5 — 3 décembre 2026
+
+La notice officielle 10242 confirme sept hypothèses d'intentions de vote au premier tour. Terrain du 24 au 25 août 2026 ; échantillon de 1 800 adultes, dont 1 598 inscrits sur les listes électorales. **65 résultats numériques** sont intégrés depuis les tableaux « Résultats publiés ». Les bases exprimées parmi les inscrits (1 188, 1 158, 1 141, 1 176, 1 144, 1 122 et 1 100) et les bases des certains d'aller voter (930, 920, 909, 925, 898, 889 et 872) restent distinctes par hypothèse.
+
+| Hypothèse | Base exprimée (inscrits) | Base exprimée (certains d'aller voter) | Résultats |
+|---|---:|---:|---:|
+| Philippe + Attal | 1 188 | 930 | 11 |
+| Philippe seul | 1 158 | 920 | 10 |
+| Attal seul | 1 141 | 909 | 10 |
+| Philippe + Glucksmann | 1 176 | 925 | 8 |
+| Attal + Glucksmann | 1 144 | 898 | 8 |
+| Philippe + Hollande | 1 122 | 889 | 8 |
+| Bruno Le Maire candidat du bloc central | 1 100 | 872 | 10 |
+
+Les sept hypothèses totalisent chacune 100 % sur les valeurs publiées. Les scénarios de second tour sont exclus. Les marges ne sont pas extrapolées candidat par candidat à partir du tableau générique.
+
+- Terrain : 24–25 août 2026 ; publication : 26 août 2026.
+- Notice officielle : [Commission des sondages — notice 10242](https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf).
+
+
+## État consolidé après intégration de la notice 10242 — 3 décembre 2026
+
+Le recalcul direct de `data/sondages-archives.json` donne **33 sources distinctes et 1 203 observations**. Août 2026 compte deux sources et 130 observations ; septembre 2026 dix sources et 456 observations ; octobre 2026 onze sources et 460 observations.
+
+| Période de publication | Sources distinctes | Observations |
+|---|---:|---:|
+| Septembre 2025 | 1 | 10 |
+| Octobre 2025 | 2 | 19 |
+| Novembre 2025 | 2 | 21 |
+| Décembre 2025 | 1 | 9 |
+| Août 2026 | 2 | 130 |
+| Septembre 2026 | 10 | 456 |
+| Octobre 2026 | 11 | 460 |
+| Novembre 2026 | 3 | 42 |
+| Décembre 2026 | 1 | 56 |
+| **Total** | **33** | **1 203** |
