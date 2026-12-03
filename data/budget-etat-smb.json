@@ -146,8 +146,8 @@
     "comparison": "Valeurs comparées à fin de mois identique. 2026 est disponible jusqu’à octobre.",
     "series": [
       {
-        "2025": -17.3,
-        "2026": -9.7,
+        "2025": -17.291,
+        "2026": -9.724,
         "month": 1,
         "label": "Janv.",
         "source_url": "https://www.budget.gouv.fr/documentation/file-download/32267#page=3"
