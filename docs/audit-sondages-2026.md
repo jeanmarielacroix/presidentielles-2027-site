@@ -508,3 +508,23 @@ Le recalcul direct de `data/sondages-archives.json` donne **31 sources distincte
 | Novembre 2026 | 3 | 42 |
 | Décembre 2026 | 1 | 56 |
 | **Total** | **31** | **1 073** |
+
+
+## Intégration Elabe 10245 — 3 décembre 2026
+
+La notice officielle 10245 confirme six configurations d'intentions de vote au premier tour, présentées dans un ordre aléatoire. Terrain du 26 au 28 août 2026 ; échantillon de 1 501 personnes en France métropolitaine, dont 1 378 inscrites sur les listes électorales. **65 résultats numériques** sont intégrés depuis les tableaux « Publié ». La notice ne donne pas de base exprimée propre à chaque configuration dans ces tableaux : le champ `expressed_base` reste donc non renseigné, sans déduction à partir de l'échantillon global.
+
+| Configuration | Résultats intégrés |
+|---|---:|
+| Glucksmann + Philippe + de Villepin | 11 |
+| Glucksmann + Attal + de Villepin | 11 |
+| Hollande + Philippe + Lisnard | 11 |
+| Ruffin + Hollande + Attal + Lisnard | 11 |
+| Faure + Philippe + de Villepin | 11 |
+| Glucksmann + Attal + Philippe | 10 |
+
+Les six configurations totalisent chacune 100 % sur les valeurs publiées. Les quatre configurations de second tour ne sont pas ajoutées à l'historique du premier tour.
+
+- Terrain : 26–28 août 2026 ; première publication : 29 août 2026 à 20 h.
+- Marge d'erreur annoncée : ±1,4 à ±3,1 points selon le score.
+- Notice officielle : [Commission des sondages — notice 10245](https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf).
