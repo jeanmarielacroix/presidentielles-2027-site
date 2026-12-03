@@ -880,3 +880,16 @@ Source primaire : [notice Verian 10407 — 2 décembre 2026](https://www.commiss
 ## Déduplication de la notice IFOP-Fiducial 10405 — 4 décembre 2026
 
 Un audit croisé des clés source a révélé que six hypothèses de la notice IFOP-Fiducial 10405 étaient présentes deux fois : sous l'identifiant historique `ifop-presidentielle-2026-12-01` (56 observations) et sous l'identifiant canonique `ifop-presidentielle-2027-v8` (71 observations, couvrant les sept hypothèses). La comparaison candidat par candidat a confirmé que les 56 lignes historiques étaient des copies exactes des hypothèses 2 à 7. Les copies et l'entrée de registre redondante ont été supprimées ; les sept hypothèses canoniques restent présentes, avec des liens vers les pages 9 et 11 à 15 de la notice officielle.
+
+| Novembre | 10368 — 11 novembre | Cluster17 / Politico | Intégrée : quatre hypothèses de premier tour, 51 résultats ; bases utiles pondérées 899, 888, 883 et 899 |
+
+| Novembre | 10371 — 12 novembre | OpinionWay / CNews | Intégrée : deux hypothèses de premier tour, 27 candidatures ; bases exprimées 611 et 600 ; « <1 % » conservé en texte ; trois duels de second tour exclus |
+
+| Novembre | 10382 — 19 novembre | YouGov / Le HuffPost | Intégrée : cinq hypothèses de premier tour, 56 résultats ; bases pondérées 656, 653, 652, 608 et 661 ; mention des marges 1,4 à 3,1 points conservée |
+
+
+## Intégration de trois notices de novembre 2026
+
+- **Cluster17 / Politico 10368 (11 novembre)** : quatre scénarios de premier tour, 51 résultats, effectifs utiles pondérés 899, 888, 883 et 899. Les valeurs sont reprises de la colonne « Publié » des pages 15 à 18 ; les marges varient selon le score et l'effectif utile (1,4 à 3,3 points). [Notice primaire 10368](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf).
+- **OpinionWay / CNews 10371 (12 novembre)** : deux hypothèses de premier tour, avec et sans Teddy Riner, 27 résultats, bases exprimées 611 et 600. Karim Bouamrane est à « <1 % » dans la première hypothèse ; cette valeur est conservée textuellement et n'est pas convertie en zéro. Les trois duels de second tour sont exclus. [Notice primaire 10371](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf).
+- **YouGov / Le HuffPost 10382 (19 novembre)** : cinq scénarios de premier tour, 56 résultats, bases pondérées 656, 653, 652, 608 et 661. Les valeurs sont celles de la colonne « Pondérés » des pages 21 à 25. Les sommes publiées de 101 % ou 102 % dans certains scénarios sont conservées sans renormalisation ; la notice exige que la mention de marge d'erreur (±1,4 à ±3,1 points) accompagne toute reprise. Les cinq scénarios de second tour sont exclus. [Notice primaire 10382](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf).
