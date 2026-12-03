@@ -621,3 +621,18 @@ Le recalcul direct de `data/sondages-archives.json` donne **34 sources distincte
 | Novembre 2026 | 3 | 42 |
 | Décembre 2026 | 1 | 56 |
 | **Total** | **34** | **1 254** |
+
+
+## Intégration Cluster17 10246 — 3 décembre 2026
+
+La notice officielle 10246 confirme deux questions d'intentions de vote au premier tour (« Si le premier tour avait lieu dimanche prochain, pour quelle candidature voteriez-vous ? »). Terrain du 22 au 24 juillet 2026 ; échantillon de 1 506 personnes, dont 1 404 inscrites sur les listes électorales. **22 résultats numériques** sont intégrés depuis les colonnes redressées.
+
+| Hypothèse | Base brute ayant exprimé une intention | Effectif utile après pondération |
+|---|---:|---:|
+| Philippe + Glucksmann + de Villepin | 1 207 | 1 032 |
+| Attal + Glucksmann + de Villepin | 1 209 | 1 052 |
+
+Les bases brutes et les effectifs utiles après pondération sont conservés distinctement. Les cinq scénarios de second tour et la question de probabilité perçue d'élection ne sont pas mélangés à l'historique du premier tour.
+
+- Terrain : 22–24 juillet 2026 ; publication : août 2026 (31 août selon le registre de la Commission).
+- Notice officielle : [Commission des sondages — notice 10246](https://www.commission-des-sondages.fr/files/notices/2026/aout/10246-pres-cluster17-le-grand-continent-31-aout.pdf).
