@@ -195,3 +195,5 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Verian 10225 (10 juillet 2026) est intégrée : un scénario de premier tour, huit scores, base de 818 exprimés et marges officielles. Exclure les autres questions contextuelles du document.
 
 - Toluna Harris Interactive 10223 (8 juillet 2026) est intégrée : cinq hypothèses de premier tour, 51 résultats numériques. Les bases exprimées propres aux scénarios ne sont pas publiées et restent null ; exclure les duels de second tour et les reports de voix.
+
+- OpinionWay PrésiTrack 10224 (9 juillet 2026) est intégrée : trois hypothèses de premier tour, 28 scores depuis la colonne « Publié », base utile 696. Conserver les valeurs explicites à 0 % et exclure les questions de potentiel électoral et les duels de second tour.
