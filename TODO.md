@@ -115,3 +115,4 @@ Mise à jour : 3 décembre 2026
 - [x] Déclarer Ifop-Fiducial 10284 dans le registre de provenance généré par `.github/workflows/pages.yml`.
 - [x] Recalculer l'archive après l'intégration de 10284 : 30 sources distinctes et 1 022 observations ; septembre 2026 compte 9 sources et 405 observations.
 - [x] Intégrer Toluna Harris Interactive 10263 (14 septembre 2026) : cinq hypothèses de premier tour, 51 résultats numériques et bases utiles distinctes ; exclure les duels de second tour.
+- [x] Recalculer l'archive après l'intégration de Toluna 10263 : 31 sources distinctes et 1 073 observations ; septembre 2026 compte 10 sources et 456 observations.
