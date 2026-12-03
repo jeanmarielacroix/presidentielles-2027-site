@@ -334,5 +334,24 @@ Trois hypothèses sont intégrées séparément : (1) Gabriel Attal et Édouard 
 
 - Base inscrits : 978 ; base des certains d'aller voter : 731.
 - Marges publiées à 95 % : ±1,4 à ±3,1 points sur 978 personnes et ±1,6 à ±3,6 points sur 731 personnes, selon le score.
-- Notice officielle : [Commission des sondages — notice 10318](${notice}).
+- Notice officielle : [Commission des sondages — notice 10318](https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf).
 - Les autres tableaux et questions du PrésiTrack (intérêt pour la campagne, thèmes de vote, etc.) ne sont pas ajoutés à la série des intentions de vote.
+
+
+## État consolidé après intégration de la notice 10318 — 3 décembre 2026
+
+Le recalcul de `data/sondages-archives.json` sur la branche de travail après intégration de PrésiTrack V3 donne **26 sources distinctes et 740 observations**, dont **10 sources et 375 observations pour octobre 2026**. L'instantané précédent à 25 sources et 710 observations correspond à l'état antérieur à l'intégration 10318.
+
+| Période de publication | Sources distinctes | Observations |
+|---|---:|---:|
+| Septembre 2025 | 1 | 10 |
+| Octobre 2025 | 2 | 19 |
+| Novembre 2025 | 2 | 21 |
+| Décembre 2025 | 1 | 9 |
+| Septembre 2026 | 6 | 208 |
+| Octobre 2026 | 10 | 375 |
+| Novembre 2026 | 3 | 42 |
+| Décembre 2026 | 1 | 56 |
+| **Total** | **26** | **740** |
+
+Les trois scénarios 10318 sont vérifiés séparément et totalisent chacun 100 % sur les valeurs numériques reprises ; la mention « <1 % » est explicitement documentée sans être transformée en score numérique.
