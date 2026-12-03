@@ -22,8 +22,8 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Septembre | 10252 — 7 septembre | OpinionWay / JDD | Intégrée : trois hypothèses distinctes, pages 11 à 13 |
 | Septembre | 10260 — 11 septembre | OpinionWay / CNews | Intégrée : trois hypothèses distinctes, pages 12 à 14 |
 | Septembre | 10263 — 14 septembre | Toluna Harris Interactive / RTL | À intégrer après extraction des hypothèses |
-| Septembre | 10270 — 23 septembre | YouGov / Le HuffPost | Notice officielle consultée ; hypothèses à extraire |
-| Septembre | 10273 — 24 septembre | Cluster17 / Politico | À intégrer après extraction des hypothèses |
+| Septembre | 10270 — 23 septembre | YouGov / Le HuffPost | Notice officielle identifiée ; PDF primaire non récupérable dans cette passe ; six scénarios à extraire et contrôler |
+| Septembre | 10273 — 24 septembre | Cluster17 / Politico | Notice officielle identifiée ; trois scénarios et bases utiles repérés dans des sources secondaires ; extraction primaire à confirmer avant import |
 | Octobre | 10305 — 12 octobre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
 | Octobre | 10310 — 14 octobre | Odoxa | À intégrer après extraction des hypothèses |
 | Octobre | 10319 — 15 octobre | OpinionWay / CNews | À intégrer après extraction des hypothèses |
@@ -54,9 +54,11 @@ Les identifiants et intitulés sont issus du registre officiel de la Commission.
 
 ## État quantifié de l'archive
 
-Au 3 décembre 2026, le jeu `data/sondages-archives.json` contient 9 groupes de mesure publiés depuis septembre 2026 : trois vagues multi-instituts de novembre (Cluster17, Elabe, IFOP), six hypothèses distinctes de la notice IFOP du 1er décembre, et aucun groupe de septembre ou octobre 2026. Le total de neuf groupes compte donc les six hypothèses IFOP séparément, et non neuf enquêtes indépendantes.
+Au 3 décembre 2026, `data/sondages-archives.json` contient **14 enquêtes enregistrées et 267 observations**. Parmi celles-ci, quatre enquêtes sont publiées en septembre 2026 : Cluster17 / Le Point (10251, trois hypothèses, 34 observations), Ipsos BVA / Le Parisien (10250, première hypothèse seulement, 11 observations), OpinionWay / JDD (10252, trois hypothèses, 28 observations) et OpinionWay / CNews (10260, trois hypothèses, 37 observations). Les vagues de novembre (Cluster17, Elabe, IFOP) et les six hypothèses IFOP du 1er décembre sont également présentes. Les archives antérieures 2025 sont conservées.
 
-Cette couverture est insuffisante pour un historique multi-instituts complet. La suite doit prioriser les notices de septembre et octobre, puis les vagues manquantes de novembre, sans combler les trous par des valeurs secondaires non vérifiées.
+**Aucune enquête d'octobre 2026 n'est encore intégrée.** Les notices 10270 (YouGov / Le HuffPost, 23 septembre) et 10273 (Cluster17 / Politico, 24 septembre) sont identifiées dans le registre officiel, mais leurs résultats ne sont pas importés dans cette passe : l'accès direct aux PDF primaires a échoué. Les tableaux trouvés dans des sources secondaires servent uniquement à orienter l'extraction, pas à certifier les valeurs.
+
+La suite doit prioriser l'extraction des notices 10270 et 10273 depuis leurs PDF primaires, puis les enquêtes comparables d'octobre (10223, 10305, 10319, 10323, 10324, 10332, 10333, 10338, 10339). Ne pas combler les lacunes par des valeurs secondaires non vérifiées.
 
 ## Sources primaires consultées
 
@@ -117,3 +119,14 @@ Les trois hypothèses de premier tour de la notice 10260 sont désormais archiv�
 - Les trois groupes totalisent chacun 100 %. La marge est conservée selon le tableau de la page 4 (base 690), sans calculer de marge individuelle non publiée.
 
 Source : [notice officielle 10260 — OpinionWay pour CNews](https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf).
+
+
+## Reprise de l'audit — 3 décembre 2026 (après PR #78)
+
+- État réel recalculé depuis le JSON : 14 enquêtes, 267 observations.
+- Septembre 2026 : quatre enquêtes déjà présentes (10250 partielle, 10251, 10252 et 10260), totalisant 10 hypothèses archivées et 110 observations.
+- YouGov 10270 : la notice officielle est répertoriée par la Commission. Les métadonnées publiques secondaires indiquent terrain du 17 au 21 septembre, 1 103 personnes dont 1 008 inscrites, six hypothèses et des bases de votants décidés variables. Aucun score n'est importé tant que les six tableaux de la notice primaire n'ont pas été relus.
+- Cluster17 10273 : la notice officielle est répertoriée par la Commission. Les métadonnées secondaires signalent trois scénarios, 2 045 personnes dont 1 943 inscrites, avec des bases utiles pondérées distinctes (environ 1 337 à 1 342). Les tableaux secondaires divergent sur certains détails d'effectifs ; aucune observation n'est importée avant vérification du PDF primaire.
+- L'accès direct aux PDF officiels 10270 et 10273 a échoué lors de cette passe. Les liens officiels restent consignés ci-dessous pour reprise ; les pages d'agrégateurs ne sont pas considérées comme une preuve primaire.
+
+Liens de repérage secondaires (non utilisés comme source de scores) : [YouGov / Le HuffPost](https://presitracker2027.fr/sondages/yougov-2026-09-21), [Cluster17 / Politico](https://presitracker2027.fr/sondages/cluster17-2026-09-16), [inventaire des notices](https://www.commission-des-sondages.fr/notices/medias/fichiers/bytag/14/Presidentielle-2027).
