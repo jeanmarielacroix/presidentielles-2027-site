@@ -630,3 +630,35 @@ Les six hypothèses de premier tour sont archivées séparément. La première h
 - Les tirets et candidats non testés ne sont pas convertis en zéros.
 
 Sources primaires : [rapport complet Ipsos BVA / CESI / Le Parisien](https://www.ipsos.com/sites/default/files/ct/news/documents/2026-09/presidentielle-2027-intention-vote-ipsos-bva-cesi-le-parisien-09-26-rapport-complet.pdf) ; [notice 10250 — Commission des sondages](https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf).
+
+
+## Intégration Cluster17 10246 — 3 décembre 2026
+
+La notice officielle 10246 confirme deux questions d'intentions de vote au premier tour (« Si le premier tour avait lieu dimanche prochain, pour quelle candidature voteriez-vous ? »). Terrain du 22 au 24 juillet 2026 ; échantillon de 1 506 personnes, dont 1 404 inscrites sur les listes électorales. **22 résultats numériques** sont intégrés depuis les colonnes redressées.
+
+| Hypothèse | Base brute ayant exprimé une intention | Effectif utile après pondération |
+|---|---:|---:|
+| Philippe + Glucksmann + de Villepin | 1 207 | 1 032 |
+| Attal + Glucksmann + de Villepin | 1 209 | 1 052 |
+
+Les bases brutes et les effectifs utiles après pondération sont conservés distinctement. Les cinq scénarios de second tour et la question de probabilité perçue d'élection ne sont pas mélangés à l'historique du premier tour.
+
+- Terrain : 22–24 juillet 2026 ; publication : août 2026 (31 août selon le registre de la Commission).
+- Notice officielle : [Commission des sondages — notice 10246](https://www.commission-des-sondages.fr/files/notices/2026/aout/10246-pres-cluster17-le-grand-continent-31-aout.pdf).
+ 
+## État consolidé après intégration de Cluster17 10246 et des scénarios Ipsos 10250 — 3 décembre 2026
+
+Le recalcul direct de `data/sondages-archives.json` donne **35 sources distinctes et 1 327 observations**. Août 2026 compte quatre sources et 203 observations ; septembre 2026 dix sources et 507 observations ; octobre 2026 onze sources et 460 observations.
+
+| Période de publication | Sources distinctes | Observations |
+|---|---:|---:|
+| Septembre 2025 | 1 | 10 |
+| Octobre 2025 | 2 | 19 |
+| Novembre 2025 | 2 | 21 |
+| Décembre 2025 | 1 | 9 |
+| Août 2026 | 4 | 203 |
+| Septembre 2026 | 10 | 507 |
+| Octobre 2026 | 11 | 460 |
+| Novembre 2026 | 3 | 42 |
+| Décembre 2026 | 1 | 56 |
+| **Total** | **35** | **1 327** |
