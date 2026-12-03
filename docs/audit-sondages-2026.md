@@ -18,7 +18,7 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Mois de publication | Notice | Institut / commanditaire | État dans l'archive au 03/12/2026 |
 |---|---:|---|---|
 | Septembre | 10251 — 5 septembre | Cluster17 / Le Point | Intégrée : trois hypothèses distinctes, pages 18 à 20 |
-| Septembre | 10250 — 5 septembre | Ipsos BVA / Le Parisien | Intégrée partiellement : hypothèse 1, page 12 ; cinq hypothèses restantes à extraire |
+| Septembre | 10250 — 5 septembre | Ipsos BVA / Le Parisien | Intégrée : six hypothèses distinctes, 62 résultats ; bases exprimées 1 020, 1 005, 999, 1 004, 992 et 979 ; marges individuelles conservées |
 | Septembre | 10252 — 7 septembre | OpinionWay / JDD | Intégrée : trois hypothèses distinctes, pages 11 à 13 |
 | Septembre | 10260 — 11 septembre | OpinionWay / CNews | Intégrée : trois hypothèses distinctes, pages 12 à 14 |
 | Septembre | 10263 — 14 septembre | Toluna Harris Interactive / RTL | À intégrer après extraction des hypothèses |
@@ -605,7 +605,7 @@ Les cinq hypothèses totalisent chacune 100 % sur les valeurs publiées. Les due
 - Notice officielle : [Commission des sondages — notice 10239](https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf).
 
 
-## État consolidé après intégration de la notice 10239 — 3 décembre 2026
+## État consolidé après intégration de la notice 10239 (instantané historique avant la notice 10250) — 3 décembre 2026
 
 Le recalcul direct de `data/sondages-archives.json` donne **34 sources distinctes et 1 254 observations**. Août 2026 compte trois sources et 181 observations ; septembre 2026 dix sources et 456 observations ; octobre 2026 onze sources et 460 observations.
 
@@ -621,3 +621,15 @@ Le recalcul direct de `data/sondages-archives.json` donne **34 sources distincte
 | Novembre 2026 | 3 | 42 |
 | Décembre 2026 | 1 | 56 |
 | **Total** | **34** | **1 254** |
+
+
+## Intégration complète vérifiée — Ipsos BVA / Le Parisien, notice 10250
+
+Les six hypothèses de premier tour sont archivées séparément. La première hypothèse était déjà présente ; cinq hypothèses supplémentaires ont été ajoutées à partir des tableaux détaillés du rapport Ipsos, pages 11, 13, 15, 17 et 19. Les bases exprimées sont respectivement 1 020, 1 005, 999, 1 004, 992 et 979. Les marges individuelles de chaque candidat sont conservées ; les cinq nouveaux groupes totalisent chacun 100 %.
+
+- Terrain : 31 août au 2 septembre 2026 ; publication : 5 septembre 2026.
+- Échantillon : 1 500 personnes inscrites sur les listes électorales.
+- Les tableaux de transferts, indicateurs d'image et autres questions contextuelles sont exclus.
+- Les tirets et candidats non testés ne sont pas convertis en zéros.
+
+Sources primaires : [rapport complet Ipsos BVA / CESI / Le Parisien](https://www.ipsos.com/sites/default/files/ct/news/documents/2026-09/presidentielle-2027-intention-vote-ipsos-bva-cesi-le-parisien-09-26-rapport-complet.pdf) ; [notice 10250 — Commission des sondages](https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf).
