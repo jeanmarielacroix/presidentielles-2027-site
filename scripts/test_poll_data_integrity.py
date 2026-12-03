@@ -212,7 +212,12 @@ def validate_archive():
             total = sum(scores)
             # Published integer percentages may sum to 98–102 because of rounding.
             # Keep official values unchanged; never normalize them to force 100.
-            tolerance = 2.5 if source_id.startswith("yougov-presidentielle-") else 0.2
+            source_tolerances = {
+                str(source.get("id")): float(source.get("rounding_tolerance", 0.2))
+                for source in sources
+                if isinstance(source, dict)
+            }
+            tolerance = 2.5 if source_id.startswith("yougov-presidentielle-") else source_tolerances.get(source_id, 0.2)
             if not math.isclose(total, 100.0, abs_tol=tolerance):
                 errors.append(
                     f"archives: les scores du scénario {source_id} / {hypothesis} "
