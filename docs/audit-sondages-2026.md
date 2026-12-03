@@ -19,7 +19,7 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 |---|---:|---|---|
 | Septembre | 10251 — 5 septembre | Cluster17 / Le Point | Intégrée : trois hypothèses distinctes, pages 18 à 20 |
 | Septembre | 10250 — 5 septembre | Ipsos BVA / Le Parisien | Intégrée partiellement : hypothèse 1, page 12 ; cinq hypothèses restantes à extraire |
-| Septembre | 10252 — 7 septembre | OpinionWay / JDD | À intégrer après extraction des hypothèses |
+| Septembre | 10252 — 7 septembre | OpinionWay / JDD | Intégrée : trois hypothèses distinctes, pages 11 à 13 |
 | Septembre | 10260 — 11 septembre | OpinionWay / CNews | Notice officielle consultée ; hypothèses à extraire |
 | Septembre | 10263 — 14 septembre | Toluna Harris Interactive / RTL | À intégrer après extraction des hypothèses |
 | Septembre | 10270 — 23 septembre | YouGov / Le HuffPost | Notice officielle consultée ; hypothèses à extraire |
@@ -90,3 +90,16 @@ La notice 10250 comporte six configurations de premier tour. La première est in
 - Les cinq autres configurations restent explicitement à extraire ; elles ne sont ni agrégées ni présentées comme absentes du sondage.
 
 Source : [notice officielle 10250 — Ipsos BVA / Le Parisien](`https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf`).
+
+
+## Notice OpinionWay / JDD du 7 septembre 2026 intégrée
+
+Les trois hypothèses du premier tour sont archivées séparément, à partir des résultats publiés des pages 11 à 13 : Gabriel Attal candidat du centre ; Édouard Philippe candidat du centre ; Gabriel Attal et Édouard Philippe candidats.
+
+- Terrain : 2–3 septembre 2026 ; publication : 7 septembre 2026.
+- Échantillon : 1 003 personnes, dont 929 inscrites.
+- Base de référence annoncée pour les personnes certaines d'aller voter : 680.
+- Scores issus de la colonne « publié » de la notice ; chacun des trois groupes totalise 100 %.
+- Les intentions de second tour des pages 14 à 16 ne sont pas importées dans l'archive du premier tour.
+
+Source : [notice officielle 10252 — OpinionWay / JDD](`https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf`).
