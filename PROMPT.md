@@ -59,3 +59,10 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Les catégories détaillées et leurs sous-totaux ne doivent jamais être additionnés ensemble : éviter le double comptage.
 - Les valeurs SMB décrivent l’exécution du budget de l’État, et non l’ensemble des administrations publiques (collectivités, sécurité sociale et ODAC).
 - Toute donnée doit pointer vers le rapport officiel, sa page et la date de consultation/publication ; toute automatisation d’extraction doit inclure validation de cohérence et revue des changements de structure PDF.
+
+
+## Graphique historique SMB — solde général mensuel
+- Afficher les soldes en cumul depuis le 1er janvier, jamais comme des flux mensuels.
+- Comparer chaque mois à la même échéance de l’exercice précédent ; ne pas relier de point absent ni extrapoler l’exercice en cours.
+- Chaque observation doit conserver le rapport PDF officiel et la page du tableau qui l’étaye ; les valeurs arrondies lues sur les graphiques ne remplacent pas les montants comptables exacts des tableaux.
+- La série actuellement intégrée couvre janvier à octobre 2025 et 2026. Toute extension à d’autres indicateurs ou exercices exige la vérification des tableaux et du périmètre comptable correspondant.
