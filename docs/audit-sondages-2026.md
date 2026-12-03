@@ -75,6 +75,6 @@ La notice 10251 est désormais intégrée dans `data/sondages-archives.json` ave
 - Échantillon : 1 711 répondants, dont 1 628 inscrits.
 - Bases utiles pondérées : 1 150, 1 131 et 1 211 selon l'hypothèse.
 - Les marges sont documentées par base et score ; elles ne sont pas remplacées par une marge générique.
-- 34 observations candidates sont enregistrées, avec les candidats absents des configurations laissés absents (pas de zéro artificiel).
+- 34 observations candidates sont enregistrées, avec les candidats absents des configurations laissés absents (pas de zéro artificiel). Le workflow Pages déclare également cette source dans son registre de provenance généré.
 
 Source : [notice officielle 10251 — Cluster17 / Le Point](`https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10251-pres-iv-cluster-17-le-point-5-septembre.pdf`).
