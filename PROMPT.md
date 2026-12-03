@@ -160,3 +160,10 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Ipsos BVA 10338 : quatre configurations au total, 42 résultats ; bases exprimées 1 057, 1 060, 1 048 et 1 069, avec marges individuelles.
 - Conserver les scénarios séparés, les valeurs publiées sans renormalisation et les absences de résultat comme des absences ; ne jamais convertir un tiret ou une cellule non publiée en zéro.
 - Les PDF officiels de la Commission des sondages sont la source de vérité ; le registre de provenance de .github/workflows/pages.yml, le registre sources de data/sondages-archives.json, l'audit et les tests doivent rester synchronisés.
+
+
+## Réconciliation et comptage des archives
+- Les compteurs de sources et d'observations doivent être calculés à partir de `data/sondages-archives.json`, jamais recopiés depuis un ancien rapport ou une ancienne TODO.
+- Documenter la date de l'instantané, le nombre de `source_id` distincts, le nombre d'éléments `items` et la répartition par mois de `published_at`.
+- Distinguer strictement les notices repérées dans le registre, les PDF effectivement consultés, les hypothèses extraites et les observations réellement présentes dans le JSON.
+- Lorsqu'une extraction partielle est complétée, mettre à jour le statut documentaire et les chiffres calculés ; conserver l'historique des instantanés en les marquant explicitement comme obsolètes.
