@@ -17,7 +17,7 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 
 | Mois de publication | Notice | Institut / commanditaire | État dans l'archive au 03/12/2026 |
 |---|---:|---|---|
-| Septembre | 10251 — 5 septembre | Cluster17 / Le Point | À intégrer après extraction des hypothèses |
+| Septembre | 10251 — 5 septembre | Cluster17 / Le Point | Intégrée : trois hypothèses distinctes, pages 18 à 20 |
 | Septembre | 10250 — 5 septembre | Ipsos BVA / Le Parisien | À intégrer après extraction des hypothèses |
 | Septembre | 10252 — 7 septembre | OpinionWay / JDD | À intégrer après extraction des hypothèses |
 | Septembre | 10260 — 11 septembre | OpinionWay / CNews | Notice officielle consultée ; hypothèses à extraire |
@@ -65,3 +65,16 @@ Cette couverture est insuffisante pour un historique multi-instituts complet. La
 - [Notice 10270 — YouGov / Le HuffPost, 23 septembre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf)
 - [Notice 10333 — OpinionWay / CNews, 22 octobre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf)
 - [Notice 10338 — Ipsos BVA / Le Parisien, 24 octobre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf)
+
+
+## Première intégration vérifiée — Cluster17, 5 septembre 2026
+
+La notice 10251 est désormais intégrée dans `data/sondages-archives.json` avec les trois hypothèses du premier tour séparées. Les scores enregistrés sont les résultats redressés publiés dans les tableaux des pages 18, 19 et 20.
+
+- Terrain : 31 août au 1er septembre 2026 ; publication : 5 septembre 2026.
+- Échantillon : 1 711 répondants, dont 1 628 inscrits.
+- Bases utiles pondérées : 1 150, 1 131 et 1 211 selon l'hypothèse.
+- Les marges sont documentées par base et score ; elles ne sont pas remplacées par une marge générique.
+- 34 observations candidates sont enregistrées, avec les candidats absents des configurations laissés absents (pas de zéro artificiel).
+
+Source : [notice officielle 10251 — Cluster17 / Le Point](`https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10251-pres-iv-cluster-17-le-point-5-septembre.pdf`).
