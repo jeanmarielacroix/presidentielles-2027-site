@@ -568,4 +568,4 @@ if errors:
         print(f"  - {error}")
     raise SystemExit(1)
 
-print("SONDAGES OK : doublons, chronologie, scénarios et scores contrôlés ; les valeurs null restent des absences de test.")
+print("SONDAGES OK : doublons, chronologie, scénarios et scores contrôlés ; les valeurs textuelles sont conservées hors calcul numérique.")
