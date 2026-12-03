@@ -22,8 +22,8 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Septembre | 10252 — 7 septembre | OpinionWay / JDD | Intégrée : trois hypothèses distinctes, pages 11 à 13 |
 | Septembre | 10260 — 11 septembre | OpinionWay / CNews | Intégrée : trois hypothèses distinctes, pages 12 à 14 |
 | Septembre | 10263 — 14 septembre | Toluna Harris Interactive / RTL | À intégrer après extraction des hypothèses |
-| Septembre | 10270 — 23 septembre | YouGov / Le HuffPost | Notice officielle identifiée ; PDF primaire non récupérable dans cette passe ; six scénarios à extraire et contrôler |
-| Septembre | 10273 — 24 septembre | Cluster17 / Politico | Notice officielle identifiée ; trois scénarios et bases utiles repérés dans des sources secondaires ; extraction primaire à confirmer avant import |
+| Septembre | 10270 — 23 septembre | YouGov / Le HuffPost | Intégrée : six hypothèses de premier tour, 68 observations, bases pondérées propres à chaque hypothèse (pages 21 à 26) |
+| Septembre | 10273 — 24 septembre | Cluster17 / Politico | Intégrée : trois hypothèses de premier tour, 30 observations redressées, bases utiles 1 337, 1 342 et 1 341 (pages 14 à 16) |
 | Octobre | 10305 — 12 octobre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
 | Octobre | 10310 — 14 octobre | Odoxa | À intégrer après extraction des hypothèses |
 | Octobre | 10319 — 15 octobre | OpinionWay / CNews | À intégrer après extraction des hypothèses |
@@ -54,7 +54,7 @@ Les identifiants et intitulés sont issus du registre officiel de la Commission.
 
 ## État quantifié de l'archive
 
-Au 3 décembre 2026, `data/sondages-archives.json` contient **14 enquêtes enregistrées et 267 observations**, réparties entre six enquêtes de 2025 (59 observations) et huit enquêtes de 2026 (208 observations).
+Au 3 décembre 2026, `data/sondages-archives.json` contient **16 enquêtes enregistrées et 365 observations**, réparties entre six enquêtes de 2025 (59 observations) et dix enquêtes de 2026 (306 observations).
 
 | Période de publication | Enquêtes intégrées | Observations |
 |---|---:|---:|
@@ -62,23 +62,24 @@ Au 3 décembre 2026, `data/sondages-archives.json` contient **14 enquêtes enreg
 | Octobre 2025 | 2 | 19 |
 | Novembre 2025 | 2 | 21 |
 | Décembre 2025 | 1 | 9 |
-| Septembre 2026 | 4 | 110 |
+| Septembre 2026 | 6 | 208 |
 | Octobre 2026 | 0 | 0 |
 | Novembre 2026 | 3 | 42 |
 | Décembre 2026 | 1 | 56 |
-| **Total** | **14** | **267** |
+| **Total** | **16** | **365** |
 
-Les quatre enquêtes de septembre 2026 sont Cluster17 / Le Point (10251, trois hypothèses, 34 observations), Ipsos BVA / Le Parisien (10250, première hypothèse seulement, 11 observations), OpinionWay / JDD (10252, trois hypothèses, 28 observations) et OpinionWay / CNews (10260, trois hypothèses, 37 observations). Les trois vagues de novembre intégrées sont Elabe (10375, 11 observations), IFOP-Fiducial (10384, 15 observations) et Cluster17 (10404, 16 observations). La vague IFOP du 1er décembre (10405) contient six hypothèses distinctes et 56 observations.
+Les six enquêtes de septembre 2026 sont Cluster17 / Le Point (10251, trois hypothèses, 34 observations), Ipsos BVA / Le Parisien (10250, première hypothèse seulement, 11 observations), OpinionWay / JDD (10252, trois hypothèses, 28 observations), OpinionWay / CNews (10260, trois hypothèses, 37 observations), YouGov / Le HuffPost (10270, six hypothèses, 68 observations) et Cluster17 / Politico (10273, trois hypothèses, 30 observations). Les trois vagues de novembre intégrées sont Elabe (10375, 11 observations), IFOP-Fiducial (10384, 15 observations) et Cluster17 (10404, 16 observations). La vague IFOP du 1er décembre (10405) contient six hypothèses distinctes et 56 observations.
 
-**Aucune enquête d'octobre 2026 n'est encore intégrée.** Les notices 10270 (YouGov / Le HuffPost, 23 septembre) et 10273 (Cluster17 / Politico, 24 septembre) sont identifiées dans le registre officiel, mais leurs résultats ne sont pas importés dans cette passe : l'accès direct aux PDF primaires a échoué. Les tableaux trouvés dans des sources secondaires servent uniquement à orienter l'extraction, pas à certifier les valeurs.
+**Aucune enquête d'octobre 2026 n'est encore intégrée.** Les notices 10270 et 10273 sont maintenant extraites directement depuis les PDF officiels de la Commission. Pour YouGov, les pourcentages publiés sont entiers et les totaux de certains scénarios varient de 98 à 102 % en raison des arrondis ; les valeurs sont conservées telles quelles, sans normalisation artificielle. Pour Cluster17, les valeurs redressées sont publiées au dixième et les trois scénarios totalisent 100 %.
 
-La suite doit prioriser l'extraction des notices 10270 et 10273 depuis leurs PDF primaires, puis les enquêtes comparables d'octobre (10223, 10305, 10319, 10323, 10324, 10332, 10333, 10338, 10339). Les notices de novembre et décembre encore absentes du registre doivent ensuite être qualifiées. Ne pas combler les lacunes par des valeurs secondaires non vérifiées.
+La suite doit prioriser les enquêtes comparables d'octobre (10305, 10310, 10319, 10323, 10324, 10332, 10333, 10338, 10339), puis qualifier les autres notices de septembre, novembre et décembre. Les notices de novembre et décembre encore absentes du registre doivent ensuite être qualifiées. Ne pas combler les lacunes par des valeurs secondaires non vérifiées.
 
 ## Sources primaires consultées
 
 - [Commission des sondages — registre Présidentielle 2027](https://www.commission-des-sondages.fr/notices/medias/fichiers/bytag/14/Presidentielle-2027)
 - [Notice 10260 — OpinionWay / CNews, 11 septembre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf)
-- [Notice 10270 — YouGov / Le HuffPost, 23 septembre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf)
+- [Notice 10270 — YouGov / Le HuffPost, 23 septembre 2026](https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf)
+- [Notice 10273 — Cluster17 / Politico, 24 septembre 2026](https://www.commission-des-sondages.fr/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf)
 - [Notice 10333 — OpinionWay / CNews, 22 octobre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf)
 - [Notice 10338 — Ipsos BVA / Le Parisien, 24 octobre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf)
 
@@ -144,3 +145,27 @@ Source : [notice officielle 10260 — OpinionWay pour CNews](https://www.commiss
 - L'accès direct aux PDF officiels 10270 et 10273 a échoué lors de cette passe. Les liens officiels restent consignés ci-dessous pour reprise ; les pages d'agrégateurs ne sont pas considérées comme une preuve primaire.
 
 Liens de repérage secondaires (non utilisés comme source de scores) : [YouGov / Le HuffPost](https://presitracker2027.fr/sondages/yougov-2026-09-21), [Cluster17 / Politico](https://presitracker2027.fr/sondages/cluster17-2026-09-16), [inventaire des notices](https://www.commission-des-sondages.fr/notices/medias/fichiers/bytag/14/Presidentielle-2027).
+
+
+## Intégration vérifiée — YouGov / Le HuffPost, 23 septembre 2026
+
+La notice 10270 est intégrée depuis le PDF officiel de la Commission. Les six configurations du premier tour sont archivées séparément : scénario de référence ; Bruno Le Maire ; Gabriel Attal ; Édouard Philippe ; Olivier Faure ; configuration élargie. Les bases pondérées propres aux hypothèses sont respectivement 646, 653, 641, 636, 658 et 669. Les 68 résultats publiés sont conservés sans normalisation des pourcentages entiers arrondis (les totaux de scénarios publiés peuvent donc s'écarter de 100 % de quelques points).
+
+- Terrain : 17 au 21 septembre 2026 ; publication : 23 septembre 2026.
+- Échantillon : 1 103 personnes, dont 1 008 inscrites.
+- Les six groupes du premier tour sont identifiés par leur page de résultats (21 à 26 du PDF).
+- Les six hypothèses de second tour sont exclues de l'historique du premier tour.
+
+Source : [notice officielle 10270 — YouGov / Le HuffPost](https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf).
+
+
+## Intégration vérifiée — Cluster17 / Politico, 24 septembre 2026
+
+La notice 10273 est intégrée depuis le PDF officiel. Les trois hypothèses de premier tour sont archivées séparément avec leurs résultats redressés : 10 candidats par hypothèse, soit 30 observations. Les bases utiles après redressement et pondération selon la probabilité de vote sont 1 337, 1 342 et 1 341.
+
+- Terrain : 15 au 16 septembre 2026 ; publication : 24 septembre 2026.
+- Échantillon : 2 045 personnes, dont 1 943 inscrites.
+- Résultats redressés des pages 14 à 16 ; chaque groupe totalise 100 %.
+- Les marges sont documentées selon l'effectif utile et le score ; les scénarios ne sont pas fusionnés.
+
+Source : [notice officielle 10273 — Cluster17 / Politico](https://www.commission-des-sondages.fr/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf).
