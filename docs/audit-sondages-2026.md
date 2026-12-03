@@ -528,3 +528,21 @@ Les six configurations totalisent chacune 100 % sur les valeurs publiées. Les q
 - Terrain : 26–28 août 2026 ; première publication : 29 août 2026 à 20 h.
 - Marge d'erreur annoncée : ±1,4 à ±3,1 points selon le score.
 - Notice officielle : [Commission des sondages — notice 10245](https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf).
+
+
+## État consolidé après intégration de la notice 10245 — 3 décembre 2026
+
+Le recalcul direct de `data/sondages-archives.json` donne **32 sources distinctes et 1 138 observations**. L'archive couvre désormais août à décembre 2026, ainsi que septembre à décembre 2025.
+
+| Période de publication | Sources distinctes | Observations |
+|---|---:|---:|
+| Septembre 2025 | 1 | 10 |
+| Octobre 2025 | 2 | 19 |
+| Novembre 2025 | 2 | 21 |
+| Décembre 2025 | 1 | 9 |
+| Août 2026 | 1 | 65 |
+| Septembre 2026 | 10 | 456 |
+| Octobre 2026 | 11 | 460 |
+| Novembre 2026 | 3 | 42 |
+| Décembre 2026 | 1 | 56 |
+| **Total** | **32** | **1 138** |
