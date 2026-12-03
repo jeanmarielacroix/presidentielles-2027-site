@@ -66,3 +66,7 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Comparer chaque mois à la même échéance de l’exercice précédent ; ne pas relier de point absent ni extrapoler l’exercice en cours.
 - Chaque observation doit conserver le rapport PDF officiel et la page du tableau qui l’étaye ; les valeurs arrondies lues sur les graphiques ne remplacent pas les montants comptables exacts des tableaux.
 - La série actuellement intégrée couvre janvier à octobre 2025 et 2026. Toute extension à d’autres indicateurs ou exercices exige la vérification des tableaux et du périmètre comptable correspondant.
+
+
+## Terminologie de l’interface
+- Employer des intitulés descriptifs et compréhensibles sans jargon graphique dans les titres, le sommaire, les légendes et les textes accessibles. Pour le comparateur indépendant, parler d’« analyse des propositions par thème et candidat » ; pour les cartes budgétaires, parler de « répartition budgétaire par thème ». Les noms techniques internes peuvent rester dans le code.
