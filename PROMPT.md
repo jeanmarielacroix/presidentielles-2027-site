@@ -106,3 +106,10 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Lire les tableaux PDF de chaque hypothèse : ne pas reprendre une moyenne secondaire ni une liste tronquée de candidats ; enregistrer les résultats exacts, la base exprimée par scénario, les marges, le terrain, la publication et la page source.
 - Qualifier séparément les intitulés ambigus (« enquête électorale », « baromètre élection », « PrésiTrack ») en vérifiant la question réellement posée.
 - Ajouter chaque hypothèse multi-scénarios dans son propre groupe et préserver les absences de test. Vérifier les republications avant création d'une nouvelle vague.
+
+
+## Règle d'intégration multi-hypothèses — notice Cluster17 5 septembre 2026
+- Chaque hypothèse du premier tour est un groupe indépendant ; conserver la composition exacte de la liste de candidats.
+- Enregistrer les résultats redressés du tableau publié et la base utile pondérée propre au scénario.
+- Pour la notice 10251 Cluster17 (5 septembre 2026), vérifier les trois scénarios et leurs bases respectives 1 150, 1 131 et 1 211, pages 18 à 20.
+- Ne pas créer de zéro pour un candidat absent d'une hypothèse.
