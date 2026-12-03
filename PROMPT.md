@@ -31,7 +31,7 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - L'enquête Verian / L'Hémicycle publiée le 12 décembre 2025 est conservée séparément.
 - La notice Verian du 27 novembre 2025 reprend la même période de terrain et les mêmes résultats que celle du 12 décembre : la traiter comme republication/doublon documentaire, pas comme une nouvelle vague.
 - L'étude Ipsos BVA / L'Opinion du 4 décembre 2025 porte sur le potentiel électoral d'un tandem et reste exclue de l'historique des intentions de vote du premier tour.
-- L'archive actuelle n'intègre qu'une hypothèse identifiée par enquête multi-scénarios ; les autres hypothèses doivent être ajoutées séparément après mise en place d'un sélecteur d'hypothèse.
+- L'archive actuelle n'intègre qu'une hypothèse identifiée par enquête multi-scénarios ; les autres hypothèses doivent être ajoutées séparément et restent dans la TODO. Le filtre d'hypothèse permet déjà d'isoler les scénarios archivés.
 
 ## Expérience utilisateur
 - Interface française claire, responsive, accessible, avec cartes lisibles et sections repliables.

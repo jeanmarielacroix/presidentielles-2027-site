@@ -82,3 +82,32 @@ Les marges sont propres à chaque notice, à la taille de la base et au score ob
 - Une personnalité non testée dans une hypothèse n'a pas de valeur ; ne pas lui attribuer 0 %.
 - Ne pas comparer directement des hypothèses dont la composition des candidats diffère.
 - Toujours afficher la source officielle et les dates de terrain/publication.
+
+
+## Cluster17 / Politico — publication du 30 novembre 2026
+
+Notice officielle : https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf
+
+- Terrain : 24–26 novembre 2026 ; 1 640 répondants, dont 1 534 inscrits.
+- Hypothèse archivée : hypothèse 1, résultats publiés page 14.
+- Effectif utile pondéré de l'hypothèse 1 : 1 092.
+- Résultats publiés : Nathalie Arthaud 0,5 %, Jean-Luc Mélenchon 20 %, Fabien Roussel 2 %, Marine Tondelier 2 %, Raphaël Glucksmann 9 %, Dominique de Villepin 3 %, Édouard Philippe 8 %, Gabriel Attal 2,5 %, Natacha Polony 2 %, Teddy Riner 2 %, David Lisnard 10 %, Bruno Retailleau 5 %, François Asselineau 1,5 %, Nicolas Dupont-Aignan 2 %, Marine Le Pen 28,5 %, Éric Zemmour 2 %.
+- Les hypothèses 2 à 5 restent distinctes et ne sont pas fusionnées.
+
+## Elabe / BFMTV / La Tribune Dimanche — publication du 14 novembre 2026
+
+Notice officielle : https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf
+
+- Terrain : 12–13 novembre 2026 ; 1 500 répondants, dont 1 391 inscrits.
+- Hypothèse archivée : première configuration Q3, page 6 ; effectif utile exprimé : 1 050.
+- Résultats publiés : Nathalie Arthaud 0,5 %, Fabien Roussel 2 %, Jean-Luc Mélenchon 17 %, Marine Tondelier 3 %, Raphaël Glucksmann 13,5 %, Édouard Philippe 15 %, Dominique de Villepin 2,5 %, Bruno Retailleau 6 %, Nicolas Dupont-Aignan 3 %, Marine Le Pen 33 %, Éric Zemmour 4,5 %.
+- Les autres configurations de premier tour et les duels de second tour restent séparés.
+
+## IFOP-Fiducial / TF1-LCI / Le Figaro / Sud Radio — publication du 18 novembre 2026
+
+Notice officielle : https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf
+
+- Terrain : 13–16 novembre 2026 ; 1 823 répondants, dont 1 690 inscrits.
+- Hypothèse archivée : hypothèse élargie avec Teddy Riner, page 9 ; 1 314 inscrits ont exprimé une intention dans cette configuration.
+- Résultats publiés : Jean-Luc Mélenchon 17 %, Fabien Roussel 1,5 %, François Ruffin 2 %, Marine Tondelier 2 %, Raphaël Glucksmann 8 %, Gabriel Attal 4,5 %, Édouard Philippe 10 %, Dominique de Villepin 1,5 %, Bruno Retailleau 4 %, David Lisnard 8 %, Nicolas Dupont-Aignan 1,5 %, Marine Le Pen 32 %, Éric Zemmour 3 %, Natacha Polony 1 %, Teddy Riner 4 %. Nathalie Arthaud n'est pas testée dans cette hypothèse.
+- Les autres hypothèses restent distinctes. Cette mesure est conservée comme archive ponctuelle et ne rentre pas dans le filtre de Kalman de la série IFOP courante.
