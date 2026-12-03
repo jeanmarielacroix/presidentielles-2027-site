@@ -234,3 +234,8 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Distinguer strictement les bases de 632 inscrits certains d'aller voter et de 596 ayant exprimé un vote ; ne pas choisir une base par supposition.
 
 - La valeur OpinionWay 10400 de Karim Bouamrane est « <1 % » : l’archive utilise `value: null` et `value_display: "<1 %"` pour l’affichage, sans inventer de score numérique ; les séries et sommes numériques excluent ce point.
+
+
+## Qualification des notices de décembre 2026
+- OpinionWay 10406 / RCF-La Vie : une seule hypothèse de premier tour, résultats publiés page 10, 14 candidats, base exprimée 578 sur 632 inscrits certains d'aller voter. Conserver cette notice distincte de l'OpinionWay 10400 / CNews : dates et tailles d'échantillon identiques, mais commanditaire et résultats différents ; ne pas moyenner ni présumer l'indépendance des échantillons.
+- Verian 10407 / Le Figaro Magazine : baromètre de confiance et d'opinion, sans question d'intention de vote ; ne pas intégrer ses scores à l'archive des intentions de vote.
