@@ -40,7 +40,15 @@ else:
 
     require(
         "historique : axe temporel commençant au 1er novembre 2026",
-        r'graphStart="2026-11-01".*?parse\(graphStart\).*?p\.date>=\"2026-11-01\"',
+        r'graphStart="2026-11-01".*?parse\(graphStart\)',
+    )
+    require(
+        "historique : observations IFOP limitées au 1er novembre 2026 et après",
+        r'pts=s\.points\.filter\(.*?p\.date>="2026-11-01"',
+    )
+    require(
+        "historique : archives limitées au 1er novembre 2026 et après",
+        r'archivePoints=.*?p\.date>="2026-11-01"',
     )
     require(
         "historique : traits affinés pour le lissage et la projection",
