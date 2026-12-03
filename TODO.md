@@ -1,6 +1,6 @@
 # Feuille de route — Observatoire Présidentielles 2027
 
-Mise à jour : 3 décembre 2026
+Mise à jour : 4 décembre 2026
 
 ## Priorité 1 — Fiabilité des données électorales
 - [x] Afficher la date et l'heure de génération du site (fuseau Europe/Paris).
@@ -8,7 +8,7 @@ Mise à jour : 3 décembre 2026
 - [x] Compléter l'enquête Verian / L'Hémicycle du 12 décembre 2025 avec les neuf personnalités testées dans l'hypothèse de référence.
 - [x] Auditer l'ensemble des notices présidentielles 2027 recensées par la Commission pour septembre à décembre 2025 ; distinguer intentions de vote, enquêtes contextuelles et republications.
 - [x] Ajouter cinq vagues distinctes de septembre à novembre 2025 (IFOP, Cluster17, Toluna Harris Interactive, Elabe et Odoxa), avec une hypothèse précisément identifiée par vague.
-- [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes ; l'archive vérifiée compte désormais 45 sources et 1 812 observations (recalcul depuis `data/sondages-archives.json` au 3 décembre 2026) ; plusieurs notices connexes restent à qualifier.
+- [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes ; l'archive vérifiée compte 45 sources et 1 812 observations (recalcul au 4 décembre 2026) ; qualifier séparément les notices connexes qui ne sont pas des intentions de vote comparables.
 - [x] Récupérer et lire les PDF primaires 10270 (YouGov / Le HuffPost) et 10273 (Cluster17 / Politico) ; intégrer les six et trois hypothèses de premier tour avec leurs bases utiles, marges et liens par page.
 - [x] Intégrer la notice OpinionWay / CNews 10260 du 11 septembre 2026 : trois hypothèses distinctes, 37 résultats publiés, base utile 690 ; tests de cohérence et registre de provenance mis à jour.
 - [x] Intégrer la notice Cluster17 du 5 septembre 2026 : trois hypothèses, bases utiles distinctes et résultats redressés sourcés.
@@ -142,3 +142,5 @@ Mise à jour : 3 décembre 2026
 - [x] Intégrer Ifop-Fiducial 10211 (25 juin 2026) : sept hypothèses de premier tour, 67 résultats ; conserver les bases exprimées parmi les inscrits et parmi les certains d'aller voter séparément.
 - [x] Intégrer Ipsos BVA 10195 (1er juin 2026) : huit hypothèses de premier tour, 84 scores et marges d'erreur individuelles publiées, bases exprimées distinctes.
 - [x] Intégrer Toluna Harris Interactive 10192 (29 mai 2026) : cinq hypothèses de premier tour, 51 résultats numériques ; ne pas déduire les bases exprimées propres aux scénarios.
+
+- [x] Réconcilier l'audit documentaire avec l'archive : le statut IFOP 10351 était resté « à intégrer » alors que les 43 observations figuraient déjà dans les données ; statut corrigé et contrôle automatique dédié ajouté.
