@@ -18,7 +18,7 @@
 | 2026-09 | 10 | 507 |
 | 2026-10 | 11 | 460 |
 | 2026-11 | 6 | 253 |
-| 2026-12 | 2 | 127 |
+| 2026-12 | 3 | 141 |
 | **Total** | **47** | **1 939** |
 
 Les volumes sont recalculés depuis `data/sondages-archives.json` en comptant les `source_id` distincts. Les instantanés plus anciens conservés dans ce document sont historiques et ne remplacent pas cette synthèse.
