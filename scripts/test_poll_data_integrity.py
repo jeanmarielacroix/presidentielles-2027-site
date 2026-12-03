@@ -533,17 +533,30 @@ def validate_archive():
             if any(not row.get("margin") or "10351-pres-iv-ifop-lci-3-novembre.pdf" not in str(row.get("source_url") or "") for row in rows):
                 errors.append(f"IFOP novembre 2026 : notice primaire ou information d'incertitude absente ({hypothesis})")
 
-        scenario_source = "ifop-presidentielle-2026-12-01"
+        scenario_source = "ifop-presidentielle-2027-v8"
         scenario_items = [row for row in items if row.get("source_id") == scenario_source]
-        scenario_names = {row.get("hypothesis") for row in scenario_items}
-        if len(scenario_names) != 6:
-            errors.append("IFOP 1er décembre 2026 : les six hypothèses alternatives doivent rester distinctes")
-        for i, row in enumerate(scenario_items):
-            label = f"IFOP décembre 2026 alternatives[{i}]"
-            if not row.get("expressed_base") or not row.get("margin"):
-                errors.append(f"{label}: base exprimée ou marge spécifique absente")
-            if "#page=" not in str(row.get("source_url") or ""):
-                errors.append(f"{label}: lien direct vers la page de l'hypothèse absent")
+        expected_ifop_dec1 = {
+            "Hypothèse 1 — Offre élargie": (15, 1089, 9),
+            "Hypothèse 2 — Quatre candidats de la droite et du centre": (13, 1096, 9),
+            "Hypothèse 3 — Édouard Philippe et David Lisnard": (11, 1086, 11),
+            "Hypothèse 4 — Gabriel Attal candidat unique de la droite et du centre": (8, 1013, 12),
+            "Hypothèse 5 — Édouard Philippe candidat unique de la droite et du centre": (8, 1036, 13),
+            "Hypothèse 6 — Bruno Retailleau candidat unique de la droite et du centre": (8, 1010, 14),
+            "Hypothèse 7 — David Lisnard candidat unique de la droite et du centre": (8, 1030, 15),
+        }
+        grouped_ifop_dec1 = {}
+        for row in scenario_items:
+            grouped_ifop_dec1.setdefault(row.get("hypothesis"), []).append(row)
+        if len(grouped_ifop_dec1) != 7 or len(scenario_items) != 71:
+            errors.append("IFOP 1er décembre 2026 : sept hypothèses distinctes et 71 résultats attendus")
+        if set(grouped_ifop_dec1) != set(expected_ifop_dec1):
+            errors.append("IFOP 1er décembre 2026 : libellés des hypothèses incohérents")
+        for hypothesis, (expected_count, expected_base, page) in expected_ifop_dec1.items():
+            rows = grouped_ifop_dec1.get(hypothesis, [])
+            if len(rows) != expected_count or any(row.get("expressed_base") != expected_base or not row.get("margin") for row in rows):
+                errors.append(f"IFOP décembre 2026 : effectif, base ou marge incohérent ({hypothesis})")
+            if any(f"#page={page}" not in str(row.get("source_url") or "") for row in rows):
+                errors.append(f"IFOP décembre 2026 : lien vers la page de l'hypothèse absent ({hypothesis})")
 
 
 validate_ifop()
