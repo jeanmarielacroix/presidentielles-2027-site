@@ -338,14 +338,21 @@ def validate_archive():
         ipsos_oct_groups = {}
         for row in ipsos_oct_items:
             ipsos_oct_groups.setdefault(row.get("hypothesis"), []).append(row)
-        if len(ipsos_oct_groups) != 1 or len(ipsos_oct_items) != 11:
-            errors.append("Ipsos BVA / Le Parisien 24 octobre 2026 : seule l'hypothèse 1, avec 11 candidats, doit être intégrée")
-        for hypothesis, rows in ipsos_oct_groups.items():
-            if any(row.get("expressed_base") != 1057 for row in rows):
-                errors.append(f"Ipsos BVA octobre 2026 : base 1 057 incohérente ({hypothesis})")
+        expected_ipsos_oct = {
+            "Hypothèse 1 — Gabriel Attal et Édouard Philippe candidats (résultats publiés, page 10)": (1057, 11, 10),
+            "Hypothèse 2 — Édouard Philippe candidat unique Renaissance–MoDem–Horizons (résultats publiés, page 12)": (1060, 10, 12),
+            "Hypothèse 3 — Gabriel Attal candidat unique Renaissance–MoDem–Horizons (résultats publiés, page 14)": (1048, 10, 14),
+            "Hypothèse 4 — Édouard Philippe et David Lisnard candidats (résultats publiés, page 16)": (1069, 11, 16),
+        }
+        if len(ipsos_oct_groups) != 4 or len(ipsos_oct_items) != 42:
+            errors.append("Ipsos BVA / Le Parisien 24 octobre 2026 : quatre hypothèses distinctes et 42 résultats attendus")
+        for hypothesis, (base, count, page) in expected_ipsos_oct.items():
+            rows = ipsos_oct_groups.get(hypothesis, [])
+            if len(rows) != count or any(row.get("expressed_base") != base for row in rows):
+                errors.append(f"Ipsos BVA octobre 2026 : effectif ou base incohérent ({hypothesis})")
             if abs(sum(row.get("value", 0) for row in rows) - 100) > 0.1:
                 errors.append(f"Ipsos BVA octobre 2026 : scores non totalisés à 100 ({hypothesis})")
-            if any(not row.get("margin") or "#page=10" not in str(row.get("source_url") or "") for row in rows):
+            if any(not row.get("margin") or f"#page={page}" not in str(row.get("source_url") or "") for row in rows):
                 errors.append(f"Ipsos BVA octobre 2026 : marge individuelle ou lien de page absent ({hypothesis})")
 
         scenario_source = "ifop-presidentielle-2026-12-01"
