@@ -159,6 +159,13 @@ else:
             errors.append("SMB : recettes 2026 différentes du rapport officiel")
         if set(snapshots) != {2024, 2025, 2026}:
             errors.append("SMB : comparaison à fin octobre incomplète")
+        for year in ("2025", "2026"):
+            revenue_sum = sum(row["values"][year] for row in budget["revenue_categories"])
+            expense_sum = sum(row["values"][year] for row in budget["expense_categories"])
+            if abs(revenue_sum - snapshots[int(year)]["total_revenues"]) > 0.01:
+                errors.append(f"SMB : agrégats de recettes {year} incohérents")
+            if abs(expense_sum - snapshots[int(year)]["total_expenses"]) > 0.01:
+                errors.append(f"SMB : agrégats de dépenses {year} incohérents")
     except (OSError, KeyError, TypeError, ValueError, json.JSONDecodeError) as exc:
         errors.append(f"SMB : fichier de données absent ou invalide ({exc})")
 
