@@ -237,13 +237,31 @@ def validate_archive():
                 errors.append(f"Cluster17 septembre 2026 : base utile incohérente ({hypothesis})")
         ipsos_source = "ipsos-bva-presidentielle-2026-09-05"
         ipsos_items = [row for row in items if row.get("source_id") == ipsos_source]
-        ipsos_hypotheses = {row.get("hypothesis") for row in ipsos_items}
-        if len(ipsos_hypotheses) != 1 or len(ipsos_items) != 11:
-            errors.append("Ipsos BVA 5 septembre 2026 : la première hypothèse doit contenir exactement 11 candidats")
-        if any(row.get("expressed_base") != 1020 for row in ipsos_items):
-            errors.append("Ipsos BVA septembre 2026 : base exprimée 1 020 incohérente")
-        if ipsos_items and round(sum(row.get("value", 0) for row in ipsos_items), 1) != 100:
-            errors.append("Ipsos BVA septembre 2026 : les scores redressés de l'hypothèse 1 ne totalisent pas 100")
+        ipsos_groups = {}
+        for row in ipsos_items:
+            ipsos_groups.setdefault(row.get("hypothesis"), []).append(row)
+        expected_ipsos = {
+            "Hypothèse 1 — Raphaël Glucksmann, Gabriel Attal et Édouard Philippe (résultats page 12)": (11, 1020),
+            "Hypothèse 2 — Raphaël Glucksmann et Édouard Philippe (résultats page 10)": (10, 1005),
+            "Hypothèse 3 — Raphaël Glucksmann et Gabriel Attal (résultats page 12)": (10, 999),
+            "Hypothèse 4 — Olivier Faure, Gabriel Attal et Édouard Philippe (résultats page 14)": (11, 1004),
+            "Hypothèse 5 — Olivier Faure et Édouard Philippe (résultats page 16)": (10, 992),
+            "Hypothèse 6 — Olivier Faure et Gabriel Attal (résultats page 18)": (10, 979),
+        }
+        if len(ipsos_groups) != 6 or len(ipsos_items) != 62:
+            errors.append("Ipsos BVA 5 septembre 2026 : six hypothèses distinctes et 62 résultats attendus")
+        if set(ipsos_groups) != set(expected_ipsos):
+            errors.append("Ipsos BVA 5 septembre 2026 : libellés des six hypothèses incohérents")
+        for hypothesis, (expected_count, expected_base) in expected_ipsos.items():
+            hypothesis_rows = ipsos_groups.get(hypothesis, [])
+            if len(hypothesis_rows) != expected_count:
+                errors.append(f"Ipsos BVA septembre 2026 : nombre de candidats incohérent ({hypothesis})")
+            if any(row.get("expressed_base") != expected_base for row in hypothesis_rows):
+                errors.append(f"Ipsos BVA septembre 2026 : base exprimée incohérente ({hypothesis})")
+            if round(sum(row.get("value", 0) for row in hypothesis_rows), 1) != 100:
+                errors.append(f"Ipsos BVA septembre 2026 : les scores ne totalisent pas 100 ({hypothesis})")
+            if any(not row.get("margin") for row in hypothesis_rows):
+                errors.append(f"Ipsos BVA septembre 2026 : marge individuelle absente ({hypothesis})")
         opinionway_source = "opinionway-presidentielle-2026-09-07"
         opinionway_items = [row for row in items if row.get("source_id") == opinionway_source]
         opinionway_hypotheses = {row.get("hypothesis") for row in opinionway_items}
