@@ -35,7 +35,7 @@ else:
     )
     require(
         "historique : archive Verian distincte des observations IFOP",
-        r'data/sondages-archives\.json.*?archivePoints.*?archivePoints\.forEach',
+        r'(?=.*data/sondages-archives\.json)(?=.*archivePoints.*?archivePoints\.forEach)',
     )
     require(
         "classement des candidats : score IFOP décroissant",
