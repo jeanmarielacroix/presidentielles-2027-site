@@ -8,7 +8,7 @@ Mise à jour : 3 décembre 2026
 - [x] Compléter l'enquête Verian / L'Hémicycle du 12 décembre 2025 avec les neuf personnalités testées dans l'hypothèse de référence.
 - [x] Auditer l'ensemble des notices présidentielles 2027 recensées par la Commission pour septembre à décembre 2025 ; distinguer intentions de vote, enquêtes contextuelles et republications.
 - [x] Ajouter cinq vagues distinctes de septembre à novembre 2025 (IFOP, Cluster17, Toluna Harris Interactive, Elabe et Odoxa), avec une hypothèse précisément identifiée par vague.
-- [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes ; deux enquêtes d'octobre sont désormais intégrées.
+- [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes ; sept enquêtes d'octobre sont désormais intégrées (274 observations).
 - [x] Récupérer et lire les PDF primaires 10270 (YouGov / Le HuffPost) et 10273 (Cluster17 / Politico) ; intégrer les six et trois hypothèses de premier tour avec leurs bases utiles, marges et liens par page.
 - [x] Intégrer la notice OpinionWay / CNews 10260 du 11 septembre 2026 : trois hypothèses distinctes, 37 résultats publiés, base utile 690 ; tests de cohérence et registre de provenance mis à jour.
 - [x] Intégrer la notice Cluster17 du 5 septembre 2026 : trois hypothèses, bases utiles distinctes et résultats redressés sourcés.
@@ -72,14 +72,14 @@ Mise à jour : 3 décembre 2026
 - [ ] Extraire et intégrer séparément les hypothèses des notices de premier tour recensées dans `docs/audit-sondages-2026.md`, en poursuivant par octobre 2026.
 - [ ] Qualifier les notices connexes 10262, 10259, 10284, 10318, 10327 et 10309 avant de les classer comme intentions de vote ou enquêtes contextuelles.
 - [x] Établir l'inventaire initial des notices 2026 et comparer sa couverture à `data/sondages-archives.json` ; documenter les lacunes sans inventer de valeurs.
-- [x] Recalculer l'état réel de l'archive après les intégrations de septembre : 16 enquêtes, 365 observations ; six enquêtes de septembre, trois de novembre et une de décembre ; aucune enquête d'octobre.
+- [x] [obsolète au 03/12] Ancien instantané : 16 enquêtes, 365 observations. L'état courant est réconcilié plus bas : 23 sources, 639 observations.
 - [x] Ajouter un contrôle automatique de couverture entre le registre des sources et les observations : aucune source orpheline ; tolérer les écarts d'arrondi explicitement publiés (jusqu'à 2,5 points pour les tableaux YouGov en pourcentages entiers), sans renormaliser les scores.
 - [x] Intégrer la notice OpinionWay / CNews 10260 du 11 septembre : trois hypothèses, base utile 690, résultats publiés des pages 12 à 14.
 
 - [x] Intégrer YouGov / Le HuffPost 10270 : six hypothèses de premier tour, 68 résultats et bases pondérées distinctes (646, 653, 641, 636, 658, 669).
 - [x] Intégrer Cluster17 / Politico 10273 : trois hypothèses de premier tour, 30 résultats redressés et bases utiles 1 337, 1 342 et 1 341.
 - [x] Déclarer YouGov 10270 et Cluster17 10273 dans le registre de provenance généré par `pages.yml`, afin que la validation du site reconnaisse les 98 nouvelles observations.
-- [ ] Extraire et qualifier les notices d'octobre 10305 et 10310 ; conserver les autres références déjà traitées séparément.
+- [ ] Extraire et qualifier les notices d'octobre 10305 et 10310, absentes du JSON courant ; contrôler les autres notices et hypothèses non intégrées.
 
 - [x] Intégrer YouGov / Le HuffPost 10323 du 18 octobre 2026 : cinq hypothèses de premier tour, 55 résultats et bases pondérées distinctes (689, 680, 683, 666, 696).
 - [x] Intégrer Cluster17 / Politico 10339 du 26 octobre 2026 : trois hypothèses de premier tour, 31 résultats publiés et bases utiles 1 920, 1 889 et 1 917.
@@ -91,3 +91,11 @@ Mise à jour : 3 décembre 2026
 - [x] Intégrer Elabe 10324 du 17 octobre : six configurations Q3 à Q8, 66 résultats ; aucune base exprimée n'est inventée.
 - [x] Intégrer Toluna Harris Interactive 10332 du 23 octobre : cinq configurations, 55 résultats et bases 1 372, 1 357, 1 360, 1 343 et 1 323.
 - [x] Intégrer OpinionWay / CNews 10333 du 22 octobre : une configuration publiée, 13 résultats, base exprimée 680.
+
+
+## Réconciliation de l'archive — 3 décembre 2026
+- [x] Recalculer les volumes depuis `data/sondages-archives.json` après le déploiement #191 : 23 sources distinctes et 639 observations.
+- [x] Corriger l'instantané d'octobre : sept sources, 274 observations ; les quatre hypothèses Ipsos BVA 10338 sont bien intégrées (42 observations).
+- [ ] Extraire/qualifier les notices 10305 (Toluna Harris Interactive) et 10310 (Odoxa), absentes de l'archive courante.
+- [ ] Réconcilier la liste exhaustive des notices de la Commission avec les `source_id` réellement présents ; distinguer explicitement « notice repérée », « PDF vérifié », « hypothèses extraites » et « intégration validée ».
+- [ ] Actualiser automatiquement les compteurs du rapport d'audit à partir du JSON pour éviter les instantanés contradictoires.
