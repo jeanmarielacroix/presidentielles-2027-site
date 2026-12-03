@@ -136,3 +136,4 @@ Mise à jour : 3 décembre 2026
 - [x] Intégrer cinq hypothèses de premier tour de la notice Toluna Harris Interactive du 9 novembre : 55 résultats numériques, bases exprimées 1 370 / 1 367 / 1 351 / 1 339 / 1 336 ; marge globale publiée conservée sans inventer de marges individuelles.
 - [x] Recalculer l'archive après Cluster17 10246 et Toluna 10362 : 36 sources distinctes et 1 382 observations ; août 2026 compte quatre sources et 203 observations ; novembre 2026 compte quatre sources et 97 observations.
 - [x] Intégrer Verian 10225 (10 juillet 2026) : scénario de premier tour, huit scores publiés, base utile de 818 exprimés et marges officielles.
+- [x] Intégrer Toluna Harris Interactive 10223 (8 juillet 2026) : cinq hypothèses de premier tour, 51 résultats numériques ; ne pas déduire les bases exprimées par scénario, absentes des tableaux.
