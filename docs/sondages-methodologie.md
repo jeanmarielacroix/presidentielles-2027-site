@@ -120,3 +120,8 @@ L'inventaire initial des notices de septembre à décembre 2026 est maintenu dan
 À la date de cet audit, le fichier d'archives contient des groupes publiés en novembre et décembre 2026, mais aucun groupe de septembre ou octobre 2026. Les notices identifiées ne sont pas toutes intégrées. Cette absence est une lacune de couverture, pas une justification pour compléter les séries avec des données d'agrégateurs.
 
 La priorité est d'extraire les tableaux des notices officielles, hypothèse par hypothèse, en conservant les dates de terrain et de publication, les effectifs totaux, les inscrits, la base exprimée propre à chaque hypothèse, les marges et la page exacte. Les enquêtes de potentiel électoral, popularité, duels et questions contextuelles restent hors de l'historique du premier tour. Les titres ambigus doivent être qualifiés par lecture de la question posée.
+
+
+### Notice Cluster17 / Le Point du 5 septembre 2026
+
+La notice 10251 est intégrée avec trois hypothèses séparées (pages 18 à 20), leurs bases utiles pondérées respectives (1 150, 1 131 et 1 211), les scores redressés et les marges propres à chaque base. Terrain : 31 août–1er septembre ; 1 711 répondants dont 1 628 inscrits. La source officielle est liée à chaque observation. Les candidats absents d'une hypothèse ne sont pas créés avec un score nul.
