@@ -26,7 +26,15 @@ Mise à jour : 3 décembre 2026
 - [ ] Ajouter un indicateur de fraîcheur sans qualifier une archive historique de donnée récente.
 - [x] Relier les archives aux notices officielles ; ajouter le rapport de l'institut lorsqu'il est disponible.
 
-## Priorité 4 — Qualité et publication
+## Priorité 4 — Finances publiques et exécution budgétaire
+- [x] Créer une carte dédiée à l’exécution du budget de l’État à partir des rapports SMB de la Direction du Budget.
+- [x] Comparer les cumuls à fin octobre 2024, 2025 et 2026 pour les recettes, dépenses et solde général.
+- [x] Ajouter la composition des recettes et dépenses par grands postes, avec filtres d’exercice.
+- [ ] Étendre l’historique aux autres mois et exercices en reprenant les valeurs exactes des rapports SMB, sans interpolation des données manquantes.
+- [ ] Automatiser la détection et l’import des nouveaux rapports SMB ; conserver PDF, date de publication, périmètre et contrôles de cohérence.
+- [ ] Ajouter une comparaison à périmètre constant et distinguer explicitement exécution, LFI et prévision.
+
+## Priorité 5 — Qualité et publication
 - [ ] Renforcer les tests automatiques de cohérence des données historiques : identifiants de sources, doublons, dates, bases, valeurs et scénarios.
 - [ ] Vérifier le rendu mobile et l'accessibilité des graphiques après chaque évolution.
 - [x] Maintenir la directive noindex tant que la publication n'est pas explicitement destinée à l'indexation publique.
