@@ -24,12 +24,12 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Septembre | 10263 — 14 septembre | Toluna Harris Interactive / RTL | Intégrée : résultats de premier tour extraits et archivés par hypothèse |
 | Septembre | 10270 — 23 septembre | YouGov / Le HuffPost | Intégrée : six hypothèses de premier tour, 68 observations, bases pondérées propres à chaque hypothèse (pages 21 à 26) |
 | Septembre | 10273 — 24 septembre | Cluster17 / Politico | Intégrée : trois hypothèses de premier tour, 30 observations redressées, bases utiles 1 337, 1 342 et 1 341 (pages 14 à 16) |
-| Octobre | 10305 — 12 octobre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
-| Octobre | 10310 — 14 octobre | Odoxa | À intégrer après extraction des hypothèses |
-| Octobre | 10319 — 15 octobre | OpinionWay / CNews | À intégrer après extraction des hypothèses |
+| Octobre | 10305 — 12 octobre | Toluna Harris Interactive | Intégrée : cinq hypothèses de premier tour, 51 résultats numériques |
+| Octobre | 10310 — 14 octobre | Odoxa | Intégrée : deux hypothèses de premier tour, 20 résultats numériques |
+| Octobre | 10319 — 15 octobre | OpinionWay / CNews | Intégrée : une hypothèse publiée de premier tour, 12 résultats numériques |
 | Octobre | 10323 — 18 octobre | YouGov / Le HuffPost | Intégrée : cinq hypothèses de premier tour, 55 observations, bases pondérées 689, 680, 683, 666 et 696 (pages 20 à 24) |
-| Octobre | 10324 — 17 octobre | Elabe / BFMTV, La Tribune Dimanche | À intégrer après extraction des hypothèses |
-| Octobre | 10332 — 23 octobre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
+| Octobre | 10324 — 17 octobre | Elabe / BFMTV, La Tribune Dimanche | Intégrée : six configurations de premier tour Q3 à Q8, 66 résultats numériques |
+| Octobre | 10332 — 23 octobre | Toluna Harris Interactive | Intégrée : cinq configurations de premier tour, 55 résultats numériques |
 | Octobre | 10333 — 22 octobre | OpinionWay / CNews | Intégrée : hypothèse publiée de premier tour et résultats numériques archivés |
 | Octobre | 10338 — 24 octobre | Ipsos BVA / Le Parisien | Intégrée : quatre hypothèses de premier tour, 42 résultats ; bases exprimées 1 057, 1 060, 1 048 et 1 069 |
 | Octobre | 10339 — 26 octobre | Cluster17 / Politico | Intégrée : trois hypothèses de premier tour, 31 observations publiées, bases utiles 1 920, 1 889 et 1 917 (pages 18 à 20) |
