@@ -167,3 +167,5 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Documenter la date de l'instantané, le nombre de `source_id` distincts, le nombre d'éléments `items` et la répartition par mois de `published_at`.
 - Distinguer strictement les notices repérées dans le registre, les PDF effectivement consultés, les hypothèses extraites et les observations réellement présentes dans le JSON.
 - Lorsqu'une extraction partielle est complétée, mettre à jour le statut documentaire et les chiffres calculés ; conserver l'historique des instantanés en les marquant explicitement comme obsolètes.
+
+- OpinionWay PrésiTrack V3, notice 10318 (15 octobre 2026) : trois hypothèses de premier tour, 30 scores numériques repris de la colonne « Publié » ; conserver « <1 % » comme mention textuelle et ne jamais la convertir en zéro ou en valeur ponctuelle.
