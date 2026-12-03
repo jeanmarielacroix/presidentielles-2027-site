@@ -3,7 +3,7 @@
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_START -->
 ## Synthèse courante de l’archive des intentions de vote
 
-État des données : **47 sources distinctes et 1 939 observations** (mise à jour des données : 2026-12-04).
+État des données : **46 sources distinctes et 1 883 observations** (mise à jour des données : 2026-12-04).
 
 | Mois de publication | Sources distinctes | Observations |
 |---|---:|---:|
@@ -18,8 +18,8 @@
 | 2026-09 | 10 | 507 |
 | 2026-10 | 11 | 460 |
 | 2026-11 | 6 | 253 |
-| 2026-12 | 3 | 141 |
-| **Total** | **47** | **1 939** |
+| 2026-12 | 2 | 85 |
+| **Total** | **46** | **1 883** |
 
 Les volumes sont recalculés depuis `data/sondages-archives.json` en comptant les `source_id` distincts. Les instantanés plus anciens conservés dans ce document sont historiques et ne remplacent pas cette synthèse.
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_END -->
