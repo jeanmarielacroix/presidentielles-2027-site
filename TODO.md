@@ -69,17 +69,17 @@ Mise à jour : 3 décembre 2026
 
 
 ## Audit des sondages 2026 — 3 décembre 2026
-- [ ] Extraire et intégrer séparément les hypothèses des notices de premier tour recensées dans `docs/audit-sondages-2026.md`, en poursuivant par octobre 2026.
+- [ ] Poursuivre l'extraction séparée des hypothèses des notices de premier tour 2025–2026 encore absentes de `data/sondages-archives.json`, en commençant par les notices connexes qualifiées.
 - [ ] Qualifier les notices connexes 10262, 10259, 10284, 10318, 10327 et 10309 avant de les classer comme intentions de vote ou enquêtes contextuelles.
 - [x] Établir l'inventaire initial des notices 2026 et comparer sa couverture à `data/sondages-archives.json` ; documenter les lacunes sans inventer de valeurs.
-- [x] [obsolète au 03/12] Ancien instantané : 16 enquêtes, 365 observations. L'état courant est réconcilié plus bas : 23 sources, 639 observations.
+- [x] [instantané historique, obsolète au 03/12] Ancien état : 16 enquêtes, 365 observations ; état intermédiaire : 23 sources, 639 observations. L'état courant vérifié est de 25 sources et 710 observations.
 - [x] Ajouter un contrôle automatique de couverture entre le registre des sources et les observations : aucune source orpheline ; tolérer les écarts d'arrondi explicitement publiés (jusqu'à 2,5 points pour les tableaux YouGov en pourcentages entiers), sans renormaliser les scores.
 - [x] Intégrer la notice OpinionWay / CNews 10260 du 11 septembre : trois hypothèses, base utile 690, résultats publiés des pages 12 à 14.
 
 - [x] Intégrer YouGov / Le HuffPost 10270 : six hypothèses de premier tour, 68 résultats et bases pondérées distinctes (646, 653, 641, 636, 658, 669).
 - [x] Intégrer Cluster17 / Politico 10273 : trois hypothèses de premier tour, 30 résultats redressés et bases utiles 1 337, 1 342 et 1 341.
 - [x] Déclarer YouGov 10270 et Cluster17 10273 dans le registre de provenance généré par `pages.yml`, afin que la validation du site reconnaisse les 98 nouvelles observations.
-- [ ] Extraire et qualifier les notices d'octobre 10305 et 10310, absentes du JSON courant ; contrôler les autres notices et hypothèses non intégrées.
+- [x] Intégrer les notices d'octobre 10305 (Toluna, 51 résultats) et 10310 (Odoxa, 20 résultats) ; contrôler les autres notices et hypothèses non intégrées.
 
 - [x] Intégrer YouGov / Le HuffPost 10323 du 18 octobre 2026 : cinq hypothèses de premier tour, 55 résultats et bases pondérées distinctes (689, 680, 683, 666, 696).
 - [x] Intégrer Cluster17 / Politico 10339 du 26 octobre 2026 : trois hypothèses de premier tour, 31 résultats publiés et bases utiles 1 920, 1 889 et 1 917.
