@@ -419,6 +419,34 @@ def validate_archive():
             if any(not row.get("margin") or f"#page={page}" not in str(row.get("source_url") or "") for row in hypothesis_rows):
                 errors.append(f"Toluna novembre 2026 : marge globale ou lien de page absent ({hypothesis})")
 
+        elabe_nov14_source = "elabe-presidentielle-2026-11-14"
+        elabe_nov14_items = [row for row in items if row.get("source_id") == elabe_nov14_source]
+        elabe_nov14_groups = {}
+        for row in elabe_nov14_items:
+            elabe_nov14_groups.setdefault(row.get("hypothesis"), []).append(row)
+        expected_elabe_nov14 = {
+            "Configuration Q3 — première liste publiée (page 6)": (11, 1050, 100.0, None),
+            "Hypothèse Q4 — Gabriel Attal remplace Édouard Philippe dans la liste du centre (résultats publiés, Q4, page 7)": (11, 1028, 100.0, 7),
+            "Hypothèse Q5 — Édouard Philippe et Gabriel Attal tous deux candidats (résultats publiés, Q5, page 8)": (11, 1046, 100.0, 8),
+            "Hypothèse Q6 — François Ruffin et David Lisnard candidats (résultats publiés, Q6, page 8)": (11, 1046, 100.0, 8),
+            "Hypothèse Q7 — Édouard Philippe et David Lisnard candidats, sans Marine Tondelier (résultats publiés, Q7, page 9)": (10, 1048, 100.0, 9),
+            "Hypothèse Q8 — Natacha Polony et Teddy Riner candidats avec le bloc central et la droite (résultats publiés, Q8, page 9)": (14, 1076, 100.0, 9),
+        }
+        if len(elabe_nov14_groups) != 6 or len(elabe_nov14_items) != 68:
+            errors.append("Elabe 14 novembre 2026 : six hypothèses distinctes et 68 résultats attendus")
+        if set(elabe_nov14_groups) != set(expected_elabe_nov14):
+            errors.append("Elabe 14 novembre 2026 : libellés des six hypothèses incohérents")
+        for hypothesis, (expected_count, expected_base, expected_total, page) in expected_elabe_nov14.items():
+            rows = elabe_nov14_groups.get(hypothesis, [])
+            if len(rows) != expected_count or any(row.get("expressed_base") != expected_base for row in rows):
+                errors.append(f"Elabe novembre 2026 : effectif ou base incohérent ({hypothesis})")
+            if abs(sum(row.get("value", 0) for row in rows) - expected_total) > 0.01:
+                errors.append(f"Elabe novembre 2026 : total publié incohérent ({hypothesis})")
+            if any(not row.get("margin") or "10375-pres-iv-elabe-14-novembre.pdf" not in str(row.get("source_url") or "") for row in rows):
+                errors.append(f"Elabe novembre 2026 : marge générale ou notice primaire absente ({hypothesis})")
+            if page is not None and any(f"#page={page}" not in str(row.get("source_url") or "") for row in rows):
+                errors.append(f"Elabe novembre 2026 : lien de page absent ({hypothesis})")
+
         ifop_nov3_source = "ifop-presidentielle-2026-11-03"
         ifop_nov3_items = [row for row in items if row.get("source_id") == ifop_nov3_source]
         ifop_nov3_groups = {}
