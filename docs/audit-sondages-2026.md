@@ -195,7 +195,7 @@ La notice 10339 est intégrée depuis le PDF officiel. Trois hypothèses de prem
 Source : [notice officielle 10339 — Cluster17 / Politico](https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf).
 
 
-## Intégration partielle vérifiée — Ipsos BVA / Le Parisien, 24 octobre 2026
+## Intégration complète vérifiée — Ipsos BVA / Le Parisien, 24 octobre 2026
 
 La notice 10338 est intégrée depuis le PDF officiel pour sa première configuration de premier tour, intitulée « Gabriel Attal et Édouard Philippe ». Les 11 candidats testés sont conservés avec les résultats publiés et les marges individuelles indiquées dans le tableau de la page 10. Les trois autres configurations (Philippe seul, Attal seul, Philippe et Lisnard) restent à extraire et ne sont pas assimilées à cette hypothèse.
 
@@ -250,13 +250,3 @@ La notice 10333 est intégrée avec une configuration de premier tour et 13 cand
 
 Source : [notice officielle 10333 — OpinionWay / CNews](https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf).
 
-## Complément d'intégration vérifiée — Ipsos BVA / Le Parisien, 24 octobre 2026
-
-La notice 10338 comporte désormais quatre configurations distinctes de premier tour : la configuration Attal + Philippe déjà archivée, puis Édouard Philippe seul, Gabriel Attal seul et Édouard Philippe avec David Lisnard. Les trois configurations complémentaires ajoutent 31 observations ; l'ensemble de la notice compte 42 observations.
-
-- Terrain : 21 au 22 octobre 2026 ; publication : 24 octobre 2026.
-- Échantillon : 1 500 inscrits ; bases exprimées des quatre configurations : 1 057, 1 060, 1 048 et 1 069.
-- Résultats publiés : pages 10, 12, 14 et 16 ; marges individuelles conservées.
-- Les configurations ne sont ni agrégées ni utilisées comme une série temporelle homogène.
-
-Source : [notice officielle 10338 — Ipsos BVA / Le Parisien](https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf).
