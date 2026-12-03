@@ -196,6 +196,22 @@ def validate_archive():
             if row.get("source_id") not in source_ids:
                 errors.append(f"archives[{i}]: source_id absent du registre")
 
+        cluster_source = "cluster17-presidentielle-2026-09-05"
+        cluster_items = [row for row in items if row.get("source_id") == cluster_source]
+        cluster_hypotheses = {row.get("hypothesis") for row in cluster_items}
+        if len(cluster_hypotheses) != 3:
+            errors.append("Cluster17 5 septembre 2026 : les trois hypothèses doivent rester distinctes")
+        expected_bases = {
+            "Hypothèse 1 — Édouard Philippe candidat (résultats redressés, page 18)": 1150,
+            "Hypothèse 2 — Gabriel Attal candidat (résultats redressés, page 19)": 1131,
+            "Hypothèse 3 — François Ruffin et David Lisnard testés (résultats redressés, page 20)": 1211,
+        }
+        for hypothesis, base in expected_bases.items():
+            hypothesis_rows = [row for row in cluster_items if row.get("hypothesis") == hypothesis]
+            if not hypothesis_rows:
+                errors.append(f"Cluster17 septembre 2026 : hypothèse absente ({hypothesis})")
+            if any(row.get("expressed_base") != base for row in hypothesis_rows):
+                errors.append(f"Cluster17 septembre 2026 : base utile incohérente ({hypothesis})")
         scenario_source = "ifop-presidentielle-2026-12-01"
         scenario_items = [row for row in items if row.get("source_id") == scenario_source]
         scenario_names = {row.get("hypothesis") for row in scenario_items}
