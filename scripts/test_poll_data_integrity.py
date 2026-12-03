@@ -486,6 +486,8 @@ def validate_archive():
             errors.append("OpinionWay / RCF-La Vie 2 décembre 2026 : une seule hypothèse de premier tour attendue")
         if any(row.get("expressed_base") != 578 for row in opinionway_dec2_items):
             errors.append("OpinionWay / RCF-La Vie 2 décembre 2026 : base des votes exprimés (578) incohérente")
+        if any("aucune marge pour les 578 votes exprimés" not in str(row.get("margin") or "") for row in opinionway_dec2_items):
+            errors.append("OpinionWay / RCF-La Vie 2 décembre 2026 : absence de marge publiée pour la base 578 non documentée")
         if abs(sum(row.get("value", 0) for row in opinionway_dec2_items) - 100) > 0.01:
             errors.append("OpinionWay / RCF-La Vie 2 décembre 2026 : scores publiés non totalisés à 100 %")
         if any("#page=10" not in str(row.get("source_url") or "") or "10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf" not in str(row.get("source_url") or "") for row in opinionway_dec2_items):
