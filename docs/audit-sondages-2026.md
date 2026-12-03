@@ -54,7 +54,7 @@ Les identifiants et intitulés sont issus du registre officiel de la Commission.
 
 ## État quantifié de l'archive
 
-Au 3 décembre 2026, `data/sondages-archives.json` contient **19 enquêtes enregistrées et 462 observations**, réparties entre six enquêtes de 2025 (59 observations) et treize enquêtes de 2026 (403 observations).
+Au 3 décembre 2026, `data/sondages-archives.json` contient **19 enquêtes enregistrées et 493 observations**, réparties entre six enquêtes de 2025 (59 observations) et treize enquêtes de 2026 (434 observations).
 
 | Période de publication | Enquêtes intégrées | Observations |
 |---|---:|---:|
@@ -63,12 +63,12 @@ Au 3 décembre 2026, `data/sondages-archives.json` contient **19 enquêtes enreg
 | Novembre 2025 | 2 | 21 |
 | Décembre 2025 | 1 | 9 |
 | Septembre 2026 | 6 | 208 |
-| Octobre 2026 | 3 | 97 |
+| Octobre 2026 | 3 | 128 |
 | Novembre 2026 | 3 | 42 |
 | Décembre 2026 | 1 | 56 |
-| **Total** | **19** | **462** |
+| **Total** | **19** | **493** |
 
-Les six enquêtes de septembre 2026 sont Cluster17 / Le Point (10251, trois hypothèses, 34 observations), Ipsos BVA / Le Parisien (10250, première hypothèse seulement, 11 observations), OpinionWay / JDD (10252, trois hypothèses, 28 observations), OpinionWay / CNews (10260, trois hypothèses, 37 observations), YouGov / Le HuffPost (10270, six hypothèses, 68 observations) et Cluster17 / Politico (10273, trois hypothèses, 30 observations). Les trois enquêtes d'octobre intégrées sont YouGov / Le HuffPost (10323, cinq hypothèses, 55 observations), Cluster17 / Politico (10339, trois hypothèses, 31 observations) et Ipsos BVA / Le Parisien (10338, première hypothèse sur quatre, 11 observations). Les trois vagues de novembre intégrées sont Elabe (10375, 11 observations), IFOP-Fiducial (10384, 15 observations) et Cluster17 (10404, 16 observations). La vague IFOP du 1er décembre (10405) contient six hypothèses distinctes et 56 observations.
+Les six enquêtes de septembre 2026 sont Cluster17 / Le Point (10251, trois hypothèses, 34 observations), Ipsos BVA / Le Parisien (10250, première hypothèse seulement, 11 observations), OpinionWay / JDD (10252, trois hypothèses, 28 observations), OpinionWay / CNews (10260, trois hypothèses, 37 observations), YouGov / Le HuffPost (10270, six hypothèses, 68 observations) et Cluster17 / Politico (10273, trois hypothèses, 30 observations). Les trois enquêtes d'octobre intégrées sont YouGov / Le HuffPost (10323, cinq hypothèses, 55 observations), Cluster17 / Politico (10339, trois hypothèses, 31 observations) et Ipsos BVA / Le Parisien (10338, quatre hypothèses, 42 observations). Les trois vagues de novembre intégrées sont Elabe (10375, 11 observations), IFOP-Fiducial (10384, 15 observations) et Cluster17 (10404, 16 observations). La vague IFOP du 1er décembre (10405) contient six hypothèses distinctes et 56 observations.
 
 **Deux enquêtes d'octobre 2026 sont intégrées ; les autres notices du mois restent à qualifier ou à extraire.** Les notices 10270 et 10273 sont maintenant extraites directement depuis les PDF officiels de la Commission. Pour YouGov, les pourcentages publiés sont entiers et les totaux de certains scénarios varient de 98 à 102 % en raison des arrondis ; les valeurs sont conservées telles quelles, sans normalisation artificielle. Pour Cluster17, les valeurs redressées sont publiées au dixième et les trois scénarios totalisent 100 %.
 
@@ -197,11 +197,11 @@ Source : [notice officielle 10339 — Cluster17 / Politico](https://www.commissi
 
 ## Intégration partielle vérifiée — Ipsos BVA / Le Parisien, 24 octobre 2026
 
-La notice 10338 est intégrée depuis le PDF officiel pour sa première configuration de premier tour, intitulée « Gabriel Attal et Édouard Philippe ». Les 11 candidats testés sont conservés avec les résultats publiés et les marges individuelles indiquées dans le tableau de la page 10. Les trois autres configurations (Philippe seul, Attal seul, Philippe et Lisnard) restent à extraire et ne sont pas assimilées à cette hypothèse.
+La notice 10338 est désormais intégrée depuis le PDF officiel dans ses quatre configurations de premier tour : Gabriel Attal et Édouard Philippe ; Édouard Philippe seul ; Gabriel Attal seul ; Édouard Philippe et David Lisnard. Les 42 résultats publiés et les marges individuelles des quatre tableaux sont conservés par hypothèse.
 
 - Terrain : 21 au 22 octobre 2026 ; publication : 24 octobre 2026.
 - Échantillon : 1 500 personnes inscrites ; base des inscrits certains d'aller voter ayant exprimé une intention : 1 057.
-- Résultats publiés page 10 ; total : 100 %.
-- Les marges individuelles sont conservées au niveau de chaque observation.
+- Résultats publiés pages 10, 12, 14 et 16 ; bases utiles respectives 1 057, 1 060, 1 048 et 1 069.
+- Les marges individuelles sont conservées au niveau de chaque observation ; chaque scénario totalise 100 %.
 
 Source : [notice officielle 10338 — Ipsos BVA / Le Parisien](https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf).
