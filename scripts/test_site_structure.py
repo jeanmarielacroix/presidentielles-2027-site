@@ -18,6 +18,7 @@ REQUIRED_IDS = {
 }
 ACCESSIBLE_SVGS = {
     "pollChart", "pollBarChart", "kiviatChart", "expenseChart", "budgetTreemap",
+    "budgetSmbCompare", "budgetSmbRevenue", "budgetSmbExpense",
 }
 
 
