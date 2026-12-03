@@ -731,6 +731,28 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Les hypothèses sont conservées séparément. La valeur « <1 % » de Nathalie Arthaud dans l'hypothèse 1 n'est pas assimilée à zéro ni convertie en valeur ponctuelle."
+              },
+              {
+                "id": "ipsos-bva-presidentielle-2026-09-13",
+                "name": "Ipsos BVA — Enquête électorale française, vague 3, septembre 2026",
+                "provider": "Ipsos BVA",
+                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
+                "publication_date": "2026-09-13",
+                "publication_date_status": "Date de diffusion prévue dans la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-09-13",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Six hypothèses de premier tour intégrées ; marges d'erreur individuelles et bases propres à chaque hypothèse conservées.",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "Ipsos BVA ; notice déposée à la Commission des sondages",
+                "scope": "Six hypothèses de premier tour ; 62 résultats numériques ; bases utiles de 8 984 à 9 445. Les duels de second tour sont exclus.",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les hypothèses et leurs bases restent distinctes ; les marges publiées sont conservées candidat par candidat. Les duels de second tour et tableaux contextuels ne sont pas mélangés à l'historique du premier tour."
               }
             ]
           }

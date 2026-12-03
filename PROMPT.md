@@ -169,3 +169,5 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Lorsqu'une extraction partielle est complétée, mettre à jour le statut documentaire et les chiffres calculés ; conserver l'historique des instantanés en les marquant explicitement comme obsolètes.
 
 - OpinionWay PrésiTrack V3, notice 10318 (15 octobre 2026) : trois hypothèses de premier tour, 30 scores numériques repris de la colonne « Publié » ; conserver « <1 % » comme mention textuelle et ne jamais la convertir en zéro ou en valeur ponctuelle.
+
+- Ipsos BVA 10262 (13 septembre 2026) est intégrée : six hypothèses de premier tour, 62 résultats numériques, bases exprimées par hypothèse (9 445, 9 327, 9 233, 9 290, 9 142, 8 984) et marges individuelles reprises de la notice officielle ; exclure les duels de second tour.
