@@ -511,6 +511,50 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Les résultats redressés sont conservés par scénario ; les candidats absents d'une liste ne sont pas assimilés à un score nul."
+              },
+              {
+                "id": "yougov-presidentielle-2026-10-18",
+                "name": "YouGov — intentions de vote présidentielle, octobre 2026",
+                "provider": "YouGov / Le HuffPost",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+                "publication_date": "2026-10-18",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-10-18",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Cinq hypothèses de premier tour intégrées séparément",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à YouGov et à la Commission des sondages",
+                "attribution": "YouGov pour Le HuffPost ; notice déposée à la Commission des sondages",
+                "scope": "Cinq hypothèses de premier tour, bases pondérées propres à chaque scénario, pages de résultats 20 à 24",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les pourcentages entiers publiés sont conservés tels quels ; les six hypothèses de second tour sont exclues."
+              },
+              {
+                "id": "cluster17-presidentielle-2026-10-26",
+                "name": "Cluster17 — intentions de vote présidentielle, octobre 2026",
+                "provider": "Cluster17 / Politico",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf",
+                "publication_date": "2026-10-26",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-10-26",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Trois hypothèses de premier tour intégrées séparément",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à Cluster17 et à la Commission des sondages",
+                "attribution": "Cluster17 pour Politico ; notice déposée à la Commission des sondages",
+                "scope": "Trois hypothèses de premier tour, résultats publiés, bases utiles 1 920, 1 889 et 1 917, pages 18 à 20",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les candidats absents d'une hypothèse ne reçoivent aucun score nul ; les résultats publiés sont conservés par scénario."
               }
             ]
           }

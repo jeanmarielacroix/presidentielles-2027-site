@@ -8,7 +8,7 @@ Mise à jour : 3 décembre 2026
 - [x] Compléter l'enquête Verian / L'Hémicycle du 12 décembre 2025 avec les neuf personnalités testées dans l'hypothèse de référence.
 - [x] Auditer l'ensemble des notices présidentielles 2027 recensées par la Commission pour septembre à décembre 2025 ; distinguer intentions de vote, enquêtes contextuelles et republications.
 - [x] Ajouter cinq vagues distinctes de septembre à novembre 2025 (IFOP, Cluster17, Toluna Harris Interactive, Elabe et Odoxa), avec une hypothèse précisément identifiée par vague.
-- [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes, en priorité celles d'octobre.
+- [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes ; deux enquêtes d'octobre sont désormais intégrées.
 - [x] Récupérer et lire les PDF primaires 10270 (YouGov / Le HuffPost) et 10273 (Cluster17 / Politico) ; intégrer les six et trois hypothèses de premier tour avec leurs bases utiles, marges et liens par page.
 - [x] Intégrer la notice OpinionWay / CNews 10260 du 11 septembre 2026 : trois hypothèses distinctes, 37 résultats publiés, base utile 690 ; tests de cohérence et registre de provenance mis à jour.
 - [x] Intégrer la notice Cluster17 du 5 septembre 2026 : trois hypothèses, bases utiles distinctes et résultats redressés sourcés.
@@ -80,3 +80,7 @@ Mise à jour : 3 décembre 2026
 - [x] Intégrer Cluster17 / Politico 10273 : trois hypothèses de premier tour, 30 résultats redressés et bases utiles 1 337, 1 342 et 1 341.
 - [x] Déclarer YouGov 10270 et Cluster17 10273 dans le registre de provenance généré par `pages.yml`, afin que la validation du site reconnaisse les 98 nouvelles observations.
 - [ ] Extraire les notices d'octobre 10305, 10310, 10319, 10323, 10324, 10332, 10333, 10338 et 10339 depuis les PDF officiels.
+
+- [x] Intégrer YouGov / Le HuffPost 10323 du 18 octobre 2026 : cinq hypothèses de premier tour, 55 résultats et bases pondérées distinctes (689, 680, 683, 666, 696).
+- [x] Intégrer Cluster17 / Politico 10339 du 26 octobre 2026 : trois hypothèses de premier tour, 31 résultats publiés et bases utiles 1 920, 1 889 et 1 917.
+- [x] Déclarer les sources 10323 et 10339 dans le registre de provenance généré par `.github/workflows/pages.yml`.
