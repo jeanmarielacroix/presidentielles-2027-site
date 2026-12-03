@@ -45,3 +45,7 @@ Mise à jour : 3 décembre 2026
 - [ ] Vérifier le rendu mobile et l'accessibilité des graphiques après chaque évolution.
 - [x] Maintenir la directive noindex tant que la publication n'est pas explicitement destinée à l'indexation publique.
 - [x] Exiger les validations CI et Trivy avant fusion ; vérifier le déploiement Pages après fusion.
+
+
+## Ajustement graphique — 3 décembre 2026
+- [x] Graphe historique de Kalman : afficher la trajectoire projetée en trait continu et des marqueurs pleins ; conserver les enveloppes d’incertitude à 95 %.
