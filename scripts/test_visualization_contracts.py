@@ -36,7 +36,7 @@ else:
     )
     require(
         "archives des sondages : rendu déclenché après chargement",
-        r"drawPoll\\(\\);drawPollArchive\\(\\);",
+        r"drawPoll\(\);drawPollArchive\(\);",
     )
     require(
         "historique des sondages : sélection des cinq premières séries",
