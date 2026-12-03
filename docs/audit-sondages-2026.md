@@ -280,3 +280,12 @@ Les sept sources d'octobre 2026 présentes dans l'archive sont : OpinionWay 1031
 - Conserver les scénarios, bases, marges et candidats testés dans des groupes séparés ; ne jamais compléter une cellule manquante par zéro.
 
 Méthode de comptage : lecture du tableau `items` de `data/sondages-archives.json`, décompte des `source_id` distincts et regroupement par mois de `published_at`. Ces chiffres sont un instantané de l'archive, pas le nombre total de notices disponibles auprès de la Commission.
+
+
+## Intégration Toluna 10305 — 3 décembre 2026
+
+Le rapport officiel Toluna Harris Interactive pour M6 et RTL, publié le 12 octobre 2026, a été exploité pour intégrer les cinq hypothèses de premier tour : **51 observations** (11 résultats pour l'hypothèse 1 et 10 pour chacune des quatre autres). Le terrain s'est déroulé du 5 au 8 octobre auprès de 2 348 personnes, dont 2 004 inscrites sur les listes électorales. Les bases utiles propres à chaque scénario ne sont pas renseignées dans l'archive, car elles n'ont pas été vérifiées dans le rapport ; elles ne sont donc pas déduites de l'échantillon global.
+
+- Notice officielle : [Commission des sondages — notice 10305](https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf).
+- Rapport de résultats : [Toluna Harris Interactive — baromètre présidentielle, vague 7](https://tolunacorporate.com/wp-content/uploads/2026/10/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-7-M6-RTL-12-octobre-2026.pdf).
+- Les cinq hypothèses restent distinctes ; aucun candidat absent d'une hypothèse n'est ajouté avec un score nul.
