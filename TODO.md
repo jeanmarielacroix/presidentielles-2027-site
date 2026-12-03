@@ -97,8 +97,9 @@ Mise à jour : 3 décembre 2026
 - [x] Recalculer les volumes depuis `data/sondages-archives.json` après le déploiement #191 : 23 sources distinctes et 639 observations.
 - [x] Corriger l'instantané d'octobre : sept sources, 274 observations ; les quatre hypothèses Ipsos BVA 10338 sont bien intégrées (42 observations).
 - [x] Extraire les cinq hypothèses de premier tour de Toluna 10305 depuis le rapport officiel : 51 résultats intégrés ; bases utiles propres aux hypothèses laissées non renseignées faute de valeur vérifiée.
-- [ ] Extraire les résultats chiffrés d'Odoxa 10310 depuis le rapport de l'institut ; la notice officielle seule ne publie pas les scores.
+- [x] Intégrer Odoxa 10310 depuis le rapport officiel : deux hypothèses (Philippe / Attal), 20 résultats, bases utiles 7 599 et 7 374.
 - [ ] Réconcilier la liste exhaustive des notices de la Commission avec les `source_id` réellement présents ; distinguer explicitement « notice repérée », « PDF vérifié », « hypothèses extraites » et « intégration validée ».
 - [ ] Actualiser automatiquement les compteurs du rapport d'audit à partir du JSON pour éviter les instantanés contradictoires.
 
 - [x] Déclarer Toluna 10305 dans le registre de provenance généré par `.github/workflows/pages.yml`.
+- [x] Déclarer Odoxa 10310 dans le registre de provenance généré par `.github/workflows/pages.yml`.
