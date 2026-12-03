@@ -6,6 +6,7 @@ inline browser code. They complement (but do not replace) browser-level tests.
 """
 from __future__ import annotations
 
+import html as html_lib
 import json
 import re
 import sys
@@ -24,6 +25,37 @@ errors: list[str] = []
 if not source:
     errors.append(f"fichier HTML absent ou vide : {HTML_FILE}")
 else:
+    # Quick-read card must expose the full, canonical set of fifteen comparison themes.
+    expected_quick_themes = [
+        "Pouvoir d'achat et travail",
+        "Économie, industrie et entreprises",
+        "Budget, dette et fiscalité",
+        "Retraites",
+        "Santé et protection sociale",
+        "Éducation et jeunesse",
+        "Logement",
+        "Sécurité et justice",
+        "Immigration",
+        "Écologie et énergie",
+        "Agriculture et alimentation",
+        "Institutions et démocratie",
+        "Europe et international",
+        "Défense",
+        "Numérique et recherche",
+    ]
+    quick_themes_match = re.search(
+        r'<ol[^>]*id="quickThemes"[^>]*>(.*?)</ol>', source, flags=re.DOTALL
+    )
+    if not quick_themes_match:
+        errors.append("lecture rapide : liste des 15 thèmes absente")
+    else:
+        quick_themes = [
+            html_lib.unescape(re.sub(r"<[^>]+>", "", item)).strip()
+            for item in re.findall(r"<li[^>]*>(.*?)</li>", quick_themes_match.group(1), flags=re.DOTALL)
+        ]
+        if quick_themes != expected_quick_themes:
+            errors.append("lecture rapide : la liste doit contenir exactement les 15 thèmes canoniques dans l'ordre")
+
     # Poll history: ranking remains IFOP-based and the chart is intentionally
     # limited to the five leading series, not every candidate in the corpus.
     require(
