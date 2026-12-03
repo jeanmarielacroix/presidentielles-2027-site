@@ -164,6 +164,37 @@ def validate_archive():
             if start and end and start > end:
                 errors.append(f"{label}: début de terrain postérieur à sa fin")
         check_score(row.get("value"), f"{label}.value")
+        for key in ("sample_size", "total_sample", "expressed_base"):
+            if row.get(key) is not None and (not isinstance(row[key], int) or row[key] <= 0):
+                errors.append(f"{label}.{key}: base statistique invalide")
+        if row.get("expressed_base") and row.get("sample_size") and row["expressed_base"] > row["sample_size"]:
+            errors.append(f"{label}: base exprimée supérieure au nombre d'inscrits")
+
+    sources = doc.get("sources")
+    if not isinstance(sources, list) or not sources:
+        errors.append("sondages-archives.json: registre des sources absent")
+    else:
+        source_ids = set()
+        for i, source in enumerate(sources):
+            label = f"archives.sources[{i}]"
+            if not isinstance(source, dict):
+                errors.append(f"{label}: entrée non objet")
+                continue
+            sid = str(source.get("id") or "").strip()
+            if not sid or sid in source_ids:
+                errors.append(f"{label}: identifiant absent ou dupliqué")
+            source_ids.add(sid)
+            if not str(source.get("notice_url") or "").startswith("https://www.commission-des-sondages.fr/"):
+                errors.append(f"{label}: notice officielle absente")
+            for key in ("publication_date", "fieldwork_start", "fieldwork_end"):
+                check_date(source.get(key), f"{label}.{key}")
+            start = check_date(source.get("fieldwork_start"), f"{label}.fieldwork_start")
+            end = check_date(source.get("fieldwork_end"), f"{label}.fieldwork_end")
+            if start and end and start > end:
+                errors.append(f"{label}: début de terrain postérieur à sa fin")
+        for i, row in enumerate(items):
+            if row.get("source_id") not in source_ids:
+                errors.append(f"archives[{i}]: source_id absent du registre")
 
 
 validate_ifop()
