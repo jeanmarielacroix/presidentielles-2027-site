@@ -274,6 +274,28 @@ jobs:
                 "limitations": "Base de 874 inscrits comptant voter et ayant exprimé une intention ; l'hypothèse 2 (Gabriel Attal) reste distincte."
               },
               {
+                "id": "ipsos-bva-presidentielle-2026-09-05",
+                "name": "Ipsos BVA — intentions de vote présidentielle, septembre 2026",
+                "provider": "Ipsos BVA / CESI école d’ingénieurs / Le Parisien",
+                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
+                "publication_date": "2026-09-05",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-09-05",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Première des six hypothèses intégrée ; cinq autres restent à extraire",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à Ipsos BVA et à la Commission des sondages",
+                "attribution": "Ipsos BVA pour CESI école d’ingénieurs et Le Parisien ; notice déposée à la Commission des sondages",
+                "scope": "Hypothèse 1, base exprimée 1 020, résultats page 12",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "La notice comporte six hypothèses ; seule la première est archivée à ce stade. Les cinq autres ne sont pas agrégées ni assimilées à zéro."
+              },
+              {
                 "id": "cluster17-presidentielle-2026-09-05",
                 "name": "Cluster17 — intentions de vote présidentielle, septembre 2026",
                 "provider": "Cluster17 / Le Point",
