@@ -78,4 +78,5 @@ Mise à jour : 3 décembre 2026
 
 - [x] Intégrer YouGov / Le HuffPost 10270 : six hypothèses de premier tour, 68 résultats et bases pondérées distinctes (646, 653, 641, 636, 658, 669).
 - [x] Intégrer Cluster17 / Politico 10273 : trois hypothèses de premier tour, 30 résultats redressés et bases utiles 1 337, 1 342 et 1 341.
+- [x] Déclarer YouGov 10270 et Cluster17 10273 dans le registre de provenance généré par `pages.yml`, afin que la validation du site reconnaisse les 98 nouvelles observations.
 - [ ] Extraire les notices d'octobre 10305, 10310, 10319, 10323, 10324, 10332, 10333, 10338 et 10339 depuis les PDF officiels.
