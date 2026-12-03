@@ -274,6 +274,28 @@ jobs:
                 "limitations": "Base de 874 inscrits comptant voter et ayant exprimé une intention ; l'hypothèse 2 (Gabriel Attal) reste distincte."
               },
               {
+                "id": "opinionway-presidentielle-2026-09-07",
+                "name": "OpinionWay — intentions de vote présidentielle, septembre 2026",
+                "provider": "OpinionWay / JDD",
+                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
+                "publication_date": "2026-09-07",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-09-07",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Trois hypothèses de premier tour intégrées séparément",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à OpinionWay et à la Commission des sondages",
+                "attribution": "OpinionWay pour le JDD ; notice déposée à la Commission des sondages",
+                "scope": "Trois hypothèses de premier tour, base de référence 680 certains d'aller voter",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les scénarios de second tour sont exclus. Les résultats publiés sont distincts par hypothèse."
+              },
+              {
                 "id": "ipsos-bva-presidentielle-2026-09-05",
                 "name": "Ipsos BVA — intentions de vote présidentielle, septembre 2026",
                 "provider": "Ipsos BVA / CESI école d’ingénieurs / Le Parisien",
