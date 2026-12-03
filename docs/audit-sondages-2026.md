@@ -195,7 +195,7 @@ La notice 10339 est intégrée depuis le PDF officiel. Trois hypothèses de prem
 Source : [notice officielle 10339 — Cluster17 / Politico](https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf).
 
 
-## Intégration partielle vérifiée — Ipsos BVA / Le Parisien, 24 octobre 2026
+## Intégration complète vérifiée — Ipsos BVA / Le Parisien, 24 octobre 2026
 
 La notice 10338 est désormais intégrée depuis le PDF officiel dans ses quatre configurations de premier tour : Gabriel Attal et Édouard Philippe ; Édouard Philippe seul ; Gabriel Attal seul ; Édouard Philippe et David Lisnard. Les 42 résultats publiés et les marges individuelles des quatre tableaux sont conservés par hypothèse.
 
