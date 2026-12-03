@@ -603,3 +603,21 @@ Les cinq hypothèses totalisent chacune 100 % sur les valeurs publiées. Les due
 - Terrain : 18–19 août 2026 ; publication : 24 août 2026.
 - Marge d'erreur globale annoncée : ±1,4 à ±3,1 points selon le score.
 - Notice officielle : [Commission des sondages — notice 10239](https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf).
+
+
+## État consolidé après intégration de la notice 10239 — 3 décembre 2026
+
+Le recalcul direct de `data/sondages-archives.json` donne **34 sources distinctes et 1 254 observations**. Août 2026 compte trois sources et 181 observations ; septembre 2026 dix sources et 456 observations ; octobre 2026 onze sources et 460 observations.
+
+| Période de publication | Sources distinctes | Observations |
+|---|---:|---:|
+| Septembre 2025 | 1 | 10 |
+| Octobre 2025 | 2 | 19 |
+| Novembre 2025 | 2 | 21 |
+| Décembre 2025 | 1 | 9 |
+| Août 2026 | 3 | 181 |
+| Septembre 2026 | 10 | 456 |
+| Octobre 2026 | 11 | 460 |
+| Novembre 2026 | 3 | 42 |
+| Décembre 2026 | 1 | 56 |
+| **Total** | **34** | **1 254** |
