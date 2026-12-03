@@ -34,10 +34,8 @@ else:
         "horodatage : manifeste de génération affiché dans la page",
         r'id="pageGenerated".*?data/build-info\.json',
     )
-    require(
-        "historique : filtres de période appliqués aux observations IFOP",
-        r'archiveDateFrom.*?archiveDateTo.*?p\.date>=selectedDateFrom.*?p\.date<=selectedDateTo',
-    )
+    if "archiveDateFrom" in source or "archiveDateTo" in source:
+        errors.append("Kalman : les sélecteurs de date doivent être absents")
 
     require(
         "historique : axe temporel commençant au 1er novembre 2026",
@@ -77,6 +75,14 @@ else:
         r"barResults=.*?\.sort\(\(a,b\)=>b\.value-a\.value",
     )
 
+    require(
+        "Kalman : projection en trait continu sans pointillés",
+        r'forecast.map\(p=>x\(p.date\).*?stroke-width="1\.3" stroke-linecap="round"/>',
+    )
+    require(
+        "Kalman : enveloppe d’incertitude conservée",
+        r'bandUpper.*?bandLower.*?opacity="\.09"',
+    )
     # Kiviat: only declared candidates, five selectors, top-five defaults,
     # and counts must be described as documentary coverage rather than quality.
     require(
