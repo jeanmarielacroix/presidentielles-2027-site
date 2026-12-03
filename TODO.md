@@ -71,7 +71,7 @@ Mise à jour : 3 décembre 2026
 
 ## Audit des sondages 2026 — 3 décembre 2026
 - [ ] Poursuivre l'extraction séparée des hypothèses des notices de premier tour 2025–2026 encore absentes de `data/sondages-archives.json`, en commençant par les notices connexes qualifiées.
-- [ ] Qualifier les notices connexes 10259, 10284 et 10309 avant de les classer comme intentions de vote ou enquêtes contextuelles.
+- [ ] Extraire les dix hypothèses de premier tour de l'Ifop 10284 ; [x] classer l'Ifop 10309 comme enquête contextuelle sans intentions de vote.
 - [x] Établir l'inventaire initial des notices 2026 et comparer sa couverture à `data/sondages-archives.json` ; documenter les lacunes sans inventer de valeurs.
 - [x] [instantané historique, obsolète au 03/12] Ancien état : 16 enquêtes, 365 observations ; état intermédiaire : 23 sources, 639 observations. L'état courant vérifié est de 25 sources et 710 observations.
 - [x] Ajouter un contrôle automatique de couverture entre le registre des sources et les observations : aucune source orpheline ; tolérer les écarts d'arrondi explicitement publiés (jusqu'à 2,5 points pour les tableaux YouGov en pourcentages entiers), sans renormaliser les scores.
@@ -110,3 +110,4 @@ Mise à jour : 3 décembre 2026
 - [x] Intégrer OpinionWay PrésiTrack V3 (notice 10318) : 3 hypothèses, 30 scores numériques publiés ; 26 sources et 740 observations au total après ajout.
 - [x] Intégrer Ipsos BVA 10262 : six hypothèses de premier tour, 62 résultats numériques, bases utiles et marges individuelles vérifiées dans la notice officielle.
 - [x] Intégrer Ifop-Fiducial 10327 : huit hypothèses de premier tour, 85 résultats numériques et bases exprimées propres à chaque hypothèse ; le tiret publié pour Nathalie Arthaud reste absent, sans score nul.
+- [x] Intégrer OpinionWay PrésiTrack V2 (10259) : trois hypothèses de premier tour, 30 scores numériques publiés, base utile 699 ; signaler sans les corriger les valeurs atypiques de l'hypothèse 1.
