@@ -775,6 +775,28 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Les bases d'expression sont distinctes selon les hypothèses. Le tiret pour Nathalie Arthaud dans l'hypothèse 6 reste une absence de score, jamais un zéro. La notice publie une table de marges en fonction du score et de l'effectif."
+              },
+              {
+                "id": "opinionway-presitrack-2026-09-10",
+                "name": "OpinionWay — PrésiTrack V2, septembre 2026",
+                "provider": "OpinionWay",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf",
+                "publication_date": "2026-09-10",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-09-10",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Trois hypothèses de premier tour intégrées depuis la colonne « Publié ».",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "OpinionWay ; notice déposée à la Commission des sondages",
+                "scope": "Trois configurations de premier tour ; 30 valeurs numériques. La valeur « <1 % » n'est pas convertie en nombre.",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Dans l'hypothèse 1, les valeurs Marine Le Pen 4 % et Éric Zemmour 34 % sont reproduites comme imprimées dans la notice et signalées comme atypiques ; ne pas les corriger sans erratum officiel."
               }
             ]
           }
