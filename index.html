@@ -193,12 +193,13 @@ function drawPoll(){
  ];
  const activeEvents=events.filter(e=>eventHost&&eventHost.querySelector('input[value="'+e.id+'"]')?.checked);
  const selectedKeys=new Set(ordered.map(s=>candidateKey(s.candidate)));
- const archivePoints=(POLL.archive||[]).filter(p=>{const src=sourceById.get(p.source_id)||{};return selectedKeys.has(candidateKey(p.candidate))&&chosen.has(p.candidate)&&(!selectedInstitute||src.institute===selectedInstitute)&&(!selectedHypothesis||p.hypothesis===selectedHypothesis)&&(!selectedDateFrom||p.date>=selectedDateFrom)&&(!selectedDateTo||p.date<=selectedDateTo)});
- const observedDates=[...new Set([...ordered.flatMap(s=>s.points.filter(p=>p.value!==null&&p.value!==undefined).map(p=>p.date)),...archivePoints.map(p=>p.date)])].sort();
+ const archivePoints=(POLL.archive||[]).filter(p=>{const src=sourceById.get(p.source_id)||{};return p.date>="2026-11-01"&&selectedKeys.has(candidateKey(p.candidate))&&chosen.has(p.candidate)&&(!selectedInstitute||src.institute===selectedInstitute)&&(!selectedHypothesis||p.hypothesis===selectedHypothesis)&&(!selectedDateFrom||p.date>=selectedDateFrom)&&(!selectedDateTo||p.date<=selectedDateTo)});
+ const graphStart="2026-11-01";
+ const observedDates=[...new Set([...ordered.flatMap(s=>s.points.filter(p=>p.value!==null&&p.value!==undefined).map(p=>p.date)),...archivePoints.map(p=>p.date)])].filter(d=>d>=graphStart).sort();
  const lastDate=observedDates[observedDates.length-1]||POLL.date||"2026-11-30",endDate="2027-05-02";
  const parse=d=>new Date(d+"T12:00:00Z").getTime(),fmt=d=>{const z=new Date(d+"T12:00:00Z");return String(z.getUTCDate()).padStart(2,"0")+"/"+String(z.getUTCMonth()+1).padStart(2,"0");};
- const monthDates=["2025-09-01","2025-10-01","2025-11-01","2025-12-01","2026-01-01","2026-02-01","2026-03-01","2026-04-01","2026-05-01","2026-06-01","2026-07-01","2026-08-01","2026-09-01","2026-10-01","2026-11-01","2026-12-01","2027-01-01","2027-02-01","2027-03-01","2027-04-01","2027-05-02"];
- const dates=[...new Set([...observedDates,...monthDates, ...events.map(e=>e.date),endDate])].filter(d=>parse(d)>=parse(observedDates[0]||lastDate)&&parse(d)<=parse(endDate)).sort();
+ const monthDates=["2026-11-01","2026-12-01","2027-01-01","2027-02-01","2027-03-01","2027-04-01","2027-05-02"];
+ const dates=[...new Set([graphStart,...observedDates,...monthDates, ...events.map(e=>e.date),endDate])].filter(d=>parse(d)>=parse(graphStart)&&parse(d)<=parse(endDate)).sort();
  const w=960,h=500,left=65,right=28,top=30,bottom=72,max=40,plotH=h-top-bottom,plotW=w-left-right;
  const x=d=>left+(parse(d)-parse(dates[0]))/(parse(dates[dates.length-1])-parse(dates[0]))*plotW;
  const y=v=>top+plotH*(1-Math.max(0,Math.min(max,v))/max);
@@ -209,7 +210,7 @@ function drawPoll(){
  archivePoints.forEach(p=>{const xx=x(p.date),yy=y(p.value);out+='<rect x="'+(xx-4)+'" y="'+(yy-4)+'" width="8" height="8" rx="1" fill="#fff" stroke="#69d5d0" stroke-width="2"><title>'+esc(p.candidate)+' · publié le '+fmt(p.date)+' : '+p.value+' % · terrain du '+fmt(p.fieldwork_start)+' au '+fmt(p.fieldwork_end)+' · '+esc(p.institute)+' · '+esc(p.hypothesis)+' · échantillon inscrit : '+(p.sample_size??"non précisé")+(p.expressed_base!==null&&p.expressed_base!==undefined?' · base exprimée : '+p.expressed_base:'')+(p.margin?' · '+esc(p.margin):'')+'</title></rect>';});
  const endX=x(endDate);
  ordered.filter(s=>chosen.has(s.candidate)).forEach((s,index)=>{
-  const color=palette[index%palette.length],pts=s.points.filter(p=>p.value!==null&&p.value!==undefined).sort((a,b)=>a.date.localeCompare(b.date));
+  const color=palette[index%palette.length],pts=s.points.filter(p=>p.value!==null&&p.value!==undefined&&p.date>="2026-11-01").sort((a,b)=>a.date.localeCompare(b.date));
   if(!pts.length)return;
   // Filtre de Kalman scalaire : marche aléatoire, bruit de mesure indicatif (sigma 1,5 pt).
   let state=Number(pts[0].value),variance=4,filtered=[{date:pts[0].date,value:state,variance}];
@@ -220,14 +221,14 @@ function drawPoll(){
   futureDates.forEach(d=>{const days=Math.max(1,(parse(d)-prev)/86400000);v+=0.012*days;activeEvents.filter(e=>parse(e.date)>prev&&parse(e.date)<=parse(d)).forEach(e=>{v+=e.q;});forecast.push({date:d,value:last.value,variance:v});prev=parse(d);});
   const bandUpper=forecast.map(p=>x(p.date)+','+y(p.value+1.96*Math.sqrt(p.variance))).join(' '),bandLower=[...forecast].reverse().map(p=>x(p.date)+','+y(p.value-1.96*Math.sqrt(p.variance))).join(' ');
   out+='<polygon points="'+bandUpper+' '+bandLower+'" fill="'+color+'" opacity=".09"><title>Intervalle indicatif à 95 % — '+esc(s.candidate)+'</title></polygon>';
-  if(filtered.length>1)out+='<polyline points="'+filtered.map(p=>x(p.date)+','+y(p.value)).join(' ')+'" fill="none" stroke="'+color+'" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>';
-  out+='<polyline points="'+forecast.map(p=>x(p.date)+','+y(p.value)).join(' ')+'" fill="none" stroke="'+color+'" stroke-width="2.5" stroke-dasharray="7 5" stroke-linecap="round"/>';
+  if(filtered.length>1)out+='<polyline points="'+filtered.map(p=>x(p.date)+','+y(p.value)).join(' ')+'" fill="none" stroke="'+color+'" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>';
+  out+='<polyline points="'+forecast.map(p=>x(p.date)+','+y(p.value)).join(' ')+'" fill="none" stroke="'+color+'" stroke-width="1.3" stroke-dasharray="7 5" stroke-linecap="round"/>';
   forecast.slice(1).forEach(p=>{out+='<circle cx="'+x(p.date)+'" cy="'+y(p.value)+'" r="4.2" fill="#0b1220" stroke="'+color+'" stroke-width="2" stroke-dasharray="2 2"><title>'+esc(s.candidate)+' · '+fmt(p.date)+' : '+p.value.toFixed(1)+' % (point projeté par extrapolation de Kalman, non observé)</title></circle>';});
   pts.forEach(p=>{out+='<circle cx="'+x(p.date)+'" cy="'+y(p.value)+'" r="5" fill="'+color+'" stroke="#0b1220" stroke-width="2"><title>'+esc(s.candidate)+' · '+fmt(p.date)+' : '+p.value+' % (IFOP observé)</title></circle>';});
   filtered.forEach(p=>{out+='<circle cx="'+x(p.date)+'" cy="'+y(p.value)+'" r="2.8" fill="#fff" stroke="'+color+'" stroke-width="1.5"><title>Kalman : '+p.value.toFixed(1)+' %</title></circle>';});
  });
  // Échéances électorales publiées : repères calendaires, pas des chocs géopolitiques.
- [{date:"2027-04-18",label:"1er tour"},{date:"2027-05-02",label:"2nd tour"}].forEach((e,i)=>{out+='<line x1="'+x(e.date)+'" y1="'+top+'" x2="'+x(e.date)+'" y2="'+(h-bottom)+'" stroke="#fff" stroke-width="1.2" stroke-dasharray="4 4" opacity=".8"/><text x="'+(x(e.date)-4-i*5)+'" y="'+(h-20)+'" fill="#fff" text-anchor="end" font-size="10">'+e.label+'</text>';});
+ [{date:"2027-04-18",label:"1er tour"},{date:"2027-05-02",label:"2nd tour"}].forEach((e,i)=>{out+='<line x1="'+x(e.date)+'" y1="'+top+'" x2="'+x(e.date)+'" y2="'+(h-bottom)+'" stroke="#fff" stroke-width="0.9" stroke-dasharray="4 4" opacity=".8"/><text x="'+(x(e.date)-4-i*5)+'" y="'+(h-20)+'" fill="#fff" text-anchor="end" font-size="10">'+e.label+'</text>';});
  svg.setAttribute("viewBox",'0 0 '+w+' '+h);svg.innerHTML=out;
  const last=dates[dates.length-1]||POLL.date;
  el("pollSummary").innerHTML='<strong>Dernière vague : '+fmt(lastDate)+'</strong> · '+(POLL.scenario||"Hypothèse IFOP documentée")+'<br><span class="source">Le filtre de Kalman repose uniquement sur les vagues IFOP récentes comparables. Les archives multi-instituts de 2025–2026 sont affichées comme marqueurs carrés filtrables et ne sont jamais intégrées à ce calcul. La tendance filtrée est descriptive ; la projection jusqu’au 2 mai 2027 prolonge le dernier niveau estimé avec une incertitude croissante.</span>';
