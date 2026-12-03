@@ -45,3 +45,17 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Exécuter les tests disponibles et examiner les résultats CI/Trivy.
 - Ouvrir une PR ; ne fusionner qu'après réussite des contrôles et confirmation de la fusion par GitHub.
 - Après fusion, vérifier le déploiement Pages. Ne jamais annoncer une publication réussie sans statut de déploiement confirmé.
+
+
+## Module finances publiques — Situation mensuelle budgétaire (SMB)
+- Source primaire : Direction du Budget, rubrique SMB et rapports PDF mensuels : https://www.budget.gouv.fr/documentation/situation-mensuelle-budget-letat/smb-2026.
+- Distinguer strictement budget général, comptes spéciaux, budgets annexes, prélèvements sur recettes et solde général d’exécution.
+- Comparer les exercices à date identique (par exemple cumul janvier-octobre avec cumul janvier-octobre) ; ne jamais comparer un cumul à fin octobre à une exécution annuelle complète.
+- Convertir les valeurs publiées en millions d’euros vers Md€ sans perte de précision non justifiée ; conserver la valeur source, la page du PDF, la date de situation et la date de publication.
+- Les cumuls mensuels ne sont pas des flux du mois. Un flux mensuel ne peut être calculé que par différence entre deux cumuls successifs de même périmètre ; afficher séparément cumuls et flux.
+- Ne pas reconstruire ou interpoler les mois absents. Les valeurs approximatives lues sur les graphiques PDF ne doivent pas être présentées comme des données comptables exactes.
+- Séparer recettes fiscales, recettes non fiscales, fonds de concours et attributions de produits. Pour les dépenses, documenter personnel, fonctionnement, dette, investissement, intervention, opérations financières et prélèvements sur recettes.
+- Le solde général comprend les comptes spéciaux et peut différer du solde du budget général ; ne pas le calculer par simple soustraction des recettes et dépenses du budget général.
+- Les catégories détaillées et leurs sous-totaux ne doivent jamais être additionnés ensemble : éviter le double comptage.
+- Les valeurs SMB décrivent l’exécution du budget de l’État, et non l’ensemble des administrations publiques (collectivités, sécurité sociale et ODAC).
+- Toute donnée doit pointer vers le rapport officiel, sa page et la date de consultation/publication ; toute automatisation d’extraction doit inclure validation de cohérence et revue des changements de structure PDF.

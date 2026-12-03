@@ -11,13 +11,14 @@ from urllib.parse import unquote
 HTML_FILE = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("index.html")
 REQUIRED_IDS = {
     "sondages", "candidats", "comparateur", "kiviat", "expenses",
-    "budget-table", "treemaps", "liste-propositions", "declarations",
+    "budget-table", "budget-etat", "treemaps", "liste-propositions", "declarations",
     "methode", "sources", "sourceFreshness", "proofBreakdown", "candidateCards", "matrix",
     "oralStatements", "pollChart", "pollBarChart", "kiviatChart",
-    "expenseChart", "budgetTreemap", "pageGenerated",
+    "expenseChart", "budgetTreemap", "budgetSmbCompare", "budgetSmbRevenue", "budgetSmbExpense", "pageGenerated",
 }
 ACCESSIBLE_SVGS = {
     "pollChart", "pollBarChart", "kiviatChart", "expenseChart", "budgetTreemap",
+    "budgetSmbCompare", "budgetSmbRevenue", "budgetSmbExpense",
 }
 
 
