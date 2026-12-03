@@ -30,6 +30,14 @@ else:
         r"const ordered=\[\.\.\.series\]\.sort\(.*?\)\.slice\(0,5\)",
     )
     require(
+        "horodatage : manifeste de génération affiché dans la page",
+        r'id="pageGenerated".*?data/build-info\.json',
+    )
+    require(
+        "historique : archive Verian distincte des observations IFOP",
+        r'data/sondages-archives\.json.*?archivePoints.*?archivePoints\.forEach',
+    )
+    require(
         "classement des candidats : score IFOP décroissant",
         r"function sortCandidates\(names\).*?pollScore\(a\).*?pollScore\(b\)",
     )
