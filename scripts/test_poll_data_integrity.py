@@ -209,8 +209,8 @@ def validate_archive():
             hypothesis = str(row.get("hypothesis") or "")
             if source_id in source_usage:
                 source_usage[source_id] += 1
-            if source_id and hypothesis:
-                scenario_scores.setdefault((source_id, hypothesis), []).append(float(row.get("value", 0)))
+            if source_id and hypothesis and row.get("value") is not None:
+                scenario_scores.setdefault((source_id, hypothesis), []).append(float(row["value"]))
         for source_id, count in source_usage.items():
             if count == 0:
                 errors.append(f"archives.sources: source sans observation ({source_id})")
