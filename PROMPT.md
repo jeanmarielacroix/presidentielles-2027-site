@@ -82,3 +82,10 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Ne pas afficher de sélecteurs de date dans le graphique historique/filtre de Kalman ; afficher l’ensemble des observations IFOP depuis le début de la fenêtre définie dans le code.
 - Conserver les filtres de candidats et les contrôles d’événements hypothétiques ; ne pas modifier la période de projection ni les enveloppes d’incertitude.
 - Afficher la trajectoire projetée et ses marqueurs en traits continus/pleins, avec les enveloppes d’incertitude à 95 %.
+
+
+## Contrôles automatisés des données SMB
+- Le script `scripts/test_budget_data_integrity.py` vérifie les identités entre recettes, dépenses et solde du budget général, puis entre ce solde et le solde général avec une tolérance d’arrondi de 0,002 Md€.
+- Vérifier que les catégories détaillées restent cohérentes avec les totaux publiés, que les mois sont uniques et chronologiques, et que chaque observation mensuelle pointe vers un rapport officiel.
+- Une séquence mensuelle incomplète doit échouer : ne jamais compléter un mois manquant par interpolation. Toute extension au-delà d’octobre exige la mise à jour explicite du contrat.
+- Ces contrôles s’exécutent dans le workflow Pages, sans scan Trivy.
