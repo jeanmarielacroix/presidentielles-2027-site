@@ -126,3 +126,11 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Base de référence indiquée : 680 personnes certaines d'aller voter ; échantillon total 1 003 dont 929 inscrits.
 - Exclure les trois hypothèses de second tour des pages 14 à 16 de l'historique du premier tour.
 - Contrôler que chaque groupe de scores publiés totalise 100 %.
+
+
+## Notice OpinionWay / CNews — 11 septembre 2026
+- La notice 10260 comporte trois hypothèses de premier tour, pages 12 à 14 : François Hollande, Ségolène Royal et Raphaël Glucksmann candidats socialistes.
+- Utiliser la colonne publiée correspondant au redressement sociodémographique + vote présidentiel 2022 + vote législatif 2024, sur les personnes certaines d'aller voter (base 690).
+- Terrain 9–10 septembre 2026 ; échantillon total 1 001, dont 935 inscrits ; base utile 690.
+- Archiver séparément les 37 résultats effectivement publiés. Dans l'hypothèse 3, les tirets de la colonne de référence restent des absences de résultat et ne deviennent pas des zéros.
+- Vérifier que les trois groupes totalisent 100 % et conserver la marge de la base 690 telle que publiée dans le tableau de la page 4 (environ ±1,6 à ±3,7 points selon le score), sans inventer de marge individuelle.
