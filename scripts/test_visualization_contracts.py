@@ -34,6 +34,11 @@ else:
         r'id="pageGenerated".*?data/build-info\.json',
     )
     require(
+        "historique : filtres de période des archives par date de publication",
+        r'archiveDateFrom.*?archiveDateTo.*?p\.date>=selectedDateFrom.*?p\.date<=selectedDateTo',
+    )
+
+    require(
         "historique : archive Verian distincte des observations IFOP",
         r'(?=.*data/sondages-archives\.json)(?=.*archivePoints.*?archivePoints\.forEach)',
     )
@@ -109,4 +114,4 @@ if errors:
         print(f"  - {error}")
     raise SystemExit(1)
 
-print("VISUALISATIONS OK : 15 contrats de non-régression vérifiés.")
+print("VISUALISATIONS OK : 16 contrats de non-régression vérifiés.")
