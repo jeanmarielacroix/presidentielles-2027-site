@@ -8,7 +8,7 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 2. Traçabilité : toute donnée doit être reliée à une source identifiable, datée et consultable.
 3. Séparation des preuves : programme officiel écrit, proposition écrite hors programme, déclaration en émission, débat/interview, analyse journalistique et source non qualifiée restent des catégories distinctes.
 4. Absence n'est pas preuve : une proposition ou une candidature non documentée ne doit jamais être interprétée comme inexistante.
-5. Exactitude des sondages : conserver institut, commanditaire, dates de terrain et de publication, taille/base d'échantillon, hypothèse, résultats, notice et limites.
+5. Exactitude des sondages : conserver institut, commanditaire, dates de terrain et de publication, taille totale et base inscrite, base exprimée si elle est publiée, hypothèse, résultats, notice, rapport et marges d'incertitude.
 6. Comparabilité : ne jamais fusionner des scénarios de candidatures différents ni traiter les résultats de plusieurs instituts comme une série homogène.
 7. Données manquantes : conserver null ou « non testé » ; ne jamais transformer une absence de mesure en zéro.
 8. Historique : une enquête ancienne peut être affichée comme archive datée, mais ne doit pas être présentée comme une mesure actuelle.
@@ -18,10 +18,20 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 ## Règles d'intégration des sondages
 - Les intentions de vote de premier tour peuvent alimenter l'historique uniquement si la notice décrit un scénario de vote avec résultats par candidat.
 - Les enquêtes de potentiel électoral, popularité, préférence, duel ou opinion sur un tandem ne sont pas des intentions de vote de premier tour : les conserver dans un corpus contextuel séparé.
-- N'afficher une valeur que pour les personnalités testées dans l'hypothèse considérée.
-- Toujours documenter le libellé exact de l'hypothèse retenue et sa page de notice.
-- Les marqueurs d'archives doivent rester visuellement distincts des points IFOP récents et ne pas entrer dans le calcul du filtre de Kalman.
+- N'afficher une valeur que pour les personnalités effectivement testées dans l'hypothèse considérée.
+- Toujours documenter le libellé exact de l'hypothèse retenue, sa page de notice, les dates de terrain/publication et la base statistique.
+- Pour une enquête à plusieurs hypothèses, stocker chaque hypothèse dans un groupe distinct. Ne jamais choisir arbitrairement une hypothèse comme si elle représentait toutes les autres ; si une seule est affichée dans une première itération, indiquer explicitement laquelle et garder les autres dans la TODO.
+- Détecter les republications d'une même vague à partir des dates de terrain, de l'échantillon et des résultats ; ne pas compter deux fois une enquête republiée.
+- Les marqueurs d'archives multi-instituts doivent rester visuellement distincts des points IFOP récents et ne jamais entrer dans le calcul du filtre de Kalman.
+- Les marges d'incertitude sont spécifiques à la taille de base et au score : reprendre les valeurs de la notice/du rapport, ne jamais afficher une marge générique inventée.
 - La date/heure de génération du site doit être issue du manifeste de build, rendue en heure de Paris.
+
+## État de l'archive historique
+- Les vagues vérifiées de septembre à novembre 2025 sont stockées dans data/sondages-archives.json : IFOP, Cluster17, Toluna Harris Interactive, Elabe et Odoxa.
+- L'enquête Verian / L'Hémicycle publiée le 12 décembre 2025 est conservée séparément.
+- La notice Verian du 27 novembre 2025 reprend la même période de terrain et les mêmes résultats que celle du 12 décembre : la traiter comme republication/doublon documentaire, pas comme une nouvelle vague.
+- L'étude Ipsos BVA / L'Opinion du 4 décembre 2025 porte sur le potentiel électoral d'un tandem et reste exclue de l'historique des intentions de vote du premier tour.
+- L'archive actuelle n'intègre qu'une hypothèse identifiée par enquête multi-scénarios ; les autres hypothèses doivent être ajoutées séparément après mise en place d'un sélecteur d'hypothèse.
 
 ## Expérience utilisateur
 - Interface française claire, responsive, accessible, avec cartes lisibles et sections repliables.
