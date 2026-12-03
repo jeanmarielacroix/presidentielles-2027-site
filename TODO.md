@@ -9,6 +9,7 @@ Mise à jour : 3 décembre 2026
 - [x] Auditer l'ensemble des notices présidentielles 2027 recensées par la Commission pour septembre à décembre 2025 ; distinguer intentions de vote, enquêtes contextuelles et republications.
 - [x] Ajouter cinq vagues distinctes de septembre à novembre 2025 (IFOP, Cluster17, Toluna Harris Interactive, Elabe et Odoxa), avec une hypothèse précisément identifiée par vague.
 - [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes.
+- [ ] Récupérer les PDF primaires 10270 (YouGov / Le HuffPost) et 10273 (Cluster17 / Politico) ; extraire tous les scénarios, bases utiles et marges avant import. Les agrégateurs ne servent qu'au repérage.
 - [x] Intégrer la notice OpinionWay / CNews 10260 du 11 septembre 2026 : trois hypothèses distinctes, 37 résultats publiés, base utile 690 ; tests de cohérence et registre de provenance mis à jour.
 - [x] Intégrer la notice Cluster17 du 5 septembre 2026 : trois hypothèses, bases utiles distinctes et résultats redressés sourcés.
 - [x] Intégrer la première hypothèse de la notice Ipsos BVA du 5 septembre 2026 avec 11 candidats, base exprimée 1 020 et marges individuelles ; conserver les cinq autres hypothèses en attente d'extraction.
@@ -71,5 +72,6 @@ Mise à jour : 3 décembre 2026
 - [ ] Extraire et intégrer séparément les hypothèses des notices de premier tour recensées dans `docs/audit-sondages-2026.md`, en commençant par septembre et octobre 2026.
 - [ ] Qualifier les notices connexes 10262, 10259, 10284, 10318, 10327 et 10309 avant de les classer comme intentions de vote ou enquêtes contextuelles.
 - [x] Établir l'inventaire initial des notices 2026 et comparer sa couverture à `data/sondages-archives.json` ; documenter les lacunes sans inventer de valeurs.
+- [x] Recalculer l'état réel de l'archive après les PR #76 à #78 : 14 enquêtes, 267 observations ; quatre enquêtes de septembre déjà intégrées (dont une partielle), aucune enquête d'octobre.
 - [ ] Ajouter un contrôle automatique de couverture entre les notices qualifiées et le registre des sources/observations.
 - [x] Intégrer la notice OpinionWay / CNews 10260 du 11 septembre : trois hypothèses, base utile 690, résultats publiés des pages 12 à 14.
