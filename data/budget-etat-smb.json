@@ -138,5 +138,83 @@
     "overview": "https://www.budget.gouv.fr/documentation/file-download/34607#page=3",
     "revenues": "https://www.budget.gouv.fr/documentation/file-download/34607#page=4",
     "expenses": "https://www.budget.gouv.fr/documentation/file-download/34607#page=5"
+  },
+  "monthly_balance_history": {
+    "metric": "Solde général d’exécution de l’État",
+    "unit": "Md€",
+    "basis": "Cumul d’exécution depuis le 1er janvier, et non flux du mois",
+    "comparison": "Valeurs comparées à fin de mois identique. 2026 est disponible jusqu’à octobre.",
+    "series": [
+      {
+        "2025": -17.291,
+        "2026": -9.724,
+        "month": 1,
+        "label": "Janv.",
+        "source_url": "https://www.budget.gouv.fr/documentation/file-download/32267#page=3"
+      },
+      {
+        "2025": -40.3,
+        "2026": -32.115,
+        "month": 2,
+        "label": "Fév.",
+        "source_url": "https://www.budget.gouv.fr/documentation/file-download/32374#page=3"
+      },
+      {
+        "2025": -47.027,
+        "2026": -42.865,
+        "month": 3,
+        "label": "Mars",
+        "source_url": "https://www.budget.gouv.fr/documentation/file-download/33304#page=3"
+      },
+      {
+        "2025": -69.303,
+        "2026": -69.602,
+        "month": 4,
+        "label": "Avr.",
+        "source_url": "https://www.budget.gouv.fr/documentation/file-download/33330#page=3"
+      },
+      {
+        "2025": -93.973,
+        "2026": -93.309,
+        "month": 5,
+        "label": "Mai",
+        "source_url": "https://www.budget.gouv.fr/documentation/file-download/33354#page=3"
+      },
+      {
+        "2025": -100.4,
+        "2026": -106.773,
+        "month": 6,
+        "label": "Juin",
+        "source_url": "https://www.budget.gouv.fr/documentation/file-download/33411#page=3"
+      },
+      {
+        "2025": -142.036,
+        "2026": -145.909,
+        "month": 7,
+        "label": "Juil.",
+        "source_url": "https://www.budget.gouv.fr/documentation/file-download/33429#page=3"
+      },
+      {
+        "2025": -157.45,
+        "2026": -159.604,
+        "month": 8,
+        "label": "Août",
+        "source_url": "https://www.budget.gouv.fr/documentation/file-download/34366#page=3"
+      },
+      {
+        "2025": -155.401,
+        "2026": -159.173,
+        "month": 9,
+        "label": "Sept.",
+        "source_url": "https://www.budget.gouv.fr/documentation/file-download/34541#page=3"
+      },
+      {
+        "2025": -136.172,
+        "2026": -134.172,
+        "month": 10,
+        "label": "Oct.",
+        "source_url": "https://www.budget.gouv.fr/documentation/file-download/34607#page=3"
+      }
+    ]
   }
 }
