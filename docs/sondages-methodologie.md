@@ -1,6 +1,57 @@
 # Méthodologie — archives et comparabilité des sondages
 
-## Verian / L’Hémicycle — 12 décembre 2025
+Les archives sont des points de repère historiques. Elles ne constituent ni une série homogène entre instituts, ni une prévision, ni une mesure actuelle. Les hypothèses de candidatures sont conservées sous leur libellé propre. Le graphique ne les injecte pas dans le filtre de Kalman IFOP.
+
+## IFOP-Fiducial / L’Opinion / Sud Radio — publication du 29 septembre 2025
+
+Notice officielle : https://www.commission-des-sondages.fr/notices/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf
+
+- Terrain : 24–25 septembre 2025 ; 1 210 répondants, dont 1 127 inscrits.
+- Hypothèse archivée : Édouard Philippe candidat du bloc central et Marine Le Pen candidate du RN (hypothèse 1, page 7).
+- Résultats publiés : Nathalie Arthaud 1 %, Jean-Luc Mélenchon 12 %, Fabien Roussel 3 %, Raphaël Glucksmann 15 %, Édouard Philippe 16 %, Bruno Retailleau 9 %, Dominique de Villepin 5 %, Nicolas Dupont-Aignan 2 %, Marine Le Pen 33 %, Éric Zemmour 4 %.
+- Les autres hypothèses de la notice, notamment celles avec Jordan Bardella, restent des scénarios distincts et ne sont pas fusionnées.
+
+## Cluster17 / Le Point — publication du 3 octobre 2025
+
+Notice officielle : https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf
+
+- Terrain : 30 septembre–1er octobre 2025.
+- Échantillon : 1 451 inscrits sur les listes électorales issus de 1 531 répondants ; effectif utile pondéré annoncé pour l'hypothèse 1 : 924.
+- Hypothèse archivée : hypothèse 1, page 19.
+- Résultats : Nathalie Arthaud 1 %, Fabien Roussel 3 %, Nicolas Dupont-Aignan 3,5 %, Éric Zemmour 5,5 %, Bruno Retailleau 12 %, Jean-Luc Mélenchon 15 %, Raphaël Glucksmann 15 %, Édouard Philippe 15 %, Jordan Bardella 30 %.
+- Les hypothèses 2 à 4 ne sont pas fusionnées avec l'hypothèse 1.
+
+## Toluna Harris Interactive / RTL — publication du 8 octobre 2025
+
+Notice officielle : https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf
+
+- Terrain : 7 octobre 2025 ; 1 289 répondants, dont 1 124 inscrits.
+- Hypothèse archivée : Édouard Philippe et Jordan Bardella (hypothèse T1, page 21).
+- Résultats : Nathalie Arthaud 1 %, Fabien Roussel 3 %, Jean-Luc Mélenchon 14 %, Raphaël Glucksmann 12 %, Marine Tondelier 3 %, Édouard Philippe 15 %, Bruno Retailleau 10 %, Nicolas Dupont-Aignan 1 %, Jordan Bardella 35 %, Éric Zemmour 6 %.
+- La notice présente quatre hypothèses de premier tour ; les trois autres restent séparées.
+
+## Elabe / BFMTV / La Tribune Dimanche — publication du 1er novembre 2025
+
+Notice officielle : https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf
+
+- Terrain : 30–31 octobre 2025 ; 1 501 répondants, dont 1 396 inscrits.
+- Hypothèse archivée : configuration 1 publiée, question Q3 (page 6).
+- Résultats : Nathalie Arthaud 1 %, Fabien Roussel 3 %, Jean-Luc Mélenchon 12,5 %, Marine Tondelier 4,5 %, Raphaël Glucksmann 11 %, Édouard Philippe 15,5 %, Dominique de Villepin 3 %, Bruno Retailleau 8 %, Nicolas Dupont-Aignan 2 %, Jordan Bardella 35 %, Éric Zemmour 4,5 %.
+- Quatre autres configurations ont été testées. Elles restent distinctes et devront être ajoutées via une sélection d'hypothèse, pas par agrégation.
+
+## Odoxa-Mascaret / Public Sénat / presse régionale — publication du 25 novembre 2025
+
+Notice officielle : https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10023-pres-odoxa-25-novembre.pdf
+
+Rapport de résultats : https://www.odoxa.fr/wp-content/uploads/2025/11/Barometre-Politique-Odoxa-Novembre-2025.pdf
+
+- Terrain : 19–20 novembre 2025 ; 1 300 répondants, dont 1 206 inscrits.
+- Hypothèse archivée : hypothèse 1, Édouard Philippe candidat (page 24 du rapport).
+- Base des inscrits comptant voter et ayant exprimé une intention : 874.
+- Résultats : Nathalie Arthaud 1 %, Fabien Roussel 3 %, Jean-Luc Mélenchon 11 %, Marine Tondelier 6 %, Raphaël Glucksmann 13,5 %, Édouard Philippe 17 %, Bruno Retailleau 8 %, Nicolas Dupont-Aignan 2 %, Jordan Bardella 35 %, Éric Zemmour 3,5 %.
+- L'hypothèse 2 (Gabriel Attal) reste distincte.
+
+## Verian / L’Hémicycle — publication du 12 décembre 2025
 
 Notice officielle : https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf
 
@@ -8,9 +59,11 @@ Notice officielle : https://www.commission-des-sondages.fr/notices/files/notices
 - Échantillon : 1 000 répondants, dont 938 inscrits sur les listes électorales.
 - Hypothèse de référence : base de 696 exprimés.
 - Valeurs reprises de la page 6 de la notice.
-- Les hypothèses alternatives (notamment les scénarios avec personnalités supplémentaires) restent distinctes et ne sont pas fusionnées avec l'hypothèse de référence.
+- Les hypothèses alternatives restent distinctes.
 
 Le jeu historique contient uniquement les neuf personnalités effectivement testées dans cette hypothèse : Fabien Roussel (3 %), Jean-Luc Mélenchon (12 %), Marine Tondelier (5 %), Raphaël Glucksmann (13 %), Édouard Philippe (17 %), Bruno Retailleau (7,5 %), Nicolas Dupont-Aignan (2 %), Jordan Bardella (36,5 %) et Éric Zemmour (4 %).
+
+La notice Verian publiée le 27 novembre 2025 (n°10024) porte sur le même terrain du 18 au 20 novembre, le même échantillon de 938 inscrits et les mêmes résultats. Elle est traitée comme une republication de la même vague et non comme une nouvelle mesure.
 
 ## Ipsos BVA / L’Opinion — décembre 2025 : hors historique des intentions de vote
 
@@ -18,9 +71,13 @@ Notice officielle : https://www.commission-des-sondages.fr/notices/files/notices
 
 Cette enquête porte sur l'opinion relative au tandem potentiel Jordan Bardella–Marine Le Pen et sur le potentiel électoral individuel/cumulé. Elle ne pose pas une question de choix entre une liste de candidats au premier tour avec un résultat de vote par candidat. Elle ne doit donc pas être convertie en points d'intentions de vote ni ajoutée à l'historique du premier tour.
 
+## Marges d'incertitude
+
+Les marges sont propres à chaque notice, à la taille de la base et au score observé. Les valeurs publiées sont conservées dans les métadonnées de chaque source et accessibles dans le détail des marqueurs d'archives. Elles ne doivent pas être remplacées par une marge unique pour tous les points.
+
 ## Règles d'affichage
 
-- Les archives multi-instituts sont des marqueurs ponctuels, visuellement distincts des points IFOP.
+- Les archives multi-instituts sont des marqueurs ponctuels, visuellement distincts des points IFOP récents.
 - Les archives ne sont pas injectées dans le filtre de Kalman IFOP.
 - Une personnalité non testée dans une hypothèse n'a pas de valeur ; ne pas lui attribuer 0 %.
 - Ne pas comparer directement des hypothèses dont la composition des candidats diffère.
