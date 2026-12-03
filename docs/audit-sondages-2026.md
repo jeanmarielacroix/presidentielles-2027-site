@@ -636,3 +636,21 @@ Les bases brutes et les effectifs utiles après pondération sont conservés dis
 
 - Terrain : 22–24 juillet 2026 ; publication : août 2026 (31 août selon le registre de la Commission).
 - Notice officielle : [Commission des sondages — notice 10246](https://www.commission-des-sondages.fr/files/notices/2026/aout/10246-pres-cluster17-le-grand-continent-31-aout.pdf).
+
+
+## État consolidé après intégration de la notice 10246 — 3 décembre 2026
+
+Le recalcul direct de `data/sondages-archives.json` donne **35 sources distinctes et 1 276 observations**. Août 2026 compte quatre sources et 203 observations ; septembre 2026 dix sources et 456 observations ; octobre 2026 onze sources et 460 observations.
+
+| Période de publication | Sources distinctes | Observations |
+|---|---:|---:|
+| Septembre 2025 | 1 | 10 |
+| Octobre 2025 | 2 | 19 |
+| Novembre 2025 | 2 | 21 |
+| Décembre 2025 | 1 | 9 |
+| Août 2026 | 4 | 203 |
+| Septembre 2026 | 10 | 456 |
+| Octobre 2026 | 11 | 460 |
+| Novembre 2026 | 3 | 42 |
+| Décembre 2026 | 1 | 56 |
+| **Total** | **35** | **1 276** |
