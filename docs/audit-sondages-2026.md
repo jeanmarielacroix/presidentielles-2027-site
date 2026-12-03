@@ -355,3 +355,21 @@ Le recalcul de `data/sondages-archives.json` sur la branche de travail après in
 | **Total** | **26** | **740** |
 
 Les trois scénarios 10318 sont vérifiés séparément et totalisent chacun 100 % sur les valeurs numériques reprises ; la mention « <1 % » est explicitement documentée sans être transformée en score numérique.
+
+
+## Intégration Ipsos BVA 10262 — Enquête électorale française, vague 3 — 3 décembre 2026
+
+La notice officielle 10262 confirme une enquête d'intentions de vote au premier tour, publiée le 13 septembre 2026. Terrain du 3 au 9 septembre ; 13 060 personnes inscrites sur les listes électorales. Six hypothèses de premier tour ont été relevées dans les tableaux officiels et intégrées séparément, soit **62 résultats numériques**. Les bases exprimées sont propres à chaque hypothèse : 9 445, 9 327, 9 233, 9 290, 9 142 et 8 984. Les marges d'erreur individuelles affichées à côté de chaque score sont conservées observation par observation.
+
+| Hypothèse | Base exprimée | Résultats intégrés |
+|---|---:|---:|
+| Glucksmann, Attal et Philippe | 9 445 | 11 |
+| Glucksmann et Philippe | 9 327 | 10 |
+| Glucksmann et Attal | 9 233 | 10 |
+| Faure, Attal et Philippe | 9 290 | 11 |
+| Faure et Philippe | 9 142 | 10 |
+| Faure et Attal | 8 984 | 10 |
+
+- Terrain : 3–9 septembre 2026 ; publication : 13 septembre 2026.
+- Les six duels de second tour et les tableaux socio-démographiques/contextuels sont exclus de la série des intentions de premier tour.
+- Notice officielle : [Commission des sondages — notice 10262](https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf).
