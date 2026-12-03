@@ -159,9 +159,10 @@ function drawPoll(){
   barSvg.setAttribute("viewBox",'0 0 '+bw+' '+bh);barSvg.innerHTML=bars;
  }
  const previous=new Set([...host.querySelectorAll("input:checked")].map(x=>x.value));
- const ordered=[...series].sort((a,b)=>(b.points.find(p=>p.date===POLL.date)?.value??-1)-(a.points.find(p=>p.date===POLL.date)?.value??-1));
+ // Le graphique historique est limité aux cinq candidats les mieux classés dans la dernière vague IFOP.
+ const ordered=[...series].sort((a,b)=>pollScore(b.candidate)-pollScore(a.candidate)||a.candidate.localeCompare(b.candidate,"fr")).slice(0,5);
  if(!host.dataset.ready){
-  const defaults=new Set(ordered.slice(0,5).map(x=>x.candidate));
+  const defaults=new Set(ordered.map(x=>x.candidate));
   host.innerHTML=ordered.map((s,i)=>'<label style="display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:20px;padding:5px 9px;font-size:11px"><input type="checkbox" value="'+esc(s.candidate)+'" '+(defaults.has(s.candidate)?'checked':'')+' style="accent-color:'+palette[i%palette.length]+'">'+esc(s.candidate)+'</label>').join("");
   host.querySelectorAll("input").forEach(x=>x.addEventListener("change",drawPoll));host.dataset.ready="true";
  }else if(previous.size){host.querySelectorAll("input").forEach(x=>x.checked=previous.has(x.value));}
