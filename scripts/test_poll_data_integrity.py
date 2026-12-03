@@ -196,6 +196,26 @@ def validate_archive():
             if row.get("source_id") not in source_ids:
                 errors.append(f"archives[{i}]: source_id absent du registre")
 
+        source_usage = {source_id: 0 for source_id in source_ids}
+        scenario_scores: dict[tuple[str, str], list[float]] = {}
+        for row in items:
+            source_id = str(row.get("source_id") or "")
+            hypothesis = str(row.get("hypothesis") or "")
+            if source_id in source_usage:
+                source_usage[source_id] += 1
+            if source_id and hypothesis:
+                scenario_scores.setdefault((source_id, hypothesis), []).append(float(row.get("value", 0)))
+        for source_id, count in source_usage.items():
+            if count == 0:
+                errors.append(f"archives.sources: source sans observation ({source_id})")
+        for (source_id, hypothesis), scores in scenario_scores.items():
+            total = sum(scores)
+            if not math.isclose(total, 100.0, abs_tol=0.2):
+                errors.append(
+                    f"archives: les scores du scénario {source_id} / {hypothesis} "
+                    f"totalisent {total:.2f} % au lieu de 100 %"
+                )
+
         cluster_source = "cluster17-presidentielle-2026-09-05"
         cluster_items = [row for row in items if row.get("source_id") == cluster_source]
         cluster_hypotheses = {row.get("hypothesis") for row in cluster_items}
