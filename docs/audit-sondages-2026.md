@@ -138,11 +138,11 @@ Source : [notice officielle 10260 — OpinionWay pour CNews](https://www.commiss
 
 ## Reprise de l'audit — 3 décembre 2026 (après PR #78)
 
-- État réel recalculé depuis le JSON : 14 enquêtes, 267 observations.
-- Septembre 2026 : quatre enquêtes déjà présentes (10250 partielle, 10251, 10252 et 10260), totalisant 10 hypothèses archivées et 110 observations.
-- YouGov 10270 : la notice officielle est répertoriée par la Commission. Les métadonnées publiques secondaires indiquent terrain du 17 au 21 septembre, 1 103 personnes dont 1 008 inscrites, six hypothèses et des bases de votants décidés variables. Aucun score n'est importé tant que les six tableaux de la notice primaire n'ont pas été relus.
-- Cluster17 10273 : la notice officielle est répertoriée par la Commission. Les métadonnées secondaires signalent trois scénarios, 2 045 personnes dont 1 943 inscrites, avec des bases utiles pondérées distinctes (environ 1 337 à 1 342). Les tableaux secondaires divergent sur certains détails d'effectifs ; aucune observation n'est importée avant vérification du PDF primaire.
-- L'accès direct aux PDF officiels 10270 et 10273 a échoué lors de cette passe. Les liens officiels restent consignés ci-dessous pour reprise ; les pages d'agrégateurs ne sont pas considérées comme une preuve primaire.
+- État réel recalculé depuis le JSON après intégration des notices 10270 et 10273 : 16 enquêtes, 365 observations.
+- Septembre 2026 : six enquêtes intégrées (10250 partielle, 10251, 10252, 10260, 10270 et 10273), totalisant 25 hypothèses archivées et 208 observations.
+- YouGov 10270 : PDF officiel consulté et six hypothèses de premier tour intégrées, avec les bases pondérées 646, 653, 641, 636, 658 et 669 ; 68 observations.
+- Cluster17 10273 : PDF officiel consulté et trois hypothèses de premier tour intégrées, avec les bases utiles pondérées 1 337, 1 342 et 1 341 ; 30 observations.
+- Les sources secondaires ont servi au repérage initial uniquement ; les valeurs intégrées proviennent des tableaux des PDF officiels.
 
 Liens de repérage secondaires (non utilisés comme source de scores) : [YouGov / Le HuffPost](https://presitracker2027.fr/sondages/yougov-2026-09-21), [Cluster17 / Politico](https://presitracker2027.fr/sondages/cluster17-2026-09-16), [inventaire des notices](https://www.commission-des-sondages.fr/notices/medias/fichiers/bytag/14/Presidentielle-2027).
 
