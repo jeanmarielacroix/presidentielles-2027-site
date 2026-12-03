@@ -225,3 +225,10 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Effectifs utiles pondérés : 1 092, 1 065, 1 031, 995 et 1 014.
 - Reprendre exclusivement la colonne « Publié » des pages 15 à 19 ; ne pas substituer les colonnes brutes ou redressées.
 - Les marges à 95 % dépendent du score et de l'effectif utile ; conserver le tableau de la notice et ne pas attribuer une marge fixe unique.
+
+
+## Restrictions de reproduction et valeurs non numériques
+- Avant d'intégrer une notice, lire les clauses de reproduction/diffusion. Si l'institut interdit la reproduction sans autorisation écrite, ne pas recopier ses chiffres dans l'archive ; conserver uniquement la référence et documenter la permission nécessaire.
+- Les notices IFOP 10392 et Toluna Harris Interactive 10393 comportent de telles restrictions : aucune donnée numérique ne doit être publiée sans autorisation.
+- Pour OpinionWay 10400, distinguer la seule hypothèse de premier tour des quatre scénarios de second tour. La valeur « <1 % » doit rester textuelle, sans conversion en zéro ou en estimation ; le schéma et l'interface doivent pouvoir afficher cette valeur tout en excluant ce point des calculs numériques.
+- Distinguer strictement les bases de 632 inscrits certains d'aller voter et de 596 ayant exprimé un vote ; ne pas choisir une base par supposition.
