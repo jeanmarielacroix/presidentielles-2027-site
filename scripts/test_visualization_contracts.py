@@ -147,6 +147,14 @@ else:
         "budget de l’État : distinction entre solde général et solde du budget général",
         r"solde général.*?solde du budget général",
     )
+    require(
+        "budget de l’État : graphique mensuel du solde général présent et initialisé",
+        r'id="budgetSmbMonthly".*?renderMonthlyBalance\(data\)',
+    )
+    require(
+        "budget de l’État : légende et distinction des années 2025/2026",
+        r"2025.*?2026.*?Solde général cumulé",
+    )
     budget_file = HTML_FILE.parent / "data" / "budget-etat-smb.json"
     try:
         budget = json.loads(budget_file.read_text(encoding="utf-8"))
@@ -159,6 +167,15 @@ else:
             errors.append("SMB : recettes 2026 différentes du rapport officiel")
         if set(snapshots) != {2024, 2025, 2026}:
             errors.append("SMB : comparaison à fin octobre incomplète")
+        history = budget["monthly_balance_history"]["series"]
+        if len(history) != 10 or [row["month"] for row in history] != list(range(1, 11)):
+            errors.append("SMB : historique mensuel janvier-octobre incomplet ou désordonné")
+        if history[0]["2025"] != -17.3 or history[0]["2026"] != -9.7:
+            errors.append("SMB : soldes de janvier différents des rapports officiels")
+        if history[-1]["2025"] != -136.172 or history[-1]["2026"] != -134.172:
+            errors.append("SMB : soldes d’octobre différents des rapports officiels")
+        if any(not row.get("source_url", "").startswith("https://www.budget.gouv.fr/documentation/file-download/") for row in history):
+            errors.append("SMB : rapport PDF officiel manquant pour une observation mensuelle")
         for year in ("2025", "2026"):
             revenue_sum = sum(row["values"][year] for row in budget["revenue_categories"])
             expense_sum = sum(row["values"][year] for row in budget["expense_categories"])
