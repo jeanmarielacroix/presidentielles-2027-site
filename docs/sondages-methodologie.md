@@ -111,3 +111,12 @@ Notice officielle : https://www.commission-des-sondages.fr/notices/files/notices
 - Hypothèse archivée : hypothèse élargie avec Teddy Riner, page 9 ; 1 314 inscrits ont exprimé une intention dans cette configuration.
 - Résultats publiés : Jean-Luc Mélenchon 17 %, Fabien Roussel 1,5 %, François Ruffin 2 %, Marine Tondelier 2 %, Raphaël Glucksmann 8 %, Gabriel Attal 4,5 %, Édouard Philippe 10 %, Dominique de Villepin 1,5 %, Bruno Retailleau 4 %, David Lisnard 8 %, Nicolas Dupont-Aignan 1,5 %, Marine Le Pen 32 %, Éric Zemmour 3 %, Natacha Polony 1 %, Teddy Riner 4 %. Nathalie Arthaud n'est pas testée dans cette hypothèse.
 - Les autres hypothèses restent distinctes. Cette mesure est conservée comme archive ponctuelle et ne rentre pas dans le filtre de Kalman de la série IFOP courante.
+
+
+## Audit de couverture des notices 2026 — 3 décembre 2026
+
+L'inventaire initial des notices de septembre à décembre 2026 est maintenu dans [Audit des notices de sondages — septembre à décembre 2026](audit-sondages-2026.md). Il recense les notices explicitement libellées « IV » dans le registre de la Commission des sondages, ainsi que plusieurs intitulés ambigus à qualifier.
+
+À la date de cet audit, le fichier d'archives contient des groupes publiés en novembre et décembre 2026, mais aucun groupe de septembre ou octobre 2026. Les notices identifiées ne sont pas toutes intégrées. Cette absence est une lacune de couverture, pas une justification pour compléter les séries avec des données d'agrégateurs.
+
+La priorité est d'extraire les tableaux des notices officielles, hypothèse par hypothèse, en conservant les dates de terrain et de publication, les effectifs totaux, les inscrits, la base exprimée propre à chaque hypothèse, les marges et la page exacte. Les enquêtes de potentiel électoral, popularité, duels et questions contextuelles restent hors de l'historique du premier tour. Les titres ambigus doivent être qualifiés par lecture de la question posée.
