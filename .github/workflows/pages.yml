@@ -467,6 +467,50 @@ jobs:
                   "exécution budgétaire officielle"
                 ],
                 "limitations": "Ne couvre pas l’ensemble des administrations publiques. Les cumuls mensuels ne sont pas des flux du mois ; comparer les exercices à date identique."
+              },
+              {
+                "id": "yougov-presidentielle-2026-09-23",
+                "name": "YouGov — intentions de vote présidentielle, septembre 2026",
+                "provider": "YouGov / Le HuffPost",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+                "publication_date": "2026-09-23",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-09-23",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Six hypothèses de premier tour intégrées séparément",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à YouGov et à la Commission des sondages",
+                "attribution": "YouGov pour Le HuffPost ; notice déposée à la Commission des sondages",
+                "scope": "Six hypothèses de premier tour, bases pondérées propres à chaque scénario, pages de résultats 21 à 26",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les pourcentages entiers publiés peuvent totaliser entre 98 et 102 % selon l'hypothèse en raison des arrondis ; valeurs conservées sans normalisation. Les six hypothèses de second tour sont exclues."
+              },
+              {
+                "id": "cluster17-presidentielle-2026-09-24",
+                "name": "Cluster17 — intentions de vote présidentielle, septembre 2026",
+                "provider": "Cluster17 / Politico",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf",
+                "publication_date": "2026-09-24",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-09-24",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Trois hypothèses de premier tour intégrées séparément",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à Cluster17 et à la Commission des sondages",
+                "attribution": "Cluster17 pour Politico ; notice déposée à la Commission des sondages",
+                "scope": "Trois hypothèses de premier tour, résultats redressés, bases utiles 1 337, 1 342 et 1 341, pages 14 à 16",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les résultats redressés sont conservés par scénario ; les candidats absents d'une liste ne sont pas assimilés à un score nul."
               }
             ]
           }
