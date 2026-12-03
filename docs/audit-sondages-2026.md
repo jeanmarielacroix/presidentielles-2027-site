@@ -864,7 +864,7 @@ Source primaire : [notice OpinionWay 10400 — 26 novembre 2026](https://www.com
 
 ## Intégration du premier tour — OpinionWay / RCF-La Vie, notice 10406 du 2 décembre 2026
 
-La lecture du PDF primaire confirme une question d'intention de vote au premier tour et un tableau de résultats publiés page 10. Les 14 candidatures sont intégrées séparément. La notice distingue 632 inscrits certains d'aller voter et 578 ayant exprimé un vote ; la base associée aux pourcentages des candidats est donc 578. Les scores publiés totalisent 100 %.
+La lecture du PDF primaire confirme une question d'intention de vote au premier tour et un tableau de résultats publiés page 10. Les 14 candidatures sont intégrées séparément. La notice distingue 632 inscrits certains d'aller voter et 578 ayant exprimé un vote ; la base associée aux pourcentages des candidats est donc 578. Le tableau de marges de la page 4 ne donne pas de marge pour cette base de 578 exprimés (il présente notamment les bases 912 et 632) ; aucune marge individuelle n'est extrapolée. Les scores publiés totalisent 100 %.
 
 La notice 10406 et la notice OpinionWay / CNews 10400 ont les mêmes dates de terrain (25–26 novembre) et les mêmes tailles d'échantillon (1 020 personnes, dont 912 inscrites), mais des commanditaires et des résultats distincts. Elles restent deux références documentaires distinctes ; elles ne sont ni moyennées ni considérées comme deux échantillons indépendants sans preuve.
 
