@@ -134,3 +134,12 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Terrain 9–10 septembre 2026 ; échantillon total 1 001, dont 935 inscrits ; base utile 690.
 - Archiver séparément les 37 résultats effectivement publiés. Dans l'hypothèse 3, les tirets de la colonne de référence restent des absences de résultat et ne deviennent pas des zéros.
 - Vérifier que les trois groupes totalisent 100 % et conserver la marge de la base 690 telle que publiée dans le tableau de la page 4 (environ ±1,6 à ±3,7 points selon le score), sans inventer de marge individuelle.
+
+
+## Vérification stricte des notices de sondages
+- Le registre de la Commission des sondages confirme l'existence et la référence d'une notice, mais ne suffit pas à certifier les scores.
+- Avant d'importer une vague, lire les tableaux de résultats du PDF primaire : candidats, hypothèses, colonne publiée, bases brutes/pondérées, marges et dates de terrain.
+- Les agrégateurs et sites de suivi servent à repérer les notices et à préparer la lecture ; ne pas en recopier les scores comme s'ils provenaient du PDF officiel.
+- Si le PDF primaire est inaccessible, mettre à jour l'audit et la TODO, mais ne pas créer de données numériques. Distinguer explicitement enquête identifiée, extraction en cours et intégration validée.
+- Pour YouGov 10270 (23 septembre 2026), six hypothèses sont annoncées ; vérifier séparément les pages 10 à 15 et les bases propres à chaque hypothèse avant import.
+- Pour Cluster17 10273 (24 septembre 2026), vérifier les trois listes, résultats, bases utiles pondérées et marges dans le PDF primaire ; ne pas confondre nombre d'inscrits, répondants exprimés et effectif utile pondéré.
