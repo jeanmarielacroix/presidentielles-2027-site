@@ -907,7 +907,7 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "La notice ne publie pas les bases exprimées propres à chaque hypothèse dans les tableaux de résultats ; expressed_base reste non renseigné. Les résultats du second tour ne sont pas mélangés à l'historique du premier tour."
-
+              },
               {
                 "id": "cluster17-presidentielle-2026-08-31",
                 "name": "Cluster17 — Sondage sur l’élection présidentielle de 2027, août 2026",
@@ -929,7 +929,6 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Les bases brutes exprimées (1 207 et 1 209) et les effectifs utiles après pondération (1 032 et 1 052) ne sont pas interchangeables ; les deux mesures sont conservées distinctement."
-              },
               }
             ]
           }
