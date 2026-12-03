@@ -244,6 +244,30 @@ if isinstance(tracker_polls, dict):
                     fail(f"{label}.results[{j}]: candidat absent")
                 check_number(result.get("value"), f"{label}.results[{j}].value", allow_null=True)
 
+archive = load_json("sondages-archives.json")
+if isinstance(archive, dict):
+    require_source_ref(archive, "sondages-archives.json")
+    check_date(archive.get("updated_at"), "sondages-archives.updated_at", required=True)
+    check_url(archive.get("source_url"), "sondages-archives.source_url")
+    items = archive.get("items")
+    if not isinstance(items, list) or not items:
+        fail("sondages-archives.json: liste 'items' absente ou vide")
+    else:
+        for i, item in enumerate(items):
+            label = f"sondages-archives.items[{i}]"
+            if not isinstance(item, dict):
+                fail(f"{label}: entrée non objet")
+                continue
+            for field in ("candidate", "institute", "hypothesis", "source_id"):
+                if not str(item.get(field) or "").strip():
+                    fail(f"{label}: champ {field} absent")
+            if item.get("source_id") and item.get("source_id") not in source_ids:
+                fail(f"{label}: source_id inconnu ({item.get('source_id')})")
+            check_date(item.get("date"), f"{label}.date", required=True)
+            check_date(item.get("published_at"), f"{label}.published_at", required=True)
+            check_number(item.get("value"), f"{label}.value")
+            check_url(item.get("source_url"), f"{label}.source_url")
+
 programmes = load_json("programmes-2027.json")
 missing_programme_source = 0
 invalid_programme_source = 0

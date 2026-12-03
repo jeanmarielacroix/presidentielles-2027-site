@@ -14,7 +14,7 @@ REQUIRED_IDS = {
     "budget-table", "treemaps", "liste-propositions", "declarations",
     "methode", "sources", "sourceFreshness", "proofBreakdown", "candidateCards", "matrix",
     "oralStatements", "pollChart", "pollBarChart", "kiviatChart",
-    "expenseChart", "budgetTreemap",
+    "expenseChart", "budgetTreemap", "pageGenerated",
 }
 ACCESSIBLE_SVGS = {
     "pollChart", "pollBarChart", "kiviatChart", "expenseChart", "budgetTreemap",

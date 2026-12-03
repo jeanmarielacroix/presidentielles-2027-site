@@ -138,14 +138,36 @@ jobs:
                 "scope": "Résultats de la vague 8 et scénario de premier tour correspondant",
                 "evidence_types": ["sondage"],
                 "limitations": "Résultat lié à un scénario précis ; ne pas agréger avec des hypothèses non comparables."
+              },
+              {
+                "id": "verian-presidentielle-2025-12",
+                "name": "Verian — intentions de vote présidentielle, décembre 2025",
+                "provider": "Verian / L’Hémicycle",
+                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2025/decembre/10035-pres-verian-lhemicycle-12-decembre.pdf",
+                "publication_date": "2025-12-12",
+                "publication_date_status": "Date de publication indiquée dans la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2025-12-12",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Mesure historique ponctuelle ; ne représente pas une mesure récente",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à Verian et à la Commission des sondages",
+                "attribution": "Verian pour L’Hémicycle ; notice déposée à la Commission des sondages",
+                "scope": "Scénario de référence du sondage publié le 12 décembre 2025",
+                "evidence_types": ["sondage historique"],
+                "limitations": "Terrain du 18 au 20 novembre 2025 ; les personnalités non testées ne reçoivent aucune valeur ; les hypothèses alternatives ne sont pas fusionnées."
               }
             ]
           }
           JSON
-          python3 -c 'import json,datetime; p="public/data/sources.json"; d=json.load(open(p)); now=datetime.datetime.now(datetime.timezone.utc).isoformat(); d["generated_at"]=now; [s.update({"retrieved_at":now}) for s in d["sources"]]; c=json.load(open("public/data/candidatures.json")); i=json.load(open("public/data/polls-ifop.json")); d["sources"][0]["last_updated_at"]=c.get("updated_at"); d["sources"][2]["last_updated_at"]=i.get("publication_date"); json.dump(d,open(p,"w",encoding="utf-8"),ensure_ascii=False,indent=2)'
+          python3 -c 'import json,datetime; p="public/data/sources.json"; d=json.load(open(p)); now=datetime.datetime.now(datetime.timezone.utc).isoformat(); d["generated_at"]=now; [s.update({"retrieved_at":now}) for s in d["sources"]]; c=json.load(open("public/data/candidatures.json")); i=json.load(open("public/data/polls-ifop.json")); d["sources"][0]["last_updated_at"]=c.get("updated_at"); d["sources"][2]["last_updated_at"]=i.get("publication_date"); json.dump(d,open(p,"w",encoding="utf-8"),ensure_ascii=False,indent=2); a=json.load(open("public/data/sondages-archives.json")); a["retrieved_at"]=now; json.dump(a,open("public/data/sondages-archives.json","w",encoding="utf-8"),ensure_ascii=False,indent=2)'
+          python3 -c 'import json,datetime,os; json.dump({"generated_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"commit":os.environ.get("GITHUB_SHA"),"run_id":os.environ.get("GITHUB_RUN_ID")},open("public/data/build-info.json","w",encoding="utf-8"),ensure_ascii=False,indent=2)'
           test -s public/data/candidatures.json
           test -s public/data/declarations-orales.json
           test -s public/data/sondages-presitracker.json
+          test -s public/data/sondages-archives.json
+          test -s public/data/build-info.json
           test -s public/data/programmes-2027.json
           python3 -c "import json,pathlib; [json.load(open(p)) for p in pathlib.Path('public/data').glob('*.json')]"
           python3 scripts/validate_site_data.py public/data
