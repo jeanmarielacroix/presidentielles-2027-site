@@ -8,7 +8,7 @@ Mise à jour : 4 décembre 2026
 - [x] Compléter l'enquête Verian / L'Hémicycle du 12 décembre 2025 avec les neuf personnalités testées dans l'hypothèse de référence.
 - [x] Auditer l'ensemble des notices présidentielles 2027 recensées par la Commission pour septembre à décembre 2025 ; distinguer intentions de vote, enquêtes contextuelles et republications.
 - [x] Ajouter cinq vagues distinctes de septembre à novembre 2025 (IFOP, Cluster17, Toluna Harris Interactive, Elabe et Odoxa), avec une hypothèse précisément identifiée par vague.
-- [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes ; l'archive vérifiée compte 46 sources et 1 925 observations (recalcul depuis `data/sondages-archives.json` au 4 décembre 2026) ; restent notamment les notices 10392 et 10393 soumises à autorisation de reproduction, ainsi que la qualification primaire des nouvelles notices de décembre 10406 et 10407. La notice 10400 est intégrée (15 candidatures, base exprimée 596, « <1 % » conservé en texte).
+- [ ] Poursuivre l'audit exhaustif des notices 2026 (septembre à décembre) et intégrer les vagues de premier tour comparables manquantes ; l'archive vérifiée compte 46 sources et 1 883 observations (recalcul depuis `data/sondages-archives.json` au 4 décembre 2026) ; restent notamment les notices 10392 (IFOP) et 10393 (Toluna) dont la reproduction des chiffres exige une autorisation écrite ; poursuivre aussi le repérage des nouvelles notices comparables. La notice 10406 est intégrée (14 candidatures, base exprimée 578) ; 10407 est classée hors intentions de vote après lecture du PDF primaire. La notice 10400 est intégrée (15 candidatures, base exprimée 596, « <1 % » conservé en texte).
 - [x] Récupérer et lire les PDF primaires 10270 (YouGov / Le HuffPost) et 10273 (Cluster17 / Politico) ; intégrer les six et trois hypothèses de premier tour avec leurs bases utiles, marges et liens par page.
 - [x] Intégrer la notice OpinionWay / CNews 10260 du 11 septembre 2026 : trois hypothèses distinctes, 37 résultats publiés, base utile 690 ; tests de cohérence et registre de provenance mis à jour.
 - [x] Intégrer la notice Cluster17 du 5 septembre 2026 : trois hypothèses, bases utiles distinctes et résultats redressés sourcés.
@@ -160,3 +160,7 @@ Mise à jour : 4 décembre 2026
 - [x] Ajouter les contrôles automatisés de couverture des cinq scénarios Cluster17 10404 : effectifs, bases pondérées, sommes publiées, marges et liens par page.
 
 - [x] Ajouter un test de non-régression pour les valeurs textuelles, la base 596 et l'exclusion des quatre scénarios de second tour de la notice 10400.
+
+- [x] Qualifier les notices de décembre 10406 et 10407 sur PDF primaire : intégrer l'hypothèse de premier tour 10406 (14 résultats, base 578) et exclure 10407 (baromètre d'opinion sans intention de vote).
+
+- [x] Dédupliquer la notice IFOP-Fiducial 10405 : supprimer 56 observations identiques des hypothèses 2 à 7 qui existaient sous un ancien identifiant ; conserver les 71 observations canoniques des sept hypothèses.

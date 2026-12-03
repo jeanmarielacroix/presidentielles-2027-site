@@ -234,3 +234,14 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Distinguer strictement les bases de 632 inscrits certains d'aller voter et de 596 ayant exprimé un vote ; ne pas choisir une base par supposition.
 
 - La valeur OpinionWay 10400 de Karim Bouamrane est « <1 % » : l’archive utilise `value: null` et `value_display: "<1 %"` pour l’affichage, sans inventer de score numérique ; les séries et sommes numériques excluent ce point.
+
+
+## Qualification des notices de décembre 2026
+- OpinionWay 10406 / RCF-La Vie : une seule hypothèse de premier tour, résultats publiés page 10, 14 candidats, base exprimée 578 sur 632 inscrits certains d'aller voter. Conserver cette notice distincte de l'OpinionWay 10400 / CNews : dates et tailles d'échantillon identiques, mais commanditaire et résultats différents ; ne pas moyenner ni présumer l'indépendance des échantillons.
+- Verian 10407 / Le Figaro Magazine : baromètre de confiance et d'opinion, sans question d'intention de vote ; ne pas intégrer ses scores à l'archive des intentions de vote.
+
+- Une notice doit avoir un seul identifiant source canonique. Avant chaque import, comparer les couples (hypothèse, candidat, valeur) avec les sources existantes ; ne pas créer un second source_id pour des scénarios déjà archivés sous un autre identifiant de la même notice.
+
+
+## Marge d'incertitude — OpinionWay 10406
+- La notice 10406 présente des marges à 95 % pour les bases de 912 et 632, mais les résultats publiés des candidats portent sur 578 votes exprimés. Ne pas appliquer les marges des bases 912 ou 632 à la base 578 ; signaler l'absence de marge publiée pour cette base et ne pas extrapoler de marge individuelle.
