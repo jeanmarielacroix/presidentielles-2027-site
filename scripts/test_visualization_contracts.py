@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Static regression contracts for critical election visualizations.
+
+These checks protect important data-selection and interpretation rules in the
+inline browser code. They complement (but do not replace) browser-level tests.
+"""
+from __future__ import annotations
+
+import re
+import sys
+from pathlib import Path
+
+HTML_FILE = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("index.html")
+source = HTML_FILE.read_text(encoding="utf-8") if HTML_FILE.is_file() else ""
+
+
+def require(label: str, pattern: str) -> None:
+    if not re.search(pattern, source, flags=re.DOTALL):
+        errors.append(label)
+
+
+errors: list[str] = []
+if not source:
+    errors.append(f"fichier HTML absent ou vide : {HTML_FILE}")
+else:
+    # Poll history: ranking remains IFOP-based and the chart is intentionally
+    # limited to the five leading series, not every candidate in the corpus.
+    require(
+        "historique des sondages : sélection des cinq premières séries",
+        r"const ordered=\[\.\.\.series\]\.sort\(.*?\)\.slice\(0,5\)",
+    )
+    require(
+        "classement des candidats : score IFOP décroissant",
+        r"function sortCandidates\(names\).*?pollScore\(a\).*?pollScore\(b\)",
+    )
+    require(
+        "baromètre : résultats triés par valeur publiée",
+        r"barResults=.*?\.sort\(\(a,b\)=>b\.value-a\.value",
+    )
+
+    # Kiviat: only declared candidates, five selectors, top-five defaults,
+    # and counts must be described as documentary coverage rather than quality.
+    require(
+        "Kiviat : candidats déclarés triés selon le baromètre",
+        r"function populateKiviatCandidates\(\).*?sortCandidates\(declaredCandidateNames\)",
+    )
+    require(
+        "Kiviat : cinq sélecteurs synchronisés",
+        r'\["kiviatA","kiviatB","kiviatC","kiviatD","kiviatE"\]',
+    )
+    require(
+        "Kiviat : sélection initiale des cinq premiers candidats",
+        r"const preferred=names\[i\]\|\|\"\"",
+    )
+    require(
+        "Kiviat : avertissement sur l'interprétation des volumes",
+        r"volumes mesurent la couverture documentaire, pas la qualité des programmes",
+    )
+
+    # Budget ledger and treemap: only declared candidates, only explicitly
+    # annualized amounts, and no silent inclusion of funding/unknown categories.
+    require(
+        "registre budgétaire : filtre des candidatures déclarées",
+        r"function renderBudgetLedger\(\).*?declaredCandidates.*?return;",
+    )
+    require(
+        "registre budgétaire : recettes et dépenses uniquement",
+        r"nature!==\"Recette\"&&nature!==\"Dépense\"",
+    )
+    require(
+        "registre budgétaire : extraction des montants annualisés",
+        r"extractAnnualSpend\(r\.proposal\)",
+    )
+    require(
+        "treemap : filtre des candidatures déclarées",
+        r"window\.drawBudgetTreemap=function\(\).*?declaredCandidates.*?return;",
+    )
+    require(
+        "treemap : surfaces triées par montant décroissant",
+        r"data\.sort\(\(a,b\)=>b\.value-a\.value\)",
+    )
+    require(
+        "treemap : extraction des montants annualisés",
+        r"const vals=window\.extractAnnualSpend\(r\.proposal\)",
+    )
+
+    # Financial pie charts must retain distinct green and red palettes and
+    # disclose the underlying totals rather than only showing a visual ratio.
+    require(
+        "camemberts : palettes distinctes recettes vertes / dépenses rouges",
+        r"const greens=\[.*?\],reds=\[.*?\]",
+    )
+    require(
+        "camemberts : valeurs des recettes et dépenses explicitées",
+        r"Recettes.*?moneyFmt\(c\.recettes\).*?Dépenses.*?moneyFmt\(c\.depenses\)",
+    )
+
+if errors:
+    print(f"ÉCHEC : {len(errors)} contrat(s) de visualisation rompu(s)")
+    for error in errors:
+        print(f"  - {error}")
+    raise SystemExit(1)
+
+print("VISUALISATIONS OK : 15 contrats de non-régression vérifiés.")
