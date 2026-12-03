@@ -103,7 +103,7 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 
 ## Audit de couverture des sondages 2026
 - Maintenir `docs/audit-sondages-2026.md` comme inventaire de travail des notices officielles identifiées, avec leur statut (à qualifier, à extraire, intégrée).
-- État après intégration des notices 10270 et 10273 au 3 décembre 2026 : six groupes de septembre (208 observations), aucun groupe d'octobre, trois groupes de novembre et un groupe de décembre. Ne pas présenter l'archive comme exhaustive.
+- État courant au 3 décembre 2026 : 36 sources distinctes et 1 382 observations. La synthèse auto-générée dans `docs/audit-sondages-2026.md` fait foi pour les volumes mensuels.
 - Prioriser l'extraction des notices officielles explicitement libellées « IV » de septembre et octobre, puis les vagues de novembre non encore intégrées.
 - Lire les tableaux PDF de chaque hypothèse : ne pas reprendre une moyenne secondaire ni une liste tronquée de candidats ; enregistrer les résultats exacts, la base exprimée par scénario, les marges, le terrain, la publication et la page source.
 - Qualifier séparément les intitulés ambigus (« enquête électorale », « baromètre élection », « PrésiTrack ») en vérifiant la question réellement posée.
