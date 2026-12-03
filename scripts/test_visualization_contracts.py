@@ -39,6 +39,15 @@ else:
     )
 
     require(
+        "historique : axe temporel commençant au 1er novembre 2026",
+        r'graphStart="2026-11-01".*?parse\(graphStart\).*?p\.date>=\"2026-11-01\"',
+    )
+    require(
+        "historique : traits affinés pour le lissage et la projection",
+        r'stroke-width="1\.4".*?stroke-width="1\.3"',
+    )
+
+    require(
         "historique : archive Verian distincte des observations IFOP",
         r'(?=.*data/sondages-archives\.json)(?=.*archivePoints.*?archivePoints\.forEach)',
     )
@@ -114,4 +123,4 @@ if errors:
         print(f"  - {error}")
     raise SystemExit(1)
 
-print("VISUALISATIONS OK : 16 contrats de non-régression vérifiés.")
+print("VISUALISATIONS OK : 18 contrats de non-régression vérifiés.")
