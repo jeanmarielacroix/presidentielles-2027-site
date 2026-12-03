@@ -3,7 +3,7 @@
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_START -->
 ## Synthèse courante de l’archive des intentions de vote
 
-État des données : **39 sources distinctes et 1 468 observations** (mise à jour des données : 2026-12-03).
+État des données : **40 sources distinctes et 1 496 observations** (mise à jour des données : 2026-12-03).
 
 | Mois de publication | Sources distinctes | Observations |
 |---|---:|---:|
@@ -11,13 +11,14 @@
 | 2025-10 | 2 | 19 |
 | 2025-11 | 2 | 21 |
 | 2025-12 | 1 | 9 |
+| 2026-06 | 1 | 28 |
 | 2026-07 | 3 | 86 |
 | 2026-08 | 4 | 203 |
 | 2026-09 | 10 | 507 |
 | 2026-10 | 11 | 460 |
 | 2026-11 | 4 | 97 |
 | 2026-12 | 1 | 56 |
-| **Total** | **39** | **1 468** |
+| **Total** | **40** | **1 496** |
 
 Les volumes sont recalculés depuis `data/sondages-archives.json` en comptant les `source_id` distincts. Les instantanés plus anciens conservés dans ce document sont historiques et ne remplacent pas cette synthèse.
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_END -->
@@ -737,3 +738,18 @@ Les trois hypothèses totalisent chacune 100 %. La valeur « <1 % » de Nathalie
 
 - Marge d'erreur à 95 % pour une base de 700 personnes : ±1,6 à ±3,7 points selon le score.
 - Notice officielle : [Commission des sondages — notice 10224](https://www.commission-des-sondages.fr/files/notices/2026/juillet/10224-pres-presitrack-opinionway-les-echos-9-juillet.pdf).
+
+
+## Intégration OpinionWay 10205 — 13 juin 2026
+
+La notice officielle 10205 contient trois hypothèses d'intentions de vote au premier tour. Terrain du 10 au 11 juin 2026 ; échantillon de 1 001 personnes, dont 901 inscrites sur les listes électorales. Les résultats publiés reposent sur la base de 683 inscrits certains d'aller voter. **28 scores numériques** sont intégrés depuis les tableaux « Résultats publiés ».
+
+| Hypothèse | Résultats intégrés |
+|---|---:|
+| Gabriel Attal candidat du centre | 10 |
+| Édouard Philippe candidat du centre | 10 |
+| Édouard Philippe, sans candidat communiste ni écologiste | 8 |
+
+Le candidat du RN est libellé dans la notice comme « Marine Le Pen ou Jordan Bardella » ; le score est conservé sous cette catégorie alternative et n'est pas attribué individuellement à l'un des deux. Les trois hypothèses totalisent 100 %. La marge d'erreur à 95 % pour la base de 683 est de ±1,6 à ±3,7 points selon le score.
+
+- Notice officielle : [Commission des sondages — notice 10205](https://www.commission-des-sondages.fr/files/notices/2026/juin/10205-pres-iv-opinionway-jdd-13-juin.pdf).

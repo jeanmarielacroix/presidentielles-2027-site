@@ -1020,6 +1020,28 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Les résultats publiés reposent sur la base des certains d'aller voter (n=696). La valeur « <1 % » de Nathalie Arthaud dans l'hypothèse 1 reste censurée et n'est pas convertie en zéro."
+              },
+              {
+                "id": "opinionway-presidentielle-2026-06-13",
+                "name": "OpinionWay — Intentions de vote à l’élection présidentielle 2027, juin 2026",
+                "provider": "OpinionWay",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10205-pres-iv-opinionway-jdd-13-juin.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10205-pres-iv-opinionway-jdd-13-juin.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10205-pres-iv-opinionway-jdd-13-juin.pdf",
+                "publication_date": "2026-06-13",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-06-13",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Trois hypothèses de premier tour intégrées depuis les résultats publiés.",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "OpinionWay ; notice déposée à la Commission des sondages",
+                "scope": "Trois hypothèses de premier tour ; 28 résultats numériques. Le candidat RN reste non individualisé lorsqu'il est proposé sous forme alternative.",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Le candidat RN est présenté comme « Marine Le Pen ou Jordan Bardella » ; ne pas attribuer ce score à l'un des deux individuellement."
               }
             ]
           }
