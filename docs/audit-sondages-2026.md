@@ -324,3 +324,15 @@ Le dernier recalcul de `data/sondages-archives.json`, après les intégrations T
 | **Total** | **25** | **710** |
 
 Les deux ajouts d'octobre sont Toluna 10305 (51 observations sur cinq hypothèses) et Odoxa 10310 (20 observations sur deux hypothèses). Le total d'octobre passe ainsi de 274 à 345 observations. Les bases propres aux hypothèses Odoxa sont conservées séparément (7 599 et 7 374) ; celles de Toluna ne sont pas renseignées faute de valeur vérifiée.
+
+
+## Intégration OpinionWay PrésiTrack V3 — notice 10318 — 3 décembre 2026
+
+La notice officielle 10318 est une enquête d'intentions de vote au premier tour, et non un simple baromètre contextuel. Terrain du 13 au 14 octobre 2026 ; publication le 15 octobre ; échantillon de 1 001 personnes, dont 978 inscrites et 731 certaines d'aller voter. OpinionWay indique que la colonne « Publié » correspond au redressement sociodémographique et politique appliqué aux certains d'aller voter.
+
+Trois hypothèses sont intégrées séparément : (1) Gabriel Attal et Édouard Philippe, (2) Gabriel Attal seul, (3) Édouard Philippe seul. **30 valeurs numériques** sont ajoutées. Dans l'hypothèse 1, Nathalie Arthaud est affichée « <1 % » : cette valeur non ponctuelle n'est pas convertie en 0 ni en 0,5 et n'est pas ajoutée au champ numérique. Les scores des autres candidats sont ceux de la colonne « Publié ».
+
+- Base inscrits : 978 ; base des certains d'aller voter : 731.
+- Marges publiées à 95 % : ±1,4 à ±3,1 points sur 978 personnes et ±1,6 à ±3,6 points sur 731 personnes, selon le score.
+- Notice officielle : [Commission des sondages — notice 10318](${notice}).
+- Les autres tableaux et questions du PrésiTrack (intérêt pour la campagne, thèmes de vote, etc.) ne sont pas ajoutés à la série des intentions de vote.
