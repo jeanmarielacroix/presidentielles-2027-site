@@ -27,6 +27,18 @@ else:
     # Poll history: ranking remains IFOP-based and the chart is intentionally
     # limited to the five leading series, not every candidate in the corpus.
     require(
+        "archives des sondages : filtres par institut, hypothèse et période",
+        r'id="pollArchiveInstitute".*?id="pollArchiveHypothesis".*?id="pollArchiveFrom".*?id="pollArchiveTo"',
+    )
+    require(
+        "archives des sondages : rendu du tableau filtré",
+        r"function drawPollArchive\(\).*?POLL\.archive.*?pollArchiveCount.*?pollArchiveTable",
+    )
+    require(
+        "archives des sondages : rendu déclenché après chargement",
+        r"drawPoll\(\);drawPollArchive\(\);",
+    )
+    require(
         "historique des sondages : sélection des cinq premières séries",
         r"const ordered=\[\.\.\.series\]\.sort\(.*?\)\.slice\(0,5\)",
     )

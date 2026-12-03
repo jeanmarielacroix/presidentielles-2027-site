@@ -10,7 +10,7 @@ from urllib.parse import unquote
 
 HTML_FILE = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("index.html")
 REQUIRED_IDS = {
-    "sondages", "candidats", "comparateur", "kiviat", "expenses",
+    "sondages", "pollArchivePanel", "pollArchiveInstitute", "pollArchiveHypothesis", "pollArchiveFrom", "pollArchiveTo", "pollArchiveCount", "pollArchiveTable", "candidats", "comparateur", "kiviat", "expenses",
     "budget-table", "budget-etat", "treemaps", "liste-propositions", "declarations",
     "methode", "sources", "sourceFreshness", "proofBreakdown", "candidateCards", "matrix",
     "oralStatements", "pollChart", "pollBarChart", "kiviatChart",

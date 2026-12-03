@@ -89,3 +89,11 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Vérifier que les catégories détaillées restent cohérentes avec les totaux publiés, que les mois sont uniques et chronologiques, et que chaque observation mensuelle pointe vers un rapport officiel.
 - Une séquence mensuelle incomplète doit échouer : ne jamais compléter un mois manquant par interpolation. Toute extension au-delà d’octobre exige la mise à jour explicite du contrat.
 - Ces contrôles s’exécutent dans le workflow Pages, sans scan Trivy.
+
+
+## Archives des sondages multi-scénarios et consultation
+- Chaque hypothèse de premier tour publiée dans une notice est conservée dans un groupe distinct, avec son libellé et sa page exacte ; ne jamais fusionner les scores entre configurations.
+- Les archives sont consultables par institut, hypothèse et période de publication. Chaque observation conserve date de terrain, publication, taille d’échantillon, base exprimée, marge indiquée et lien direct vers la notice officielle.
+- Les bases exprimées et marges peuvent varier d’une hypothèse à l’autre au sein d’une même enquête ; les stocker au niveau de chaque observation et ne pas recopier une valeur générique.
+- Les enquêtes contextuelles, duels et intentions de second tour restent hors de l’historique des intentions de vote du premier tour.
+- Les archives multi-instituts et hypothèses alternatives ne sont jamais injectées dans le filtre de Kalman IFOP.
