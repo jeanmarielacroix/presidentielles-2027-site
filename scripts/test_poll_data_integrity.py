@@ -196,6 +196,18 @@ def validate_archive():
             if row.get("source_id") not in source_ids:
                 errors.append(f"archives[{i}]: source_id absent du registre")
 
+        scenario_source = "ifop-presidentielle-2026-12-01"
+        scenario_items = [row for row in items if row.get("source_id") == scenario_source]
+        scenario_names = {row.get("hypothesis") for row in scenario_items}
+        if len(scenario_names) != 6:
+            errors.append("IFOP 1er décembre 2026 : les six hypothèses alternatives doivent rester distinctes")
+        for i, row in enumerate(scenario_items):
+            label = f"IFOP décembre 2026 alternatives[{i}]"
+            if not row.get("expressed_base") or not row.get("margin"):
+                errors.append(f"{label}: base exprimée ou marge spécifique absente")
+            if "#page=" not in str(row.get("source_url") or ""):
+                errors.append(f"{label}: lien direct vers la page de l'hypothèse absent")
+
 
 validate_ifop()
 validate_archive()
