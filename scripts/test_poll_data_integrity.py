@@ -212,7 +212,7 @@ def validate_archive():
             total = sum(scores)
             # Published integer percentages may sum to 98–102 because of rounding.
             # Keep official values unchanged; never normalize them to force 100.
-            tolerance = 2.5 if source_id == "yougov-presidentielle-2026-09-23" else 0.2
+            tolerance = 2.5 if source_id.startswith("yougov-presidentielle-") else 0.2
             if not math.isclose(total, 100.0, abs_tol=tolerance):
                 errors.append(
                     f"archives: les scores du scénario {source_id} / {hypothesis} "
@@ -299,6 +299,39 @@ def validate_archive():
                 errors.append(f"Cluster17 / Politico septembre 2026 : groupe incomplet ou total incohérent ({hypothesis})")
             if any("#page=" not in str(row.get("source_url") or "") for row in rows):
                 errors.append(f"Cluster17 / Politico septembre 2026 : lien de page absent ({hypothesis})")
+
+        yougov_oct_source = "yougov-presidentielle-2026-10-18"
+        yougov_oct_items = [row for row in items if row.get("source_id") == yougov_oct_source]
+        yougov_oct_groups = {}
+        for row in yougov_oct_items:
+            yougov_oct_groups.setdefault(row.get("hypothesis"), []).append(row)
+        expected_yougov_oct_bases = {689, 680, 683, 666, 696}
+        if len(yougov_oct_groups) != 5 or len(yougov_oct_items) != 55:
+            errors.append("YouGov / Le HuffPost 18 octobre 2026 : cinq hypothèses distinctes et 55 résultats attendus")
+        if {rows[0].get("expressed_base") for rows in yougov_oct_groups.values() if rows} != expected_yougov_oct_bases:
+            errors.append("YouGov octobre 2026 : les cinq bases pondérées attendues sont absentes ou incohérentes")
+        for hypothesis, rows in yougov_oct_groups.items():
+            if len({row.get("expressed_base") for row in rows}) != 1 or any("#page=" not in str(row.get("source_url") or "") for row in rows):
+                errors.append(f"YouGov octobre 2026 : base ou lien de page incohérent ({hypothesis})")
+            if abs(sum(row.get("value", 0) for row in rows) - 100) > 2.5:
+                errors.append(f"YouGov octobre 2026 : écart d'arrondi supérieur à 2,5 points ({hypothesis})")
+
+        cluster_oct_source = "cluster17-presidentielle-2026-10-26"
+        cluster_oct_items = [row for row in items if row.get("source_id") == cluster_oct_source]
+        cluster_oct_groups = {}
+        for row in cluster_oct_items:
+            cluster_oct_groups.setdefault(row.get("hypothesis"), []).append(row)
+        expected_cluster_oct_bases = {1920, 1889, 1917}
+        if len(cluster_oct_groups) != 3 or len(cluster_oct_items) != 31:
+            errors.append("Cluster17 / Politico 26 octobre 2026 : trois hypothèses distinctes et 31 résultats attendus")
+        if {rows[0].get("expressed_base") for rows in cluster_oct_groups.values() if rows} != expected_cluster_oct_bases:
+            errors.append("Cluster17 octobre 2026 : les trois bases utiles attendues sont absentes ou incohérentes")
+        expected_cluster_oct_counts = {10, 11}
+        for hypothesis, rows in cluster_oct_groups.items():
+            if len(rows) not in expected_cluster_oct_counts or abs(sum(row.get("value", 0) for row in rows) - 100) > 0.2:
+                errors.append(f"Cluster17 octobre 2026 : groupe incomplet ou total incohérent ({hypothesis})")
+            if any("#page=" not in str(row.get("source_url") or "") for row in rows):
+                errors.append(f"Cluster17 octobre 2026 : lien de page absent ({hypothesis})")
 
         scenario_source = "ifop-presidentielle-2026-12-01"
         scenario_items = [row for row in items if row.get("source_id") == scenario_source]
