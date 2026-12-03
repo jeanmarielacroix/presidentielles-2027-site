@@ -1,0 +1,178 @@
+#!/usr/bin/env python3
+"""Regression checks for poll archives and the current IFOP series.
+
+The checks reject duplicate observations and malformed metadata while preserving
+null values for candidates who were not tested in a given hypothesis.
+"""
+from __future__ import annotations
+
+import json
+import math
+import sys
+from datetime import date
+from pathlib import Path
+
+DATA_DIR = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("data")
+errors: list[str] = []
+
+
+def load(name: str):
+    path = DATA_DIR / name
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+        errors.append(f"{name}: lecture impossible ({exc})")
+        return None
+
+
+def check_date(value, label: str):
+    try:
+        return date.fromisoformat(str(value)[:10])
+    except (TypeError, ValueError):
+        errors.append(f"{label}: date invalide ({value!r})")
+        return None
+
+
+def check_score(value, label: str, *, nullable: bool = False):
+    if value is None and nullable:
+        return
+    try:
+        score = float(value)
+        if not math.isfinite(score) or not 0 <= score <= 100:
+            raise ValueError
+    except (TypeError, ValueError):
+        errors.append(f"{label}: score hors plage 0–100 ou non numérique ({value!r})")
+
+
+def validate_ifop():
+    doc = load("polls-ifop.json")
+    if not isinstance(doc, dict):
+        return
+    if not str(doc.get("scenario") or "").strip():
+        errors.append("polls-ifop.json: scénario absent")
+    fieldwork = doc.get("fieldwork") or {}
+    start = check_date(fieldwork.get("start"), "IFOP.fieldwork.start")
+    end = check_date(fieldwork.get("end"), "IFOP.fieldwork.end")
+    published = check_date(doc.get("publication_date"), "IFOP.publication_date")
+    if start and end and start > end:
+        errors.append("IFOP: début de terrain postérieur à sa fin")
+    if end and published and end > published:
+        errors.append("IFOP: publication antérieure à la fin du terrain")
+
+    results = doc.get("results")
+    if not isinstance(results, list) or not results:
+        errors.append("IFOP: résultats absents ou non listés")
+    else:
+        seen = set()
+        for i, row in enumerate(results):
+            label = f"IFOP.results[{i}]"
+            if not isinstance(row, dict):
+                errors.append(f"{label}: entrée non objet")
+                continue
+            candidate = str(row.get("candidate") or "").strip()
+            if not candidate:
+                errors.append(f"{label}: candidat absent")
+            elif candidate.casefold() in seen:
+                errors.append(f"{label}: candidat dupliqué ({candidate})")
+            seen.add(candidate.casefold())
+            for key in ("min", "max", "value"):
+                if key in row:
+                    check_score(row[key], f"{label}.{key}", nullable=True)
+            if row.get("min") is not None and row.get("max") is not None:
+                if float(row["min"]) > float(row["max"]):
+                    errors.append(f"{label}: min supérieur à max")
+            if row.get("value") is not None and row.get("min") is not None and row.get("max") is not None:
+                if not float(row["min"]) <= float(row["value"]) <= float(row["max"]):
+                    errors.append(f"{label}: valeur hors de l'intervalle min/max")
+
+    series = doc.get("series")
+    if not isinstance(series, list) or not series:
+        errors.append("IFOP: séries historiques absentes ou non listées")
+        return
+    seen_candidates = set()
+    for i, row in enumerate(series):
+        label = f"IFOP.series[{i}]"
+        if not isinstance(row, dict):
+            errors.append(f"{label}: entrée non objet")
+            continue
+        candidate = str(row.get("candidate") or "").strip()
+        if not candidate:
+            errors.append(f"{label}: candidat absent")
+        elif candidate.casefold() in seen_candidates:
+            errors.append(f"{label}: série candidat dupliquée ({candidate})")
+        seen_candidates.add(candidate.casefold())
+        points = row.get("points")
+        if not isinstance(points, list) or not points:
+            errors.append(f"{label}: points absents")
+            continue
+        seen_dates = set()
+        previous = None
+        for j, point in enumerate(points):
+            point_label = f"{label}.points[{j}]"
+            if not isinstance(point, dict):
+                errors.append(f"{point_label}: entrée non objet")
+                continue
+            current = check_date(point.get("date"), f"{point_label}.date")
+            if current:
+                if current.isoformat() in seen_dates:
+                    errors.append(f"{point_label}: date dupliquée ({current})")
+                seen_dates.add(current.isoformat())
+                if previous and current < previous:
+                    errors.append(f"{point_label}: points non triés chronologiquement")
+                previous = current
+            if "value" not in point:
+                errors.append(f"{point_label}: valeur absente ; utiliser null si non testé")
+            else:
+                check_score(point["value"], f"{point_label}.value", nullable=True)
+            if point.get("value") is None and not point.get("hypothesis"):
+                errors.append(f"{point_label}: hypothèse absente pour une valeur non testée")
+
+
+def validate_archive():
+    doc = load("sondages-archives.json")
+    if not isinstance(doc, dict):
+        return
+    items = doc.get("items")
+    if not isinstance(items, list) or not items:
+        errors.append("sondages-archives.json: items absents ou non listés")
+        return
+    seen = set()
+    for i, row in enumerate(items):
+        label = f"archives[{i}]"
+        if not isinstance(row, dict):
+            errors.append(f"{label}: entrée non objet")
+            continue
+        required = ("candidate", "institute", "hypothesis", "source_id", "source_url")
+        for key in required:
+            if not str(row.get(key) or "").strip():
+                errors.append(f"{label}: champ {key} absent")
+        candidate = str(row.get("candidate") or "").strip().casefold()
+        institute = str(row.get("institute") or "").strip().casefold()
+        hypothesis = str(row.get("hypothesis") or "").strip().casefold()
+        field_start = str(row.get("fieldwork_start") or row.get("date") or "")
+        field_end = str(row.get("fieldwork_end") or row.get("date") or "")
+        key = (institute, field_start, field_end, hypothesis, candidate)
+        if key in seen:
+            errors.append(f"{label}: observation dupliquée pour {row.get('candidate')} ({row.get('institute')}, {field_start}–{field_end})")
+        seen.add(key)
+        for date_key in ("date", "published_at", "fieldwork_start", "fieldwork_end"):
+            if row.get(date_key):
+                check_date(row[date_key], f"{label}.{date_key}")
+        if row.get("fieldwork_start") and row.get("fieldwork_end"):
+            start = check_date(row["fieldwork_start"], f"{label}.fieldwork_start")
+            end = check_date(row["fieldwork_end"], f"{label}.fieldwork_end")
+            if start and end and start > end:
+                errors.append(f"{label}: début de terrain postérieur à sa fin")
+        check_score(row.get("value"), f"{label}.value")
+
+
+validate_ifop()
+validate_archive()
+
+if errors:
+    print(f"ÉCHEC : {len(errors)} anomalie(s) dans les données de sondages")
+    for error in errors:
+        print(f"  - {error}")
+    raise SystemExit(1)
+
+print("SONDAGES OK : doublons, chronologie, scénarios et scores contrôlés ; les valeurs null restent des absences de test.")
