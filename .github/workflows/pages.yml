@@ -1042,6 +1042,28 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Le candidat RN est présenté comme « Marine Le Pen ou Jordan Bardella » ; ne pas attribuer ce score à l'un des deux individuellement."
+              },
+              {
+                "id": "ifop-fiducial-presidentielle-2026-06-25",
+                "name": "Ifop-Fiducial — Intentions de vote à l’élection présidentielle 2027, juin 2026",
+                "provider": "Ifop-Fiducial",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf",
+                "publication_date": "2026-06-25",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-06-25",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Sept hypothèses de premier tour intégrées ; bases exprimées distinctes conservées par hypothèse.",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "Ifop-Fiducial ; notice déposée à la Commission des sondages",
+                "scope": "Sept configurations de premier tour ; 67 résultats numériques. Les bases exprimées parmi les inscrits et parmi les certains d'aller voter restent distinctes.",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les bases d'expression sont distinctes selon les hypothèses. Les marges ne sont pas extrapolées candidat par candidat à partir du tableau générique."
               }
             ]
           }
