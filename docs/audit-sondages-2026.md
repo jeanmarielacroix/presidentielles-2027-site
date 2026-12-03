@@ -875,3 +875,8 @@ Source primaire : [notice OpinionWay 10406 — RCF-La Vie, 2 décembre 2026](htt
 Le PDF primaire décrit un baromètre politique pour Le Figaro Magazine : cote de confiance de l'exécutif, climat social, opinions sur les personnalités et les partis. Il ne présente pas de question d'intention de vote au premier tour. La notice est donc documentée dans l'audit, mais ses scores d'opinion ne sont pas ajoutés à l'archive historique des intentions de vote.
 
 Source primaire : [notice Verian 10407 — 2 décembre 2026](https://www.commission-des-sondages.fr/files/notices/2026/decembre/10407-pres-barometre-politique-verian-le-figaro-magazine-2-decembre.pdf).
+
+
+## Déduplication de la notice IFOP-Fiducial 10405 — 4 décembre 2026
+
+Un audit croisé des clés source a révélé que six hypothèses de la notice IFOP-Fiducial 10405 étaient présentes deux fois : sous l'identifiant historique `ifop-presidentielle-2026-12-01` (56 observations) et sous l'identifiant canonique `ifop-presidentielle-2027-v8` (71 observations, couvrant les sept hypothèses). La comparaison candidat par candidat a confirmé que les 56 lignes historiques étaient des copies exactes des hypothèses 2 à 7. Les copies et l'entrée de registre redondante ont été supprimées ; les sept hypothèses canoniques restent présentes, avec des liens vers les pages 9 et 11 à 15 de la notice officielle.
