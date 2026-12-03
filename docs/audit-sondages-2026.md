@@ -34,7 +34,7 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Octobre | 10338 — 24 octobre | Ipsos BVA / Le Parisien | Intégrée : quatre hypothèses de premier tour, 42 résultats ; bases exprimées 1 057, 1 060, 1 048 et 1 069 |
 | Octobre | 10339 — 26 octobre | Cluster17 / Politico | Intégrée : trois hypothèses de premier tour, 31 observations publiées, bases utiles 1 920, 1 889 et 1 917 (pages 18 à 20) |
 | Novembre | 10351 — 3 novembre | IFOP / LCI | À intégrer après extraction des hypothèses |
-| Novembre | 10362 — 9 novembre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
+| Novembre | 10362 — 9 novembre | Toluna Harris Interactive / M6, RTL | Intégrée : cinq hypothèses de premier tour, 55 résultats numériques ; bases exprimées 1 370, 1 367, 1 351, 1 339 et 1 336 |
 | Novembre | 10375 — 14 novembre | Elabe / BFMTV, La Tribune Dimanche | Intégrée : première configuration Q3 |
 | Novembre | 10384 — 18 novembre | IFOP-Fiducial / TF1-LCI, Le Figaro, Sud Radio | Intégrée : hypothèse élargie avec Teddy Riner |
 | Novembre | 10392 — 20 novembre | IFOP / Sud Radio | À intégrer après extraction des hypothèses |
@@ -62,10 +62,10 @@ Le recalcul direct de `data/sondages-archives.json` après les dernières intég
 | Octobre 2025 | 2 | 19 |
 | Novembre 2025 | 2 | 21 |
 | Décembre 2025 | 1 | 9 |
-| Août 2026 | 3 | 181 |
+| Août 2026 | 4 | 203 |
 | Septembre 2026 | 10 | 507 |
 | Octobre 2026 | 11 | 460 |
-| Novembre 2026 | 3 | 42 |
+| Novembre 2026 | 4 | 97 |
 | Décembre 2026 | 1 | 56 |
 | **Total** | **34** | **1 305** |
 
@@ -648,7 +648,7 @@ Les bases brutes et les effectifs utiles après pondération sont conservés dis
  
 ## État consolidé après intégration de Cluster17 10246 et des scénarios Ipsos 10250 — 3 décembre 2026
 
-Le recalcul direct de `data/sondages-archives.json` donne **35 sources distinctes et 1 327 observations**. Août 2026 compte quatre sources et 203 observations ; septembre 2026 dix sources et 507 observations ; octobre 2026 onze sources et 460 observations.
+Le recalcul direct de `data/sondages-archives.json` donne **36 sources distinctes et 1 382 observations**. Août 2026 compte quatre sources et 203 observations ; septembre 2026 dix sources et 507 observations ; octobre 2026 onze sources et 460 observations.
 
 | Période de publication | Sources distinctes | Observations |
 |---|---:|---:|
@@ -661,4 +661,25 @@ Le recalcul direct de `data/sondages-archives.json` donne **35 sources distincte
 | Octobre 2026 | 11 | 460 |
 | Novembre 2026 | 3 | 42 |
 | Décembre 2026 | 1 | 56 |
-| **Total** | **35** | **1 327** |
+| **Total** | **36** | **1 382** |
+
+
+## Intégration complète — Toluna Harris Interactive 10362, 9 novembre 2026
+
+La notice 10362 contient cinq hypothèses de premier tour, archivées séparément à partir du récapitulatif et des tableaux détaillés des pages 37, 39, 41, 44 et 47. **55 résultats numériques** sont intégrés. Les bases exprimées sont respectivement **1 370, 1 367, 1 351, 1 339 et 1 336** ; chaque scénario totalise 100 %.
+
+| Hypothèse | Candidats testés | Base exprimée | Page de résultats |
+|---|---:|---:|---:|
+| Édouard Philippe, Dominique de Villepin et David Lisnard | 12 | 1 370 | 37 |
+| Gabriel Attal, Dominique de Villepin et David Lisnard | 12 | 1 367 | 39 |
+| Gabriel Attal et Édouard Philippe | 11 | 1 351 | 41 |
+| Édouard Philippe candidat unique du centre | 10 | 1 339 | 44 |
+| Gabriel Attal candidat unique du centre | 10 | 1 336 | 47 |
+
+- Terrain : 3–5 novembre 2026 ; publication : 9 novembre 2026.
+- Échantillon : 2 436 personnes, dont 2 101 inscrites sur les listes électorales.
+- Méthode : questionnaire en ligne, quotas et redressement selon sexe, âge, catégorie socioprofessionnelle, région et comportement électoral antérieur.
+- Marge d'erreur globale annoncée : ±1,4 à ±2,9 points selon le score. Aucune marge individuelle par candidat n'est publiée ; aucune n'a été fabriquée.
+- Les duels de second tour, les évolutions historiques et les questions contextuelles sont exclus de l'archive du premier tour.
+
+Source primaire : [notice 10362 — Commission des sondages](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf).
