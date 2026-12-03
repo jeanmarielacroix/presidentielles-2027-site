@@ -1064,6 +1064,28 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Les bases d'expression sont distinctes selon les hypothèses. Les marges ne sont pas extrapolées candidat par candidat à partir du tableau générique."
+              },
+              {
+                "id": "ipsos-bva-presidentielle-2026-06-01",
+                "name": "Ipsos BVA — Intentions de vote à l’élection présidentielle 2027, mai 2026",
+                "provider": "Ipsos BVA",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf",
+                "publication_date": "2026-06-01",
+                "publication_date_status": "Date de diffusion annoncée : 1er juin 2026 à 18 h",
+                "retrieved_at": null,
+                "last_updated_at": "2026-06-01",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Huit hypothèses de premier tour intégrées ; marges d'erreur individuelles conservées.",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "Ipsos BVA ; notice déposée à la Commission des sondages",
+                "scope": "Huit configurations de premier tour ; 84 résultats numériques. Marges individuelles à 95 % conservées pour chaque observation.",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les bases exprimées varient selon les hypothèses. Les marges individuelles correspondent à celles publiées dans la notice et ne sont pas remplacées par une marge générique."
               }
             ]
           }
