@@ -184,3 +184,5 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Elabe 10245 (29 août 2026) est intégrée : six configurations de premier tour, 65 scores de la colonne « Publié ». La base exprimée par scénario n'étant pas publiée, laisser expressed_base non renseigné ; exclure les scénarios de second tour.
 
 - Ifop-Fiducial 10242 (26 août 2026) est intégrée : sept hypothèses de premier tour, 65 résultats numériques ; bases exprimées parmi les inscrits et parmi les certains d'aller voter conservées séparément ; aucune marge individuelle extrapolée.
+
+- Toluna Harris Interactive 10239 (24 août 2026) est intégrée : cinq hypothèses de premier tour, 51 résultats numériques. Les bases exprimées propres à chaque scénario ne sont pas publiées dans les tableaux et restent null ; exclure les duels de second tour.
