@@ -232,6 +232,17 @@ def validate_archive():
                 errors.append(f"OpinionWay septembre 2026 : base 680 incohérente ({hypothesis})")
             if round(sum(row.get("value", 0) for row in hypothesis_rows), 1) != 100:
                 errors.append(f"OpinionWay septembre 2026 : les scores ne totalisent pas 100 ({hypothesis})")
+        opinionway_cnews_source = "opinionway-presidentielle-2026-09-11"
+        opinionway_cnews_items = [row for row in items if row.get("source_id") == opinionway_cnews_source]
+        opinionway_cnews_hypotheses = {row.get("hypothesis") for row in opinionway_cnews_items}
+        if len(opinionway_cnews_hypotheses) != 3 or len(opinionway_cnews_items) != 37:
+            errors.append("OpinionWay / CNews 11 septembre 2026 : trois hypothèses distinctes et 37 résultats publiés attendus")
+        for hypothesis in opinionway_cnews_hypotheses:
+            hypothesis_rows = [row for row in opinionway_cnews_items if row.get("hypothesis") == hypothesis]
+            if any(row.get("expressed_base") != 690 for row in hypothesis_rows):
+                errors.append(f"OpinionWay / CNews septembre 2026 : base 690 incohérente ({hypothesis})")
+            if round(sum(row.get("value", 0) for row in hypothesis_rows), 1) != 100:
+                errors.append(f"OpinionWay / CNews septembre 2026 : les scores ne totalisent pas 100 ({hypothesis})")
         scenario_source = "ifop-presidentielle-2026-12-01"
         scenario_items = [row for row in items if row.get("source_id") == scenario_source]
         scenario_names = {row.get("hypothesis") for row in scenario_items}

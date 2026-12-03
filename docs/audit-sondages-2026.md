@@ -20,7 +20,7 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Septembre | 10251 — 5 septembre | Cluster17 / Le Point | Intégrée : trois hypothèses distinctes, pages 18 à 20 |
 | Septembre | 10250 — 5 septembre | Ipsos BVA / Le Parisien | Intégrée partiellement : hypothèse 1, page 12 ; cinq hypothèses restantes à extraire |
 | Septembre | 10252 — 7 septembre | OpinionWay / JDD | Intégrée : trois hypothèses distinctes, pages 11 à 13 |
-| Septembre | 10260 — 11 septembre | OpinionWay / CNews | Notice officielle consultée ; hypothèses à extraire |
+| Septembre | 10260 — 11 septembre | OpinionWay / CNews | Intégrée : trois hypothèses distinctes, pages 12 à 14 |
 | Septembre | 10263 — 14 septembre | Toluna Harris Interactive / RTL | À intégrer après extraction des hypothèses |
 | Septembre | 10270 — 23 septembre | YouGov / Le HuffPost | Notice officielle consultée ; hypothèses à extraire |
 | Septembre | 10273 — 24 septembre | Cluster17 / Politico | À intégrer après extraction des hypothèses |
@@ -103,3 +103,17 @@ Les trois hypothèses du premier tour sont archivées séparément, à partir de
 - Les intentions de second tour des pages 14 à 16 ne sont pas importées dans l'archive du premier tour.
 
 Source : [notice officielle 10252 — OpinionWay / JDD](`https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf`).
+
+
+## Notice OpinionWay / CNews du 11 septembre 2026 intégrée
+
+Les trois hypothèses de premier tour de la notice 10260 sont désormais archivées séparément à partir de la colonne publiée pour les personnes certaines d'aller voter (redressement sociodémographique + vote présidentiel 2022 + vote législatif 2024).
+
+- Terrain : 9–10 septembre 2026 ; publication : 11 septembre 2026.
+- Échantillon : 1 001 répondants, dont 935 inscrits sur les listes électorales.
+- Base utile : 690 personnes certaines d'aller voter.
+- Hypothèses : François Hollande, Ségolène Royal et Raphaël Glucksmann candidats socialistes, pages 12 à 14.
+- 37 résultats publiés sont enregistrés ; les candidats sans résultat dans la colonne de référence de l'hypothèse 3 ne sont pas transformés en zéros.
+- Les trois groupes totalisent chacun 100 %. La marge est conservée selon le tableau de la page 4 (base 690), sans calculer de marge individuelle non publiée.
+
+Source : [notice officielle 10260 — OpinionWay pour CNews](https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf).

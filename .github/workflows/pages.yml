@@ -318,6 +318,28 @@ jobs:
                 "limitations": "La notice comporte six hypothèses ; seule la première est archivée à ce stade. Les cinq autres ne sont pas agrégées ni assimilées à zéro."
               },
               {
+                "id": "opinionway-presidentielle-2026-09-11",
+                "name": "OpinionWay — intentions de vote présidentielle, septembre 2026",
+                "provider": "OpinionWay pour CNews",
+                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
+                "publication_date": "2026-09-11",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-12-03",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Intégrée : trois hypothèses de premier tour séparées, base utile 690",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à OpinionWay et à la Commission des sondages",
+                "attribution": "OpinionWay pour CNews ; notice déposée à la Commission des sondages",
+                "scope": "Trois hypothèses de premier tour, résultats publiés sur les personnes certaines d’aller voter, pages 12 à 14",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les scénarios sont distincts. Dans l’hypothèse 3, les candidats sans résultat publié dans la colonne de référence ne sont pas ajoutés comme scores nuls."
+              },
+              {
                 "id": "cluster17-presidentielle-2026-09-05",
                 "name": "Cluster17 — intentions de vote présidentielle, septembre 2026",
                 "provider": "Cluster17 / Le Point",
