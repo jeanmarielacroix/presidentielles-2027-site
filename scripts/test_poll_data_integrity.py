@@ -333,6 +333,21 @@ def validate_archive():
             if any("#page=" not in str(row.get("source_url") or "") for row in rows):
                 errors.append(f"Cluster17 octobre 2026 : lien de page absent ({hypothesis})")
 
+        ipsos_oct_source = "ipsos-bva-presidentielle-2026-10-24"
+        ipsos_oct_items = [row for row in items if row.get("source_id") == ipsos_oct_source]
+        ipsos_oct_groups = {}
+        for row in ipsos_oct_items:
+            ipsos_oct_groups.setdefault(row.get("hypothesis"), []).append(row)
+        if len(ipsos_oct_groups) != 1 or len(ipsos_oct_items) != 11:
+            errors.append("Ipsos BVA / Le Parisien 24 octobre 2026 : seule l'hypothèse 1, avec 11 candidats, doit être intégrée")
+        for hypothesis, rows in ipsos_oct_groups.items():
+            if any(row.get("expressed_base") != 1057 for row in rows):
+                errors.append(f"Ipsos BVA octobre 2026 : base 1 057 incohérente ({hypothesis})")
+            if abs(sum(row.get("value", 0) for row in rows) - 100) > 0.1:
+                errors.append(f"Ipsos BVA octobre 2026 : scores non totalisés à 100 ({hypothesis})")
+            if any(not row.get("margin") or "#page=10" not in str(row.get("source_url") or "") for row in rows):
+                errors.append(f"Ipsos BVA octobre 2026 : marge individuelle ou lien de page absent ({hypothesis})")
+
         scenario_source = "ifop-presidentielle-2026-12-01"
         scenario_items = [row for row in items if row.get("source_id") == scenario_source]
         scenario_names = {row.get("hypothesis") for row in scenario_items}
