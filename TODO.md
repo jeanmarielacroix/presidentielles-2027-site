@@ -130,3 +130,4 @@ Mise à jour : 3 décembre 2026
 - [x] Intégrer Cluster17 10246 (31 août 2026) : deux hypothèses de premier tour, 22 résultats numériques ; distinguer bases brutes exprimées (1 207 / 1 209) et effectifs utiles pondérés (1 032 / 1 052).
 - [x] Recalculer l'archive après l'intégration de Cluster17 10246 : 35 sources distinctes et 1 327 observations ; août 2026 compte quatre sources et 203 observations.
 - [x] Classer les notices de contexte sans intentions de vote (10246a, 10238, 10237, 10236, 10235, 10234 et 10233) hors de la série historique des scores.
+- [x] Intégrer Toluna Harris Interactive 10362 (9 novembre 2026) : cinq hypothèses de premier tour, 55 résultats numériques et bases exprimées propres à chaque hypothèse.
