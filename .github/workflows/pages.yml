@@ -157,6 +157,111 @@ jobs:
                 "scope": "Scénario de référence du sondage publié le 12 décembre 2025",
                 "evidence_types": ["sondage historique"],
                 "limitations": "Terrain du 18 au 20 novembre 2025 ; les personnalités non testées ne reçoivent aucune valeur ; les hypothèses alternatives ne sont pas fusionnées."
+              },
+              {
+                "id": "ifop-presidentielle-2025-09",
+                "name": "IFOP — intentions de vote présidentielle, septembre 2025",
+                "provider": "IFOP / L’Opinion / Sud Radio",
+                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf",
+                "publication_date": "2025-09-29",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2025-09-29",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Mesure historique ponctuelle ; ne représente pas une mesure récente",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à IFOP et à la Commission des sondages",
+                "attribution": "IFOP pour L’Opinion et Sud Radio ; notice déposée à la Commission des sondages",
+                "scope": "Hypothèse 1 : Édouard Philippe candidat du bloc central et Marine Le Pen candidate du RN",
+                "evidence_types": [
+                  "sondage historique"
+                ],
+                "limitations": "Une seule hypothèse explicitement identifiée est archivée ; les autres scénarios ne sont pas fusionnés."
+              },
+              {
+                "id": "cluster17-presidentielle-2025-10",
+                "name": "Cluster17 — intentions de vote présidentielle, octobre 2025",
+                "provider": "Cluster17 / Le Point",
+                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf",
+                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf",
+                "publication_date": "2025-10-03",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2025-10-03",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Mesure historique ponctuelle ; ne représente pas une mesure récente",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à Cluster17 et à la Commission des sondages",
+                "attribution": "Cluster17 pour Le Point ; notice déposée à la Commission des sondages",
+                "scope": "Hypothèse 1 publiée, intentions de vote au premier tour",
+                "evidence_types": [
+                  "sondage historique"
+                ],
+                "limitations": "Effectif utile pondéré annoncé de 924 pour l'hypothèse 1 ; les hypothèses 2 à 4 restent distinctes."
+              },
+              {
+                "id": "toluna-presidentielle-2025-10",
+                "name": "Toluna Harris Interactive — intentions de vote présidentielle, octobre 2025",
+                "provider": "Toluna Harris Interactive / RTL",
+                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
+                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
+                "publication_date": "2025-10-08",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2025-10-08",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Mesure historique ponctuelle ; ne représente pas une mesure récente",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à Toluna Harris Interactive et à la Commission des sondages",
+                "attribution": "Toluna Harris Interactive pour RTL ; notice déposée à la Commission des sondages",
+                "scope": "Hypothèse 1 : Édouard Philippe et Jordan Bardella",
+                "evidence_types": [
+                  "sondage historique"
+                ],
+                "limitations": "Une hypothèse sur quatre est archivée ; les autres scénarios restent distincts."
+              },
+              {
+                "id": "elabe-presidentielle-2025-11",
+                "name": "Elabe — intentions de vote présidentielle, novembre 2025",
+                "provider": "Elabe / BFMTV / La Tribune Dimanche",
+                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
+                "publication_date": "2025-11-01",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2025-11-01",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Mesure historique ponctuelle ; ne représente pas une mesure récente",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à Elabe et à la Commission des sondages",
+                "attribution": "Elabe pour BFMTV et La Tribune Dimanche ; notice déposée à la Commission des sondages",
+                "scope": "Configuration 1 publiée, question Q3",
+                "evidence_types": [
+                  "sondage historique"
+                ],
+                "limitations": "Une configuration sur cinq est archivée ; les autres configurations restent distinctes."
+              },
+              {
+                "id": "odoxa-presidentielle-2025-11",
+                "name": "Odoxa — intentions de vote présidentielle, novembre 2025",
+                "provider": "Odoxa-Mascaret / Public Sénat / presse régionale",
+                "dataset": "https://www.odoxa.fr/wp-content/uploads/2025/11/Barometre-Politique-Odoxa-Novembre-2025.pdf",
+                "data": "https://www.odoxa.fr/wp-content/uploads/2025/11/Barometre-Politique-Odoxa-Novembre-2025.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2025/novembre/10023-pres-odoxa-25-novembre.pdf",
+                "publication_date": "2025-11-25",
+                "publication_date_status": "Première publication indiquée dans la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2025-11-25",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Mesure historique ponctuelle ; ne représente pas une mesure récente",
+                "license": "Données factuelles extraites d’un rapport public ; attribution à Odoxa-Mascaret et à la Commission des sondages",
+                "attribution": "Odoxa-Mascaret pour Public Sénat et la presse régionale ; notice déposée à la Commission des sondages",
+                "scope": "Hypothèse 1 : Édouard Philippe candidat au premier tour",
+                "evidence_types": [
+                  "sondage historique"
+                ],
+                "limitations": "Base de 874 inscrits comptant voter et ayant exprimé une intention ; l'hypothèse 2 (Gabriel Attal) reste distincte."
               }
             ]
           }
