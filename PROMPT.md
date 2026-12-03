@@ -173,3 +173,6 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Ipsos BVA 10262 (13 septembre 2026) est intégrée : six hypothèses de premier tour, 62 résultats numériques, bases exprimées par hypothèse (9 445, 9 327, 9 233, 9 290, 9 142, 8 984) et marges individuelles reprises de la notice officielle ; exclure les duels de second tour.
 
 - Ifop-Fiducial 10327 (20 octobre 2026) est intégrée : huit hypothèses de premier tour, 85 résultats numériques, bases exprimées par hypothèse. Les duels de second tour sont exclus ; les tirets restent des absences de résultat et les marges ne sont pas uniformisées.
+
+- OpinionWay PrésiTrack V2, notice 10259 (10 septembre 2026) : trois hypothèses de premier tour, 30 scores numériques repris de la colonne « Publié » ; conserver « <1 % » comme valeur non ponctuelle et signaler sans correction les valeurs atypiques de la première hypothèse (Marine Le Pen 4 %, Éric Zemmour 34 %).
+- Ifop 10309 (14 octobre 2026) : enquête sur Alain Soral, sans intention de vote présidentielle ; classer comme contexte et exclure des séries de scores.
