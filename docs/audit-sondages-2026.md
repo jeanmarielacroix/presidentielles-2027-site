@@ -3,7 +3,7 @@
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_START -->
 ## Synthèse courante de l’archive des intentions de vote
 
-État des données : **45 sources distinctes et 1 812 observations** (mise à jour des données : 2026-12-03).
+État des données : **45 sources distinctes et 1 869 observations** (mise à jour des données : 2026-12-04).
 
 | Mois de publication | Sources distinctes | Observations |
 |---|---:|---:|
@@ -17,9 +17,9 @@
 | 2026-08 | 4 | 203 |
 | 2026-09 | 10 | 507 |
 | 2026-10 | 11 | 460 |
-| 2026-11 | 5 | 140 |
+| 2026-11 | 5 | 197 |
 | 2026-12 | 2 | 127 |
-| **Total** | **45** | **1 812** |
+| **Total** | **45** | **1 869** |
 
 Les volumes sont recalculés depuis `data/sondages-archives.json` en comptant les `source_id` distincts. Les instantanés plus anciens conservés dans ce document sont historiques et ne remplacent pas cette synthèse.
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_END -->
@@ -59,7 +59,7 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Octobre | 10339 — 26 octobre | Cluster17 / Politico | Intégrée : trois hypothèses de premier tour, 31 observations publiées, bases utiles 1 920, 1 889 et 1 917 (pages 18 à 20) |
 | Novembre | 10351 — 3 novembre | IFOP / LCI | Intégrée : quatre hypothèses de premier tour, 43 résultats numériques ; bases exprimées 956, 943, 944 et 955 |
 | Novembre | 10362 — 9 novembre | Toluna Harris Interactive / M6, RTL | Intégrée : cinq hypothèses de premier tour, 55 résultats numériques ; bases exprimées 1 370, 1 367, 1 351, 1 339 et 1 336 |
-| Novembre | 10375 — 14 novembre | Elabe / BFMTV, La Tribune Dimanche | Intégrée : première configuration Q3 |
+| Novembre | 10375 — 14 novembre | Elabe / BFMTV, La Tribune Dimanche | Intégrée : six configurations de premier tour Q3 à Q8, 68 résultats numériques ; bases utiles 1 050, 1 028, 1 046, 1 046, 1 048 et 1 076 |
 | Novembre | 10384 — 18 novembre | IFOP-Fiducial / TF1-LCI, Le Figaro, Sud Radio | Intégrée : hypothèse élargie avec Teddy Riner |
 | Novembre | 10392 — 20 novembre | IFOP / Sud Radio | À intégrer après extraction des hypothèses |
 | Novembre | 10393 — 23 novembre | Toluna Harris Interactive | À intégrer après extraction des hypothèses |
@@ -818,3 +818,12 @@ Les cinq hypothèses totalisent chacune 100 %. Les six duels de second tour, les
 La notice est déjà présente dans l'archive, malgré un ancien statut « à intégrer » conservé dans cet audit. Les 43 résultats sont répartis en quatre hypothèses autonomes : 12, 11, 10 et 10 candidats. Les bases des électeurs tout à fait certains d'aller voter ayant exprimé une intention sont respectivement 956, 943, 944 et 955. Les trois premiers scénarios totalisent 100 % ; le quatrième totalise 99,5 %, écart compatible avec les arrondis publiés et conservé sans correction artificielle. Les intervalles de confiance sont décrits dans la notice (page 3) ; aucune marge individuelle n'est inventée.
 
 Source primaire : [notice IFOP 10351 — 3 novembre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10351-pres-iv-ifop-lci-3-novembre.pdf).
+
+
+## Intégration complète — Elabe / BFMTV et La Tribune Dimanche, notice 10375
+
+La notice officielle du 14 novembre 2026 présente six configurations de premier tour, Q3 à Q8. Les 68 résultats numériques sont désormais archivés séparément : Q3 (11 candidats, déjà présent), Q4 (11), Q5 (11), Q6 (11), Q7 (10) et Q8 (14). Les effectifs utiles exprimés sont respectivement 1 050, 1 028, 1 046, 1 046, 1 048 et 1 076. Chaque scénario totalise 100 %.
+
+Les résultats Q4 à Q8 ont été extraits des tableaux « Résultats publiés » des pages 7 à 9 du PDF primaire. La notice ne donne pas une marge propre à chaque candidat : la marge générale annoncée est de 1,1 à 3,5 points selon le score et l'effectif utile ; aucune marge individuelle n'est calculée ou extrapolée.
+
+Source primaire : [notice Elabe 10375 — 14 novembre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf).
