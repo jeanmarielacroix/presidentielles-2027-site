@@ -45,7 +45,8 @@ Mise à jour : 3 décembre 2026
 - [x] Retirer les termes techniques « diagramme de Kiviat » et « treemaps » des titres, légendes et libellés visibles ; conserver les visualisations et leurs fonctions.
 
 ## Priorité 5 — Qualité et publication
-- [ ] Renforcer les tests automatiques de cohérence des données historiques : identifiants de sources, doublons, dates, bases, valeurs et scénarios.
+- [x] Ajouter des tests automatiques de cohérence des données de sondages et du budget SMB : identités comptables, agrégats, chronologie mensuelle et liens vers les rapports officiels.
+- [ ] Étendre les contrôles de cohérence aux autres hypothèses multi-scénarios et à leurs bases statistiques.
 - [ ] Vérifier le rendu mobile et l'accessibilité des graphiques après chaque évolution.
 - [x] Maintenir la directive noindex tant que la publication n'est pas explicitement destinée à l'indexation publique.
 - [x] Exiger les validations CI (sans scan Trivy) avant fusion ; vérifier le déploiement Pages après fusion.
