@@ -1014,12 +1014,12 @@ jobs:
                 "freshness_status": "Trois hypothèses de premier tour intégrées depuis la colonne « Publié ».",
                 "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
                 "attribution": "OpinionWay ; notice déposée à la Commission des sondages",
-                "scope": "Trois configurations alternatives de premier tour ; 28 résultats numériques. Le score publié à 0 % reste explicite.",
+                "scope": "Trois configurations alternatives de premier tour ; 27 résultats numériques. La valeur « <1 % » n'est pas convertie en score ponctuel.",
                 "evidence_types": [
                   "sondage historique",
                   "hypothèse de premier tour"
                 ],
-                "limitations": "Les résultats publiés reposent sur la base des certains d'aller voter (n=696). Le score 0 % de Nathalie Arthaud dans l'hypothèse 1 est conservé comme valeur numérique publiée, et non comme donnée absente."
+                "limitations": "Les résultats publiés reposent sur la base des certains d'aller voter (n=696). La valeur « <1 % » de Nathalie Arthaud dans l'hypothèse 1 reste censurée et n'est pas convertie en zéro."
               }
             ]
           }
