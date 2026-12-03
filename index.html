@@ -216,7 +216,7 @@ function drawPoll(){
  [{date:"2027-04-18",label:"1er tour"},{date:"2027-05-02",label:"2nd tour"}].forEach((e,i)=>{out+='<line x1="'+x(e.date)+'" y1="'+top+'" x2="'+x(e.date)+'" y2="'+(h-bottom)+'" stroke="#fff" stroke-width="1.2" stroke-dasharray="4 4" opacity=".8"/><text x="'+(x(e.date)-4-i*5)+'" y="'+(h-20)+'" fill="#fff" text-anchor="end" font-size="10">'+e.label+'</text>';});
  svg.setAttribute("viewBox",'0 0 '+w+' '+h);svg.innerHTML=out;
  const last=dates[dates.length-1]||POLL.date;
- el("pollSummary").innerHTML='<strong>Dernière vague : '+fmt(lastDate)+'</strong> · '+(POLL.scenario||"Hypothèse IFOP documentée")+'<br><span class="source">Deux vagues IFOP disponibles ; les listes et configurations diffèrent, la comparaison reste donc indicative. La tendance filtrée est descriptive ; la projection jusqu’au 2 mai 2027 prolonge le dernier niveau estimé avec une incertitude croissante.</span>';
+ el("pollSummary").innerHTML='<strong>Dernière vague : '+fmt(lastDate)+'</strong> · '+(POLL.scenario||"Hypothèse IFOP documentée")+'<br><span class="source">Le filtre de Kalman repose sur deux vagues IFOP ; le point Verian de 2025 est affiché séparément, sans être intégré à ce filtre. La tendance filtrée est descriptive ; la projection jusqu’au 2 mai 2027 prolonge le dernier niveau estimé avec une incertitude croissante.</span>';
  el("pollSource").innerHTML='Sources : <a href="'+POLL.source+'" target="_blank" rel="noopener">publication IFOP</a> · <a href="'+POLL.notice+'" target="_blank" rel="noopener">notice technique officielle</a> · <a href="'+POLL.archiveSource+'" target="_blank" rel="noopener">notice Verian du 12 décembre 2025</a> · <a href="https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/france/economic-forecast-france_en" target="_blank" rel="noopener">Commission européenne — prévisions économiques France</a> · <a href="https://www.ifopgroup.com/en/article/mapping-the-issues-of-greatest-concern-to-the-french-public-ahead-of-the-2027-presidential-election" target="_blank" rel="noopener">IFOP — préoccupations des Français</a> · <a href="https://www.delorscentre.eu/en/publications/detail/publication/navigating-the-french-elections" target="_blank" rel="noopener">Jacques Delors Centre — calendrier électoral</a>.';
 }
 function drawTrend(){
@@ -469,7 +469,8 @@ function renderSourceFreshness(){
    const ageDays=hasDate?Math.max(0,Math.floor((Date.now()-parsed.getTime())/86400000)):null;
    const maxAge=source.max_age_days===null||source.max_age_days===undefined?null:Number(source.max_age_days);
    const stale=ageDays!==null&&Number.isFinite(maxAge)&&ageDays>maxAge;
-   const status=stale?"À revalider":ageDays===null?"Fraîcheur non vérifiable":"À jour selon le seuil indicatif";
+   const historical=String(source.freshness_policy||"").toLocaleLowerCase("fr").includes("archive historique");
+   const status=historical?"Archive historique":stale?"À revalider":ageDays===null?"Fraîcheur non vérifiable":"À jour selon le seuil indicatif";
    const dateLabel=hasDate?parsed.toLocaleDateString("fr-FR"):"Non communiquée";
    const retrieved=source.retrieved_at?new Date(source.retrieved_at).toLocaleString("fr-FR"):"Non disponible";
    const threshold=Number.isFinite(maxAge)?" · seuil indicatif : "+maxAge+" jours":"";
