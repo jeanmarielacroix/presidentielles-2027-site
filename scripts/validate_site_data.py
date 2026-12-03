@@ -1,0 +1,250 @@
+#!/usr/bin/env python3
+"""Validate the static election datasets assembled for the public site.
+
+Errors block publication. Incomplete optional metadata is reported as a warning
+so that source limitations remain visible without silently fabricating values.
+"""
+from __future__ import annotations
+
+import json
+import math
+import sys
+from datetime import date, datetime
+from pathlib import Path
+from urllib.parse import urlparse
+
+DATA_DIR = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("public/data")
+errors: list[str] = []
+warnings: list[str] = []
+
+
+def fail(message: str) -> None:
+    errors.append(message)
+
+
+def warn(message: str) -> None:
+    warnings.append(message)
+
+
+def load_json(filename: str):
+    path = DATA_DIR / filename
+    if not path.is_file():
+        fail(f"{filename}: fichier absent")
+        return None
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+        fail(f"{filename}: JSON illisible ({exc})")
+        return None
+
+
+def is_url(value) -> bool:
+    if not isinstance(value, str) or not value.strip():
+        return False
+    parsed = urlparse(value.strip())
+    return parsed.scheme in {"http", "https"} and bool(parsed.netloc)
+
+
+def check_url(value, label: str, *, required: bool = True) -> None:
+    if not is_url(value):
+        message = f"{label}: URL HTTP(S) absente ou invalide"
+        (fail if required else warn)(message)
+
+
+def check_date(value, label: str, *, required: bool = False) -> None:
+    if value in (None, ""):
+        if required:
+            fail(f"{label}: date absente")
+        return
+    try:
+        text = str(value).strip()
+        if "T" in text:
+            datetime.fromisoformat(text.replace("Z", "+00:00"))
+        else:
+            date.fromisoformat(text[:10])
+    except ValueError:
+        fail(f"{label}: date invalide ({value!r})")
+
+
+def check_number(value, label: str, *, allow_null: bool = False) -> None:
+    if value is None and allow_null:
+        return
+    try:
+        number = float(value)
+        if not math.isfinite(number):
+            raise ValueError
+    except (TypeError, ValueError):
+        fail(f"{label}: valeur numérique invalide ({value!r})")
+
+
+sources = load_json("sources.json")
+if isinstance(sources, dict):
+    check_date(sources.get("generated_at"), "sources.generated_at", required=True)
+    records = sources.get("sources")
+    if not isinstance(records, list) or not records:
+        fail("sources.json: liste 'sources' absente ou vide")
+    else:
+        for i, record in enumerate(records):
+            label = f"sources[{i}]"
+            if not isinstance(record, dict) or not record.get("name"):
+                fail(f"{label}: nom de source absent")
+                continue
+            check_url(record.get("dataset"), f"{label}.dataset", required=False)
+            check_url(record.get("data"), f"{label}.data", required=False)
+
+candidates = load_json("candidatures.json")
+candidate_names: set[str] = set()
+if isinstance(candidates, dict):
+    check_date(candidates.get("updated_at"), "candidatures.updated_at", required=True)
+    check_url(candidates.get("source_url"), "candidatures.source_url")
+    items = candidates.get("items")
+    if not isinstance(items, list) or not items:
+        fail("candidatures.json: aucune candidature")
+    else:
+        for i, item in enumerate(items):
+            label = f"candidatures.items[{i}]"
+            if not isinstance(item, dict):
+                fail(f"{label}: entrée non objet")
+                continue
+            name = str(item.get("name") or "").strip()
+            if not name:
+                fail(f"{label}: nom absent")
+            elif name.casefold() in candidate_names:
+                fail(f"{label}: candidat dupliqué ({name})")
+            else:
+                candidate_names.add(name.casefold())
+            if not str(item.get("status") or "").strip():
+                fail(f"{label}: statut absent")
+            check_url(item.get("source_url"), f"{label}.source_url")
+            if item.get("withdrawal_date"):
+                check_date(item["withdrawal_date"], f"{label}.withdrawal_date")
+
+oral = load_json("declarations-orales.json")
+if isinstance(oral, dict):
+    check_date(oral.get("updated_at"), "declarations-orales.updated_at", required=True)
+    oral_items = oral.get("items")
+    if not isinstance(oral_items, list):
+        fail("declarations-orales.json: 'items' doit être une liste")
+    else:
+        for i, item in enumerate(oral_items):
+            label = f"declarations-orales.items[{i}]"
+            if not isinstance(item, dict):
+                fail(f"{label}: entrée non objet")
+                continue
+            for field in ("candidate", "source_url"):
+                if not str(item.get(field) or "").strip():
+                    fail(f"{label}: champ {field} absent")
+            check_url(item.get("source_url"), f"{label}.source_url")
+            if item.get("date"):
+                check_date(item["date"], f"{label}.date")
+            else:
+                warn(f"{label}: date de déclaration non renseignée")
+            if not (item.get("excerpt") or item.get("title") or item.get("programme")):
+                fail(f"{label}: aucun contenu descriptif")
+
+ifop = load_json("polls-ifop.json")
+if isinstance(ifop, dict):
+    check_date(ifop.get("updated_at"), "polls-ifop.updated_at", required=True)
+    check_url(ifop.get("source_url"), "polls-ifop.source_url")
+    check_url(ifop.get("notice_url"), "polls-ifop.notice_url")
+    for group in ("results", "series"):
+        records = ifop.get(group)
+        if not isinstance(records, list) or not records:
+            fail(f"polls-ifop.json: '{group}' absent ou vide")
+            continue
+        seen = set()
+        for i, record in enumerate(records):
+            label = f"polls-ifop.{group}[{i}]"
+            if not isinstance(record, dict) or not str(record.get("candidate") or "").strip():
+                fail(f"{label}: candidat absent")
+                continue
+            name = record["candidate"].strip().casefold()
+            if name in seen:
+                fail(f"{label}: candidat dupliqué ({record['candidate']})")
+            seen.add(name)
+            if group == "results":
+                for field in ("min", "max", "value"):
+                    if field in record:
+                        check_number(record[field], f"{label}.{field}", allow_null=True)
+            else:
+                points = record.get("points")
+                if not isinstance(points, list) or not points:
+                    fail(f"{label}: série sans points")
+                else:
+                    for j, point in enumerate(points):
+                        check_date(point.get("date"), f"{label}.points[{j}].date", required=True)
+                        check_number(point.get("value"), f"{label}.points[{j}].value", allow_null=True)
+
+tracker_polls = load_json("sondages-presitracker.json")
+if isinstance(tracker_polls, dict):
+    check_date(tracker_polls.get("updated_at"), "sondages-presitracker.updated_at", required=True)
+    items = tracker_polls.get("items")
+    if not isinstance(items, list):
+        fail("sondages-presitracker.json: 'items' doit être une liste")
+    for i, poll in enumerate(items or []):
+        label = f"sondages-presitracker.items[{i}]"
+        if not isinstance(poll, dict):
+            fail(f"{label}: entrée non objet")
+            continue
+        for field in ("institute", "hypothesis"):
+            if not str(poll.get(field) or "").strip():
+                fail(f"{label}: champ {field} absent")
+        check_date(poll.get("published_at"), f"{label}.published_at", required=True)
+        for field in ("fieldwork_start", "fieldwork_end"):
+            check_date(poll.get(field), f"{label}.{field}")
+        results = poll.get("results")
+        if not isinstance(results, list) or not results:
+            fail(f"{label}: résultats absents")
+        else:
+            for j, result in enumerate(results):
+                if not str(result.get("candidate") or "").strip():
+                    fail(f"{label}.results[{j}]: candidat absent")
+                check_number(result.get("value"), f"{label}.results[{j}].value", allow_null=True)
+
+programmes = load_json("programmes-2027.json")
+if isinstance(programmes, list):
+    if len(programmes) < 5000:
+        fail(f"programmes-2027.json: corpus incomplet ({len(programmes)} propositions, minimum 5000)")
+    themes = {str(x.get("theme") or "").strip() for x in programmes if isinstance(x, dict)}
+    programme_candidates = {str(x.get("candidate") or "").strip() for x in programmes if isinstance(x, dict)}
+    if len(themes) != 15:
+        fail(f"programmes-2027.json: {len(themes)} thèmes détectés au lieu de 15")
+    if len(programme_candidates) < 20:
+        fail(f"programmes-2027.json: {len(programme_candidates)} candidats détectés, minimum 20")
+    for i, item in enumerate(programmes):
+        label = f"programmes-2027[{i}]"
+        if not isinstance(item, dict):
+            fail(f"{label}: entrée non objet")
+            continue
+        for field in ("candidate", "theme", "proposal"):
+            if not str(item.get(field) or "").strip():
+                fail(f"{label}: champ {field} absent")
+        source = item.get("source")
+        if source:
+            check_url(source, f"{label}.source", required=False)
+        else:
+            warn(f"{label}: aucune URL source individuelle ; vérifier la référence au corpus Ratio 2027")
+elif programmes is not None:
+    fail("programmes-2027.json: la racine doit être une liste")
+
+if warnings:
+    print(f"AVERTISSEMENTS ({len(warnings)}):")
+    for message in warnings[:100]:
+        print(f"  - {message}")
+    if len(warnings) > 100:
+        print(f"  - ... {len(warnings) - 100} avertissements supplémentaires")
+
+if errors:
+    print(f"ÉCHEC : {len(errors)} erreur(s), {len(warnings)} avertissement(s)")
+    for message in errors:
+        print(f"  - {message}")
+    sys.exit(1)
+
+print(
+    "VALIDATION OK : "
+    f"{len(candidate_names)} candidatures, "
+    f"{len(oral.get('items', [])) if isinstance(oral, dict) else 0} déclarations orales, "
+    f"{len(programmes) if isinstance(programmes, list) else 0} propositions Ratio, "
+    f"{len(tracker_polls.get('items', [])) if isinstance(tracker_polls, dict) else 0} sondages PresiTracker ; "
+    f"{len(warnings)} avertissement(s)."
+)
