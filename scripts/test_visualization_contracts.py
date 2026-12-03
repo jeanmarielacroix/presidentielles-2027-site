@@ -35,9 +35,13 @@ else:
         r'id="pageGenerated".*?data/build-info\.json',
     )
     require(
-        "historique : filtres de période appliqués aux observations IFOP",
-        r'archiveDateFrom.*?archiveDateTo.*?p\.date>=selectedDateFrom.*?p\.date<=selectedDateTo',
+        "historique : aucun sélecteur de date n'est affiché",
+        r'Historique complet disponible',
     )
+    if "archiveDateFrom" in source or "archiveDateTo" in source:
+        errors.append("historique : des sélecteurs de date subsistent")
+    if "selectedDateFrom" in source or "selectedDateTo" in source:
+        errors.append("historique : le filtrage temporel conditionnel subsiste")
 
     require(
         "historique : axe temporel commençant au 1er novembre 2026",
@@ -62,6 +66,19 @@ else:
     require(
         "historique : traits affinés pour le lissage et la projection",
         r'stroke-width="1\.4".*?stroke-width="1\.3"',
+    )
+
+    require(
+        "historique : enveloppe d'incertitude conservée autour de la projection",
+        r'<polygon points=.*?Intervalle indicatif à 95 %',
+    )
+    require(
+        "historique : projection de Kalman représentée par un trait continu",
+        r'forecast\.map\(p=>x\(p\.date\).*?stroke-width="1\.8" stroke-linecap="round"',
+    )
+    require(
+        "historique : marqueurs de projection pleins et sans pointillés",
+        r'forecast\.slice\(1\).*?fill="\'\+color\+\'" stroke="#0b1220" stroke-width="1\.5"',
     )
 
     require(
