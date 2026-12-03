@@ -107,3 +107,4 @@ Mise à jour : 3 décembre 2026
 
 - [x] Réconcilier l'archive après intégration de Toluna 10305 et Odoxa 10310 : 25 sources et 710 observations au total ; octobre 2026 compte 9 sources et 345 observations.
 - [x] Déclarer OpinionWay PrésiTrack V3 (10318) dans le registre de provenance généré par `.github/workflows/pages.yml`.
+- [x] Intégrer OpinionWay PrésiTrack V3 (notice 10318) : 3 hypothèses, 30 scores numériques publiés ; 26 sources et 740 observations au total après ajout.
