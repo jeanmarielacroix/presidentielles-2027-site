@@ -478,6 +478,75 @@ def validate_archive():
             if any(not row.get("margin") or f"#page={page}" not in str(row.get("source_url") or "") for row in rows):
                 errors.append(f"Cluster17 novembre 2026 : marge ou lien de page absent ({hypothesis})")
 
+        cluster17_nov11_source = "cluster17-presidentielle-2026-11-11"
+        cluster17_nov11_items = [row for row in items if row.get("source_id") == cluster17_nov11_source]
+        expected_cluster17_nov11 = {
+            "Hypothèse 1 — candidats traditionnels (résultats publiés, page 15)": (11, 899, 15),
+            "Hypothèse 2 — Gabriel Attal (résultats publiés, page 16)": (11, 888, 16),
+            "Hypothèse 3 — Christine Lagarde (résultats publiés, page 17)": (11, 883, 17),
+            "Hypothèse 4 — 18 candidatures (résultats publiés, page 18)": (18, 899, 18),
+        }
+        grouped_cluster17_nov11 = {}
+        for row in cluster17_nov11_items:
+            grouped_cluster17_nov11.setdefault(row.get("hypothesis"), []).append(row)
+        if len(grouped_cluster17_nov11) != 4 or len(cluster17_nov11_items) != 51:
+            errors.append("Cluster17 11 novembre 2026 : quatre hypothèses et 51 résultats attendus")
+        if set(grouped_cluster17_nov11) != set(expected_cluster17_nov11):
+            errors.append("Cluster17 11 novembre 2026 : libellés des hypothèses incohérents")
+        for hypothesis, (count, base, page) in expected_cluster17_nov11.items():
+            rows = grouped_cluster17_nov11.get(hypothesis, [])
+            if len(rows) != count or any(row.get("expressed_base") != base or not row.get("margin") for row in rows):
+                errors.append(f"Cluster17 novembre 2026 : effectif, base ou marge incohérent ({hypothesis})")
+            if abs(sum(row.get("value", 0) for row in rows) - 100) > 0.01 or any(f"#page={page}" not in str(row.get("source_url") or "") for row in rows):
+                errors.append(f"Cluster17 novembre 2026 : total ou page primaire incohérent ({hypothesis})")
+
+        opinionway_nov12_source = "opinionway-presidentielle-2026-11-12"
+        opinionway_nov12_items = [row for row in items if row.get("source_id") == opinionway_nov12_source]
+        opinionway_nov12_groups = {}
+        for row in opinionway_nov12_items:
+            opinionway_nov12_groups.setdefault(row.get("hypothesis"), []).append(row)
+        if len(opinionway_nov12_groups) != 2 or len(opinionway_nov12_items) != 27:
+            errors.append("OpinionWay 12 novembre 2026 : deux hypothèses de premier tour et 27 candidatures attendues")
+        expected_opinionway_nov12 = {
+            "Hypothèse 1 — avec Teddy Riner (résultats publiés, page 13)": (14, 611, 13),
+            "Hypothèse 2 — sans Teddy Riner (résultats publiés, page 14)": (13, 600, 14),
+        }
+        for hypothesis, (count, base, page) in expected_opinionway_nov12.items():
+            rows = opinionway_nov12_groups.get(hypothesis, [])
+            if len(rows) != count or any(row.get("expressed_base") != base for row in rows):
+                errors.append(f"OpinionWay novembre 2026 : effectif ou base incohérent ({hypothesis})")
+            if any(f"#page={page}" not in str(row.get("source_url") or "") for row in rows):
+                errors.append(f"OpinionWay novembre 2026 : lien de page absent ({hypothesis})")
+        opinionway_nov12_text = [row for row in opinionway_nov12_items if row.get("value") is None]
+        if len(opinionway_nov12_text) != 1 or opinionway_nov12_text[0].get("candidate") != "Karim Bouamrane" or opinionway_nov12_text[0].get("value_display") != "<1 %":
+            errors.append("OpinionWay novembre 2026 : valeur « <1 % » de Karim Bouamrane doit rester textuelle")
+        for hypothesis, rows in opinionway_nov12_groups.items():
+            if abs(sum(row.get("value", 0) for row in rows) - 100) > 0.01:
+                errors.append(f"OpinionWay novembre 2026 : total numérique incohérent ({hypothesis})")
+
+        yougov_nov19_source = "yougov-presidentielle-2026-11-19"
+        yougov_nov19_items = [row for row in items if row.get("source_id") == yougov_nov19_source]
+        expected_yougov_nov19 = {
+            "Hypothèse 1 — liste principale (résultats pondérés, page 21)": (12, 656, 21, 100),
+            "Hypothèse 2 — Gabriel Attal (résultats pondérés, page 22)": (11, 653, 22, 101),
+            "Hypothèse 3 — Édouard Philippe (résultats pondérés, page 23)": (11, 652, 23, 101),
+            "Hypothèse 4 — Édouard Philippe seul (résultats pondérés, page 24)": (8, 608, 24, 100),
+            "Hypothèse 5 — offre élargie (résultats pondérés, pages 25)": (14, 661, 25, 102),
+        }
+        grouped_yougov_nov19 = {}
+        for row in yougov_nov19_items:
+            grouped_yougov_nov19.setdefault(row.get("hypothesis"), []).append(row)
+        if len(grouped_yougov_nov19) != 5 or len(yougov_nov19_items) != 56:
+            errors.append("YouGov 19 novembre 2026 : cinq hypothèses et 56 résultats attendus")
+        if set(grouped_yougov_nov19) != set(expected_yougov_nov19):
+            errors.append("YouGov 19 novembre 2026 : libellés des hypothèses incohérents")
+        for hypothesis, (count, base, page, total) in expected_yougov_nov19.items():
+            rows = grouped_yougov_nov19.get(hypothesis, [])
+            if len(rows) != count or any(row.get("expressed_base") != base or not row.get("margin") for row in rows):
+                errors.append(f"YouGov novembre 2026 : effectif, base ou mention de marge absente ({hypothesis})")
+            if abs(sum(row.get("value", 0) for row in rows) - total) > 0.01 or any(f"#page={page}" not in str(row.get("source_url") or "") for row in rows):
+                errors.append(f"YouGov novembre 2026 : total publié ou page primaire incohérent ({hypothesis})")
+
         opinionway_dec2_source = "opinionway-presidentielle-2026-12-02"
         opinionway_dec2_items = [row for row in items if row.get("source_id") == opinionway_dec2_source]
         if len(opinionway_dec2_items) != 14:
