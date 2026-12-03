@@ -191,3 +191,5 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 
 - Après chaque ajout ou correction de `data/sondages-archives.json`, exécuter `python scripts/update_poll_archive_summary.py` pour recalculer la synthèse dans l'audit, puis vérifier avec `python scripts/update_poll_archive_summary.py --check`. La CI exécute ce contrôle et doit échouer si les compteurs du rapport sont périmés.
 - Ne pas intégrer à la série des intentions de vote les notices qui ne mesurent que la popularité, la confiance, la stature ou la préférence déclarée pour voir gagner un candidat sans question de vote au premier tour (ex. 10246a, 10238, 10237, 10236, 10235, 10234, 10233).
+
+- Verian 10225 (10 juillet 2026) est intégrée : un scénario de premier tour, huit scores, base de 818 exprimés et marges officielles. Exclure les autres questions contextuelles du document.
