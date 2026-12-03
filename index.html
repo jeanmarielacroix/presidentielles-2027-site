@@ -149,6 +149,7 @@ function sortCandidates(names){const unique=new Map();for(const name of names){c
 function el(id){return document.getElementById(id)}
 function drawPoll(){
  const series=POLL.series||[],host=el("pollSeriesControls"),svg=el("pollChart");
+ const palette=["#f2c66d","#8eb8ff","#69d5d0","#d69be8","#f29a78","#ef8f9b","#9ed17d","#c3a6ff","#72c8e8","#e7a65e","#d2dce8","#bd8bec","#7bd1b2","#f0a8cb","#b6c8ff","#e3d27a","#b5c6d8"];
  const barSvg=el("pollBarChart"),barResults=[...(POLL.results||[])].map(r=>({candidate:r[0],value:Number(r[2]??r[1])})).filter(r=>Number.isFinite(r.value)).sort((a,b)=>b.value-a.value||a.candidate.localeCompare(b.candidate,"fr"));
  if(barSvg){
   const bw=960,bh=Math.max(360,barResults.length*34+58),bl=245,br=76,bt=24,row=34,bmax=40,bplot=bw-bl-br;
@@ -157,7 +158,6 @@ function drawPoll(){
   barResults.forEach((r,i)=>{const yy=bt+i*row+5,ww=bplot*r.value/bmax,color=palette[i%palette.length];bars+='<text x="'+(bl-12)+'" y="'+(yy+16)+'" fill="#dce6f2" text-anchor="end" font-size="12">'+esc(r.candidate)+'</text><rect x="'+bl+'" y="'+yy+'" width="'+ww+'" height="21" rx="5" fill="'+color+'" opacity=".9"><title>'+esc(r.candidate)+' : '+r.value+'%</title></rect><text x="'+(bl+ww+9)+'" y="'+(yy+16)+'" fill="'+color+'" font-size="12" font-weight="750">'+r.value+'%</text>';});
   barSvg.setAttribute("viewBox",'0 0 '+bw+' '+bh);barSvg.innerHTML=bars;
  }
- const palette=["#f2c66d","#8eb8ff","#69d5d0","#d69be8","#f29a78","#ef8f9b","#9ed17d","#c3a6ff","#72c8e8","#e7a65e","#d2dce8","#bd8bec","#7bd1b2","#f0a8cb","#b6c8ff","#e3d27a","#b5c6d8"];
  const previous=new Set([...host.querySelectorAll("input:checked")].map(x=>x.value));
  const ordered=[...series].sort((a,b)=>(b.points.find(p=>p.date===POLL.date)?.value??-1)-(a.points.find(p=>p.date===POLL.date)?.value??-1));
  if(!host.dataset.ready){
