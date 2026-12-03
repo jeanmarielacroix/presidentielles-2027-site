@@ -3,7 +3,7 @@
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_START -->
 ## Synthèse courante de l’archive des intentions de vote
 
-État des données : **46 sources distinctes et 1 925 observations** (mise à jour des données : 2026-12-04).
+État des données : **47 sources distinctes et 1 939 observations** (mise à jour des données : 2026-12-04).
 
 | Mois de publication | Sources distinctes | Observations |
 |---|---:|---:|
@@ -19,7 +19,7 @@
 | 2026-10 | 11 | 460 |
 | 2026-11 | 6 | 253 |
 | 2026-12 | 2 | 127 |
-| **Total** | **46** | **1 925** |
+| **Total** | **47** | **1 939** |
 
 Les volumes sont recalculés depuis `data/sondages-archives.json` en comptant les `source_id` distincts. Les instantanés plus anciens conservés dans ce document sont historiques et ne remplacent pas cette synthèse.
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_END -->
@@ -66,8 +66,8 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Novembre | 10400 — 26 novembre | OpinionWay / CNews | Intégrée : une hypothèse de premier tour, 15 candidatures ; base exprimée 596 ; « <1 % » conservé en texte ; quatre scénarios de second tour exclus |
 | Novembre | 10404 — 30 novembre | Cluster17 / Politico | Intégrée : cinq hypothèses de premier tour, 57 résultats numériques ; bases utiles pondérées 1 092, 1 065, 1 031, 995 et 1 014 |
 | Décembre | 10405 — 1er décembre | IFOP-Fiducial / LCI, Le Figaro, Sud Radio | Intégrée : sept hypothèses de premier tour, 71 résultats numériques ; bases des certains d’aller voter conservées par hypothèse |
-| Décembre | 10406 — 2 décembre | OpinionWay / RCF-La Vie | À qualifier sur le PDF primaire : le relevé secondaire indique une hypothèse de premier tour ; aucune valeur n'est importée avant lecture et vérification de la notice officielle |
-| Décembre | 10407 — 2 décembre | Verian / Le Figaro Magazine | À qualifier sur le PDF primaire ; intitulé de baromètre politique, à distinguer d'une intention de vote |
+| Décembre | 10406 — 2 décembre | OpinionWay / RCF-La Vie | Intégrée : une hypothèse de premier tour, 14 candidatures ; base exprimée 578 ; résultats publiés page 10 |
+| Décembre | 10407 — 2 décembre | Verian / Le Figaro Magazine | Exclue de l'archive d'intentions de vote : baromètre de confiance, climat social et opinions, sans question d'intention de vote |
 
 Les identifiants et intitulés sont issus du registre officiel de la Commission. La qualification finale et les valeurs doivent être établies à partir de chaque PDF officiel, et non extrapolées depuis un agrégateur.
 
@@ -860,3 +860,18 @@ La notice publie une seule configuration de premier tour (page 12) et quatre sc�
 La marge d'erreur est variable selon le score et l'effectif utile ; le tableau officiel à 95 % est conservé comme référence, sans attribuer une marge fixe à chaque candidat.
 
 Source primaire : [notice OpinionWay 10400 — 26 novembre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf).
+
+
+## Intégration du premier tour — OpinionWay / RCF-La Vie, notice 10406 du 2 décembre 2026
+
+La lecture du PDF primaire confirme une question d'intention de vote au premier tour et un tableau de résultats publiés page 10. Les 14 candidatures sont intégrées séparément. La notice distingue 632 inscrits certains d'aller voter et 578 ayant exprimé un vote ; la base associée aux pourcentages des candidats est donc 578. Les scores publiés totalisent 100 %.
+
+La notice 10406 et la notice OpinionWay / CNews 10400 ont les mêmes dates de terrain (25–26 novembre) et les mêmes tailles d'échantillon (1 020 personnes, dont 912 inscrites), mais des commanditaires et des résultats distincts. Elles restent deux références documentaires distinctes ; elles ne sont ni moyennées ni considérées comme deux échantillons indépendants sans preuve.
+
+Source primaire : [notice OpinionWay 10406 — RCF-La Vie, 2 décembre 2026](https://www.commission-des-sondages.fr/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf).
+
+## Qualification de la notice Verian 10407 — 2 décembre 2026
+
+Le PDF primaire décrit un baromètre politique pour Le Figaro Magazine : cote de confiance de l'exécutif, climat social, opinions sur les personnalités et les partis. Il ne présente pas de question d'intention de vote au premier tour. La notice est donc documentée dans l'audit, mais ses scores d'opinion ne sont pas ajoutés à l'archive historique des intentions de vote.
+
+Source primaire : [notice Verian 10407 — 2 décembre 2026](https://www.commission-des-sondages.fr/files/notices/2026/decembre/10407-pres-barometre-politique-verian-le-figaro-magazine-2-decembre.pdf).
