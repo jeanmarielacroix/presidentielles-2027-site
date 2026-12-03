@@ -118,3 +118,5 @@ Mise à jour : 3 décembre 2026
 - [x] Recalculer l'archive après l'intégration de Toluna 10263 : 31 sources distinctes et 1 073 observations ; septembre 2026 compte 10 sources et 456 observations.
 - [x] Intégrer Elabe 10245 (29 août 2026) : six configurations de premier tour, 65 résultats numériques publiés ; base exprimée par scénario non renseignée dans les tableaux.
 - [x] Recalculer l'archive après l'intégration d'Elabe 10245 : 32 sources distinctes et 1 138 observations ; août 2026 compte une source et 65 observations.
+- [x] Intégrer Ifop-Fiducial 10242 (26 août 2026) : sept hypothèses de premier tour, 65 résultats numériques ; conserver les bases exprimées et les bases de certains d'aller voter séparément.
+- [x] Recalculer l'archive après l'intégration d'Ifop 10242 : 33 sources distinctes et 1 203 observations ; août 2026 compte deux sources et 130 observations.
