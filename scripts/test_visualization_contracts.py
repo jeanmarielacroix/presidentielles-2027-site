@@ -6,6 +6,7 @@ inline browser code. They complement (but do not replace) browser-level tests.
 """
 from __future__ import annotations
 
+import json
 import re
 import sys
 from pathlib import Path
