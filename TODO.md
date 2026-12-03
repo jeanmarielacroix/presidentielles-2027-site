@@ -28,6 +28,7 @@ Mise à jour : 3 décembre 2026
 - [x] Ajouter un filtre par période à la vue des archives historiques.
 - [x] Ajouter un filtre par hypothèse/scénario aux archives.
 - [ ] Afficher la composition complète de chaque liste de candidats et intégrer séparément les autres hypothèses des notices.
+- [x] Intégrer OpinionWay PrésiTrack V3 (10318) : trois hypothèses de premier tour, 30 scores numériques publiés ; conserver « <1 % » comme valeur textuelle documentée, sans la convertir.
 - [x] Distinguer visuellement les marqueurs d'archives des observations IFOP récentes.
 - [x] Conserver le filtre de Kalman limité aux vagues IFOP récentes ; exclure les archives multi-instituts de son calcul.
 - [ ] Afficher les marges d'incertitude dans la légende et les détails de chaque point, sans appliquer une marge générique à tous les candidats.
@@ -70,7 +71,7 @@ Mise à jour : 3 décembre 2026
 
 ## Audit des sondages 2026 — 3 décembre 2026
 - [ ] Poursuivre l'extraction séparée des hypothèses des notices de premier tour 2025–2026 encore absentes de `data/sondages-archives.json`, en commençant par les notices connexes qualifiées.
-- [ ] Qualifier les notices connexes 10262, 10259, 10284, 10318, 10327 et 10309 avant de les classer comme intentions de vote ou enquêtes contextuelles.
+- [ ] Qualifier les notices connexes 10262, 10259, 10284, 10327 et 10309 avant de les classer comme intentions de vote ou enquêtes contextuelles.
 - [x] Établir l'inventaire initial des notices 2026 et comparer sa couverture à `data/sondages-archives.json` ; documenter les lacunes sans inventer de valeurs.
 - [x] [instantané historique, obsolète au 03/12] Ancien état : 16 enquêtes, 365 observations ; état intermédiaire : 23 sources, 639 observations. L'état courant vérifié est de 25 sources et 710 observations.
 - [x] Ajouter un contrôle automatique de couverture entre le registre des sources et les observations : aucune source orpheline ; tolérer les écarts d'arrondi explicitement publiés (jusqu'à 2,5 points pour les tableaux YouGov en pourcentages entiers), sans renormaliser les scores.
@@ -105,3 +106,5 @@ Mise à jour : 3 décembre 2026
 - [x] Déclarer Odoxa 10310 dans le registre de provenance généré par `.github/workflows/pages.yml`.
 
 - [x] Réconcilier l'archive après intégration de Toluna 10305 et Odoxa 10310 : 25 sources et 710 observations au total ; octobre 2026 compte 9 sources et 345 observations.
+- [x] Déclarer OpinionWay PrésiTrack V3 (10318) dans le registre de provenance généré par `.github/workflows/pages.yml`.
+- [x] Intégrer OpinionWay PrésiTrack V3 (notice 10318) : 3 hypothèses, 30 scores numériques publiés ; 26 sources et 740 observations au total après ajout.

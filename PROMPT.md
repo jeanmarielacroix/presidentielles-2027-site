@@ -148,7 +148,7 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Cluster17 10339 (26 octobre 2026) est intégrée : trois hypothèses de premier tour, pages 18 à 20, résultats publiés et bases utiles 1 920, 1 889 et 1 917.
 - Ipsos BVA 10338 (24 octobre 2026) est intégrée en totalité : quatre configurations de premier tour et 42 résultats publiés ; bases exprimées 1 057, 1 060, 1 048 et 1 069, avec marges individuelles. Ne plus présenter cette notice comme une extraction partielle.
 - Cluster17 10273 (24 septembre 2026) est intégrée : trois hypothèses de premier tour, résultats redressés pages 14 à 16, bases utiles 1 337, 1 342 et 1 341.
-- Les résultats YouGov sont publiés en pourcentages entiers : conserver les valeurs officielles même si la somme d'un scénario s'écarte de 100 % par arrondi ; ne pas corriger ou renormaliser les chiffres.
+- Les résultats YouGov sont publiés en pourcentages entiers : conserver les valeurs officielles même si la somme d'un scénario s'écarte de 100 % par arrondi ; ne pas corriger ou renormaliser les chiffres. Pour OpinionWay PrésiTrack 10318, conserver la colonne « Publié » et ne pas convertir une valeur textuelle telle que « <1 % » en zéro ou en valeur ponctuelle.
 - Pour Cluster17 10273 (24 septembre 2026), vérifier les trois listes, résultats, bases utiles pondérées et marges dans le PDF primaire ; ne pas confondre nombre d'inscrits, répondants exprimés et effectif utile pondéré.
 
 ## Import des sondages officiels d'octobre 2026 — règles et état au 3 décembre
@@ -167,3 +167,5 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Documenter la date de l'instantané, le nombre de `source_id` distincts, le nombre d'éléments `items` et la répartition par mois de `published_at`.
 - Distinguer strictement les notices repérées dans le registre, les PDF effectivement consultés, les hypothèses extraites et les observations réellement présentes dans le JSON.
 - Lorsqu'une extraction partielle est complétée, mettre à jour le statut documentaire et les chiffres calculés ; conserver l'historique des instantanés en les marquant explicitement comme obsolètes.
+
+- OpinionWay PrésiTrack V3, notice 10318 (15 octobre 2026) : trois hypothèses de premier tour, 30 scores numériques repris de la colonne « Publié » ; conserver « <1 % » comme mention textuelle et ne jamais la convertir en zéro ou en valeur ponctuelle.

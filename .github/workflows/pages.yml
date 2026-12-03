@@ -709,6 +709,28 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Les deux scénarios et leurs bases utiles restent distincts ; les candidats absents d'une hypothèse ne reçoivent aucun score nul."
+              },
+              {
+                "id": "opinionway-presitrack-2026-10-15",
+                "name": "OpinionWay — PrésiTrack V3, octobre 2026",
+                "provider": "OpinionWay",
+                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf",
+                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf",
+                "publication_date": "2026-10-15",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-10-15",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Trois hypothèses de premier tour intégrées depuis la colonne « Publié » de la notice officielle.",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "OpinionWay ; notice déposée à la Commission des sondages",
+                "scope": "Trois configurations alternatives de premier tour ; 30 valeurs numériques. La valeur « <1 % » est conservée comme limite textuelle dans les métadonnées et non convertie en nombre.",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les hypothèses sont conservées séparément. La valeur « <1 % » de Nathalie Arthaud dans l'hypothèse 1 n'est pas assimilée à zéro ni convertie en valeur ponctuelle."
               }
             ]
           }
