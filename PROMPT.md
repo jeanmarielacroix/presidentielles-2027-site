@@ -201,3 +201,5 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - OpinionWay 10205 (13 juin 2026) est intégrée : trois hypothèses de premier tour, 28 scores depuis la colonne « Résultats publiés », base utile 683. Conserver le candidat RN sous l'intitulé alternatif « Marine Le Pen ou Jordan Bardella » sans attribuer le score à l'un individuellement.
 
 - Ifop-Fiducial 10211 (25 juin 2026) est intégrée : sept hypothèses de premier tour, 67 scores ; conserver séparément les bases exprimées parmi les inscrits et parmi les certains d'aller voter. Ne pas extrapoler des marges individuelles depuis le tableau générique.
+
+- Ipsos BVA 10195 (1er juin 2026) est intégrée : huit hypothèses de premier tour, 84 scores et marges d'erreur individuelles à 95 % publiées par candidat et par scénario. Conserver les bases exprimées distinctes et les candidats RN spécifiques (Bardella / Le Pen) selon chaque hypothèse.
