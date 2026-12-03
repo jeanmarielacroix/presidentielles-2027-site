@@ -21,7 +21,7 @@ Site statique indépendant pour comparer les propositions documentées et suivre
 
 ## Exécution du budget de l’État
 
-La carte « Évolution du budget de l’État » présente les données des Situations mensuelles budgétaires (SMB) de la Direction du Budget. Le jeu `data/budget-etat-smb.json` compare les cumuls d’exécution à fin octobre 2024, 2025 et 2026, et détaille les principaux postes de recettes et de dépenses. Les montants sont exprimés en milliards d’euros et restent liés au rapport PDF source. Les cumuls ne doivent pas être interprétés comme des flux mensuels ; les soldes du budget général et le solde général d’exécution sont distincts.
+La carte « Évolution du budget de l’État » présente les données des Situations mensuelles budgétaires (SMB) de la Direction du Budget. Le jeu `data/budget-etat-smb.json` compare les cumuls d’exécution à fin octobre 2024, 2025 et 2026, et détaille les principaux postes de recettes et de dépenses. Les montants sont exprimés en milliards d’euros et restent liés au rapport PDF source. Les cumuls ne doivent pas être interprétés comme des flux mensuels ; les soldes du budget général et le solde général d’exécution sont distincts. La carte présente désormais une trajectoire mensuelle du solde général cumulé pour 2025 et 2026 (jusqu’à octobre), avec un lien vers chaque rapport mensuel source.
 
 Source : [Direction du Budget — SMB 2026](https://www.budget.gouv.fr/documentation/situation-mensuelle-budget-letat/smb-2026), [rapport au 31 octobre 2026](https://www.budget.gouv.fr/documentation/file-download/34607#page=3).
 
