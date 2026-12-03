@@ -435,3 +435,25 @@ Le recalcul de `data/sondages-archives.json` donne **29 sources distinctes et 91
 | **Total** | **29** | **917** |
 
 Le décompte est effectué par `source_id` distinct et par date de publication ; il ne compte pas les hypothèses comme des sources séparées.
+
+
+## Intégration Ifop-Fiducial 10284 — vague 6 — 3 décembre 2026
+
+La notice officielle 10284 confirme dix hypothèses d'intentions de vote au premier tour. Terrain du 25 au 29 septembre 2026 ; échantillon de 1 527 adultes, dont 1 393 inscrits sur les listes électorales. **105 résultats numériques** sont intégrés depuis les tableaux « Résultats publiés ». Les deux bases sont conservées séparément par hypothèse : inscrits ayant exprimé une intention (1 027, 1 003, 970, 928, 964, 974, 971, 969, 980 et 1 015) et certains d'aller voter ayant exprimé une intention (837, 817, 792, 763, 785, 796, 795, 799, 809 et 827). Les marges ne sont pas uniformisées ; la notice fournit une table d'intervalles de confiance selon le score et la taille de l'échantillon.
+
+| Hypothèse | Base exprimée (inscrits) | Base exprimée (certains d'aller voter) | Résultats |
+|---|---:|---:|---:|
+| Philippe + Attal + Glucksmann | 1 027 | 837 | 11 |
+| Philippe + Glucksmann | 1 003 | 817 | 10 |
+| Attal + Glucksmann | 970 | 792 | 10 |
+| Philippe + Faure | 928 | 763 | 10 |
+| Attal + Faure | 964 | 785 | 10 |
+| Philippe + Royal | 974 | 796 | 10 |
+| Philippe + Guedj | 971 | 795 | 10 |
+| Philippe + Maurel | 969 | 799 | 10 |
+| Philippe + Hollande | 980 | 809 | 10 |
+| Ruffin + de Villepin + Lisnard | 1 015 | 827 | 14 |
+
+Les dix hypothèses totalisent chacune 100 % sur les valeurs publiées. Les questions de contexte (intention d'aller voter, reconstitution de votes antérieurs) ne sont pas ajoutées à la série d'intentions de vote.
+
+- Notice officielle : [Commission des sondages — notice 10284](https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-v6-ifop-30-septembre.pdf).
