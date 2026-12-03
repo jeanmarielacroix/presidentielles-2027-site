@@ -811,3 +811,10 @@ La notice officielle 10192 contient cinq hypothèses d'intentions de vote au pre
 Les cinq hypothèses totalisent chacune 100 %. Les six duels de second tour, les évolutions et les tableaux de reports de voix sont exclus de la série du premier tour.
 
 - Notice officielle : [Commission des sondages — notice 10192](https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf).
+
+
+## Vérification de l'intégration — IFOP / LCI, notice 10351 du 3 novembre 2026
+
+La notice est déjà présente dans l'archive, malgré un ancien statut « à intégrer » conservé dans cet audit. Les 43 résultats sont répartis en quatre hypothèses autonomes : 12, 11, 10 et 10 candidats. Les bases des électeurs tout à fait certains d'aller voter ayant exprimé une intention sont respectivement 956, 943, 944 et 955. Les trois premiers scénarios totalisent 100 % ; le quatrième totalise 99,5 %, écart compatible avec les arrondis publiés et conservé sans correction artificielle. Les intervalles de confiance sont décrits dans la notice (page 3) ; aucune marge individuelle n'est inventée.
+
+Source primaire : [notice IFOP 10351 — 3 novembre 2026](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10351-pres-iv-ifop-lci-3-novembre.pdf).

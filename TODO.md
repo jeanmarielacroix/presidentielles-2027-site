@@ -149,3 +149,5 @@ Mise à jour : 4 décembre 2026
 - [x] Mettre à jour le tableau d'audit pour distinguer les notices intégrées des notices encore à traiter ; conserver les bases propres à chaque hypothèse et ne pas assimiler une intégration partielle à une couverture exhaustive.
 - [ ] Extraire et qualifier les notices 10392 (IFOP / Sud Radio), 10393 (Toluna Harris Interactive) et 10400 (OpinionWay / CNews) ; vérifier les tableaux de premier tour, les bases et les hypothèses dans les PDF primaires.
 - [ ] Compléter toutes les configurations des notices 10375 (Elabe) et 10404 (Cluster17) ; l'archive ne doit pas présenter une intégration partielle comme une couverture complète.
+
+- [x] Réconcilier l'audit documentaire avec l'archive : le statut IFOP 10351 était resté « à intégrer » alors que les 43 observations figuraient déjà dans les données ; statut corrigé et contrôle automatique dédié ajouté.

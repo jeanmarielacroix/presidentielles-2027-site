@@ -205,3 +205,9 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Ipsos BVA 10195 (1er juin 2026) est intégrée : huit hypothèses de premier tour, 84 scores et marges d'erreur individuelles à 95 % publiées par candidat et par scénario. Conserver les bases exprimées distinctes et les candidats RN spécifiques (Bardella / Le Pen) selon chaque hypothèse.
 
 - Toluna Harris Interactive 10192 (29 mai 2026) est intégrée : cinq hypothèses de premier tour, 51 résultats numériques. Les bases exprimées propres aux scénarios ne sont pas publiées et restent null ; exclure les duels de second tour et les reports de voix.
+
+
+## Contrôle documentaire complémentaire — IFOP 10351
+- La notice IFOP / LCI 10351 du 3 novembre 2026 est déjà intégrée : quatre hypothèses, 43 résultats, bases exprimées 956, 943, 944 et 955.
+- Autoriser explicitement les totaux de 99,5 % lorsqu'ils résultent de l'arrondi publié (tolérance de la notice), sans renormaliser les scores ni inventer une valeur manquante.
+- Les intervalles de confiance généraux de la notice ne doivent pas être convertis en marges individuelles par candidat.

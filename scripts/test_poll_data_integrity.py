@@ -419,6 +419,30 @@ def validate_archive():
             if any(not row.get("margin") or f"#page={page}" not in str(row.get("source_url") or "") for row in hypothesis_rows):
                 errors.append(f"Toluna novembre 2026 : marge globale ou lien de page absent ({hypothesis})")
 
+        ifop_nov3_source = "ifop-presidentielle-2026-11-03"
+        ifop_nov3_items = [row for row in items if row.get("source_id") == ifop_nov3_source]
+        ifop_nov3_groups = {}
+        for row in ifop_nov3_items:
+            ifop_nov3_groups.setdefault(row.get("hypothesis"), []).append(row)
+        expected_ifop_nov3 = {
+            "Hypothèse 1 — Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard candidats": (12, 956, 100.0),
+            "Hypothèse 2 — Gabriel Attal candidat du bloc central, Bruno Retailleau candidat des Républicains et David Lisnard candidat": (11, 943, 100.0),
+            "Hypothèse 3 — Édouard Philippe candidat du bloc central et Bruno Retailleau seul candidat à droite": (10, 944, 100.0),
+            "Hypothèse 4 — Édouard Philippe candidat du bloc central et David Lisnard seul candidat de droite": (10, 955, 99.5),
+        }
+        if len(ifop_nov3_groups) != 4 or len(ifop_nov3_items) != 43:
+            errors.append("IFOP / LCI 3 novembre 2026 : quatre hypothèses distinctes et 43 résultats attendus")
+        if set(ifop_nov3_groups) != set(expected_ifop_nov3):
+            errors.append("IFOP / LCI 3 novembre 2026 : libellés des hypothèses incohérents")
+        for hypothesis, (expected_count, expected_base, expected_total) in expected_ifop_nov3.items():
+            rows = ifop_nov3_groups.get(hypothesis, [])
+            if len(rows) != expected_count or any(row.get("expressed_base") != expected_base for row in rows):
+                errors.append(f"IFOP novembre 2026 : effectif ou base incohérent ({hypothesis})")
+            if abs(sum(row.get("value", 0) for row in rows) - expected_total) > 0.01:
+                errors.append(f"IFOP novembre 2026 : total publié incohérent ({hypothesis})")
+            if any(not row.get("margin") or "10351-pres-iv-ifop-lci-3-novembre.pdf" not in str(row.get("source_url") or "") for row in rows):
+                errors.append(f"IFOP novembre 2026 : notice primaire ou information d'incertitude absente ({hypothesis})")
+
         scenario_source = "ifop-presidentielle-2026-12-01"
         scenario_items = [row for row in items if row.get("source_id") == scenario_source]
         scenario_names = {row.get("hypothesis") for row in scenario_items}
