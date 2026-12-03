@@ -451,28 +451,6 @@ jobs:
                 "limitations": "Une seule hypothèse est archivée ; les autres scénarios de la notice restent distincts et ne sont pas agrégés."
               },
               {
-                "id": "ifop-presidentielle-2026-12-01",
-                "name": "IFOP — hypothèses alternatives de premier tour, décembre 2026",
-                "provider": "IFOP-Fiducial / LCI / Le Figaro / Sud Radio",
-                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-                "data": "https://raw.githubusercontent.com/jeanmarielacroix/presidentielles-2027-site/main/data/sondages-archives.json",
-                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-                "publication_date": "2026-12-01",
-                "publication_date_status": "Date de publication de la notice officielle de la Commission des sondages",
-                "retrieved_at": null,
-                "last_updated_at": "2026-12-01",
-                "freshness_policy": "Archive historique, conservée comme référence",
-                "freshness_status": "Notice publiée le 1er décembre 2026 ; six hypothèses alternatives de premier tour archivées séparément",
-                "license": "Données factuelles extraites d’une notice publique ; attribution à IFOP et à la Commission des sondages",
-                "attribution": "IFOP-Fiducial pour LCI, Le Figaro et Sud Radio ; notice déposée à la Commission des sondages",
-                "scope": "Six hypothèses alternatives de premier tour, pages 9 et 11 à 15 de la notice technique n°122961",
-                "evidence_types": [
-                  "sondage historique",
-                  "hypothèse de premier tour"
-                ],
-                "limitations": "Les bases exprimées et marges varient selon l’hypothèse ; les scénarios ne doivent pas être agrégés. Les intentions de second tour sont exclues de l’archive de premier tour."
-              },
-              {
                 "id": "budget-etat-smb",
                 "name": "Direction du Budget — Situation mensuelle budgétaire",
                 "provider": "Direction du Budget / DGFiP",
