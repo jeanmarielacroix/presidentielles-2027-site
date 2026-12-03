@@ -584,3 +584,22 @@ Le recalcul direct de `data/sondages-archives.json` donne **33 sources distincte
 | Novembre 2026 | 3 | 42 |
 | Décembre 2026 | 1 | 56 |
 | **Total** | **33** | **1 203** |
+
+
+## Intégration Toluna Harris Interactive 10239 — 3 décembre 2026
+
+La notice officielle 10239 confirme cinq hypothèses d'intentions de vote au premier tour. Terrain du 18 au 19 août 2026 ; échantillon de 2 114 adultes, dont 1 764 inscrits sur les listes électorales. **51 résultats numériques** sont intégrés depuis les tableaux d'intentions de vote publiés. La notice ne donne pas les bases exprimées propres à chaque hypothèse dans les tableaux : `expressed_base` reste donc non renseigné, sans déduction à partir de l'échantillon global.
+
+| Hypothèse | Résultats intégrés |
+|---|---:|
+| Glucksmann + Philippe + Attal | 11 |
+| Glucksmann + Philippe | 10 |
+| Glucksmann + Attal | 10 |
+| Hollande + Philippe | 10 |
+| Hollande + Attal | 10 |
+
+Les cinq hypothèses totalisent chacune 100 % sur les valeurs publiées. Les duels de second tour, les évolutions et les tableaux de reports de voix ne sont pas ajoutés à l'historique du premier tour.
+
+- Terrain : 18–19 août 2026 ; publication : 24 août 2026.
+- Marge d'erreur globale annoncée : ±1,4 à ±3,1 points selon le score.
+- Notice officielle : [Commission des sondages — notice 10239](https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf).
