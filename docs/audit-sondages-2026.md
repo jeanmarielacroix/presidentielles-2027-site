@@ -252,9 +252,9 @@ Source : [notice officielle 10333 — OpinionWay / CNews](https://www.commission
 
 
 
-## Réconciliation de l'archive — état vérifié au 3 décembre 2026, après publication #191
+## Instantané historique — état après publication #191, avant les intégrations 10305 et 10310
 
-Les anciens totaux présentés plus haut correspondent à des instantanés intermédiaires et ne doivent plus être utilisés comme état courant. Le recalcul direct de `data/sondages-archives.json` sur `main` après la publication #191 donne **23 sources d'enquête et 639 observations**. Les groupes d'hypothèses sont conservés séparément ; le décompte d'observations correspond aux lignes réellement présentes dans le JSON.
+Cette section conserve un point de contrôle historique. Les chiffres ci-dessous ne décrivent plus l'état courant : après intégration de Toluna 10305 et Odoxa 10310, le total vérifié est de 25 sources et 710 observations (voir la section consolidée en fin de document). Les groupes d'hypothèses sont conservés séparément ; le décompte d'observations correspond aux lignes réellement présentes dans le JSON.
 
 | Période de publication | Sources distinctes | Observations |
 |---|---:|---:|
@@ -268,13 +268,13 @@ Les anciens totaux présentés plus haut correspondent à des instantanés inter
 | Décembre 2026 | 1 | 56 |
 | **Total** | **23** | **639** |
 
-### Couverture d'octobre 2026 actuellement présente dans le JSON
+### Couverture d'octobre 2026 à la date de cet instantané historique
 
-Les sept sources d'octobre 2026 présentes dans l'archive sont : OpinionWay 10319 (12 observations), YouGov 10323 (55), Elabe 10324 (66), Toluna Harris Interactive 10332 (55), OpinionWay 10333 (13), Ipsos BVA 10338 (42) et Cluster17 10339 (31), soit **274 observations**. Les quatre configurations Ipsos BVA 10338 sont désormais toutes présentes dans le JSON ; la mention antérieure d'une seule hypothèse/11 observations est un état historique dépassé.
+Les sept sources d'octobre 2026 alors présentes dans l'archive étaient : OpinionWay 10319 (12 observations), YouGov 10323 (55), Elabe 10324 (66), Toluna Harris Interactive 10332 (55), OpinionWay 10333 (13), Ipsos BVA 10338 (42) et Cluster17 10339 (31), soit **274 observations**. Les quatre configurations Ipsos BVA 10338 sont désormais toutes présentes dans le JSON ; la mention antérieure d'une seule hypothèse/11 observations est un état historique dépassé.
 
 ### Points restant à traiter
 
-- Priorité immédiate : retrouver et qualifier les notices 10305 (Toluna Harris Interactive) et 10310 (Odoxa) ; elles ne figurent pas dans les sept sources d'octobre actuellement archivées.
+- [Résolu depuis cet instantané] Les notices 10305 (Toluna Harris Interactive) et 10310 (Odoxa) ont depuis été intégrées, respectivement avec 51 et 20 observations.
 - Vérifier les notices connexes et les notices IV encore non intégrées à partir des PDF de la Commission, sans conclure à l'absence de résultats à partir du seul titre.
 - Continuer les extractions partielles restantes, notamment les hypothèses alternatives d'Ipsos BVA 10250 (septembre) et les notices de novembre repérées mais non présentes dans le JSON.
 - Conserver les scénarios, bases, marges et candidats testés dans des groupes séparés ; ne jamais compléter une cellule manquante par zéro.
