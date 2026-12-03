@@ -23053,22 +23053,6 @@
       "margin": "Marge d’erreur globale annoncée : ±1,4 à ±3,1 points selon le score ; base exprimée propre à chaque hypothèse non indiquée."
     },
     {
-      "candidate": "Nathalie Arthaud",
-      "date": "2026-07-09",
-      "fieldwork_start": "2026-07-08",
-      "fieldwork_end": "2026-07-09",
-      "published_at": "2026-07-09",
-      "value": 0,
-      "institute": "OpinionWay",
-      "hypothesis": "Hypothèse 1 — Gabriel Attal et Édouard Philippe candidats du centre",
-      "source_id": "opinionway-presitrack-2026-07-09",
-      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10224-pres-presitrack-opinionway-les-echos-9-juillet.pdf",
-      "sample_size": 963,
-      "total_sample": 1042,
-      "expressed_base": 696,
-      "margin": "Marge d’erreur à 95 % publiée pour une base de 700 personnes : ±1,6 à ±3,7 points selon le score."
-    },
-    {
       "candidate": "Jean-Luc Mélenchon",
       "date": "2026-07-09",
       "fieldwork_start": "2026-07-08",
@@ -24117,7 +24101,8 @@
       "report_url": null,
       "methodology": "Enquête en ligne du 8 au 9 juillet 2026 auprès de 1 042 personnes, dont 963 inscrites sur les listes électorales. Méthode des quotas (sexe, âge, catégorie socioprofessionnelle, catégorie d'agglomération et région). La colonne « Publié » correspond au redressement sociodémographique et politique (vote présidentiel 2022 et législatives 2024) sur les certains d'aller voter.",
       "margin": "Marge d’erreur à 95 % publiée pour une base de 700 personnes : ±1,6 à ±3,7 points selon le score.",
-      "scope": "Trois hypothèses de premier tour ; 28 résultats numériques. Nathalie Arthaud à 0 % dans l'hypothèse 1 est conservée comme valeur numérique publiée. Les questions contextuelles et les duels de second tour sont exclus."
+      "scope": "Trois hypothèses de premier tour ; 27 résultats numériques. Nathalie Arthaud est publiée à « <1 % » dans l'hypothèse 1 et n'est pas convertie en score ponctuel. Les questions contextuelles et les duels de second tour sont exclus.",
+      "limitations": "Les résultats publiés reposent sur la base des certains d'aller voter (n=696). Le « <1 % » de Nathalie Arthaud dans l'hypothèse 1 reste une valeur censurée, non convertie en zéro."
     }
   ]
 }
