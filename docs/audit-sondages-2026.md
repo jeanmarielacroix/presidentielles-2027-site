@@ -18,7 +18,7 @@ Cet inventaire recense les notices identifiées dans le registre public de la Co
 | Mois de publication | Notice | Institut / commanditaire | État dans l'archive au 03/12/2026 |
 |---|---:|---|---|
 | Septembre | 10251 — 5 septembre | Cluster17 / Le Point | Intégrée : trois hypothèses distinctes, pages 18 à 20 |
-| Septembre | 10250 — 5 septembre | Ipsos BVA / Le Parisien | À intégrer après extraction des hypothèses |
+| Septembre | 10250 — 5 septembre | Ipsos BVA / Le Parisien | Intégrée partiellement : hypothèse 1, page 12 ; cinq hypothèses restantes à extraire |
 | Septembre | 10252 — 7 septembre | OpinionWay / JDD | À intégrer après extraction des hypothèses |
 | Septembre | 10260 — 11 septembre | OpinionWay / CNews | Notice officielle consultée ; hypothèses à extraire |
 | Septembre | 10263 — 14 septembre | Toluna Harris Interactive / RTL | À intégrer après extraction des hypothèses |
@@ -78,3 +78,15 @@ La notice 10251 est désormais intégrée dans `data/sondages-archives.json` ave
 - 34 observations candidates sont enregistrées, avec les candidats absents des configurations laissés absents (pas de zéro artificiel). Le workflow Pages déclare également cette source dans son registre de provenance généré.
 
 Source : [notice officielle 10251 — Cluster17 / Le Point](`https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10251-pres-iv-cluster-17-le-point-5-septembre.pdf`).
+
+
+## Première hypothèse intégrée — Ipsos BVA / Le Parisien, 5 septembre 2026
+
+La notice 10250 comporte six configurations de premier tour. La première est intégrée séparément à ce stade : 11 candidats, résultats publiés page 12, base exprimée de 1 020 inscrits certains d'aller voter. Les marges individuelles (±0,4 à ±2,9 points) sont conservées sur chaque observation.
+
+- Terrain : 31 août au 2 septembre 2026 ; publication : 5 septembre 2026.
+- Échantillon : 1 500 inscrits sur les listes électorales.
+- Hypothèse : Raphaël Glucksmann, Gabriel Attal et Édouard Philippe.
+- Les cinq autres configurations restent explicitement à extraire ; elles ne sont ni agrégées ni présentées comme absentes du sondage.
+
+Source : [notice officielle 10250 — Ipsos BVA / Le Parisien](`https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf`).
