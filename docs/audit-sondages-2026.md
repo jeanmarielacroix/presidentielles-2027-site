@@ -3,7 +3,7 @@
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_START -->
 ## Synthèse courante de l’archive des intentions de vote
 
-État des données : **39 sources distinctes et 1 469 observations** (mise à jour des données : 2026-12-03).
+État des données : **39 sources distinctes et 1 468 observations** (mise à jour des données : 2026-12-03).
 
 | Mois de publication | Sources distinctes | Observations |
 |---|---:|---:|
@@ -11,13 +11,13 @@
 | 2025-10 | 2 | 19 |
 | 2025-11 | 2 | 21 |
 | 2025-12 | 1 | 9 |
-| 2026-07 | 3 | 87 |
+| 2026-07 | 3 | 86 |
 | 2026-08 | 4 | 203 |
 | 2026-09 | 10 | 507 |
 | 2026-10 | 11 | 460 |
 | 2026-11 | 4 | 97 |
 | 2026-12 | 1 | 56 |
-| **Total** | **39** | **1 469** |
+| **Total** | **39** | **1 468** |
 
 Les volumes sont recalculés depuis `data/sondages-archives.json` en comptant les `source_id` distincts. Les instantanés plus anciens conservés dans ce document sont historiques et ne remplacent pas cette synthèse.
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_END -->
@@ -725,15 +725,15 @@ Les cinq hypothèses totalisent chacune 100 % sur les valeurs publiées. Les six
 
 ## Intégration OpinionWay PrésiTrack 10224 — 9 juillet 2026
 
-La notice officielle 10224 contient trois hypothèses d'intentions de vote au premier tour. Terrain du 8 au 9 juillet 2026 ; échantillon de 1 042 personnes, dont 963 inscrites sur les listes électorales. Les résultats publiés reposent sur la base des 696 inscrits certains d'aller voter. **28 scores numériques** sont intégrés depuis la colonne « Publié ».
+La notice officielle 10224 contient trois hypothèses d'intentions de vote au premier tour. Terrain du 8 au 9 juillet 2026 ; échantillon de 1 042 personnes, dont 963 inscrites sur les listes électorales. Les résultats publiés reposent sur la base des 696 inscrits certains d'aller voter. **27 scores numériques** sont intégrés depuis la colonne « Publié ». Nathalie Arthaud est publiée à « <1 % » dans l'hypothèse 1 : cette valeur censurée n'est pas convertie en zéro.
 
 | Hypothèse | Résultats intégrés |
 |---|---:|
-| Gabriel Attal + Édouard Philippe | 10 |
+| Gabriel Attal + Édouard Philippe | 9 |
 | Gabriel Attal seul | 9 |
 | Édouard Philippe seul | 9 |
 
-Les trois hypothèses totalisent chacune 100 %. Le score publié de Nathalie Arthaud à 0 % dans l'hypothèse 1 est conservé comme valeur numérique explicite. Les questions de potentiel électoral, de popularité et les duels de second tour ne sont pas ajoutés à l'historique des intentions du premier tour.
+Les trois hypothèses totalisent chacune 100 %. La valeur « <1 % » de Nathalie Arthaud dans l'hypothèse 1 est conservée comme valeur censurée, sans score ponctuel. Les questions de potentiel électoral, de popularité et les duels de second tour ne sont pas ajoutés à l'historique des intentions du premier tour.
 
 - Marge d'erreur à 95 % pour une base de 700 personnes : ±1,6 à ±3,7 points selon le score.
 - Notice officielle : [Commission des sondages — notice 10224](https://www.commission-des-sondages.fr/files/notices/2026/juillet/10224-pres-presitrack-opinionway-les-echos-9-juillet.pdf).
