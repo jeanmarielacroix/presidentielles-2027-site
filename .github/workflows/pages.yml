@@ -819,6 +819,28 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Les bases d'expression sont distinctes selon les hypothèses. Les marges ne sont pas uniformisées ; la notice fournit un tableau de confiance selon le score et l'effectif."
+              },
+              {
+                "id": "toluna-presidentielle-2026-09-14",
+                "name": "Toluna Harris Interactive — Intentions de vote présidentielle, septembre 2026",
+                "provider": "Toluna Harris Interactive",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
+                "publication_date": "2026-09-14",
+                "publication_date_status": "Date de publication de la notice officielle",
+                "retrieved_at": null,
+                "last_updated_at": "2026-09-14",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Cinq hypothèses de premier tour intégrées ; bases utiles propres à chaque hypothèse conservées.",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "Toluna Harris Interactive ; notice déposée à la Commission des sondages",
+                "scope": "Cinq configurations alternatives de premier tour ; 51 résultats numériques. Les duels de second tour sont exclus.",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "Les bases utiles restent distinctes par hypothèse ; ne pas fusionner les scénarios. Les duels de second tour ne sont pas mélangés à l'historique du premier tour."
               }
             ]
           }

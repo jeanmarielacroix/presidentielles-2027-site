@@ -178,3 +178,5 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Ifop 10309 (14 octobre 2026) : enquête sur Alain Soral, sans intention de vote présidentielle ; classer comme contexte et exclure des séries de scores.
 
 - Ifop-Fiducial 10284 (30 septembre 2026) est intégrée : dix hypothèses de premier tour, 105 résultats numériques ; conserver séparément les bases d'expression parmi les inscrits et parmi les certains d'aller voter. Les marges restent descriptives de la table de confiance officielle, sans marge uniforme inventée.
+
+- Toluna Harris Interactive 10263 (14 septembre 2026) est intégrée : cinq hypothèses de premier tour, 51 résultats numériques, bases utiles distinctes ; les duels de second tour et les tableaux de reports de voix sont exclus de la série de premier tour.
