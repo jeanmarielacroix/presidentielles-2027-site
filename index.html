@@ -275,8 +275,6 @@ function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&l
 
 function renderCandidates(data){
  const host=el("candidateCards");
- const scores=new Map((POLL.results||[]).map(x=>[candidateKey(x[0]),Number(x[2]??x[1])]));
- const norm=x=>String(x||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLocaleLowerCase("fr");
  const items=(data.items||[]).filter(x=>String(x.status||"").trim().toLocaleLowerCase("fr")==="candidature déclarée"&&!x.withdrawal_date).map(x=>({...x,score:pollScore(x.name)})).sort((a,b)=>{const sa=Number.isFinite(a.score)&&a.score>=0?a.score:-1,sb=Number.isFinite(b.score)&&b.score>=0?b.score:-1;return sb-sa||a.name.localeCompare(b.name,"fr")});
  // Ne jamais attendre Wikipédia pour initialiser le comparateur : les données de programmes
  // doivent être disponibles même si l'API des portraits est lente ou inaccessible.
