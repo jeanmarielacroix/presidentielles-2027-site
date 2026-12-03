@@ -416,3 +416,22 @@ Dans l'hypothèse 1, Nathalie Arthaud est indiquée « <1 % » et n'est pas conv
 - Marges à 95 % : table fournie pour une base de 700 personnes, de ±1,6 à ±3,7 points selon le score.
 - Notice officielle : [Commission des sondages — notice 10259](${notice}).
 - Les autres questions du PrésiTrack (intérêt pour la campagne, thèmes de vote et primaire PS-PP) ne sont pas ajoutées à l'historique des intentions de vote.
+
+
+## État consolidé après intégration de la notice 10259 — 3 décembre 2026
+
+Le recalcul de `data/sondages-archives.json` donne **29 sources distinctes et 917 observations**. L'archive comprend désormais huit sources de septembre 2026 (300 observations) et onze sources d'octobre 2026 (460 observations).
+
+| Période de publication | Sources distinctes | Observations |
+|---|---:|---:|
+| Septembre 2025 | 1 | 10 |
+| Octobre 2025 | 2 | 19 |
+| Novembre 2025 | 2 | 21 |
+| Décembre 2025 | 1 | 9 |
+| Septembre 2026 | 8 | 300 |
+| Octobre 2026 | 11 | 460 |
+| Novembre 2026 | 3 | 42 |
+| Décembre 2026 | 1 | 56 |
+| **Total** | **29** | **917** |
+
+Le décompte est effectué par `source_id` distinct et par date de publication ; il ne compte pas les hypothèses comme des sources séparées.
