@@ -3,7 +3,7 @@
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_START -->
 ## Synthèse courante de l’archive des intentions de vote
 
-État des données : **37 sources distinctes et 1 390 observations** (mise à jour des données : 2026-12-03).
+État des données : **38 sources distinctes et 1 441 observations** (mise à jour des données : 2026-12-03).
 
 | Mois de publication | Sources distinctes | Observations |
 |---|---:|---:|
@@ -11,13 +11,13 @@
 | 2025-10 | 2 | 19 |
 | 2025-11 | 2 | 21 |
 | 2025-12 | 1 | 9 |
-| 2026-07 | 1 | 8 |
+| 2026-07 | 2 | 59 |
 | 2026-08 | 4 | 203 |
 | 2026-09 | 10 | 507 |
 | 2026-10 | 11 | 460 |
 | 2026-11 | 4 | 97 |
 | 2026-12 | 1 | 56 |
-| **Total** | **37** | **1 390** |
+| **Total** | **38** | **1 441** |
 
 Les volumes sont recalculés depuis `data/sondages-archives.json` en comptant les `source_id` distincts. Les instantanés plus anciens conservés dans ce document sont historiques et ne remplacent pas cette synthèse.
 <!-- AUTO_POLL_ARCHIVE_SUMMARY_END -->
@@ -704,3 +704,20 @@ La notice officielle 10225 contient un tableau d'intention de vote au premier to
 Les scores totalisent 100 %. La notice fournit une marge d'erreur à 95 % de ±1,5 à ±3,4 points pour la base de 818 exprimés, selon le score. Les autres questions du document ne sont pas intégrées dans la série des intentions de vote.
 
 - Notice officielle : [Commission des sondages — notice 10225](https://www.commission-des-sondages.fr/files/notices/2026/juillet/10225-pres-iv-1er-tour-verian-lhemicycle-10-juillet.pdf).
+
+
+## Intégration Toluna Harris Interactive 10223 — 8 juillet 2026
+
+La notice officielle 10223 contient cinq hypothèses d'intentions de vote au premier tour. Terrain du 7 au 8 juillet 2026 ; échantillon de 1 837 personnes, dont 1 592 inscrites sur les listes électorales. **51 résultats numériques** sont intégrés depuis les tableaux de résultats par hypothèse. La notice ne donne pas les bases exprimées propres à chaque hypothèse dans les tableaux : `expressed_base` reste non renseigné. La marge d'erreur globale annoncée varie de ±1,4 à ±3,1 points selon le score.
+
+| Hypothèse | Résultats intégrés |
+|---|---:|
+| Glucksmann + Attal + Philippe | 11 |
+| Glucksmann + Philippe | 10 |
+| Glucksmann + Attal | 10 |
+| Hollande + Philippe | 10 |
+| Hollande + Attal | 10 |
+
+Les cinq hypothèses totalisent chacune 100 % sur les valeurs publiées. Les six duels de second tour et les tableaux de reports de voix sont exclus de la série du premier tour.
+
+- Notice officielle : [Commission des sondages — notice 10223](https://www.commission-des-sondages.fr/files/notices/2026/juillet/10223-pres-iv-toluna-harris-interactive-rtl-8-juillet.pdf).
