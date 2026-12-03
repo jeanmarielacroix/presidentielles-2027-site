@@ -841,6 +841,28 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Les bases utiles restent distinctes par hypothèse ; ne pas fusionner les scénarios. Les duels de second tour ne sont pas mélangés à l'historique du premier tour."
+              },
+              {
+                "id": "elabe-presidentielle-2026-08-29",
+                "name": "Elabe — Les Français et l’élection présidentielle 2027, août 2026",
+                "provider": "Elabe",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf",
+                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf",
+                "publication_date": "2026-08-29",
+                "publication_date_status": "Première publication officielle le 29 août 2026 à 20 h",
+                "retrieved_at": null,
+                "last_updated_at": "2026-08-29",
+                "freshness_policy": "Archive historique, conservée comme référence",
+                "freshness_status": "Six configurations de premier tour intégrées depuis la colonne « Publié ».",
+                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
+                "attribution": "Elabe ; notice déposée à la Commission des sondages",
+                "scope": "Six hypothèses de premier tour ; 65 résultats numériques publiés. Les configurations de second tour sont exclues.",
+                "evidence_types": [
+                  "sondage historique",
+                  "hypothèse de premier tour"
+                ],
+                "limitations": "La notice ne fournit pas de base exprimée par scénario dans les tableaux publiés ; le champ expressed_base reste non renseigné. Les résultats du second tour et les questions de contexte ne sont pas ajoutés."
               }
             ]
           }

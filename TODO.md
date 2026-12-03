@@ -116,3 +116,5 @@ Mise à jour : 3 décembre 2026
 - [x] Recalculer l'archive après l'intégration de 10284 : 30 sources distinctes et 1 022 observations ; septembre 2026 compte 9 sources et 405 observations.
 - [x] Intégrer Toluna Harris Interactive 10263 (14 septembre 2026) : cinq hypothèses de premier tour, 51 résultats numériques et bases utiles distinctes ; exclure les duels de second tour.
 - [x] Recalculer l'archive après l'intégration de Toluna 10263 : 31 sources distinctes et 1 073 observations ; septembre 2026 compte 10 sources et 456 observations.
+- [x] Intégrer Elabe 10245 (29 août 2026) : six configurations de premier tour, 65 résultats numériques publiés ; base exprimée par scénario non renseignée dans les tableaux.
+- [x] Recalculer l'archive après l'intégration d'Elabe 10245 : 32 sources distinctes et 1 138 observations ; août 2026 compte une source et 65 observations.

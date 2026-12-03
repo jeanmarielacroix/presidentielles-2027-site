@@ -180,3 +180,5 @@ Développer et maintenir un observatoire documentaire indépendant consacré aux
 - Ifop-Fiducial 10284 (30 septembre 2026) est intégrée : dix hypothèses de premier tour, 105 résultats numériques ; conserver séparément les bases d'expression parmi les inscrits et parmi les certains d'aller voter. Les marges restent descriptives de la table de confiance officielle, sans marge uniforme inventée.
 
 - Toluna Harris Interactive 10263 (14 septembre 2026) est intégrée : cinq hypothèses de premier tour, 51 résultats numériques, bases utiles distinctes ; les duels de second tour et les tableaux de reports de voix sont exclus de la série de premier tour.
+
+- Elabe 10245 (29 août 2026) est intégrée : six configurations de premier tour, 65 scores de la colonne « Publié ». La base exprimée par scénario n'étant pas publiée, laisser expressed_base non renseigné ; exclure les scénarios de second tour.
