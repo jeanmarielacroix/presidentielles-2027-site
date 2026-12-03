@@ -110,6 +110,16 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 .poll-archive-table .score{font-weight:800;white-space:nowrap;color:var(--accent)}
 .poll-archive-count{font-size:12px;color:var(--muted);margin:8px 0}
 .poll-archive-note{font-size:11px;color:var(--muted);margin:8px 0 0}
+
+.quick-themes{margin:18px 0 16px;padding:14px;border:1px solid var(--line);border-radius:12px;background:#0b1524aa}
+.quick-themes-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.quick-themes-heading strong{font-size:13px}
+.quick-themes-heading span{font-size:11px;color:var(--muted)}
+.quick-themes-list{list-style:none;counter-reset:quick-theme;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:0;padding:0}
+.quick-themes-list li{counter-increment:quick-theme;display:flex;align-items:center;gap:8px;min-width:0;padding:7px 8px;border:1px solid #283950;border-radius:8px;background:#ffffff04;font-size:11px;line-height:1.35;color:#dce7f5}
+.quick-themes-list li::before{content:counter(quick-theme,decimal-leading-zero);color:var(--accent);font-size:10px;font-weight:800;flex:none}
+@media(max-width:900px){.quick-themes-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.quick-themes-list{grid-template-columns:1fr}}
 </style><style>
 .budget-pies{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:14px;margin:18px 0 8px}
 .budget-pie-card{min-width:0;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--panel,rgba(120,140,170,.07))}
@@ -144,6 +154,26 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 <nav class="site-toc" aria-label="Sommaire"><div class="site-toc-layout"><div><div class="toc-heading"><strong>Sommaire</strong><span>Accès direct aux rubriques</span></div><div class="toc-links"><a href="#sondages">01 · Intentions de vote IFOP</a><a href="#candidats">02 · Candidats déclarés</a><a href="#comparateur">03 · Matrice des propositions</a><a href="#kiviat">04 · Analyse des propositions par thème et candidat</a><a href="#budget-table">05 · Recettes et dépenses annoncées par candidat</a><a href="#budget-etat">06 · Exécution du budget de l’État</a><a href="#expenses">07 · Distribution des dépenses par candidat</a><a href="#treemaps">08 · Répartition budgétaire par thème</a><a href="#declarations">09 · Déclarations en émissions TV et radio</a><a href="#methode">10 · Méthodologie et limites</a><a href="#sources">11 · Sources et jeux de données</a><a href="#liste-propositions">Liste des propositions par thème et candidat</a></div></div><div class="toc-visual"><figure class="toc-elysee"><img src="https://static.dw.com/image/15695546_605.jpg" alt="Cour d’honneur du palais de l’Élysée avec le tapis rouge menant au perron et le drapeau français" loading="lazy"><figcaption>Tapis rouge dans la cour d’honneur · Photo <a href="https://www.dw.com/pt-br/o-que-%C3%A9-o-tratado-do-eliseu-que-completa-60-anos/a-16536850" target="_blank" rel="noopener">Deutsche Welle</a></figcaption></figure><div class="toc-legal-links" aria-label="Textes fondateurs"><a href="https://www.elysee.fr/la-presidence/la-marseillaise-de-rouget-de-lisle.md" target="_blank" rel="noopener">♫ Paroles de La Marseillaise</a><a href="https://www.legifrance.gouv.fr/contenu/menu/droit-national-en-vigueur/constitution/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789" target="_blank" rel="noopener">⚖ Déclaration des droits de l’homme et du citoyen (1789)</a></div></div></div></nav>
 <section class="grid">
 <div class="card span8" id="lecture-rapide"><div class="eyebrow">Lecture rapide</div><h2>Un suivi factuel, candidat par candidat</h2><p class="sub">Les absences de proposition sont signalées comme telles : elles ne sont jamais interprétées comme une position.</p><div class="grid"><div class="span4"><div class="metric" id="candidateCount">—</div><div class="metric-label">Candidats suivis</div></div><div class="span4"><div class="metric" id="measureCount">—</div><div class="metric-label">Propositions documentées</div></div><div class="span4"><div class="metric" id="themeCount">15</div><div class="metric-label">Thèmes de comparaison</div></div></div>
+<section class="quick-themes" aria-labelledby="quickThemesTitle">
+<div class="quick-themes-heading"><strong id="quickThemesTitle">Les 15 thèmes de comparaison</strong><span>Axes communs à l’ensemble des candidats</span></div>
+<ol class="quick-themes-list" id="quickThemes">
+<li>Pouvoir d'achat et travail</li>
+<li>Économie, industrie et entreprises</li>
+<li>Budget, dette et fiscalité</li>
+<li>Retraites</li>
+<li>Santé et protection sociale</li>
+<li>Éducation et jeunesse</li>
+<li>Logement</li>
+<li>Sécurité et justice</li>
+<li>Immigration</li>
+<li>Écologie et énergie</li>
+<li>Agriculture et alimentation</li>
+<li>Institutions et démocratie</li>
+<li>Europe et international</li>
+<li>Défense</li>
+<li>Numérique et recherche</li>
+</ol>
+</section>
 <div class="proof-breakdown" aria-live="polite">
 <div class="proof-breakdown-title">Détail des propositions documentées par nature de preuve</div>
 <div id="proofBreakdown" class="proof-breakdown-grid"><div class="sub">Répartition en cours de chargement…</div></div>
