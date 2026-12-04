@@ -428,27 +428,6 @@ jobs:
                 "limitations": "La notice publie une marge générale de 1,1 à 3,5 points selon le score et l'effectif utile ; aucune marge individuelle n'est extrapolée. Les scénarios Q3 à Q8 restent distincts."
               },
               {
-                "id": "ifop-presidentielle-2026-11-18",
-                "name": "IFOP — intentions de vote présidentielle, novembre 2026",
-                "provider": "IFOP-Fiducial / TF1-LCI / Le Figaro / Sud Radio",
-                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
-                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
-                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
-                "publication_date": "2026-11-18",
-                "publication_date_status": "Date de publication de la notice officielle",
-                "retrieved_at": null,
-                "last_updated_at": "2026-11-18",
-                "freshness_policy": "Archive historique, conservée comme référence",
-                "freshness_status": "Mesure historique ponctuelle ; ne représente pas une mesure récente",
-                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
-                "attribution": "IFOP-Fiducial / TF1-LCI / Le Figaro / Sud Radio ; notice déposée à la Commission des sondages",
-                "scope": "Hypothèse élargie avec Teddy Riner, 1 314 inscrits exprimés",
-                "evidence_types": [
-                  "sondage historique"
-                ],
-                "limitations": "Une seule hypothèse est archivée ; les autres scénarios de la notice restent distincts et ne sont pas agrégés."
-              },
-              {
                 "id": "budget-etat-smb",
                 "name": "Direction du Budget — Situation mensuelle budgétaire",
                 "provider": "Direction du Budget / DGFiP",
