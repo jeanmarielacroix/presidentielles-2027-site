@@ -427,7 +427,6 @@ jobs:
                 ],
                 "limitations": "La notice publie une marge générale de 1,1 à 3,5 points selon le score et l'effectif utile ; aucune marge individuelle n'est extrapolée. Les scénarios Q3 à Q8 restent distincts."
               },
-              },
               {
                 "id": "budget-etat-smb",
                 "name": "Direction du Budget — Situation mensuelle budgétaire",
