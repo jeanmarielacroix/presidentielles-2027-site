@@ -328,32 +328,16 @@ def validate_archive():
                     errors.append(f"Archive octobre 2026 : scores non totalisés à 100 ({source_id} / {hypothesis})")
                 if any("#page=" not in str(row.get("source_url") or "") for row in rows):
                     errors.append(f"Archive octobre 2026 : lien de page absent ({source_id} / {hypothesis})")
-        toluna_nov_source = "toluna-presidentielle-2026-11-09"
-        toluna_nov_items = [row for row in items if row.get("source_id") == toluna_nov_source]
-        toluna_nov_groups = {}
-        for row in toluna_nov_items:
-            toluna_nov_groups.setdefault(row.get("hypothesis"), []).append(row)
-        expected_toluna_nov = {
-            "Hypothèse 1 — Édouard Philippe, Dominique de Villepin et David Lisnard (résultats publiés, page 37)": (12, 1370, 37),
-            "Hypothèse 2 — Gabriel Attal, Dominique de Villepin et David Lisnard (résultats publiés, page 39)": (12, 1367, 39),
-            "Hypothèse 3 — Gabriel Attal et Édouard Philippe (résultats publiés, page 41)": (11, 1351, 41),
-            "Hypothèse 4 — Édouard Philippe candidat unique du centre (résultats publiés, page 44)": (10, 1339, 44),
-            "Hypothèse 5 — Gabriel Attal candidat unique du centre (résultats publiés, page 47)": (10, 1336, 47),
+        restricted_toluna_sources = {
+            "toluna-presidentielle-2026-11-09",  # notice 10362
+            "toluna-presidentielle-2026-10-12",  # notice 10305
+            "toluna-presidentielle-2026-08-24",  # notice 10239
         }
-        if len(toluna_nov_groups) != 5 or len(toluna_nov_items) != 55:
-            errors.append("Toluna Harris Interactive 9 novembre 2026 : cinq hypothèses distinctes et 55 résultats attendus")
-        if set(toluna_nov_groups) != set(expected_toluna_nov):
-            errors.append("Toluna Harris Interactive 9 novembre 2026 : libellés des cinq hypothèses incohérents")
-        for hypothesis, (expected_count, expected_base, page) in expected_toluna_nov.items():
-            hypothesis_rows = toluna_nov_groups.get(hypothesis, [])
-            if len(hypothesis_rows) != expected_count:
-                errors.append(f"Toluna novembre 2026 : nombre de candidats incohérent ({hypothesis})")
-            if any(row.get("expressed_base") != expected_base for row in hypothesis_rows):
-                errors.append(f"Toluna novembre 2026 : base exprimée incohérente ({hypothesis})")
-            if round(sum(row.get("value", 0) for row in hypothesis_rows), 1) != 100:
-                errors.append(f"Toluna novembre 2026 : les scores ne totalisent pas 100 ({hypothesis})")
-            if any(not row.get("margin") or f"#page={page}" not in str(row.get("source_url") or "") for row in hypothesis_rows):
-                errors.append(f"Toluna novembre 2026 : marge globale ou lien de page absent ({hypothesis})")
+        if any(row.get("source_id") in restricted_toluna_sources for row in items):
+            errors.append("Archive : résultats Toluna interdits sans consentement écrit (notices 10362, 10305, 10239)")
+        if any(source.get("id") in restricted_toluna_sources for source in sources):
+            errors.append("Archive : provenance Toluna interdite sans consentement écrit (notices 10362, 10305, 10239)")
+
 
         elabe_nov14_source = "elabe-presidentielle-2026-11-14"
         elabe_nov14_items = [row for row in items if row.get("source_id") == elabe_nov14_source]
