@@ -56,8 +56,8 @@ else:
         if quick_themes != expected_quick_themes:
             errors.append("lecture rapide : la liste doit contenir exactement les 15 thèmes canoniques dans l'ordre")
 
-    # Poll history: ranking remains IFOP-based and the chart is intentionally
-    # limited to the five leading series, not every candidate in the corpus.
+    # Poll-history rendering remains available for a future explicitly authorized dataset;
+    # current IFOP values and the dependent Kalman projection are withheld.
     require(
         "archives des sondages : filtres par institut, hypothèse et période",
         r'id="pollArchiveInstitute".*?id="pollArchiveHypothesis".*?id="pollArchiveFrom".*?id="pollArchiveTo"',
@@ -69,6 +69,10 @@ else:
     require(
         "archives des sondages : rendu déclenché après chargement",
         r"drawPoll\(\);drawPollArchive\(\);",
+    )
+    require(
+        "résultats IFOP : blocage de l’affichage sans autorisation",
+        r'if\(POLL\.status==="withheld"\)[\s\S]*?return;',
     )
     require(
         "historique des sondages : sélection des cinq premières séries",

@@ -189,33 +189,11 @@ if isinstance(ifop, dict):
     check_date(ifop.get("updated_at"), "polls-ifop.updated_at", required=True)
     check_url(ifop.get("source_url"), "polls-ifop.source_url")
     check_url(ifop.get("notice_url"), "polls-ifop.notice_url")
+    if ifop.get("status") != "withheld":
+        fail("polls-ifop.json: les résultats IFOP doivent rester suspendus sans accord exprès documenté")
     for group in ("results", "series"):
-        records = ifop.get(group)
-        if not isinstance(records, list) or not records:
-            fail(f"polls-ifop.json: '{group}' absent ou vide")
-            continue
-        seen = set()
-        for i, record in enumerate(records):
-            label = f"polls-ifop.{group}[{i}]"
-            if not isinstance(record, dict) or not str(record.get("candidate") or "").strip():
-                fail(f"{label}: candidat absent")
-                continue
-            name = record["candidate"].strip().casefold()
-            if name in seen:
-                fail(f"{label}: candidat dupliqué ({record['candidate']})")
-            seen.add(name)
-            if group == "results":
-                for field in ("min", "max", "value"):
-                    if field in record:
-                        check_number(record[field], f"{label}.{field}", allow_null=True)
-            else:
-                points = record.get("points")
-                if not isinstance(points, list) or not points:
-                    fail(f"{label}: série sans points")
-                else:
-                    for j, point in enumerate(points):
-                        check_date(point.get("date"), f"{label}.points[{j}].date", required=True)
-                        check_number(point.get("value"), f"{label}.points[{j}].value", allow_null=True)
+        if ifop.get(group) != []:
+            fail(f"polls-ifop.json: '{group}' doit rester vide tant que l'accord exprès n'est pas documenté")
 
 tracker_polls = load_json("sondages-presitracker.json")
 if isinstance(tracker_polls, dict):

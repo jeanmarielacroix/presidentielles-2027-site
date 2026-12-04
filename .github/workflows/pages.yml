@@ -127,49 +127,26 @@ jobs:
                 "limitations": "Certaines lignes ne contiennent pas de lien source individuel ; le corpus source est référencé au niveau du jeu de données."
               },
               {
-                "id": "ifop-presidentielle-2026-11-03",
-                "name": "IFOP pour LCI — intentions de vote présidentielle 2027, notice 10351",
-                "provider": "IFOP",
-                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10351-pres-iv-ifop-lci-3-novembre.pdf",
-                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10351-pres-iv-ifop-lci-3-novembre.pdf",
-                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10351-pres-iv-ifop-lci-3-novembre.pdf",
-                "publication_date": "2026-11-03",
-                "publication_date_status": "Date de dépôt/publication indiquée dans l'index de la Commission des sondages",
-                "retrieved_at": null,
-                "last_updated_at": "2026-11-03",
-                "max_age_days": null,
-                "freshness_policy": "Archive historique, conservée comme référence",
-                "freshness_status": "Notice officielle de novembre 2026 ; terrain du 27 au 29 octobre",
-                "license": "Données factuelles extraites d'une notice publique ; consulter les conditions de réutilisation",
-                "attribution": "IFOP pour LCI ; notice déposée à la Commission des sondages",
-                "scope": "Quatre hypothèses de premier tour ; 43 résultats numériques ; bases exprimées conservées par hypothèse",
-                "evidence_types": [
-                  "sondage historique",
-                  "hypothèse de premier tour"
-                ],
-                "limitations": "Les résultats publiés portent sur les électeurs tout à fait certains d'aller voter. Les bases exprimées diffèrent selon l'hypothèse ; les sommes peuvent différer de 0,5 point en raison des arrondis."
-              },
-              {
                 "id": "ifop-presidentielle-2027-v8",
-                "name": "Ifop-Fiducial pour LCI, Le Figaro et Sud Radio — présidentielle 2027, vague 8",
+                "name": "IFOP — notice présidentielle 10405 (résultats non reproduits)",
                 "provider": "IFOP",
-                "dataset": "https://www.ifopgroup.com/article/barometre-de-lelection-presidentielle-vague-8-2/",
-                "data": "https://www.ifopgroup.com/article/barometre-de-lelection-presidentielle-vague-8-2/",
+                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+                "data": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
                 "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
                 "publication_date": "2026-12-01",
-                "publication_date_status": "Date de publication indiquée dans le jeu de données",
+                "publication_date_status": "Date de la notice officielle ; aucun résultat reproduit",
                 "retrieved_at": null,
-                "last_updated_at": "2026-12-01",
-                "max_age_days": 45,
-                "freshness_policy": "Actualisation à chaque nouvelle vague",
-                "freshness_status": "Date de publication de la vague",
-                "license": "Consulter les conditions de réutilisation de la source",
-                "attribution": "IFOP ; notice technique de la Commission des sondages",
-                "scope": "Sept hypothèses de premier tour ; les bases utiles et marges publiées sont conservées séparément",
+                "last_updated_at": "2026-12-04",
+                "max_age_days": null,
+                "freshness_policy": "Référence documentaire uniquement",
+                "freshness_status": "Résultats non diffusés faute d'accord exprès documenté",
+                "license": "Aucune autorisation de reproduction documentée ; la notice interdit toute publication totale ou partielle sans accord exprès de l’IFOP.",
+                "attribution": "IFOP ; référence bibliographique à la notice officielle de la Commission des sondages",
+                "scope": "Notice identifiée ; aucun résultat chiffré, base d'échantillon ou détail méthodologique reproduit.",
                 "evidence_types": [
-                  "sondage"
+                  "notice documentaire — résultats non diffusés"
                 ],
-                "limitations": "Ne pas agréger les sept configurations de premier tour entre elles ; les six duels de second tour sont conservés hors de l’archive du premier tour."
+                "limitations": "Ne pas reproduire de chiffres ni d'extraits de cette notice sans accord exprès écrit de l’IFOP."
               },
               {
                 "id": "verian-presidentielle-2025-12",
@@ -191,27 +168,6 @@ jobs:
                   "sondage historique"
                 ],
                 "limitations": "Terrain du 18 au 20 novembre 2025 ; les personnalités non testées ne reçoivent aucune valeur ; les hypothèses alternatives ne sont pas fusionnées."
-              },
-              {
-                "id": "ifop-presidentielle-2025-09",
-                "name": "IFOP — intentions de vote présidentielle, septembre 2025",
-                "provider": "IFOP / L’Opinion / Sud Radio",
-                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf",
-                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf",
-                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf",
-                "publication_date": "2025-09-29",
-                "publication_date_status": "Date de publication de la notice officielle",
-                "retrieved_at": null,
-                "last_updated_at": "2025-09-29",
-                "freshness_policy": "Archive historique, conservée comme référence",
-                "freshness_status": "Mesure historique ponctuelle ; ne représente pas une mesure récente",
-                "license": "Données factuelles extraites d’une notice publique ; attribution à IFOP et à la Commission des sondages",
-                "attribution": "IFOP pour L’Opinion et Sud Radio ; notice déposée à la Commission des sondages",
-                "scope": "Hypothèse 1 : Édouard Philippe candidat du bloc central et Marine Le Pen candidate du RN",
-                "evidence_types": [
-                  "sondage historique"
-                ],
-                "limitations": "Une seule hypothèse explicitement identifiée est archivée ; les autres scénarios ne sont pas fusionnés."
               },
               {
                 "id": "cluster17-presidentielle-2025-10",
@@ -736,28 +692,6 @@ jobs:
                 "limitations": "Les hypothèses et leurs bases restent distinctes ; les marges publiées sont conservées candidat par candidat. Les duels de second tour et tableaux contextuels ne sont pas mélangés à l'historique du premier tour."
               },
               {
-                "id": "ifop-fiducial-presidentielle-2026-10-20",
-                "name": "Ifop-Fiducial — Baromètre de l’élection présidentielle, vague 7, octobre 2026",
-                "provider": "Ifop-Fiducial",
-                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
-                "data": "https://www.ifop.com/wp-content/uploads/2026/10/122853-barometre-de-lelection-presidentielle-vague-7-resultats-densemble.pdf",
-                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
-                "publication_date": "2026-10-20",
-                "publication_date_status": "Date de publication de la notice officielle",
-                "retrieved_at": null,
-                "last_updated_at": "2026-10-20",
-                "freshness_policy": "Archive historique, conservée comme référence",
-                "freshness_status": "Huit hypothèses de premier tour intégrées ; bases exprimées par hypothèse conservées séparément.",
-                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
-                "attribution": "Ifop-Fiducial ; notice déposée à la Commission des sondages",
-                "scope": "Huit configurations de premier tour ; 85 résultats numériques. Les scénarios de second tour sont exclus.",
-                "evidence_types": [
-                  "sondage historique",
-                  "hypothèse de premier tour"
-                ],
-                "limitations": "Les bases d'expression sont distinctes selon les hypothèses. Le tiret pour Nathalie Arthaud dans l'hypothèse 6 reste une absence de score, jamais un zéro. La notice publie une table de marges en fonction du score et de l'effectif."
-              },
-              {
                 "id": "opinionway-presitrack-2026-09-10",
                 "name": "OpinionWay — PrésiTrack V2, septembre 2026",
                 "provider": "OpinionWay",
@@ -778,28 +712,6 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Dans l'hypothèse 1, les valeurs Marine Le Pen 4 % et Éric Zemmour 34 % sont reproduites comme imprimées dans la notice et signalées comme atypiques ; ne pas les corriger sans erratum officiel."
-              },
-              {
-                "id": "ifop-fiducial-presidentielle-2026-09-30",
-                "name": "Ifop-Fiducial — Baromètre de l’élection présidentielle, vague 6, septembre 2026",
-                "provider": "Ifop-Fiducial",
-                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-v6-ifop-30-septembre.pdf",
-                "data": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-v6-ifop-30-septembre.pdf",
-                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-v6-ifop-30-septembre.pdf",
-                "publication_date": "2026-09-30",
-                "publication_date_status": "Date de publication de la notice officielle",
-                "retrieved_at": null,
-                "last_updated_at": "2026-09-30",
-                "freshness_policy": "Archive historique, conservée comme référence",
-                "freshness_status": "Dix hypothèses de premier tour intégrées ; bases exprimées et bases de certains d'aller voter conservées par hypothèse.",
-                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
-                "attribution": "Ifop-Fiducial ; notice déposée à la Commission des sondages",
-                "scope": "Dix configurations de premier tour ; 105 résultats numériques.",
-                "evidence_types": [
-                  "sondage historique",
-                  "hypothèse de premier tour"
-                ],
-                "limitations": "Les bases d'expression sont distinctes selon les hypothèses. Les marges ne sont pas uniformisées ; la notice fournit un tableau de confiance selon le score et l'effectif."
               },
               {
                 "id": "toluna-presidentielle-2026-09-14",
@@ -844,28 +756,6 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "La notice ne fournit pas de base exprimée par scénario dans les tableaux publiés ; le champ expressed_base reste non renseigné. Les résultats du second tour et les questions de contexte ne sont pas ajoutés."
-              },
-              {
-                "id": "ifop-fiducial-presidentielle-2026-08-26",
-                "name": "Ifop-Fiducial — Baromètre de l’élection présidentielle, vague 5, août 2026",
-                "provider": "Ifop-Fiducial",
-                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf",
-                "data": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf",
-                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf",
-                "publication_date": "2026-08-26",
-                "publication_date_status": "Date de publication de la notice officielle",
-                "retrieved_at": null,
-                "last_updated_at": "2026-08-26",
-                "freshness_policy": "Archive historique, conservée comme référence",
-                "freshness_status": "Sept hypothèses de premier tour intégrées ; bases exprimées et bases de certains d'aller voter conservées par hypothèse.",
-                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
-                "attribution": "Ifop-Fiducial ; notice déposée à la Commission des sondages",
-                "scope": "Sept configurations de premier tour ; 65 résultats numériques.",
-                "evidence_types": [
-                  "sondage historique",
-                  "hypothèse de premier tour"
-                ],
-                "limitations": "Les bases d'expression sont distinctes selon les hypothèses. Les marges ne sont pas uniformisées ; la notice fournit un tableau de confiance selon le score et l'effectif."
               },
               {
                 "id": "toluna-presidentielle-2026-08-24",
@@ -1020,28 +910,6 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Le candidat RN est présenté comme « Marine Le Pen ou Jordan Bardella » ; ne pas attribuer ce score à l'un des deux individuellement."
-              },
-              {
-                "id": "ifop-fiducial-presidentielle-2026-06-25",
-                "name": "Ifop-Fiducial — Intentions de vote à l’élection présidentielle 2027, juin 2026",
-                "provider": "Ifop-Fiducial",
-                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf",
-                "data": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf",
-                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf",
-                "publication_date": "2026-06-25",
-                "publication_date_status": "Date de publication de la notice officielle",
-                "retrieved_at": null,
-                "last_updated_at": "2026-06-25",
-                "freshness_policy": "Archive historique, conservée comme référence",
-                "freshness_status": "Sept hypothèses de premier tour intégrées ; bases exprimées distinctes conservées par hypothèse.",
-                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
-                "attribution": "Ifop-Fiducial ; notice déposée à la Commission des sondages",
-                "scope": "Sept configurations de premier tour ; 67 résultats numériques. Les bases exprimées parmi les inscrits et parmi les certains d'aller voter restent distinctes.",
-                "evidence_types": [
-                  "sondage historique",
-                  "hypothèse de premier tour"
-                ],
-                "limitations": "Les bases d'expression sont distinctes selon les hypothèses. Les marges ne sont pas extrapolées candidat par candidat à partir du tableau générique."
               },
               {
                 "id": "ipsos-bva-presidentielle-2026-06-01",
