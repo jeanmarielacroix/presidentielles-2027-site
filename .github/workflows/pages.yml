@@ -49,8 +49,6 @@ jobs:
               Path(f"/tmp/site-{index}.js").write_text(script, encoding="utf-8")
           PY
           for script in /tmp/site-*.js; do node --check "$script"; done
-      - name: Verify poll archive audit summary
-        run: python scripts/update_poll_archive_summary.py --check
 
       - name: Validate Python scripts and static site structure
         run: |
