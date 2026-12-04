@@ -48,84 +48,14 @@ def validate_ifop():
     doc = load("polls-ifop.json")
     if not isinstance(doc, dict):
         return
-    if not str(doc.get("scenario") or "").strip():
-        errors.append("polls-ifop.json: scénario absent")
-    fieldwork = doc.get("fieldwork") or {}
-    start = check_date(fieldwork.get("start"), "IFOP.fieldwork.start")
-    end = check_date(fieldwork.get("end"), "IFOP.fieldwork.end")
-    published = check_date(doc.get("publication_date"), "IFOP.publication_date")
-    if start and end and start > end:
-        errors.append("IFOP: début de terrain postérieur à sa fin")
-    if end and published and end > published:
-        errors.append("IFOP: publication antérieure à la fin du terrain")
-
-    results = doc.get("results")
-    if not isinstance(results, list) or not results:
-        errors.append("IFOP: résultats absents ou non listés")
-    else:
-        seen = set()
-        for i, row in enumerate(results):
-            label = f"IFOP.results[{i}]"
-            if not isinstance(row, dict):
-                errors.append(f"{label}: entrée non objet")
-                continue
-            candidate = str(row.get("candidate") or "").strip()
-            if not candidate:
-                errors.append(f"{label}: candidat absent")
-            elif candidate.casefold() in seen:
-                errors.append(f"{label}: candidat dupliqué ({candidate})")
-            seen.add(candidate.casefold())
-            for key in ("min", "max", "value"):
-                if key in row:
-                    check_score(row[key], f"{label}.{key}", nullable=True)
-            if isinstance(row.get("min"), (int, float)) and isinstance(row.get("max"), (int, float)):
-                if float(row["min"]) > float(row["max"]):
-                    errors.append(f"{label}: min supérieur à max")
-            if all(isinstance(row.get(key), (int, float)) for key in ("min", "max", "value")):
-                if not float(row["min"]) <= float(row["value"]) <= float(row["max"]):
-                    errors.append(f"{label}: valeur hors de l'intervalle min/max")
-
-    series = doc.get("series")
-    if not isinstance(series, list) or not series:
-        errors.append("IFOP: séries historiques absentes ou non listées")
-        return
-    seen_candidates = set()
-    for i, row in enumerate(series):
-        label = f"IFOP.series[{i}]"
-        if not isinstance(row, dict):
-            errors.append(f"{label}: entrée non objet")
-            continue
-        candidate = str(row.get("candidate") or "").strip()
-        if not candidate:
-            errors.append(f"{label}: candidat absent")
-        elif candidate.casefold() in seen_candidates:
-            errors.append(f"{label}: série candidat dupliquée ({candidate})")
-        seen_candidates.add(candidate.casefold())
-        points = row.get("points")
-        if not isinstance(points, list) or not points:
-            errors.append(f"{label}: points absents")
-            continue
-        seen_dates = set()
-        previous = None
-        for j, point in enumerate(points):
-            point_label = f"{label}.points[{j}]"
-            if not isinstance(point, dict):
-                errors.append(f"{point_label}: entrée non objet")
-                continue
-            current = check_date(point.get("date"), f"{point_label}.date")
-            if current:
-                if current.isoformat() in seen_dates:
-                    errors.append(f"{point_label}: date dupliquée ({current})")
-                seen_dates.add(current.isoformat())
-                if previous and current < previous:
-                    errors.append(f"{point_label}: points non triés chronologiquement")
-                previous = current
-            if "value" not in point:
-                errors.append(f"{point_label}: valeur absente ; utiliser null si non testé")
-            else:
-                check_score(point["value"], f"{point_label}.value", nullable=True)
-            if point.get("value") is None and not point.get("hypothesis"):
-                errors.append(f"{point_label}: hypothèse absente pour une valeur non testée")
+    if doc.get("status") != "withheld":
+        errors.append("IFOP: les résultats doivent rester suspendus sans accord exprès documenté")
+    if doc.get("results") != [] or doc.get("series") != []:
+        errors.append("IFOP: aucun score ni aucune série ne doit être diffusé sans accord exprès")
+    if doc.get("source_id") != "ifop-presidentielle-2027-v8":
+        errors.append("IFOP: identifiant de la référence documentaire incohérent")
+    if not str(doc.get("notice_url") or "").startswith("https://www.commission-des-sondages.fr/"):
+        errors.append("IFOP: lien vers la notice officielle absent")
 
 
 def validate_archive():
@@ -580,54 +510,10 @@ def validate_archive():
         if any("#page=12" not in str(row.get("source_url") or "") or "10400-pres-iv-vague-5-opinionway-26-novembre.pdf" not in str(row.get("source_url") or "") for row in opinionway_nov26_items):
             errors.append("OpinionWay 26 novembre 2026 : lien vers le tableau primaire de premier tour absent")
 
-        ifop_nov3_source = "ifop-presidentielle-2026-11-03"
-        ifop_nov3_items = [row for row in items if row.get("source_id") == ifop_nov3_source]
-        ifop_nov3_groups = {}
-        for row in ifop_nov3_items:
-            ifop_nov3_groups.setdefault(row.get("hypothesis"), []).append(row)
-        expected_ifop_nov3 = {
-            "Hypothèse 1 — Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard candidats": (12, 956, 100.0),
-            "Hypothèse 2 — Gabriel Attal candidat du bloc central, Bruno Retailleau candidat des Républicains et David Lisnard candidat": (11, 943, 100.0),
-            "Hypothèse 3 — Édouard Philippe candidat du bloc central et Bruno Retailleau seul candidat à droite": (10, 944, 100.0),
-            "Hypothèse 4 — Édouard Philippe candidat du bloc central et David Lisnard seul candidat de droite": (10, 955, 99.5),
-        }
-        if len(ifop_nov3_groups) != 4 or len(ifop_nov3_items) != 43:
-            errors.append("IFOP / LCI 3 novembre 2026 : quatre hypothèses distinctes et 43 résultats attendus")
-        if set(ifop_nov3_groups) != set(expected_ifop_nov3):
-            errors.append("IFOP / LCI 3 novembre 2026 : libellés des hypothèses incohérents")
-        for hypothesis, (expected_count, expected_base, expected_total) in expected_ifop_nov3.items():
-            rows = ifop_nov3_groups.get(hypothesis, [])
-            if len(rows) != expected_count or any(row.get("expressed_base") != expected_base for row in rows):
-                errors.append(f"IFOP novembre 2026 : effectif ou base incohérent ({hypothesis})")
-            if abs(sum(row.get("value", 0) for row in rows) - expected_total) > 0.01:
-                errors.append(f"IFOP novembre 2026 : total publié incohérent ({hypothesis})")
-            if any(not row.get("margin") or "10351-pres-iv-ifop-lci-3-novembre.pdf" not in str(row.get("source_url") or "") for row in rows):
-                errors.append(f"IFOP novembre 2026 : notice primaire ou information d'incertitude absente ({hypothesis})")
+        ifop_rows = [row for row in items if str(row.get("institute") or "").strip().casefold() == "ifop"]
+        if ifop_rows:
+            errors.append("Archive : aucune observation IFOP ne doit être publiée sans accord exprès documenté")
 
-        scenario_source = "ifop-presidentielle-2027-v8"
-        scenario_items = [row for row in items if row.get("source_id") == scenario_source]
-        expected_ifop_dec1 = {
-            "Hypothèse 1 — Offre élargie": (15, 1089, 9),
-            "Hypothèse 2 — Quatre candidats de la droite et du centre": (13, 1096, 9),
-            "Hypothèse 3 — Édouard Philippe et David Lisnard": (11, 1086, 11),
-            "Hypothèse 4 — Gabriel Attal candidat unique de la droite et du centre": (8, 1013, 12),
-            "Hypothèse 5 — Édouard Philippe candidat unique de la droite et du centre": (8, 1036, 13),
-            "Hypothèse 6 — Bruno Retailleau candidat unique de la droite et du centre": (8, 1010, 14),
-            "Hypothèse 7 — David Lisnard candidat unique de la droite et du centre": (8, 1030, 15),
-        }
-        grouped_ifop_dec1 = {}
-        for row in scenario_items:
-            grouped_ifop_dec1.setdefault(row.get("hypothesis"), []).append(row)
-        if len(grouped_ifop_dec1) != 7 or len(scenario_items) != 71:
-            errors.append("IFOP 1er décembre 2026 : sept hypothèses distinctes et 71 résultats attendus")
-        if set(grouped_ifop_dec1) != set(expected_ifop_dec1):
-            errors.append("IFOP 1er décembre 2026 : libellés des hypothèses incohérents")
-        for hypothesis, (expected_count, expected_base, page) in expected_ifop_dec1.items():
-            rows = grouped_ifop_dec1.get(hypothesis, [])
-            if len(rows) != expected_count or any(row.get("expressed_base") != expected_base or not row.get("margin") for row in rows):
-                errors.append(f"IFOP décembre 2026 : effectif, base ou marge incohérent ({hypothesis})")
-            if any(f"#page={page}" not in str(row.get("source_url") or "") for row in rows):
-                errors.append(f"IFOP décembre 2026 : lien vers la page de l'hypothèse absent ({hypothesis})")
 
 
 validate_ifop()
