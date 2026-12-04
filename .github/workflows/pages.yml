@@ -77,7 +77,8 @@ jobs:
           python3 scripts/prepare_ratio.py public/data/programmes-2027.csv public/data/programmes-2027.json
           python3 -c "import json; d=json.load(open('public/data/programmes-2027.json')); assert len(d) >= 5000 and len({x['theme'] for x in d}) == 15 and len({x['candidate'] for x in d}) >= 20"
 
-                    {
+          cat > public/data/sources.json <<'JSON'
+          {
             "generated_at": null,
             "sources": [
               {
@@ -1242,6 +1243,7 @@ jobs:
               }
             ]
           }
+          JSON
           python3 -c 'import json,datetime; p="public/data/sources.json"; d=json.load(open(p)); now=datetime.datetime.now(datetime.timezone.utc).isoformat(); d["generated_at"]=now; [s.update({"retrieved_at":now}) for s in d["sources"]]; c=json.load(open("public/data/candidatures.json")); i=json.load(open("public/data/polls-ifop.json")); b=json.load(open("public/data/budget-etat-smb.json")); d["sources"][0]["last_updated_at"]=c.get("updated_at"); d["sources"][2]["last_updated_at"]=i.get("publication_date"); next(s for s in d["sources"] if s["id"]=="budget-etat-smb")["last_updated_at"]=b["metadata"]["publication_date"]; json.dump(d,open(p,"w",encoding="utf-8"),ensure_ascii=False,indent=2); a=json.load(open("public/data/sondages-archives.json")); a["retrieved_at"]=now; json.dump(a,open("public/data/sondages-archives.json","w",encoding="utf-8"),ensure_ascii=False,indent=2)'
           python3 -c 'import json,datetime,os; json.dump({"generated_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"commit":os.environ.get("GITHUB_SHA"),"run_id":os.environ.get("GITHUB_RUN_ID")},open("public/data/build-info.json","w",encoding="utf-8"),ensure_ascii=False,indent=2)'
           test -s public/data/candidatures.json
