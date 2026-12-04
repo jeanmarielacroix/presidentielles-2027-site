@@ -604,28 +604,6 @@ jobs:
                 "limitations": "Les scénarios sont conservés séparément ; les candidats absents ou non publiés ne reçoivent aucun score nul."
               },
               {
-                "id": "toluna-presidentielle-2026-10-12",
-                "name": "Toluna Harris Interactive pour M6 et RTL — intentions de vote présidentielle, octobre 2026",
-                "provider": "Toluna Harris Interactive",
-                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
-                "data": "https://tolunacorporate.com/wp-content/uploads/2026/10/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-7-M6-RTL-12-octobre-2026.pdf",
-                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
-                "publication_date": "2026-10-12",
-                "publication_date_status": "Date de publication du rapport officiel",
-                "retrieved_at": null,
-                "last_updated_at": "2026-10-12",
-                "freshness_policy": "Archive historique, conservée comme référence",
-                "freshness_status": "Cinq hypothèses de premier tour intégrées depuis le rapport officiel ; bases exprimées non renseignées lorsqu'elles ne sont pas vérifiées.",
-                "license": "Données factuelles extraites d’un rapport public ; attribution à l’institut et à la Commission des sondages",
-                "attribution": "Toluna Harris Interactive ; notice déposée à la Commission des sondages",
-                "scope": "Cinq configurations alternatives de premier tour ; 51 résultats publiés.",
-                "evidence_types": [
-                  "sondage historique",
-                  "hypothèse de premier tour"
-                ],
-                "limitations": "Les scénarios sont conservés séparément ; les candidats absents ou non publiés ne reçoivent aucun score nul. Les bases utiles propres aux scénarios ne sont pas renseignées faute de valeur vérifiée."
-              },
-              {
                 "id": "odoxa-presidentielle-2026-10-14",
                 "name": "Odoxa — intentions de vote présidentielle, octobre 2026",
                 "provider": "Odoxa",
@@ -758,28 +736,6 @@ jobs:
                 "limitations": "La notice ne fournit pas de base exprimée par scénario dans les tableaux publiés ; le champ expressed_base reste non renseigné. Les résultats du second tour et les questions de contexte ne sont pas ajoutés."
               },
               {
-                "id": "toluna-presidentielle-2026-08-24",
-                "name": "Toluna Harris Interactive — Intentions de vote présidentielle, août 2026",
-                "provider": "Toluna Harris Interactive",
-                "dataset": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf",
-                "data": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf",
-                "notice": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf",
-                "publication_date": "2026-08-24",
-                "publication_date_status": "Date de publication de la notice officielle",
-                "retrieved_at": null,
-                "last_updated_at": "2026-08-24",
-                "freshness_policy": "Archive historique, conservée comme référence",
-                "freshness_status": "Cinq hypothèses de premier tour intégrées depuis les tableaux officiels.",
-                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
-                "attribution": "Toluna Harris Interactive ; notice déposée à la Commission des sondages",
-                "scope": "Cinq configurations alternatives de premier tour ; 51 résultats numériques. Les duels de second tour sont exclus.",
-                "evidence_types": [
-                  "sondage historique",
-                  "hypothèse de premier tour"
-                ],
-                "limitations": "La notice ne publie pas les bases exprimées propres à chaque hypothèse dans les tableaux de résultats ; expressed_base reste non renseigné. Les résultats du second tour ne sont pas mélangés à l'historique du premier tour."
-              },
-              {
                 "id": "cluster17-presidentielle-2026-08-31",
                 "name": "Cluster17 — Sondage sur l’élection présidentielle de 2027, août 2026",
                 "provider": "Cluster17",
@@ -800,28 +756,6 @@ jobs:
                   "hypothèse de premier tour"
                 ],
                 "limitations": "Les bases brutes exprimées (1 207 et 1 209) et les effectifs utiles après pondération (1 032 et 1 052) ne sont pas interchangeables ; les deux mesures sont conservées distinctement."
-              },
-              {
-                "id": "toluna-presidentielle-2026-11-09",
-                "name": "Toluna Harris Interactive — intentions de vote présidentielle, novembre 2026",
-                "provider": "Toluna Harris Interactive pour M6 et RTL",
-                "dataset": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
-                "data": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
-                "notice": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
-                "publication_date": "2026-11-09",
-                "publication_date_status": "Date de publication de la notice officielle",
-                "retrieved_at": null,
-                "last_updated_at": "2026-11-09",
-                "freshness_policy": "Archive historique, conservée comme référence",
-                "freshness_status": "Cinq hypothèses de premier tour intégrées ; 55 résultats, bases exprimées et marges globales conservées",
-                "license": "Données factuelles extraites d’une notice publique ; attribution à l’institut et à la Commission des sondages",
-                "attribution": "Toluna Harris Interactive pour M6 et RTL ; notice déposée à la Commission des sondages",
-                "scope": "Cinq hypothèses distinctes de premier tour ; 55 résultats numériques. Les duels de second tour et les questions contextuelles sont exclus.",
-                "evidence_types": [
-                  "sondage historique",
-                  "hypothèse de premier tour"
-                ],
-                "limitations": "Bases exprimées propres à chaque hypothèse : 1 370, 1 367, 1 351, 1 339 et 1 336. La notice annonce une marge globale de ±1,4 à ±2,9 points selon le score, sans marge individuelle par candidat."
               },
               {
                 "id": "verian-presidentielle-2026-07-10",
