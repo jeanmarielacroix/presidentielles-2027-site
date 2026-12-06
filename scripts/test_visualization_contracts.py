@@ -142,6 +142,11 @@ else:
         r"color=candidateColor\(r\.candidate\).*?const color=candidateColor\(s\.candidate\)",
     )
     require(
+        "barres du classement : remplissage et contour utilisent la couleur du candidat",
+        r"color=candidateColor\(r\.candidate\).*?fill=\"\x27\+color\+\x27\" stroke=\"\x27\+color\+\x27\"",
+    )
+
+    require(
         "historique Kalman : hauteur accrue pour séparer les courbes",
         r"w=960,h=620,left=78,right=30,top=34,bottom=82,plotH=h-top-bottom",
     )
