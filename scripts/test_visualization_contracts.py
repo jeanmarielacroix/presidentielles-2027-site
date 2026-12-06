@@ -75,7 +75,15 @@ else:
     )
     require(
         "historique des sondages : sélection des cinq premières séries",
-        r"topFiveNames=sortCandidates\(\(POLL\.results\|\|\[\]\)\.map\(r=>r\[0\]\)\).*?slice\(0,5\).*?topFiveNames\.map\(name=>series\.find\(s=>candidateKey\(s\.candidate\)===candidateKey\(name\)\)\)",
+        r"topFourNames=sortCandidates\(\(POLL\.results\|\|\[\]\)\.map\(r=>r\[0\]\)\).*?slice\(0,4\).*?topFiveNames=\[\.\.\.topFourNames.*?lisnardName",
+    )
+    require(
+        "Kalman : David Lisnard ajouté depuis les observations Cluster17",
+        r"lisnardRows=.*?institute===\"Cluster17\".*?POLL\.series\.push\(\{candidate:\"David Lisnard\"",
+    )
+    require(
+        "intentions de vote : couleurs individuelles identiques au Kalman",
+        r"fill=\"\'+candidateColor\(d\[0\]\)\+\'\"",
     )
     require(
         "horodatage : manifeste de génération affiché dans la page",
