@@ -203,8 +203,10 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 .budget-smb-kpi{padding:13px;border:1px solid var(--line);border-radius:12px;background:var(--panel,rgba(120,140,170,.07))}
 .budget-smb-kpi strong{display:block;font-size:1.35rem;font-variant-numeric:tabular-nums}
 .budget-smb-kpi span{display:block;color:var(--muted);font-size:12px;margin-top:4px}
-.budget-smb-chart-wrap{width:100%;overflow-x:auto;margin:8px 0 18px}
-.budget-smb-chart-wrap svg{width:100%;min-width:540px;height:auto;display:block}
+.budget-smb-chart-wrap{width:100%;max-width:100%;overflow:hidden;margin:8px 0 18px}
+.budget-smb-chart-wrap svg{width:100%;min-width:0;height:auto;display:block;max-height:none}
+.budget-smb-subgrid>div{min-width:0;overflow:hidden}
+.budget-smb-subgrid svg{width:100%;min-width:0;height:auto;display:block}
 .budget-smb-subgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
 .budget-smb-subgrid>div{min-width:0;border-top:1px solid var(--line);padding-top:14px}
 .budget-smb-subgrid h3{font-size:1rem;margin:0 0 8px}
@@ -261,7 +263,7 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 :root[data-theme="light"] .toc-index{background:#e4f3f1;border-color:#9fc8c4;color:#17645e}
 :root[data-theme="light"] .toc-link-copy small{color:#5d7084}
 :root[data-theme="light"] .toc-total{background:#d9eeeb;color:#17645e!important;border-color:#9fc8c4}
-#budgetSmbCompare{min-width:900px;height:auto}#budgetSmbMonthly{min-width:1000px;height:auto}.budget-smb-monthly .budget-smb-chart-wrap{margin-top:20px;margin-bottom:28px}.budget-smb-monthly #budgetSmbMonthly .budget-smb-axis{font-size:11px}.budget-smb-subgrid>div{min-width:0;overflow-x:auto}.budget-smb-subgrid svg{min-width:700px}.budget-smb-subgrid .expense-controls{position:relative;z-index:1}.budget-smb-chart-wrap{scrollbar-gutter:stable}
+#budgetSmbCompare,#budgetSmbMonthly{width:100%;min-width:0;height:auto;display:block}.budget-smb-monthly .budget-smb-chart-wrap{margin-top:14px;margin-bottom:20px}.budget-smb-monthly #budgetSmbMonthly .budget-smb-axis{font-size:11px}.budget-smb-subgrid>div{min-width:0;overflow:hidden}.budget-smb-subgrid svg{width:100%;min-width:0;height:auto;display:block}.budget-smb-subgrid .expense-controls{position:relative;z-index:1}.budget-smb-chart-wrap{scrollbar-gutter:auto}
 </style></head>
 <body><header><div class="brand">OBSERVATOIRE <span>2027</span></div><div class="header-actions"><nav><a href="#candidats">Candidats</a><a href="#comparateur">Programmes</a><a href="#sondages">Sondages</a><a href="#declarations">Émissions</a><a href="#methode">Méthodologie</a><a href="#sources">Sources</a></nav><label class="theme-control" for="themePreference"><span>Thème</span><select id="themePreference" aria-label="Choisir le thème d’affichage"><option value="auto">Automatique</option><option value="light">Jour</option><option value="dark">Nuit</option></select></label></div></header>
 <main class="wrap"><section class="hero"><div class="eyebrow">Élection présidentielle française · 2027</div><h1>Comparer les propositions.<br><span style="color:var(--accent)">Comprendre les sources.</span></h1><p>Un observatoire documentaire indépendant : les programmes écrits sont séparés des déclarations en émissions, et les intentions de vote sont présentées avec leur méthodologie et leurs marges d'incertitude.</p><div class="meta"><span class="pill" id="updated">Sondage IFOP publié le 1er décembre 2026</span><span class="pill" id="pageGenerated">Page générée : chargement…</span><span class="pill">Mise à jour automatisée chaque semaine</span><span class="pill">Aucun classement ni recommandation de vote</span></div></section>
