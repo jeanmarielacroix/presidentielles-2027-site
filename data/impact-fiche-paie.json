@@ -1,0 +1,22 @@
+{
+  "updated_at": "2026-12-06",
+  "methodology": "Inventaire prudent des propositions explicitement documentées concernant le salaire net, les cotisations et l'impôt. Une donnée absente signifie « À définir », jamais absence de proposition. Les effets patronaux sont séparés du salaire net.",
+  "salary_simulation": {
+    "default_gross_monthly_eur": 2500,
+    "indicative_net_ratio": 0.78,
+    "indicative_net_ratio_note": "Hypothèse pédagogique simplifiée uniquement ; ce ratio ne constitue pas un calcul de paie personnalisé."
+  },
+  "items": [
+    {
+      "candidate": "Éric Zemmour",
+      "measure": "Suppression de la CSG sur les revenus d’activité",
+      "category": "CSG",
+      "claimed_net_gain_percent": 10,
+      "attribution": "Proposition formulée par Sarah Knafo et présentée comme base programmatique potentielle ; adoption individuelle par Éric Zemmour non confirmée par la source.",
+      "claim_note": "Gain d’environ 10 % de salaire net avancé par Sarah Knafo ; estimation revendiquée, non évaluée indépendamment.",
+      "source_name": "Le JDD — entretien avec Sarah Knafo, 29 août 2026",
+      "source_url": "https://www.lejdd.fr/politique/exclusif-le-casse-du-siecle-sarah-knafo-fait-le-proces-de-letat-depensier-182118"
+    }
+  ],
+  "default_status": "À définir"
+}
