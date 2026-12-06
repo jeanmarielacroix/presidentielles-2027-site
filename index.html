@@ -51,7 +51,7 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
  .kiviat-controls{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.kiviat-controls label{display:grid;gap:5px;color:var(--muted);font-size:11px}.kiviat-controls select{min-width:190px}.kiviat-wrap{overflow-x:auto}.kiviat{display:block;width:100%;min-width:620px;height:auto}.kiviat-legend{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0;color:var(--muted);font-size:12px}.kiviat-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}.expense-chart{display:block;width:100%;height:auto;min-width:620px}.expense-wrap{overflow-x:auto}.expense-key{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:11px;margin:10px 0}.expense-key span:before{content:"";display:inline-block;width:16px;height:3px;background:var(--accent);vertical-align:middle;margin-right:6px}.expense-controls{display:flex;gap:12px;align-items:end;flex-wrap:wrap;margin:14px 0}.expense-controls label{display:grid;gap:5px;color:var(--muted);font-size:11px}
 .oral-summary{color:var(--accent);font-size:13px;font-weight:700;margin:12px 0}.oral-toolbar select{min-width:170px}.oral-entry{border:1px solid var(--line);border-radius:11px;padding:14px;background:#ffffff06}.oral-entry-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}.oral-entry-head strong{font-size:14px}.oral-entry-meta{font-size:11px;color:var(--muted);margin:5px 0 9px}.oral-entry p{margin:8px 0;color:#dce6f2;white-space:pre-line}.oral-entry .oral-themes{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.oral-entry .oral-themes span{font-size:10px;color:#c4d4e6;background:#20344c;border:1px solid #3b526c;padding:3px 7px;border-radius:20px}
 /* Sections repliables */
-.card{position:relative;padding-right:20px}.section-toggle{float:right;margin:0 0 8px 12px;padding:6px 10px;background:var(--panel2);color:var(--muted);border:1px solid var(--line);border-radius:8px;font-size:11px;font-weight:650}.section-toggle:hover{color:var(--text);border-color:var(--accent)}.card.is-collapsed>.section-content{display:none!important}.card.is-collapsed>.section-toggle{margin-bottom:0}
+.card{position:relative;padding-right:20px}.toc-global-controls{display:flex;align-items:center;justify-content:flex-end;gap:9px;flex-wrap:wrap;margin:12px 0 16px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}.toc-global-controls span{margin-right:auto;color:var(--muted);font-size:12px;font-weight:700}.toc-global-controls button{padding:8px 13px;border:1px solid var(--line);border-radius:9px;background:var(--panel2);color:var(--text);font-size:12px;font-weight:750;cursor:pointer}.toc-global-controls button:hover,.toc-global-controls button:focus-visible{border-color:var(--accent);outline:2px solid transparent}.section-toggle{float:right;margin:0 0 8px 12px;padding:6px 10px;background:var(--panel2);color:var(--muted);border:1px solid var(--line);border-radius:8px;font-size:11px;font-weight:650}.section-toggle:hover{color:var(--text);border-color:var(--accent)}.card.is-collapsed>.section-content{display:none!important}.card.is-collapsed>.section-toggle{margin-bottom:0}
 
 .treemap-wrap{width:100%;overflow:auto;margin:12px 0}.treemap-wrap svg{display:block;width:100%;min-width:680px;height:auto;min-height:300px}.treemap-tile{stroke:#0b1220;stroke-width:3;cursor:pointer}.treemap-tile:focus{stroke:#fff;stroke-width:5;outline:none}.treemap-label{pointer-events:none;fill:#071522;font-weight:800}.treemap-sub{pointer-events:none;fill:#102337;font-weight:650}.treemap-panel .expense-controls select{min-width:210px}
 
@@ -230,7 +230,7 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 .toc-link-copy strong{font-size:11.5px}
 @media(max-width:620px){.toc-heading{align-items:flex-start}.toc-heading strong{font-size:22px}}
 .site-toc{padding:22px;background:linear-gradient(145deg,#172b43 0%,#101b2c 72%);border-color:#3a5674;border-radius:18px;box-shadow:0 16px 38px #02081455}
-.site-toc-layout{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:22px;align-items:stretch}
+.site-toc-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,360px);gap:22px;align-items:stretch}
 .toc-main{min-width:0}
 .toc-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:0 0 16px}
 .toc-heading>div{display:grid;gap:3px}
@@ -252,9 +252,9 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 .toc-elysee figcaption{font-size:10px}
 .toc-legal-links{display:grid;grid-template-columns:1fr;gap:7px}
 .toc-legal-links a{justify-content:flex-start;padding:8px 10px;font-size:10px;line-height:1.35}
-@media(max-width:1080px){.site-toc-layout{grid-template-columns:minmax(0,1fr) 210px;gap:14px}.toc-links{grid-template-columns:repeat(2,minmax(0,1fr))}.toc-elysee{min-height:340px}}
+@media(max-width:1080px){.site-toc-layout{grid-template-columns:minmax(0,1fr) minmax(270px,300px);gap:14px}.toc-links{grid-template-columns:repeat(2,minmax(0,1fr))}.toc-elysee{min-height:340px}}
 @media(max-width:820px){.site-toc-layout{grid-template-columns:1fr}.toc-visual{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,.8fr);align-items:stretch}.toc-elysee{min-height:160px}.toc-legal-links{align-content:center}.toc-links{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:620px){.site-toc{padding:15px}.toc-links{grid-template-columns:1fr}.toc-group{padding:10px}.toc-group a{padding:9px}.toc-visual{grid-template-columns:1fr}.toc-elysee{min-height:190px;height:190px}.toc-legal-links{grid-template-columns:1fr}.toc-heading strong{font-size:20px}.toc-total{font-size:9px!important;padding:6px 8px}}
+@media(max-width:620px){.toc-global-controls{justify-content:stretch}.toc-global-controls span{flex-basis:100%}.toc-global-controls button{flex:1}.site-toc{padding:15px}.toc-links{grid-template-columns:1fr}.toc-group{padding:10px}.toc-group a{padding:9px}.toc-visual{grid-template-columns:1fr}.toc-elysee{min-height:190px;height:190px}.toc-legal-links{grid-template-columns:1fr}.toc-heading strong{font-size:20px}.toc-total{font-size:9px!important;padding:6px 8px}}
 :root[data-theme="light"] .site-toc{background:linear-gradient(145deg,#edf4fa,#e5edf5);border-color:#c3d1df}
 :root[data-theme="light"] .toc-group{background:#ffffffb8;border-color:#cbd7e3}
 :root[data-theme="light"] .toc-group-title{color:#405a74;border-color:#d6e0e9}
@@ -298,6 +298,7 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
  </div>
  <div class="toc-visual"><figure class="toc-elysee"><img src="https://static.dw.com/image/15695546_605.jpg" alt="Cour d’honneur du palais de l’Élysée avec le tapis rouge menant au perron et le drapeau français" loading="lazy"><figcaption>Tapis rouge dans la cour d’honneur · Photo <a href="https://www.dw.com/pt-br/o-que-%C3%A9-o-tratado-do-eliseu-que-completa-60-anos/a-16536850" target="_blank" rel="noopener">Deutsche Welle</a></figcaption></figure><div class="toc-legal-links" aria-label="Textes fondateurs"><a href="https://www.elysee.fr/la-presidence/la-marseillaise-de-rouget-de-lisle.md" target="_blank" rel="noopener">♫ Paroles de La Marseillaise</a><a href="https://www.legifrance.gouv.fr/contenu/menu/droit-national-en-vigueur/constitution/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789" target="_blank" rel="noopener">⚖ Déclaration des droits de l’homme et du citoyen (1789)</a></div></div>
 </div></nav>
+<div class="toc-global-controls" role="group" aria-label="Commandes globales des sections"><span>Affichage des cartes</span><button type="button" id="collapseAllSections">Tout réduire</button><button type="button" id="expandAllSections">Tout développer</button></div>
 <section class="grid">
 <div class="card span8" id="lecture-rapide"><div class="eyebrow">Lecture rapide</div><h2>Un suivi factuel, candidat par candidat</h2><p class="sub">Les absences de proposition sont signalées comme telles : elles ne sont jamais interprétées comme une position.</p><div class="grid"><div class="span4"><div class="metric" id="candidateCount">—</div><div class="metric-label">Candidats suivis</div></div><div class="span4"><div class="metric" id="measureCount">—</div><div class="metric-label">Propositions documentées</div></div><div class="span4"><div class="metric" id="themeCount">15</div><div class="metric-label">Thèmes de comparaison</div></div></div>
 <section class="quick-themes" aria-labelledby="quickThemesTitle">
@@ -949,6 +950,22 @@ renderSourceFreshness();
     button.setAttribute('aria-label',(collapsed?'Développer':'Réduire')+' la section '+heading.textContent.trim());
    });
   });
+  function setAllSections(collapsed){
+   document.querySelectorAll('main .card').forEach(function(card){
+    var button=card.querySelector(':scope > .section-toggle');
+    if(!button)return;
+    card.classList.toggle('is-collapsed',collapsed);
+    var heading=card.querySelector(':scope > h2, :scope > .statrow h2');
+    var label=heading?heading.textContent.trim():'section';
+    button.textContent=collapsed?'Développer':'Réduire';
+    button.setAttribute('aria-expanded',String(!collapsed));
+    button.setAttribute('aria-label',(collapsed?'Développer':'Réduire')+' la section '+label);
+   });
+  }
+  var collapseAll=document.getElementById('collapseAllSections');
+  var expandAll=document.getElementById('expandAllSections');
+  if(collapseAll)collapseAll.addEventListener('click',function(){setAllSections(true);});
+  if(expandAll)expandAll.addEventListener('click',function(){setAllSections(false);});
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',addSectionControls);else addSectionControls();
 })();
