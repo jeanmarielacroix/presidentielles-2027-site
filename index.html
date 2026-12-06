@@ -211,7 +211,7 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 </div></div>
 <div class="card span12" id="candidats"><div class="eyebrow">Suivi des candidatures</div><div class="statrow"><div><h2>Candidats déclarés</h2><p class="sub">Seules les candidatures déclarées et non retirées sont affichées. Les candidatures sous réserve ou pressenties sont exclues.</p></div><span class="pill">Tri : score IFOP décroissant</span></div><div id="candidateCards" class="candidate-grid"><div class="loading">Chargement des fiches candidats…</div></div><p class="candidate-note" id="candidateDataNote">Les intentions de vote sont des estimations issues d’un sondage daté, pas des résultats électoraux. Une candidature déclarée n’est pas une candidature officiellement validée par le Conseil constitutionnel. Les dates de retrait non établies restent non renseignées.</p><span class="source" id="candidateDataSource"></span></div><div class="card span12" id="fiche-paie">
 <div class="eyebrow">Pouvoir d’achat · simulation personnalisable</div><h2>Impact des propositions sur la fiche de paie</h2>
-<p class="sub">Comparez les mesures documentées à partir d’un salaire brut mensuel. Les estimations ne remplacent pas un calcul de paie individualisé.</p>
+<p class="sub">Comparez les mesures documentées pour les cinq candidats les mieux placés dans la dernière vague d’intentions de vote. La sélection suit automatiquement le scénario choisi dans le baromètre. Les estimations ne remplacent pas un calcul de paie individualisé.</p><p class="source" id="payrollRankingNote">Classement des cinq premiers candidats en cours de chargement…</p>
 <div class="payroll-controls"><label for="payrollCandidate">Candidat</label><select id="payrollCandidate"></select><label for="payrollGross">Salaire brut mensuel (€)</label><input id="payrollGross" type="number" min="500" max="30000" step="50" value="2500" inputmode="decimal"></div>
 <div id="payrollSummary" class="payroll-summary" aria-live="polite"></div><div class="tablewrap"><table class="payroll-table"><thead><tr><th>Levier</th><th>Effet sur la fiche de paie</th><th>État des propositions</th></tr></thead><tbody id="payrollRows"></tbody></table></div>
 <div class="payroll-footnotes" id="payrollNotes"></div><p class="source" id="payrollSource"></p></div><div class="card span12" id="comparateur"><div class="eyebrow">Comparateur thématique</div><h2>Matrice des propositions</h2><p class="sub">Filtrez un thème ou recherchez un candidat. Chaque proposition renvoie à sa source ; les statuts restent visibles.</p><div class="proposal-compare" style="border-top:1px solid var(--line);margin:18px 0;padding-top:18px">
@@ -859,25 +859,44 @@ renderSourceFreshness();
 })();
 </script><script>
 (function(){
-const names=["Nathalie Arthaud","Jean-Luc Mélenchon","Fabien Roussel","Marine Tondelier","Raphaël Glucksmann","Gabriel Attal","Édouard Philippe","Dominique de Villepin","Bruno Retailleau","David Lisnard","Nicolas Dupont-Aignan","Marine Le Pen","Éric Zemmour","Natacha Polony","Teddy Riner"];
-const $=id=>document.getElementById(id),select=$("payrollCandidate"),gross=$("payrollGross");
-if(!select||!gross)return;
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const euro=v=>Number(v).toLocaleString("fr-FR",{style:"currency",currency:"EUR",maximumFractionDigits:0});
-select.innerHTML=names.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join("");select.value="Éric Zemmour";
-fetch("data/impact-fiche-paie.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(model=>{
-function render(){
-const candidate=select.value,amount=Number(gross.value),valid=Number.isFinite(amount)&&amount>=500&&amount<=30000,measure=(model.items||[]).find(x=>x.candidate===candidate);
-if(!valid){$("payrollSummary").innerHTML='<div class="payroll-kpi"><strong>Valeur invalide</strong><span>Saisissez un salaire brut mensuel entre 500 € et 30 000 €.</span></div>';$("payrollRows").innerHTML="";return;}
-const known=!!measure,tag=k=>'<span class="payroll-status'+(k?' known':'')+'">'+(k?'Proposition documentée':'À définir')+'</span>';
-const lines=[["Cotisations salariales","Aucune baisse ou suppression chiffrée et sourcée identifiée.",false],["CSG / CRDS",known?measure.measure+" ; "+measure.claim_note:"Aucune mesure chiffrée et sourcée identifiée.",known],["Cotisations patronales","Allègement éventuel non documenté. Il réduit le coût employeur et n’augmente pas mécaniquement le net du salarié.",false],["Impôt sur le revenu / prélèvement à la source","Impact non calculable sans barème proposé, taux de prélèvement et situation du foyer fiscal.",false]];
-$("payrollRows").innerHTML=lines.map(x=>'<tr><td><strong>'+esc(x[0])+'</strong></td><td>'+esc(x[1])+'</td><td>'+tag(x[2])+'</td></tr>').join("");
-const ratio=Number(model.salary_simulation.indicative_net_ratio)||.78,net=amount*ratio;
-$("payrollSummary").innerHTML='<div class="payroll-kpi"><strong>'+euro(amount)+'</strong><span>Salaire brut mensuel saisi</span></div><div class="payroll-kpi"><strong>'+euro(net)+'</strong><span>Net avant impôt indicatif (hypothèse simplifiée de '+Math.round(ratio*100)+' %, non personnalisé)</span></div><div class="payroll-kpi"><strong>'+(known?'≈ +'+measure.claimed_net_gain_percent+' %':'À définir')+'</strong><span>'+(known?'Gain de net revendiqué dans la source, non vérifié indépendamment':'Aucun gain chiffré vérifiable dans le corpus')+'</span></div>';
-$("payrollNotes").innerHTML='<strong>Lecture :</strong> le net indicatif est un repère pédagogique, pas un calcul de paie. Les cotisations réelles varient selon le statut, la convention collective, les éléments de rémunération et les exonérations. Le pourcentage annoncé est attribué à sa source ; aucun montant en euros n’est extrapolé. Les allègements patronaux ne sont pas assimilés à une hausse du salaire net. « À définir » ne signifie pas absence de proposition.';
-$("payrollSource").innerHTML=known?esc(measure.attribution)+' <a href="'+esc(measure.source_url)+'" target="_blank" rel="noopener">'+esc(measure.source_name)+' ↗</a>':'Aucune proposition chiffrée sur la fiche de paie n’est actuellement documentée pour ce candidat dans le corpus consulté.';
-}
-select.addEventListener("change",render);gross.addEventListener("input",render);render();
-}).catch(e=>{$("payrollSummary").textContent="Jeu de données indisponible : "+e.message;});
+ const $=id=>document.getElementById(id),select=$("payrollCandidate"),gross=$("payrollGross"),scenarioSelect=$("pollScenarioSelect");
+ if(!select||!gross)return;
+ const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+ const euro=v=>Number(v).toLocaleString("fr-FR",{style:"currency",currency:"EUR",maximumFractionDigits:0});
+ Promise.all([
+  fetch("data/impact-fiche-paie.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Données de fiche de paie indisponibles");return r.json()}),
+  fetch("data/polls-presitrack.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Classement des intentions de vote indisponible");return r.json()})
+ ]).then(([model,polls])=>{
+  function getTopFive(){
+   const scenarioId=scenarioSelect?.value||polls.default_scenario;
+   const scenario=(polls.scenarios||[]).find(s=>s.id===scenarioId)||(polls.scenarios||[]).find(s=>s.id===polls.default_scenario);
+   if(!scenario||!Array.isArray(scenario.results))throw Error("Aucun classement exploitable pour ce scénario");
+   const leaders=scenario.results.filter(x=>x&&x.candidate&&Number.isFinite(Number(x.value))).sort((a,b)=>Number(b.value)-Number(a.value)).slice(0,5);
+   return {scenario,leaders};
+  }
+  function render(){
+   const candidate=select.value,amount=Number(gross.value),valid=Number.isFinite(amount)&&amount>=500&&amount<=30000,measure=(model.items||[]).find(x=>x.candidate===candidate);
+   if(!valid){$("payrollSummary").innerHTML='<div class="payroll-kpi"><strong>Valeur invalide</strong><span>Saisissez un salaire brut mensuel entre 500 € et 30 000 €.</span></div>';$("payrollRows").innerHTML="";return;}
+   const known=!!measure,tag=k=>'<span class="payroll-status'+(k?' known':'')+'">'+(k?'Proposition documentée':'À définir')+'</span>';
+   const lines=[["Cotisations salariales","Aucune baisse ou suppression chiffrée et sourcée identifiée.",false],["CSG / CRDS",known?measure.measure+" ; "+measure.claim_note:"Aucune mesure chiffrée et sourcée identifiée.",known],["Cotisations patronales","Allègement éventuel non documenté. Il réduit le coût employeur et n’augmente pas mécaniquement le net du salarié.",false],["Impôt sur le revenu / prélèvement à la source","Impact non calculable sans barème proposé, taux de prélèvement et situation du foyer fiscal.",false]];
+   $("payrollRows").innerHTML=lines.map(x=>'<tr><td><strong>'+esc(x[0])+'</strong></td><td>'+esc(x[1])+'</td><td>'+tag(x[2])+'</td></tr>').join("");
+   const ratio=Number(model.salary_simulation.indicative_net_ratio)||.78,net=amount*ratio;
+   $("payrollSummary").innerHTML='<div class="payroll-kpi"><strong>'+euro(amount)+'</strong><span>Salaire brut mensuel saisi</span></div><div class="payroll-kpi"><strong>'+euro(net)+'</strong><span>Net avant impôt indicatif (hypothèse simplifiée de '+Math.round(ratio*100)+' %, non personnalisé)</span></div><div class="payroll-kpi"><strong>'+(known?'≈ +'+measure.claimed_net_gain_percent+' %':'À définir')+'</strong><span>'+(known?'Gain de net revendiqué dans la source, non vérifié indépendamment':'Aucun gain chiffré vérifiable dans le corpus')+'</span></div>';
+   $("payrollNotes").innerHTML='<strong>Lecture :</strong> le net indicatif est un repère pédagogique, pas un calcul de paie. Les cotisations réelles varient selon le statut, la convention collective, les éléments de rémunération et les exonérations. Le pourcentage annoncé est attribué à sa source ; aucun montant en euros n’est extrapolé. Les allègements patronaux ne sont pas assimilés à une hausse du salaire net. « À définir » ne signifie pas absence de proposition.';
+   $("payrollSource").innerHTML=known?esc(measure.attribution)+' <a href="'+esc(measure.source_url)+'" target="_blank" rel="noopener">'+esc(measure.source_name)+' ↗</a>':'Aucune proposition chiffrée sur la fiche de paie n’est actuellement documentée pour ce candidat dans le corpus consulté.';
+  }
+  function updateCandidateScope(){
+   const current=select.value,{scenario,leaders}=getTopFive();
+   if(!leaders.length)throw Error("Le scénario ne contient aucun résultat candidat exploitable");
+   select.innerHTML=leaders.map(x=>'<option value="'+esc(x.candidate)+'">'+esc(x.candidate)+' · '+esc(String(x.value).replace(".",","))+' %</option>').join("");
+   select.value=leaders.some(x=>x.candidate===current)?current:leaders[0].candidate;
+   const note=$("payrollRankingNote");
+   if(note)note.innerHTML='Cinq candidats affichés selon les scores de la dernière vague PrésiTrack ('+esc(polls.barometer||"sondage")+', vague '+esc(String(polls.wave||""))+' · '+esc(scenario.label)+'). Classement décroissant ; il suit le scénario sélectionné dans la carte des intentions de vote. <a href="'+esc(polls.source_url)+'" target="_blank" rel="noopener">Source du sondage ↗</a>.';
+   render();
+  }
+  select.addEventListener("change",render);gross.addEventListener("input",render);
+  if(scenarioSelect)scenarioSelect.addEventListener("change",updateCandidateScope);
+  updateCandidateScope();
+ }).catch(e=>{$("payrollSummary").textContent="Jeu de données indisponible : "+e.message;$("payrollRows").innerHTML="";select.innerHTML="";});
 })();
 </script></body></html>
