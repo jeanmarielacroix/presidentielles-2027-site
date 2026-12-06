@@ -202,16 +202,16 @@ else:
         r"extractAnnualSpend\(r\.proposal\)",
     )
     require(
-        "treemap : filtre des candidatures déclarées",
-        r"window\.drawBudgetTreemap=function\(\).*?declaredCandidates.*?return;",
+        "treemap : répartition budgétaire par candidat",
+        r"data/treemap-repartition-candidats\.json",
     )
     require(
-        "treemap : surfaces triées par montant décroissant",
-        r"data\.sort\(\(a,b\)=>b\.value-a\.value\)",
+        "treemap : rubriques sans donnée affichées À définir",
+        r"À définir",
     )
     require(
-        "treemap : extraction des montants annualisés",
-        r"const vals=window\.extractAnnualSpend\(r\.proposal\)",
+        "treemap : pourcentage rapporté au budget total du candidat",
+        r"part de chaque rubrique dans le budget total du candidat",
     )
 
     # Financial pie charts must retain distinct green and red palettes and
