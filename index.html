@@ -292,11 +292,11 @@ function drawPoll(){
   filtered.forEach(p=>{out+='<circle cx="'+x(p.date)+'" cy="'+y(p.value)+'" r="2.8" fill="#fff" stroke="'+color+'" stroke-width="1.5"><title>Kalman : '+p.value.toFixed(1)+' %</title></circle>';});
  });
  // Dernière vague PrésiTrack : marqueurs en losange, indépendants du filtre Ipsos.
- const pt=POLL.presitrack,ptScenario=pt&&pt.scenarios&&pt.scenarios.find(s=>s.id===POLL.latestScenarioId);
- if(pt&&ptScenario){
-  ptScenario.results.forEach(p=>{
-   const cx=x(pt.date),cy=y(p.value),r=6;
-   out+='<polygon points="'+cx+','+(cy-r)+' '+(cx+r)+','+cy+' '+cx+','+(cy+r)+' '+(cx-r)+','+cy+'" fill="#f3c969" stroke="#101827" stroke-width="1.5"><title>'+esc(p.candidate)+' · PrésiTrack vague '+pt.wave+' · '+fmt(pt.date)+' : '+p.value+' % · '+esc(ptScenario.label)+' · terrain du 9 au 10 novembre 2026 · base '+pt.sample_size+' inscrits · marge globale '+pt.uncertainty.min.toFixed(1).replace(".",",")+' à '+pt.uncertainty.max.toFixed(1).replace(".",",")+' points · comparaison indépendante, non intégrée au filtre de Kalman</title></polygon>';
+ const markerPt=POLL.presitrack,markerScenario=markerPt&&markerPt.scenarios&&markerPt.scenarios.find(s=>s.id===POLL.latestScenarioId);
+ if(markerPt&&markerScenario){
+  markerScenario.results.forEach(p=>{
+   const cx=x(markerPt.date),cy=y(p.value),r=6;
+   out+='<polygon points="'+cx+','+(cy-r)+' '+(cx+r)+','+cy+' '+cx+','+(cy+r)+' '+(cx-r)+','+cy+'" fill="#f3c969" stroke="#101827" stroke-width="1.5"><title>'+esc(p.candidate)+' · PrésiTrack vague '+markerPt.wave+' · '+fmt(markerPt.date)+' : '+p.value+' % · '+esc(markerScenario.label)+' · terrain du 9 au 10 novembre 2026 · base '+markerPt.sample_size+' inscrits · marge globale '+markerPt.uncertainty.min.toFixed(1).replace(".",",")+' à '+markerPt.uncertainty.max.toFixed(1).replace(".",",")+' points · comparaison indépendante, non intégrée au filtre de Kalman</title></polygon>';
   });
  }
  // Échéances électorales publiées : repères calendaires, pas des chocs géopolitiques.
