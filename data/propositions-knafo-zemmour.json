@@ -1,0 +1,78 @@
+{
+  "updated_at": "2026-12-06",
+  "candidate_attribution": "Éric Zemmour — propositions formulées par Sarah Knafo et présentées comme base programmatique potentielle de sa campagne ; elles ne sont pas toutes confirmées individuellement par Zemmour.",
+  "items": [
+    {
+      "candidate": "Éric Zemmour",
+      "theme": "Pouvoir d'achat et travail",
+      "titre": "Supprimer la CSG sur les revenus d’activité",
+      "texte": "Sarah Knafo propose la suppression de la CSG sur les revenus du travail. Elle avance un gain d’environ 10 % de salaire net pour les actifs ; ce chiffrage est une estimation présentée par elle et non une évaluation indépendante.",
+      "source_url": "https://www.lejdd.fr/politique/exclusif-le-casse-du-siecle-sarah-knafo-fait-le-proces-de-letat-depensier-182118",
+      "source_name": "Le JDD — entretien avec Sarah Knafo, 29 août 2026",
+      "reference": "Le Casse du siècle — proposition présentée dans l’entretien",
+      "type_source": "proposition_ecrite",
+      "parti": "Reconquête !",
+      "annee_programme": "2027"
+    },
+    {
+      "candidate": "Éric Zemmour",
+      "theme": "Budget, dette et fiscalité",
+      "titre": "Abolir les droits de succession",
+      "texte": "Sarah Knafo défend la suppression totale des droits de succession, au nom de la transmission du patrimoine familial. Proposition formulée par Knafo ; son adoption personnelle par Zemmour n’est pas établie par cette source.",
+      "source_url": "https://www.lejdd.fr/politique/exclusif-le-casse-du-siecle-sarah-knafo-fait-le-proces-de-letat-depensier-182118",
+      "source_name": "Le JDD — entretien avec Sarah Knafo, 29 août 2026",
+      "reference": "Passage sur les droits de succession",
+      "type_source": "proposition_ecrite",
+      "parti": "Reconquête !",
+      "annee_programme": "2027"
+    },
+    {
+      "candidate": "Éric Zemmour",
+      "theme": "Budget, dette et fiscalité",
+      "titre": "Réduire les dépenses publiques de 130 milliards d’euros par an",
+      "texte": "Le manifeste de Sarah Knafo annonce 130 milliards d’euros d’économies annuelles, ligne par ligne, et une baisse simultanée des dépenses et des impôts. Le montant est un objectif revendiqué par l’autrice, pas un chiffrage validé par une contre-expertise indépendante.",
+      "source_url": "https://www.lejdd.fr/politique/exclusif-le-casse-du-siecle-sarah-knafo-fait-le-proces-de-letat-depensier-182118",
+      "source_name": "Le JDD — entretien avec Sarah Knafo, 29 août 2026",
+      "reference": "Quinze résolutions et plan d’économies",
+      "type_source": "proposition_ecrite",
+      "parti": "Reconquête !",
+      "annee_programme": "2027"
+    },
+    {
+      "candidate": "Éric Zemmour",
+      "theme": "Institutions et démocratie",
+      "titre": "Soumettre le plan d’économies à référendum dans les six premiers mois",
+      "texte": "Sarah Knafo propose de faire approuver directement par référendum le plan de réduction des dépenses dès les six premiers mois du mandat.",
+      "source_url": "https://www.lejdd.fr/politique/exclusif-le-casse-du-siecle-sarah-knafo-fait-le-proces-de-letat-depensier-182118",
+      "source_name": "Le JDD — entretien avec Sarah Knafo, 29 août 2026",
+      "reference": "Méthode de mise en œuvre du plan",
+      "type_source": "proposition_ecrite",
+      "parti": "Reconquête !",
+      "annee_programme": "2027"
+    },
+    {
+      "candidate": "Éric Zemmour",
+      "theme": "Institutions et démocratie",
+      "titre": "Nommer 70 responsables administratifs avec des objectifs chiffrés",
+      "texte": "Sarah Knafo propose de nommer dès le premier conseil des ministres 70 responsables, avec une lettre de mission chiffrée et une évaluation annuelle de leurs résultats.",
+      "source_url": "https://www.lejdd.fr/politique/exclusif-le-casse-du-siecle-sarah-knafo-fait-le-proces-de-letat-depensier-182118",
+      "source_name": "Le JDD — entretien avec Sarah Knafo, 29 août 2026",
+      "reference": "Organisation et pilotage de l’administration",
+      "type_source": "proposition_ecrite",
+      "parti": "Reconquête !",
+      "annee_programme": "2027"
+    },
+    {
+      "candidate": "Éric Zemmour",
+      "theme": "Immigration",
+      "titre": "Défendre une politique d’« immigration négative » et de remigration",
+      "texte": "Sarah Knafo reprend le thème de la remigration et l’objectif d’une immigration négative dans la stratégie politique qu’elle défend aux côtés d’Éric Zemmour. Cette ligne est décrite par Le Monde ; les modalités juridiques et opérationnelles doivent être vérifiées dans les propositions détaillées du mouvement.",
+      "source_url": "https://www.lemonde.fr/politique/article/2026/09/13/presidentielle-2027-le-fan-club-de-sarah-knafo-repart-en-campagne-pour-soutenir-eric-zemmour-et-ses-themes-de-la-remigration-et-du-grand-remplacement_6772983_823448.html",
+      "source_name": "Le Monde — rentrée politique de Reconquête, 13 septembre 2026",
+      "reference": "Orientation politique sur la remigration",
+      "type_source": "proposition_ecrite",
+      "parti": "Reconquête !",
+      "annee_programme": "2027"
+    }
+  ]
+}
