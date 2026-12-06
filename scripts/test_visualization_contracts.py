@@ -105,10 +105,6 @@ else:
         r'id="pollScenarioSelect".*?both-centre.*?attal-centre.*?philippe-centre',
     )
     require(
-        "PrésiTrack : attribution obligatoire complète",
-        r'Sondage OpinionWay pour Les Echos et Radio classique',
-    )
-    require(
         "historique : points Ipsos observés reliés entre eux",
         r'if\(pts\.length>1\)out\+=[\s\S]*?Intentions Ipsos BVA observées reliées',
     )
@@ -212,6 +208,26 @@ else:
         "budget de l’État : distinction entre solde général et solde du budget général",
         r"solde général.*?solde du budget général",
     )
+    presitrack_file = HTML_FILE.parent / "data" / "polls-presitrack.json"
+    try:
+        presitrack = json.loads(presitrack_file.read_text(encoding="utf-8"))
+        if presitrack["date"] != "2026-11-12":
+            errors.append("PrésiTrack : date de la vague 4 incorrecte")
+        if presitrack["attribution_required"] != "Sondage OpinionWay pour Les Echos et Radio classique":
+            errors.append("PrésiTrack : mention d’attribution officielle absente ou incorrecte")
+        scenarios = {item["id"]: item for item in presitrack["scenarios"]}
+        if set(scenarios) != {"both-centre", "attal-centre", "philippe-centre"}:
+            errors.append("PrésiTrack : les trois hypothèses officielles doivent être présentes")
+        if len(scenarios["both-centre"]["results"]) != 12:
+            errors.append("PrésiTrack : l’hypothèse 1 doit contenir les douze candidats")
+        scores = {item["candidate"]: item["value"] for item in scenarios["both-centre"]["results"]}
+        if scores.get("Marine Le Pen") != 34 or scores.get("Jean-Luc Mélenchon") != 17 or scores.get("David Lisnard") != 10:
+            errors.append("PrésiTrack : scores de l’hypothèse 1 différents du rapport officiel")
+        if presitrack["sample_size"] != 982 or presitrack["uncertainty"] != {"min": 1.4, "max": 3.1, "unit": "points", "note": presitrack["uncertainty"]["note"]}:
+            errors.append("PrésiTrack : base ou marge d’incertitude non conforme au rapport")
+    except (OSError, KeyError, TypeError, ValueError, json.JSONDecodeError) as exc:
+        errors.append(f"PrésiTrack : fichier de données absent ou invalide ({exc})")
+
     budget_file = HTML_FILE.parent / "data" / "budget-etat-smb.json"
     try:
         budget = json.loads(budget_file.read_text(encoding="utf-8"))
