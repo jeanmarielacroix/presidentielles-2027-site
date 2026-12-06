@@ -621,7 +621,7 @@ function renderIpsosBars(){
  const svg=el("pollBarChart");if(!svg)return;
  const w=960,h=Math.max(470,22+data.length*37+28),left=245,right=70,top=22,row=37,max=40,pw=w-left-right;let s="";
  for(let t=0;t<=40;t+=5){const x=left+pw*t/max;s+='<line x1="'+x+'" y1="'+top+'" x2="'+x+'" y2="'+(h-28)+'" stroke="#34465e"/><text x="'+x+'" y="'+(h-8)+'" fill="#9aabc0" text-anchor="middle" font-size="12">'+t+'%</text>';}
- data.forEach((d,i)=>{const y=top+i*row+3,bw=pw*d[1]/max;s+='<text x="'+(left-12)+'" y="'+(y+19)+'" fill="#dce6f2" text-anchor="end" font-size="13">'+esc(d[0])+'</text><rect x="'+left+'" y="'+y+'" width="'+bw+'" height="24" rx="5" fill="#69d5d0"/><text x="'+(left+bw+9)+'" y="'+(y+18)+'" fill="'+candidateColor(d[0])+'" font-size="13" font-weight="750">'+String(d[1]).replace(".",",")+'%</text>';});
+ data.forEach((d,i)=>{const y=top+i*row+3,bw=pw*d[1]/max;s+='<text x="'+(left-12)+'" y="'+(y+19)+'" fill="#dce6f2" text-anchor="end" font-size="13">'+esc(d[0])+'</text><rect x="'+left+'" y="'+y+'" width="'+bw+'" height="24" rx="5" fill="'+candidateColor(d[0])"/><text x="'+(left+bw+9)+'" y="'+(y+18)+'" fill="'+candidateColor(d[0])+'" font-size="13" font-weight="750">'+String(d[1]).replace(".",",")+'%</text>';});
  svg.setAttribute("viewBox",'0 0 '+w+' '+h);svg.innerHTML=s;
  const pt=POLL.presitrack,scenario=pt&&pt.scenarios&&pt.scenarios.find(x=>x.id===POLL.latestScenarioId);
  const sum=el("pollSummary");
