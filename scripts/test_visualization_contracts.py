@@ -83,7 +83,7 @@ else:
     )
     require(
         "intentions de vote : couleurs individuelles identiques au Kalman",
-        r"fill=\"\'+candidateColor\(d\[0\]\)\+\'\"",
+        r"function renderIpsosBars\\(\\)[\\s\\S]*?candidateColor\\(d\\[0\\]\\)",
     )
     require(
         "horodatage : manifeste de génération affiché dans la page",
