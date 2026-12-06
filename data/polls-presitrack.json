@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-06",
+  "institute": "OpinionWay",
+  "barometer": "PrésiTrack 2027",
+  "wave": 4,
+  "date": "2026-11-12",
+  "fieldwork_start": "2026-11-09",
+  "fieldwork_end": "2026-11-10",
+  "sample_size": 982,
+  "sample_description": "Personnes inscrites sur les listes électorales, issues d’un échantillon représentatif de 1 017 personnes âgées de 18 ans et plus ; méthode des quotas ; questionnaire auto-administré en ligne (CAWI).",
+  "uncertainty": {
+    "min": 1.4,
+    "max": 3.1,
+    "unit": "points",
+    "note": "Marge d’incertitude globale annoncée pour un échantillon d’environ 1 000 répondants ; aucune marge individuelle par candidat n’est fournie dans la synthèse publiée."
+  },
+  "default_scenario": "both-centre",
+  "scenarios": [
+    {
+      "id": "both-centre",
+      "label": "Hypothèse 1 — Gabriel Attal et Édouard Philippe candidats",
+      "short_label": "Attal et Philippe candidats",
+      "non_expressed": 14,
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 17
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 1
+        },
+        {
+          "candidate": "Marine Tondelier",
+          "value": 3
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 11
+        },
+        {
+          "candidate": "Gabriel Attal",
+          "value": 4
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 11
+        },
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 4
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 10
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 1
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 34
+        }
+      ]
+    },
+    {
+      "id": "attal-centre",
+      "label": "Hypothèse 2 — Gabriel Attal candidat du centre",
+      "short_label": "Attal candidat du centre",
+      "non_expressed": 17,
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 16
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 1
+        },
+        {
+          "candidate": "Marine Tondelier",
+          "value": 3
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 13
+        },
+        {
+          "candidate": "Gabriel Attal",
+          "value": 10
+        },
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 6
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 12
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 1
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 34
+        }
+      ]
+    },
+    {
+      "id": "philippe-centre",
+      "label": "Hypothèse 3 — Édouard Philippe candidat du centre",
+      "short_label": "Philippe candidat du centre",
+      "non_expressed": 17,
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 16
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 2
+        },
+        {
+          "candidate": "Marine Tondelier",
+          "value": 3
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 12
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 12
+        },
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 4
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 11
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 2
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 34
+        }
+      ]
+    }
+  ],
+  "not_expressed_note": "Les personnes n’exprimant pas d’intention de vote ne sont pas incluses dans les barres des candidats.",
+  "source_name": "PrésiTrack 2027 — quatrième vague, Sondage OpinionWay pour Les Echos et Radio classique",
+  "source_url": "https://www.opinion-way.com/wp-content/uploads/2026/11/OpinionWay-pour-Les-Echos-et-Radio-Classique-Barometre-Presitrack-2027-Vague-4-Novembre-2026.pdf",
+  "notice_url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf",
+  "dashboard_url": "https://dviz.factoviz.com/presitrack2027",
+  "article_url": "https://www.lesechos.fr/elections/presidentielle/sondage-presidentielle-2027-tous-les-resultats-du-barometre-presitrack-2250959",
+  "attribution_required": "Sondage OpinionWay pour Les Echos et Radio classique",
+  "attribution_dashboard": "PrésiTrack2027 par OpinionWay pour Les Echos et Radio Classique",
+  "methodology_url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf",
+  "kalman_policy": "Les observations PrésiTrack sont affichées comme marqueurs indépendants de comparaison. Elles ne sont pas injectées dans le filtre de Kalman, qui reste calculé exclusivement à partir de la série historique Ipsos BVA, afin de ne pas mélanger les instituts et les scénarios.",
+  "history_note": "La vague 4 est datée du 12 novembre 2026 ; terrain du 9 au 10 novembre 2026 ; base de 982 inscrits sur les listes électorales. Trois hypothèses de candidatures sont publiées. Les résultats des scénarios ne sont pas interchangeables."
+}
