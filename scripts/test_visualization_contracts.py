@@ -147,6 +147,11 @@ else:
     )
 
     require(
+        "Kalman : seules les cinq premières intentions de vote avec historique sont affichées",
+        r"topFiveNames=sortCandidates\(\(POLL\.results\|\|\[\]\)\.map\(r=>r\[0\]\)\).*?slice\(0,5\).*?topFiveNames\.map\(name=>series\.find\(s=>candidateKey\(s\.candidate\)===candidateKey\(name\)\)\)",
+    )
+
+    require(
         "historique Kalman : hauteur accrue pour séparer les courbes",
         r"w=960,h=620,left=78,right=30,top=34,bottom=82,plotH=h-top-bottom",
     )
