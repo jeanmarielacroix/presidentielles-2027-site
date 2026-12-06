@@ -266,7 +266,7 @@ function drawPoll(){
  if(barSvg){const bw=960,bh=Math.max(360,barResults.length*36+62),bl=245,br=76,bt=24,row=36,bmax=Math.max(40,Math.ceil((Math.max(0,...barResults.map(r=>r.value))+3)/5)*5),bplot=bw-bl-br;let bars='<line x1="'+bl+'" y1="'+bt+'" x2="'+bl+'" y2="'+(bh-24)+'" stroke="#52647b"/>';for(let t=0;t<=bmax;t+=5){const xx=bl+bplot*t/bmax;bars+='<line x1="'+xx+'" y1="'+bt+'" x2="'+xx+'" y2="'+(bh-24)+'" stroke="#34465e" /><text x="'+xx+'" y="'+(bh-7)+'" fill="#9aabc0" text-anchor="middle" font-size="11">'+t+'%</text>';}barResults.forEach((r,i)=>{const yy=bt+i*row+5,ww=bplot*r.value/bmax,color=candidateColor(r.candidate);bars+='<text x="'+(bl-12)+'" y="'+(yy+16)+'" fill="#dce6f2" text-anchor="end" font-size="12">'+esc(r.candidate)+'</text><rect x="'+bl+'" y="'+yy+'" width="'+ww+'" height="21" rx="5" fill="'+color+'" opacity=".9"><title>'+esc(r.candidate)+' : '+r.value+'%</title></rect><text x="'+(bl+ww+9)+'" y="'+(yy+16)+'" fill="'+color+'" font-size="12" font-weight="750">'+r.value+'%</text>';});barSvg.setAttribute("viewBox",'0 0 '+bw+' '+bh);barSvg.innerHTML=bars;}
  const ordered=[...series].sort((a,b)=>pollScore(b.candidate)-pollScore(a.candidate)||a.candidate.localeCompare(b.candidate,"fr")).slice(0,5);
  const previous=new Set([...host.querySelectorAll("input:checked")].map(x=>x.value));
- if(!host.dataset.ready){host.innerHTML=ordered.map((s,i)=>'<label style="display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:20px;padding:5px 9px;font-size:11px"><input type="checkbox" value="'+esc(s.candidate)+'" checked style="accent-color:'+palette[i%palette.length]+'">'+esc(s.candidate)+'</label>').join("");host.querySelectorAll("input").forEach(x=>x.addEventListener("change",drawPoll));host.dataset.ready="true";}else host.querySelectorAll("input").forEach(x=>x.checked=previous.has(x.value));
+ if(!host.dataset.ready){host.innerHTML=ordered.map((s,i)=>'<label style="display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:20px;padding:5px 9px;font-size:11px"><input type="checkbox" value="'+esc(s.candidate)+'" checked style="accent-color:'+candidateColor(s.candidate)+'">'+esc(s.candidate)+'</label>').join("");host.querySelectorAll("input").forEach(x=>x.addEventListener("change",drawPoll));host.dataset.ready="true";}else host.querySelectorAll("input").forEach(x=>x.checked=previous.has(x.value));
  if(eventHost&&!eventHost.dataset.ready){eventHost.querySelectorAll("input").forEach(x=>x.addEventListener("change",drawPoll));eventHost.dataset.ready="true";}
  const chosen=new Set([...host.querySelectorAll("input:checked")].map(x=>x.value));
  const events=[
@@ -782,19 +782,21 @@ renderSourceFreshness();
  function text(x,y,value,cls,anchor){return '<text x="'+x+'" y="'+y+'" class="'+cls+'"'+(anchor?' text-anchor="'+anchor+'"':'')+'>'+esc(value)+'</text>';}
  function renderCompare(data){
   const key=el('budgetSmbMetric').value,labels={overall_balance:'Solde général',general_budget_balance:'Solde du budget général',total_expenses:'Dépenses totales',total_revenues:'Recettes totales'},svg=el('budgetSmbCompare');
-  const vals=data.snapshots.map(s=>({year:s.year,value:s[key]})),min=key==='overall_balance'?Math.min(...vals.map(v=>v.value),0):0,max=key==='overall_balance'?0:Math.max(...vals.map(v=>v.value))*1.12;
-  const top=30,bottom=260,left=100,right=850,zeroY=top+(max===min?0:(max/(max-min))*(bottom-top)),scale=v=>top+(max-v)/(max-min)*(bottom-top);
-  let out='<line x1="'+left+'" y1="'+zeroY+'" x2="'+right+'" y2="'+zeroY+'" stroke="currentColor" opacity=".5"/>';
+  const vals=data.snapshots.map(s=>({year:s.year,value:s[key]})),rawMin=Math.min(0,...vals.map(v=>v.value)),rawMax=Math.max(0,...vals.map(v=>v.value)),span=Math.max(1,rawMax-rawMin),min=rawMin<0?rawMin-span*.08:0,max=rawMax>0?rawMax+span*.08:0;
+  const top=30,bottom=260,left=100,right=850,range=Math.max(1,max-min),zeroY=top+(max/range)*(bottom-top),scale=v=>top+(max-v)/range*(bottom-top);
+  let out='';
+  for(let i=0;i<=4;i++){const value=min+(range*i/4),yy=scale(value);out+='<line x1="'+left+'" y1="'+yy+'" x2="'+right+'" y2="'+yy+'" stroke="#52647b" opacity=".42"/>'+text(left-10,yy+4,fmt(value),'budget-smb-axis','end');}
+  out+='<line x1="'+left+'" y1="'+zeroY+'" x2="'+right+'" y2="'+zeroY+'" stroke="#d7e2ef" opacity=".8" stroke-width="1.5"/>';
   vals.forEach((v,i)=>{const x=190+i*270,y=scale(v.value),height=Math.abs(zeroY-y),rectY=Math.min(y,zeroY);out+='<rect x="'+(x-48)+'" y="'+rectY+'" width="96" height="'+Math.max(2,height)+'" rx="7" fill="'+(i===2?'#22c55e':'#60a5fa')+'" opacity=".88"><title>'+v.year+' : '+fmt(v.value)+'</title></rect>';out+=text(x,290,String(v.year),'budget-smb-label','middle');out+=text(x,Math.max(18,rectY-9),fmt(v.value),'budget-smb-value','middle');});
   out+=text(20,18,labels[key]+' · cumul à fin octobre','budget-smb-label');out+=text(450,322,'Exercices comparés à date identique','budget-smb-axis','middle');svg.innerHTML=out;svg.setAttribute('aria-label',labels[key]+' à fin octobre 2024, 2025 et 2026, en milliards d’euros');
  }
  function renderMonthlyBalance(data){
   const svg=el('budgetSmbMonthly'),series=data.monthly_balance_history;
   if(!svg||!series||!Array.isArray(series.series))return;
-  const rows=series.series,left=78,right=860,top=28,bottom=258,min=-180,max=0;
+  const rows=series.series,left=92,right=860,top=30,bottom=258,all=rows.flatMap(r=>[r[2025],r[2026]]).filter(v=>v!==null&&v!==undefined),rawMin=Math.min(0,...all),rawMax=Math.max(0,...all),span=Math.max(1,rawMax-rawMin),step=span<=80?10:span<=200?25:50,min=Math.floor((rawMin-span*.06)/step)*step,max=Math.ceil((rawMax+span*.06)/step)*step;
   const x=i=>left+i*(right-left)/(rows.length-1),y=v=>top+(max-v)*(bottom-top)/(max-min);
   let out='';
-  [-180,-150,-120,-90,-60,-30,0].forEach(v=>{const yy=y(v);out+='<line x1="'+left+'" y1="'+yy+'" x2="'+right+'" y2="'+yy+'" stroke="currentColor" opacity=".14"/>'+text(left-12,yy+4,String(v),'budget-smb-axis','end')});
+  for(let i=0;i<=4;i++){const v=min+(max-min)*i/4,yy=y(v);out+='<line x1="'+left+'" y1="'+yy+'" x2="'+right+'" y2="'+yy+'" stroke="#52647b" opacity=".42"/>'+text(left-12,yy+4,fmt(v),'budget-smb-axis','end');}
   [2025,2026].forEach((year,idx)=>{
    const color=year===2025?'#60a5fa':'#22c55e';
    const pts=rows.map((r,i)=>({x:x(i),y:r[year]===null||r[year]===undefined?null:y(r[year]),v:r[year],r}));
@@ -813,8 +815,9 @@ renderSourceFreshness();
   svg.setAttribute('aria-label','Solde général d’exécution cumulé : comparaison mensuelle 2025 et 2026, données officielles jusqu’en octobre 2026');
  }
  function renderComposition(svgId,records,year,color){
-  const svg=el(svgId),width=700,row=34,top=18,labelW=220,barW=330,max=Math.max(...records.map(r=>r.values[year]||0))*1.12;
-  let out='';records.forEach((r,i)=>{const y=top+i*row,v=r.values[year];out+=text(0,y+14,r.label,'budget-smb-label');if(v===null||v===undefined){out+=text(labelW,y+14,'n.d.','budget-smb-axis');return;}const w=v/max*barW;out+='<rect x="'+labelW+'" y="'+(y+1)+'" width="'+w.toFixed(1)+'" height="19" rx="4" fill="'+color+'" opacity=".88"><title>'+esc(r.label)+' : '+fmt(v)+'</title></rect>';out+=text(labelW+barW+12,y+15,fmt(v),'budget-smb-value');});svg.setAttribute('viewBox','0 0 '+width+' '+(top+records.length*row+8));svg.innerHTML=out;
+  const svg=el(svgId),width=700,row=34,top=18,labelW=220,barW=330,rawMax=Math.max(0,...records.map(r=>r.values[year]||0)),step=rawMax<100?10:rawMax<500?25:50,max=Math.max(step,Math.ceil(rawMax*1.08/step)*step);
+  let out='';for(let i=0;i<=4;i++){const xx=labelW+barW*i/4;out+='<line x1="'+xx+'" y1="'+(top-6)+'" x2="'+xx+'" y2="'+(top+records.length*row-3)+'" stroke="#52647b" opacity=".4"/>'+text(xx,top+records.length*row+14,fmt(max*i/4),'budget-smb-axis','middle');}
+  records.forEach((r,i)=>{const y=top+i*row,v=r.values[year];out+=text(0,y+14,r.label,'budget-smb-label');if(v===null||v===undefined){out+=text(labelW,y+14,'n.d.','budget-smb-axis');return;}const w=v/max*barW;out+='<rect x="'+labelW+'" y="'+(y+1)+'" width="'+w.toFixed(1)+'" height="19" rx="4" fill="'+color+'" opacity=".92"><title>'+esc(r.label)+' : '+fmt(v)+'</title></rect>';out+=text(labelW+barW+12,y+15,fmt(v),'budget-smb-value');});svg.setAttribute('viewBox','0 0 '+width+' '+(top+records.length*row+30));svg.innerHTML=out;
  }
  function init(data){
   el('budgetSmbMeta').textContent='Dernière situation intégrée : '+data.metadata.period_label+' · publiée le '+data.metadata.publication_date_fr+' · unités : milliards d’euros · '+data.metadata.source_name+'.';
