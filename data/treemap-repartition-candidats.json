@@ -1,0 +1,1483 @@
+{
+  "updated_at": "2026-12-06",
+  "methodology": "Part de chaque rubrique dans le budget total du candidat. Une valeur n'est publiée que si une ventilation budgétaire explicite et sourcée permet de la calculer. Aucune répartition complète par candidat n'a été identifiée dans le corpus public actuellement intégré au site ; les valeurs restent donc « À définir ». Ne pas interpréter les montants ponctuels de mesures comme des parts budgétaires.",
+  "unit": "% du budget total proposé",
+  "categories": [
+    "Santé",
+    "Retraites",
+    "Reste de la protection sociale",
+    "Éducation",
+    "Fonctionnement des administrations publiques",
+    "Transports",
+    "Soutien aux activités économiques",
+    "Défense",
+    "Dette",
+    "Recherche",
+    "Culture et loisirs",
+    "Police et pompiers",
+    "Environnement",
+    "Énergie",
+    "Budget de l’Union européenne",
+    "Infrastructures",
+    "Justice",
+    "Agriculture",
+    "Aide économique extérieure"
+  ],
+  "candidates": {
+    "Nathalie Arthaud": {
+      "Santé": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Retraites": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Reste de la protection sociale": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Éducation": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Fonctionnement des administrations publiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Transports": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Soutien aux activités économiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Défense": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Dette": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Recherche": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Culture et loisirs": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Police et pompiers": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Environnement": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Énergie": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Budget de l’Union européenne": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Infrastructures": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Justice": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Agriculture": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Aide économique extérieure": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      }
+    },
+    "Jean-Luc Mélenchon": {
+      "Santé": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Retraites": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Reste de la protection sociale": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Éducation": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Fonctionnement des administrations publiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Transports": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Soutien aux activités économiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Défense": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Dette": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Recherche": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Culture et loisirs": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Police et pompiers": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Environnement": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Énergie": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Budget de l’Union européenne": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Infrastructures": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Justice": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Agriculture": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Aide économique extérieure": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      }
+    },
+    "Fabien Roussel": {
+      "Santé": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Retraites": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Reste de la protection sociale": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Éducation": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Fonctionnement des administrations publiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Transports": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Soutien aux activités économiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Défense": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Dette": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Recherche": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Culture et loisirs": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Police et pompiers": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Environnement": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Énergie": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Budget de l’Union européenne": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Infrastructures": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Justice": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Agriculture": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Aide économique extérieure": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      }
+    },
+    "Marine Tondelier": {
+      "Santé": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Retraites": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Reste de la protection sociale": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Éducation": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Fonctionnement des administrations publiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Transports": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Soutien aux activités économiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Défense": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Dette": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Recherche": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Culture et loisirs": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Police et pompiers": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Environnement": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Énergie": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Budget de l’Union européenne": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Infrastructures": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Justice": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Agriculture": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Aide économique extérieure": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      }
+    },
+    "Raphaël Glucksmann": {
+      "Santé": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Retraites": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Reste de la protection sociale": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Éducation": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Fonctionnement des administrations publiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Transports": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Soutien aux activités économiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Défense": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Dette": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Recherche": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Culture et loisirs": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Police et pompiers": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Environnement": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Énergie": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Budget de l’Union européenne": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Infrastructures": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Justice": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Agriculture": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Aide économique extérieure": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      }
+    },
+    "Gabriel Attal": {
+      "Santé": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Retraites": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Reste de la protection sociale": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Éducation": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Fonctionnement des administrations publiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Transports": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Soutien aux activités économiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Défense": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Dette": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Recherche": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Culture et loisirs": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Police et pompiers": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Environnement": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Énergie": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Budget de l’Union européenne": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Infrastructures": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Justice": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Agriculture": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Aide économique extérieure": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      }
+    },
+    "Édouard Philippe": {
+      "Santé": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Retraites": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Reste de la protection sociale": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Éducation": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Fonctionnement des administrations publiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Transports": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Soutien aux activités économiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Défense": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Dette": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Recherche": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Culture et loisirs": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Police et pompiers": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Environnement": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Énergie": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Budget de l’Union européenne": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Infrastructures": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Justice": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Agriculture": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Aide économique extérieure": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      }
+    },
+    "Dominique de Villepin": {
+      "Santé": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Retraites": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Reste de la protection sociale": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Éducation": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Fonctionnement des administrations publiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Transports": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Soutien aux activités économiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Défense": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Dette": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Recherche": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Culture et loisirs": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Police et pompiers": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Environnement": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Énergie": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Budget de l’Union européenne": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Infrastructures": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Justice": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Agriculture": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Aide économique extérieure": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      }
+    },
+    "Bruno Retailleau": {
+      "Santé": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Retraites": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Reste de la protection sociale": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Éducation": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Fonctionnement des administrations publiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Transports": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Soutien aux activités économiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Défense": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Dette": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Recherche": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Culture et loisirs": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Police et pompiers": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Environnement": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Énergie": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Budget de l’Union européenne": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Infrastructures": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Justice": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Agriculture": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Aide économique extérieure": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      }
+    },
+    "David Lisnard": {
+      "Santé": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Retraites": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Reste de la protection sociale": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Éducation": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Fonctionnement des administrations publiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Transports": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Soutien aux activités économiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Défense": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Dette": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Recherche": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Culture et loisirs": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Police et pompiers": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Environnement": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Énergie": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Budget de l’Union européenne": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Infrastructures": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Justice": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Agriculture": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Aide économique extérieure": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      }
+    },
+    "Nicolas Dupont-Aignan": {
+      "Santé": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Retraites": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Reste de la protection sociale": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Éducation": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Fonctionnement des administrations publiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Transports": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Soutien aux activités économiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Défense": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Dette": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Recherche": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Culture et loisirs": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Police et pompiers": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Environnement": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Énergie": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Budget de l’Union européenne": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Infrastructures": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Justice": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Agriculture": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Aide économique extérieure": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      }
+    },
+    "Marine Le Pen": {
+      "Santé": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Retraites": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Reste de la protection sociale": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Éducation": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Fonctionnement des administrations publiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Transports": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Soutien aux activités économiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Défense": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Dette": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Recherche": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Culture et loisirs": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Police et pompiers": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Environnement": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Énergie": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Budget de l’Union européenne": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Infrastructures": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Justice": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Agriculture": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Aide économique extérieure": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      }
+    },
+    "Éric Zemmour": {
+      "Santé": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Retraites": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Reste de la protection sociale": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Éducation": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Fonctionnement des administrations publiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Transports": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Soutien aux activités économiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Défense": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Dette": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Recherche": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Culture et loisirs": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Police et pompiers": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Environnement": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Énergie": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Budget de l’Union européenne": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Infrastructures": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Justice": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Agriculture": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Aide économique extérieure": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      }
+    },
+    "Natacha Polony": {
+      "Santé": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Retraites": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Reste de la protection sociale": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Éducation": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Fonctionnement des administrations publiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Transports": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Soutien aux activités économiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Défense": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Dette": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Recherche": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Culture et loisirs": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Police et pompiers": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Environnement": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Énergie": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Budget de l’Union européenne": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Infrastructures": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Justice": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Agriculture": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Aide économique extérieure": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      }
+    },
+    "Teddy Riner": {
+      "Santé": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Retraites": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Reste de la protection sociale": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Éducation": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Fonctionnement des administrations publiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Transports": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Soutien aux activités économiques": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Défense": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Dette": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Recherche": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Culture et loisirs": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Police et pompiers": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Environnement": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Énergie": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Budget de l’Union européenne": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Infrastructures": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Justice": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Agriculture": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      },
+      "Aide économique extérieure": {
+        "percentage": null,
+        "label": "À définir",
+        "source": null
+      }
+    }
+  }
+}
