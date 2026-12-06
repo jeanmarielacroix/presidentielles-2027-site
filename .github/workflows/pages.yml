@@ -1,11 +1,13 @@
 name: Deploy generated static site to GitHub Pages
 
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
       - "index.html"
       - "data/**"
+      - ".github/workflows/pages.yml"
 
 permissions:
   contents: read
