@@ -156,7 +156,7 @@ else:
 
     require(
         "Kalman : seules les cinq premières intentions de vote avec historique sont affichées",
-        r"topFiveNames=sortCandidates\(\(POLL\.results\|\|\[\]\)\.map\(r=>r\[0\]\)\).*?slice\(0,5\).*?topFiveNames\.map\(name=>series\.find\(s=>candidateKey\(s\.candidate\)===candidateKey\(name\)\)\)",
+        r"topFourNames=sortCandidates\(\(POLL\.results\|\|\[\]\)\.map\(r=>r\[0\]\)\).*?slice\(0,4\).*?topFiveNames=\[\.\.\.topFourNames.*?lisnardName",
     )
 
     require(
