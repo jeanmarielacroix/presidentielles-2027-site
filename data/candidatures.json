@@ -1,98 +1,601 @@
 {
-  "updated_at": "2026-11-30",
-  "source_name": "Swipe Your President — liste des candidatures, données au 30 novembre 2026",
-  "source_url": "https://swipeyourpresident.com/candidats",
-  "methodology": "Statut éditorial de candidature, non équivalent à la liste officielle du Conseil constitutionnel. Les dates de retrait ne sont renseignées que lorsqu'un retrait est sourcé.",
+  "updated_at": "2026-12-06",
+  "source_id": "presitracker2027",
+  "source_name": "PresiTracker2027 — candidatures et statuts sourcés",
+  "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
+  "methodology": "Statuts éditoriaux sourcés ; ils ne constituent pas la liste officielle du Conseil constitutionnel. Les dates de retrait ne sont renseignées que si l'historique les documente.",
   "items": [
     {
-      "name": "Nathalie Arthaud",
+      "name": "Anasse Kazib",
       "status": "Candidature déclarée",
       "withdrawal_date": null,
-      "source_url": "https://swipeyourpresident.com/candidats/nathalie-arthaud"
+      "status_date": "2026-06-01",
+      "party": "Révolution permanente",
+      "source_url": "https://www.economiematin.fr/?p=223084"
     },
     {
-      "name": "Jean-Luc Mélenchon",
+      "name": "Antoine Mikolajczak",
       "status": "Candidature déclarée",
       "withdrawal_date": null,
-      "source_url": "https://swipeyourpresident.com/candidats/jean-luc-melenchon"
+      "status_date": "2026-06-27",
+      "party": "Équinoxe",
+      "source_url": "https://www.sudradio.fr/sud-radio/presidentielle-2027-qui-sont-les-candidats-declares"
     },
     {
-      "name": "Fabien Roussel",
+      "name": "Benjamin Lucas-Lundy",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-07-07",
+      "party": "Génération.s",
+      "source_url": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/amiens/ma-candidature-a-la-primaire-n-a-plus-de-sens-le-depute-benjamin-lucas-originaire-d-amiens-retire-sa-candidature-a-la-primaire-unitaire-de-la-gauche-3382807.html"
+    },
+    {
+      "name": "Benoît Mathieu",
       "status": "Candidature déclarée",
       "withdrawal_date": null,
-      "source_url": "https://swipeyourpresident.com/candidats/fabien-roussel"
+      "status_date": "2026-03-30",
+      "party": "Sans étiquette",
+      "source_url": "https://www.sudradio.fr/sud-radio/presidentielle-2027-un-professeur-sillonne-la-france-a-velo-en-quete-des-500-parrainages"
     },
     {
-      "name": "Marine Tondelier",
-      "status": "Candidature sous réserve",
+      "name": "Bernard Cazeneuve",
+      "status": "Statut à vérifier",
       "withdrawal_date": null,
-      "source_url": "https://hemicycle-france.fr/presidentielle-2027/"
+      "status_date": "2026-05-19",
+      "party": "La Convention",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-fait-part-de-sa-volonte-pleine-et-entiere-d-etre"
     },
     {
-      "name": "Raphaël Glucksmann",
-      "status": "Candidature déclarée",
+      "name": "Boris Vallaud",
+      "status": "Statut à vérifier",
       "withdrawal_date": null,
-      "source_url": "https://swipeyourpresident.com/candidats/raphael-glucksmann"
+      "status_date": "2026-08-27",
+      "party": "Parti socialiste",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-qui-sera-sur-la-ligne-de-depart-de-la-primaire-sociale-democrate-en"
     },
     {
-      "name": "Gabriel Attal",
-      "status": "Candidature déclarée",
+      "name": "Bruno Le Maire",
+      "status": "Statut à vérifier",
       "withdrawal_date": null,
-      "source_url": "https://hemicycle-france.fr/presidentielle-2027/"
-    },
-    {
-      "name": "Édouard Philippe",
-      "status": "Candidature déclarée",
-      "withdrawal_date": null,
-      "source_url": "https://hemicycle-france.fr/presidentielle-2027/"
-    },
-    {
-      "name": "Dominique de Villepin",
-      "status": "Candidature déclarée",
-      "withdrawal_date": null,
-      "source_url": "https://panorama2027.fr/candidats"
+      "status_date": "2026-06-02",
+      "party": "Renaissance",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373"
     },
     {
       "name": "Bruno Retailleau",
       "status": "Candidature déclarée",
       "withdrawal_date": null,
-      "source_url": "https://hemicycle-france.fr/presidentielle-2027/"
+      "status_date": "2026-02-12",
+      "party": "Les Républicains",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/je-suis-pret-bruno-retailleau-se-declare-candidat-a-lelection-presidentielle-2027"
+    },
+    {
+      "name": "Christine Lagarde",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-09-30",
+      "party": "Sans étiquette",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/ca-ne-serait-pas-du-tout-une-bonne-idee-christine-lagarde-ecarte-l-hypothese-d-une-candidature-a-l-election-presidentielle_8216920.html"
+    },
+    {
+      "name": "Clara Egger",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-04-20",
+      "party": "Solution démocratique",
+      "source_url": "https://www.sudradio.fr/sud-radio/presidentielle-2027-qui-sont-les-candidats-declares"
+    },
+    {
+      "name": "Clémentine Autain",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-07-11",
+      "party": "L'Après",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-la-deputee-clementine-autain-retire-sa-candidature-denoncant-l-empilement-des-candidatures-a-gauche_8103848.html"
     },
     {
       "name": "David Lisnard",
       "status": "Candidature déclarée",
       "withdrawal_date": null,
-      "source_url": "https://hemicycle-france.fr/presidentielle-2027/"
+      "status_date": "2026-03-31",
+      "party": "Nouvelle Énergie",
+      "source_url": "https://lcp.fr/actualites/je-suis-candidat-david-lisnard-quitte-lr-et-relance-le-debat-sur-une-primaire-a-droite"
     },
     {
-      "name": "Nicolas Dupont-Aignan",
+      "name": "David Saforcada",
       "status": "Candidature déclarée",
       "withdrawal_date": null,
-      "source_url": "https://swipeyourpresident.com/candidats/nicolas-dupont-aignan"
+      "status_date": "2026-06-29",
+      "party": "L'Appel au Peuple",
+      "source_url": "https://actu.fr/occitanie/villeneuve-de-riviere_31585/originaire-de-haute-garonne-david-saforcada-est-candidat-a-l-election-presidentielle-de-2027_64778795.html"
+    },
+    {
+      "name": "Delphine Batho",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2025-11-25",
+      "party": "Génération écologie",
+      "source_url": "https://www.linfodurable.fr/lex-ministre-delphine-batho-candidate-la-presidentielle-pour-conjurer-la-rikikisation-de-lecologie"
+    },
+    {
+      "name": "Dominique de Villepin",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-11-20",
+      "party": "La France humaniste",
+      "source_url": "https://villepin.fr/"
+    },
+    {
+      "name": "Emmanuel Dubuisson",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-10-19",
+      "party": "Sans étiquette",
+      "source_url": "https://dubuisson2027.fr/"
+    },
+    {
+      "name": "Emmanuel Maurel",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-10-11",
+      "party": "Gauche républicaine et socialiste",
+      "source_url": "https://lcp.fr/actualites/primaire-socialiste-vainqueur-des-le-1er-tour-raphael-glucksmann-sera-le-candidat-de-la"
+    },
+    {
+      "name": "Erwan Rohou",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-08-29",
+      "party": "Mouvement écologiste indépendant",
+      "source_url": "https://www.dna.fr/elections/2026/09/11/erwan-rohou-candidat-du-mouvement-ecologiste-independant"
+    },
+    {
+      "name": "Fabien Roussel",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-09-06",
+      "party": "Parti communiste français",
+      "source_url": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389"
+    },
+    {
+      "name": "Florian Philippot",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-05-09",
+      "party": "Les Patriotes",
+      "source_url": "https://www.sudradio.fr/politique/je-suis-candidat-florian-philippot-se-lance-pour-la-presidentielle-de-2027"
+    },
+    {
+      "name": "Francis Lalanne",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-08-19",
+      "party": "France Libre",
+      "source_url": "https://www.lalibre.be/international/europe/2026/08/19/francis-lalanne-officiellement-candidat-a-la-presidentielle-2027-IYHINYS4IJG43AHUFIS2XZVX54/"
+    },
+    {
+      "name": "François Asselineau",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-07-07",
+      "party": "Union populaire républicaine",
+      "source_url": "https://upr.fr/actualites/francois-asselineau-en-2027-je-serai-le-seul-candidat-a-la-presidence-de-la-republique-francaise"
+    },
+    {
+      "name": "François Bayrou",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-06-10",
+      "party": "Mouvement démocrate",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/l-ancien-premier-ministre-francois-bayrou-n-est-pas-candidat-a-l-election-presidentielle-de-2027_8054486.html"
+    },
+    {
+      "name": "François Hollande",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-04-15",
+      "party": "Sans étiquette (ancien membre du Parti socialiste)",
+      "source_url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-la-candidature-de-raphael-glucksmann-n-entame-pas-les-ambitions-de-francois-hollande-20261012"
+    },
+    {
+      "name": "François Ruffin",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-11-21",
+      "party": "Debout !",
+      "source_url": "https://www.sudradio.fr/sud-radio/presidentielle-2027-francois-ruffin-un-outsider-qui-a-la-cote"
+    },
+    {
+      "name": "Gabriel Attal",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-05-22",
+      "party": "Renaissance",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-gabriel-attal-officialise-sa-candidature-436721"
+    },
+    {
+      "name": "Gilles Platret",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-10-08",
+      "party": "Sans étiquette",
+      "source_url": "https://www.lyoncapitale.fr/politique/gilles-platret-nouveau-candidat-a-lelection-presidentielle-de-2027"
+    },
+    {
+      "name": "Gérald Darmanin",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-08-17",
+      "party": "Renaissance",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-gerald-darmanin-ne-sera-pas-candidat-et-soutient-edouard-philippe"
+    },
+    {
+      "name": "Jean Castex",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-07-01",
+      "party": "Divers droite",
+      "source_url": "https://www.bfmtv.com/politique/elections/presidentielle/ni-a-l-ordre-du-jour-ni-dans-mon-horizon-jean-castex-assure-qu-il-n-est-pas-candidat-a-l-election-presidentielle-de-2027_AN-202607010391.html"
+    },
+    {
+      "name": "Jean Lassalle",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-07-10",
+      "party": "Résistons !",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-jean-lassalle-lance-une-cagnotte-pour-pouvoir-etre-de-nouveau-candidat-a-l-election_8102522.html"
+    },
+    {
+      "name": "Jean-François Legendre",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-10-14",
+      "party": "À nous maintenant",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+    },
+    {
+      "name": "Jean-Luc Mélenchon",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-05-03",
+      "party": "La France insoumise",
+      "source_url": "https://lcp.fr/index%2Ephp/actualites/presidentielle-jean-luc-melenchon-officialise-sa-candidature-pour-2027-435851"
+    },
+    {
+      "name": "Jean-Noël Barrot",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-06-29",
+      "party": "Mouvement démocrate",
+      "source_url": "https://www.lefigaro.fr/politique/presidentielle-2027-je-pense-que-jean-noel-barrot-sera-candidat-avance-le-depute-modem-richard-ramos-20260629"
+    },
+    {
+      "name": "Jordan Bardella",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-07-12",
+      "party": "Rassemblement national",
+      "source_url": "https://www.lefigaro.fr/politique/jordan-bardella-au-figaro-ma-responsabilite-est-de-batir-le-programme-former-un-gouvernement-et-conquerir-une-majorite-20260712"
+    },
+    {
+      "name": "Juan Branco",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2025-12-19",
+      "party": "Les Ruches",
+      "source_url": "https://www.sudradio.fr/sud-radio/presidentielle-2027-qui-sont-les-candidats-declares"
+    },
+    {
+      "name": "Jérôme Guedj",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-10-11",
+      "party": "Parti socialiste",
+      "source_url": "https://lcp.fr/actualites/primaire-socialiste-vainqueur-des-le-1er-tour-raphael-glucksmann-sera-le-candidat-de-la"
+    },
+    {
+      "name": "Karim Bouamrane",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-12-03",
+      "party": "La France humaine et forte",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
+    },
+    {
+      "name": "Laurent Berger",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-06-08",
+      "party": "Sans étiquette",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-etre-candidat-assure-laurent-berger-ancien-secretaire-general-de-la-cfdt_8049995.html"
+    },
+    {
+      "name": "Laurent Wauquiez",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-05-12",
+      "party": "Les Républicains",
+      "source_url": "https://www.bfmtv.com/politique/les-republicains/presidentielle-2027-laurent-wauquiez-assure-que-bruno-retailleau-est-le-candidat-legitime-des-republicains-et-laisse-de-cote-toute-candidature_AN-202605120449.html"
+    },
+    {
+      "name": "Lucie Castets",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-01-30",
+      "party": "Divers gauche",
+      "source_url": "https://www.bfmtv.com/politique/elections/presidentielle/on-ne-peut-pas-etre-joueur-et-arbitre-lucie-castets-assure-qu-elle-ne-sera-pas-candidate-a-la-presidentielle-en-2027_AV-202601310175.html"
+    },
+    {
+      "name": "Lydie Massard",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-04-02",
+      "party": "Union démocratique bretonne",
+      "source_url": "https://www.udb.bzh/non-classifiee/lydie-massard-candidate-aux-primaires-de-la-gauche/"
+    },
+    {
+      "name": "Manolo Mlekuz",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-05-27",
+      "party": "Trajectoire",
+      "source_url": "https://journal-info.fr/2026/05/27/a-20-ans-manolo-mlekuz-veut-battre-le-record-de-emmanuel-macron/"
+    },
+    {
+      "name": "Manuel Valls",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-04-28",
+      "party": "Appartenance partisane non vérifiée",
+      "source_url": "https://www.bfmtv.com/politique/je-verrai-ce-que-je-ferai-a-l-automne-manuel-valls-n-exclut-pas-une-candidature-a-l-election-presidentielle-2027_AN-202604280263.html"
     },
     {
       "name": "Marine Le Pen",
       "status": "Candidature déclarée",
       "withdrawal_date": null,
-      "source_url": "https://swipeyourpresident.com/candidats/marine-le-pen"
+      "status_date": "2026-07-07",
+      "party": "Rassemblement national",
+      "source_url": "https://fr.euronews.com/2026/07/07/je-suis-candidate-a-lelection-presidentielle-annonce-marine-le-pen-sur-tf1"
     },
     {
-      "name": "Éric Zemmour",
+      "name": "Marine Tondelier",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-11-30",
+      "party": "Les Écologistes",
+      "source_url": "https://www.brut.media/fr/articles/marine-tondelier-la-patronne-des-ecologistes-officiellement-candidate-a-la-presidentielle-de-2027"
+    },
+    {
+      "name": "Matthieu Pigasse",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-01-14",
+      "party": "Sans étiquette",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-qui-sera-sur-la-ligne-de-depart-de-la-primaire-sociale-democrate-en"
+    },
+    {
+      "name": "Mira Markovic",
       "status": "Candidature déclarée",
       "withdrawal_date": null,
-      "source_url": "https://swipeyourpresident.com/candidats/eric-zemmour"
+      "status_date": "2026-10-02",
+      "party": "Parti animaliste",
+      "source_url": "https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle"
+    },
+    {
+      "name": "Mélody Delmur",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-10-13",
+      "party": "As de Cœur",
+      "source_url": "https://www.sudradio.fr/sud-radio/a-20-ans-cette-fille-dagriculteurs-se-lance-dans-la-course-a-lelysee"
     },
     {
       "name": "Natacha Polony",
       "status": "Candidature déclarée",
       "withdrawal_date": null,
-      "source_url": "https://swipeyourpresident.com/candidats/natacha-polony"
+      "status_date": "2026-10-14",
+      "party": "Nous sommes la France",
+      "source_url": "https://lcp.fr/actualites/natacha-polony-annonce-sa-candidature-a-l-election-presidentielle-443808"
+    },
+    {
+      "name": "Nathalie Arthaud",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2025-12-08",
+      "party": "Lutte ouvrière",
+      "source_url": "https://www.franceinfo.fr/politique/nathalie-arthaud/presidentielle-2027-nathalie-arthaud-porte-parole-de-lutte-ouvriere-annonce-sa-candidature_7665874.html"
+    },
+    {
+      "name": "Nicolas Dupont-Aignan",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2025-03-08",
+      "party": "Debout la France",
+      "source_url": "https://www.debout-la-france.fr/nicolas-dupont-aignan/"
+    },
+    {
+      "name": "Olivier Becht",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-09-24",
+      "party": "Sans étiquette (se revendique de « l'extrême centre »)",
+      "source_url": "https://www.sudradio.fr/politique/qui-est-olivier-becht-cet-ancien-ministre-qui-se-lance-dans-la-course-a-lelysee"
+    },
+    {
+      "name": "Olivier Faure",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-10-11",
+      "party": "Parti socialiste",
+      "source_url": "https://lcp.fr/actualites/primaire-socialiste-vainqueur-des-le-1er-tour-raphael-glucksmann-sera-le-candidat-de-la"
+    },
+    {
+      "name": "Philippe Brun",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-09-16",
+      "party": "Parti socialiste (suspendu à titre conservatoire)",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-qui-sera-sur-la-ligne-de-depart-de-la-primaire-sociale-democrate-en"
+    },
+    {
+      "name": "Philippe Herlin",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-10-19",
+      "party": "Sans étiquette",
+      "source_url": "https://www.herlin27.fr/"
+    },
+    {
+      "name": "Philippe Poutou",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2023-01-07",
+      "party": "Nouveau Parti anticapitaliste – L'Anticapitaliste",
+      "source_url": "https://www.tf1info.fr/politique/presidentielle-2027-pas-de-candidat-pour-le-npa-qui-veut-discuter-d-un-ralliement-a-jean-luc-melenchon-2450028.html"
+    },
+    {
+      "name": "Pierre Couchon",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-10-23",
+      "party": "Les Centristes France (Les Centristes-UBC)",
+      "source_url": "https://www.couchonpierre.fr/"
+    },
+    {
+      "name": "Raphaël Glucksmann",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-08-23",
+      "party": "Place publique, avec le Parti socialiste et la Gauche républicaine et socialiste",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-officialise-sa-candidature-et-participera-a-la"
+    },
+    {
+      "name": "Rémi Revillon d’Apreval",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-11-08",
+      "party": "Sans étiquette (initiative soutenue par le collectif citoyen REVODEMO)",
+      "source_url": "https://2027.odanie.org/#declaration"
+    },
+    {
+      "name": "Sandrine Rousseau",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2025-05-26",
+      "party": "Les Écologistes",
+      "source_url": "https://www.ici.fr/emissions/l-invite-ici-mayenne/s-il-y-a-une-opportunite-peut-etre-la-deputee-sandrine-rousseau-n-ecarte-pas-une-candidature-a-la-presidentielle-8312572"
+    },
+    {
+      "name": "Sarah Knafo",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-04-29",
+      "party": "Reconquête",
+      "source_url": "https://www.franceinfo.fr/politique/pas-candidate-a-l-election-presidentielle-de-2027-sarah-knafo-lance-une-grande-consultation-des-francais_7970540.html"
+    },
+    {
+      "name": "Selma Labib",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-06-17",
+      "party": "NPA-Révolutionnaires",
+      "source_url": "https://npa-revolutionnaires.org/articles/presidentielle-selma-labib-une-candidate-ouvriere-et-revolutionnaire"
+    },
+    {
+      "name": "Sylvain Durif",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-08-23",
+      "party": "Sans étiquette",
+      "source_url": "https://www.sudradio.fr/politique/qui-est-ce-sylvain-durif-le-christ-cosmique-candidat-a-la-presidentielle-2027"
+    },
+    {
+      "name": "Sébastien Bonnal",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-09-15",
+      "party": "Sans étiquette",
+      "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10264-pres-opinionway-facebook-15-septembre.pdf"
+    },
+    {
+      "name": "Sébastien Lecornu",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-08-29",
+      "party": "Renaissance",
+      "source_url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-je-ne-suis-pas-candidat-a-l-election-martele-sebastien-lecornu-20260829"
+    },
+    {
+      "name": "Ségolène Royal",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-10-11",
+      "party": "Parti socialiste",
+      "source_url": "https://lcp.fr/actualites/primaire-socialiste-vainqueur-des-le-1er-tour-raphael-glucksmann-sera-le-candidat-de-la"
     },
     {
       "name": "Teddy Riner",
       "status": "Candidature déclarée",
       "withdrawal_date": null,
-      "source_url": "https://swipeyourpresident.com/candidats/teddy-riner"
+      "status_date": "2026-11-09",
+      "party": "Sans étiquette (campagne « La France qu'on veut »)",
+      "source_url": "https://x.com/teddyriner/status/2119740524064322005"
+    },
+    {
+      "name": "Thierry Breton",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-07-29",
+      "party": "Divers droite",
+      "source_url": "https://www.huffingtonpost.fr/politique/article/presidentielle-2027-thierry-breton-se-dit-tres-honore-que-francois-bayrou-ait-pense-a-lui_305879.html"
+    },
+    {
+      "name": "Waleed Mouhali",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2025-12-08",
+      "party": "Les Écologistes",
+      "source_url": "https://www.brut.media/fr/articles/sans-surprise-marine-tondelier-representera-les-ecologistes-a-la-primaire-de-la-gauche"
+    },
+    {
+      "name": "Xavier Bertrand",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-08-27",
+      "party": "Nous France",
+      "source_url": "https://lcp.fr/actualites/2027-figure-de-la-droite-xavier-bertrand-confirme-qu-il-sera-candidat-a-l-election"
+    },
+    {
+      "name": "Yannick Jadot",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-08-24",
+      "party": "Les Écologistes",
+      "source_url": "https://www.20minutes.fr/politique/4240560-20260824-presidentielle-2027-ecologiste-yannick-jadot-annonce-ralliement-raphael-glucksmann"
+    },
+    {
+      "name": "Édouard Philippe",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2024-09-03",
+      "party": "Horizons",
+      "source_url": "https://www.lavenir.net/actu/monde/2024/09/03/france-edouard-philippe-annonce-sa-candidature-a-la-prochaine-election-presidentielle-ZATVOWYJWBBPPDRN2E3OGDRAUE"
+    },
+    {
+      "name": "Élisabeth Borne",
+      "status": "Statut à vérifier",
+      "withdrawal_date": null,
+      "status_date": "2026-10-14",
+      "party": "Bâtissons Ensemble",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373"
+    },
+    {
+      "name": "Éric Zemmour",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-09-17",
+      "party": "Reconquête",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871"
     }
   ]
 }

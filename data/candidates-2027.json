@@ -1,0 +1,176 @@
+{
+  "updated_at": "2026-12-02",
+  "candidate_source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+  "candidate_source_label": "IFOP-Fiducial pour LCI, Le Figaro et Sud Radio — hypothèse « offre élargie », page 9",
+  "poll_source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+  "poll_date": "2026-12-01",
+  "poll_fieldwork": "27–30 novembre 2026",
+  "score_method": "Score = résultat exact publié dans l'hypothèse « offre élargie » (page 9) de la notice IFOP. Il s'agit d'une intention de vote, pas d'une prévision ni d'une confirmation de candidature.",
+  "candidates": [
+    {
+      "name": "Marine Le Pen",
+      "party": "Non renseigné",
+      "status": "Statut de candidature non confirmé",
+      "status_detail": "Cette source mesure une intention de vote ; elle ne confirme pas une candidature officielle.",
+      "status_date": null,
+      "min": 34,
+      "max": 34,
+      "score": 34,
+      "photo_search": "Marine Le Pen"
+    },
+    {
+      "name": "David Lisnard",
+      "party": "Non renseigné",
+      "status": "Statut de candidature non confirmé",
+      "status_detail": "Cette source mesure une intention de vote ; elle ne confirme pas une candidature officielle.",
+      "status_date": null,
+      "min": 15,
+      "max": 15,
+      "score": 15,
+      "photo_search": "David Lisnard"
+    },
+    {
+      "name": "Jean-Luc Mélenchon",
+      "party": "Non renseigné",
+      "status": "Statut de candidature non confirmé",
+      "status_detail": "Cette source mesure une intention de vote ; elle ne confirme pas une candidature officielle.",
+      "status_date": null,
+      "min": 17,
+      "max": 17,
+      "score": 17,
+      "photo_search": "Jean-Luc Mélenchon"
+    },
+    {
+      "name": "Édouard Philippe",
+      "party": "Non renseigné",
+      "status": "Statut de candidature non confirmé",
+      "status_detail": "Cette source mesure une intention de vote ; elle ne confirme pas une candidature officielle.",
+      "status_date": null,
+      "min": 8,
+      "max": 8,
+      "score": 8,
+      "photo_search": "Édouard Philippe"
+    },
+    {
+      "name": "Raphaël Glucksmann",
+      "party": "Non renseigné",
+      "status": "Statut de candidature non confirmé",
+      "status_detail": "Cette source mesure une intention de vote ; elle ne confirme pas une candidature officielle.",
+      "status_date": null,
+      "min": 8,
+      "max": 8,
+      "score": 8,
+      "photo_search": "Raphaël Glucksmann"
+    },
+    {
+      "name": "Bruno Retailleau",
+      "party": "Non renseigné",
+      "status": "Statut de candidature non confirmé",
+      "status_detail": "Cette source mesure une intention de vote ; elle ne confirme pas une candidature officielle.",
+      "status_date": null,
+      "min": 3,
+      "max": 3,
+      "score": 3,
+      "photo_search": "Bruno Retailleau"
+    },
+    {
+      "name": "Gabriel Attal",
+      "party": "Non renseigné",
+      "status": "Statut de candidature non confirmé",
+      "status_detail": "Cette source mesure une intention de vote ; elle ne confirme pas une candidature officielle.",
+      "status_date": null,
+      "min": 3,
+      "max": 3,
+      "score": 3,
+      "photo_search": "Gabriel Attal"
+    },
+    {
+      "name": "Marine Tondelier",
+      "party": "Non renseigné",
+      "status": "Statut de candidature non confirmé",
+      "status_detail": "Cette source mesure une intention de vote ; elle ne confirme pas une candidature officielle.",
+      "status_date": null,
+      "min": 2,
+      "max": 2,
+      "score": 2,
+      "photo_search": "Marine Tondelier"
+    },
+    {
+      "name": "Dominique de Villepin",
+      "party": "Non renseigné",
+      "status": "Statut de candidature non confirmé",
+      "status_detail": "Cette source mesure une intention de vote ; elle ne confirme pas une candidature officielle.",
+      "status_date": null,
+      "min": 2,
+      "max": 2,
+      "score": 2,
+      "photo_search": "Dominique de Villepin"
+    },
+    {
+      "name": "Éric Zemmour",
+      "party": "Non renseigné",
+      "status": "Statut de candidature non confirmé",
+      "status_detail": "Cette source mesure une intention de vote ; elle ne confirme pas une candidature officielle.",
+      "status_date": null,
+      "min": 2,
+      "max": 2,
+      "score": 2,
+      "photo_search": "Éric Zemmour"
+    },
+    {
+      "name": "Fabien Roussel",
+      "party": "Non renseigné",
+      "status": "Statut de candidature non confirmé",
+      "status_detail": "Cette source mesure une intention de vote ; elle ne confirme pas une candidature officielle.",
+      "status_date": null,
+      "min": 1.5,
+      "max": 1.5,
+      "score": 1.5,
+      "photo_search": "Fabien Roussel"
+    },
+    {
+      "name": "Nicolas Dupont-Aignan",
+      "party": "Non renseigné",
+      "status": "Statut de candidature non confirmé",
+      "status_detail": "Cette source mesure une intention de vote ; elle ne confirme pas une candidature officielle.",
+      "status_date": null,
+      "min": 1.5,
+      "max": 1.5,
+      "score": 1.5,
+      "photo_search": "Nicolas Dupont-Aignan"
+    },
+    {
+      "name": "Teddy Riner",
+      "party": "Non renseigné",
+      "status": "Statut de candidature non confirmé",
+      "status_detail": "Cette source mesure une intention de vote ; elle ne confirme pas une candidature officielle.",
+      "status_date": null,
+      "min": 1.5,
+      "max": 1.5,
+      "score": 1.5,
+      "photo_search": "Teddy Riner"
+    },
+    {
+      "name": "Natacha Polony",
+      "party": "Non renseigné",
+      "status": "Statut de candidature non confirmé",
+      "status_detail": "Cette source mesure une intention de vote ; elle ne confirme pas une candidature officielle.",
+      "status_date": null,
+      "min": 1,
+      "max": 1,
+      "score": 1,
+      "photo_search": "Natacha Polony"
+    },
+    {
+      "name": "Nathalie Arthaud",
+      "party": "Non renseigné",
+      "status": "Statut de candidature non confirmé",
+      "status_detail": "Cette source mesure une intention de vote ; elle ne confirme pas une candidature officielle.",
+      "status_date": null,
+      "min": 0.5,
+      "max": 0.5,
+      "score": 0.5,
+      "photo_search": "Nathalie Arthaud"
+    }
+  ]
+}
