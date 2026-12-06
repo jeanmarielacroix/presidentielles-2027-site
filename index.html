@@ -927,6 +927,12 @@ window.initBudgetTreemap=function(){
    const leaders=scenario.results.filter(x=>x&&x.candidate&&Number.isFinite(Number(x.value))).sort((a,b)=>Number(b.value)-Number(a.value)).slice(0,10);
    return {scenario,leaders};
   }
+  function getDefaultCandidate(leaders){
+   const allowed=new Set(leaders.map(x=>x.candidate));
+   const claims=(model.items||[]).filter(x=>allowed.has(x.candidate)&&x.claimed_net_gain_percent!==null&&x.claimed_net_gain_percent!==undefined&&String(x.claimed_net_gain_percent).trim()!==""&&Number.isFinite(Number(x.claimed_net_gain_percent)));
+   if(!claims.length)return leaders[0]?.candidate||"";
+   return claims.reduce((best,item)=>Number(item.claimed_net_gain_percent)>Number(best.claimed_net_gain_percent)?item:best).candidate;
+  }
   function render(){
    const candidate=select.value,amount=Number(gross.value),valid=Number.isFinite(amount)&&amount>=500&&amount<=30000,measure=(model.items||[]).find(x=>x.candidate===candidate);
    if(!valid){$("payrollSummary").innerHTML='<div class="payroll-kpi"><strong>Valeur invalide</strong><span>Saisissez un salaire brut mensuel entre 500 € et 30 000 €.</span></div>';$("payrollRows").innerHTML="";return;}
@@ -942,9 +948,9 @@ window.initBudgetTreemap=function(){
    const current=select.value,{scenario,leaders}=getTopTen();
    if(!leaders.length)throw Error("Le scénario ne contient aucun résultat candidat exploitable");
    select.innerHTML=leaders.map(x=>'<option value="'+esc(x.candidate)+'">'+esc(x.candidate)+' · '+esc(String(x.value).replace(".",","))+' %</option>').join("");
-   select.value=leaders.some(x=>x.candidate===current)?current:leaders[0].candidate;
+   select.value=leaders.some(x=>x.candidate===current)?current:getDefaultCandidate(leaders);
    const note=$("payrollRankingNote");
-   if(note)note.innerHTML='Dix candidats affichés selon les scores de la dernière vague PrésiTrack ('+esc(polls.barometer||"sondage")+', vague '+esc(String(polls.wave||""))+' · '+esc(scenario.label)+'). Classement décroissant ; il suit le scénario sélectionné dans la carte des intentions de vote. <a href="'+esc(polls.source_url)+'" target="_blank" rel="noopener">Source du sondage ↗</a>.';
+   if(note)note.innerHTML='Dix candidats affichés selon les scores de la dernière vague PrésiTrack ('+esc(polls.barometer||"sondage")+', vague '+esc(String(polls.wave||""))+' · '+esc(scenario.label)+'). Par défaut, sélection du candidat ayant le gain net revendiqué chiffré le plus élevé parmi ces dix ; sélection manuelle conservée tant que le candidat reste dans le top 10. <a href="'+esc(polls.source_url)+'" target="_blank" rel="noopener">Source du sondage ↗</a>.';
    render();
   }
   select.addEventListener("change",render);gross.addEventListener("input",render);
