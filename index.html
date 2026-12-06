@@ -120,6 +120,12 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 .quick-themes-list li::before{content:counter(quick-theme,decimal-leading-zero);color:var(--accent);font-size:10px;font-weight:800;flex:none}
 @media(max-width:900px){.quick-themes-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.quick-themes-list{grid-template-columns:1fr}}
+
+/* Palette accessible et hiérarchie visuelle commune aux graphiques */
+.chart,.kiviat,.expense-chart,.budget-smb-chart-wrap svg,.treemap-wrap svg{overflow:visible}
+.chart text,.kiviat text,.expense-chart text,.budget-smb-chart-wrap svg text,.treemap-wrap svg text{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.poll-scenario-control{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0;color:#dce6f2;font-size:13px}
+.poll-scenario-control select{max-width:100%;background:#172438;color:#edf3fb;border:1px solid #71839b;border-radius:8px;padding:8px}
 </style><style>
 .budget-pies{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:14px;margin:18px 0 8px}
 .budget-pie-card{min-width:0;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--panel,rgba(120,140,170,.07))}
@@ -231,6 +237,20 @@ let rows=[];let declaredCandidates=new Set();let declaredCandidateNames=[];
 function candidateKey(s){return String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("fr").trim()}
 function pollScore(name){const key=candidateKey(name),entry=(POLL.results||[]).find(x=>candidateKey(x[0])===key);return entry?Number(entry[2]??entry[1]):-1}
 function sortCandidates(names){const unique=new Map();for(const name of names){const key=candidateKey(name);if(key&&!unique.has(key))unique.set(key,String(name).trim())}return [...unique.values()].sort((a,b)=>{const sa=pollScore(a),sb=pollScore(b);return (sb>=0?sb:-1)-(sa>=0?sa:-1)||a.localeCompare(b,"fr")})}
+
+function candidateColor(name){
+ const key=candidateKey(name);
+ const fixed={
+  "marine le pen":"#E69F00","jean-luc melenchon":"#0072B2","eric zemmour":"#D55E00",
+  "raphael glucksmann":"#CC79A7","edouard philippe":"#009E73","gabriel attal":"#56B4E9",
+  "bruno retailleau":"#B07AA1","david lisnard":"#8C6D31","marine tondelier":"#00A6A6",
+  "nicolas dupont-aignan":"#6B7280","fabien roussel":"#8A8F00","nathalie arthaud":"#A05A8D"
+ };
+ if(fixed[key])return fixed[key];
+ const palette=["#56B4E9","#E69F00","#009E73","#CC79A7","#D55E00","#0072B2","#8C6D31","#00A6A6"];
+ let hash=0;for(let i=0;i<key.length;i++)hash=(hash*31+key.charCodeAt(i))>>>0;
+ return palette[hash%palette.length];
+}
 function el(id){return document.getElementById(id)}
 function drawPoll(){
  if(POLL.status==="withheld"&&!(POLL.series||[]).length){
@@ -241,9 +261,9 @@ function drawPoll(){
   return;
  }
  const series=POLL.series||[],host=el("pollSeriesControls"),svg=el("pollChart"),eventHost=el("pollEventControls");
- const palette=["#f2c66d","#8eb8ff","#69d5d0","#d69be8","#f29a78","#ef8f9b","#9ed17d","#c3a6ff","#72c8e8","#e7a65e","#d2dce8"];
+ const palette=["#56B4E9","#E69F00","#009E73","#CC79A7","#D55E00","#0072B2","#8C6D31","#00A6A6","#B07AA1","#6B7280","#8A8F00"];
  const barSvg=el("pollBarChart"),barResults=[...(POLL.results||[])].map(r=>({candidate:r[0],value:Number(r[2]??r[1])})).filter(r=>Number.isFinite(r.value)).sort((a,b)=>b.value-a.value||a.candidate.localeCompare(b.candidate,"fr"));
- if(barSvg){const bw=960,bh=Math.max(360,barResults.length*34+58),bl=245,br=76,bt=24,row=34,bmax=40,bplot=bw-bl-br;let bars='<line x1="'+bl+'" y1="'+bt+'" x2="'+bl+'" y2="'+(bh-24)+'" stroke="#52647b"/>';for(let t=0;t<=40;t+=5){const xx=bl+bplot*t/bmax;bars+='<line x1="'+xx+'" y1="'+bt+'" x2="'+xx+'" y2="'+(bh-24)+'" stroke="#34465e" /><text x="'+xx+'" y="'+(bh-7)+'" fill="#9aabc0" text-anchor="middle" font-size="11">'+t+'%</text>';}barResults.forEach((r,i)=>{const yy=bt+i*row+5,ww=bplot*r.value/bmax,color=palette[i%palette.length];bars+='<text x="'+(bl-12)+'" y="'+(yy+16)+'" fill="#dce6f2" text-anchor="end" font-size="12">'+esc(r.candidate)+'</text><rect x="'+bl+'" y="'+yy+'" width="'+ww+'" height="21" rx="5" fill="'+color+'" opacity=".9"><title>'+esc(r.candidate)+' : '+r.value+'%</title></rect><text x="'+(bl+ww+9)+'" y="'+(yy+16)+'" fill="'+color+'" font-size="12" font-weight="750">'+r.value+'%</text>';});barSvg.setAttribute("viewBox",'0 0 '+bw+' '+bh);barSvg.innerHTML=bars;}
+ if(barSvg){const bw=960,bh=Math.max(360,barResults.length*36+62),bl=245,br=76,bt=24,row=36,bmax=Math.max(40,Math.ceil((Math.max(0,...barResults.map(r=>r.value))+3)/5)*5),bplot=bw-bl-br;let bars='<line x1="'+bl+'" y1="'+bt+'" x2="'+bl+'" y2="'+(bh-24)+'" stroke="#52647b"/>';for(let t=0;t<=bmax;t+=5){const xx=bl+bplot*t/bmax;bars+='<line x1="'+xx+'" y1="'+bt+'" x2="'+xx+'" y2="'+(bh-24)+'" stroke="#34465e" /><text x="'+xx+'" y="'+(bh-7)+'" fill="#9aabc0" text-anchor="middle" font-size="11">'+t+'%</text>';}barResults.forEach((r,i)=>{const yy=bt+i*row+5,ww=bplot*r.value/bmax,color=candidateColor(r.candidate);bars+='<text x="'+(bl-12)+'" y="'+(yy+16)+'" fill="#dce6f2" text-anchor="end" font-size="12">'+esc(r.candidate)+'</text><rect x="'+bl+'" y="'+yy+'" width="'+ww+'" height="21" rx="5" fill="'+color+'" opacity=".9"><title>'+esc(r.candidate)+' : '+r.value+'%</title></rect><text x="'+(bl+ww+9)+'" y="'+(yy+16)+'" fill="'+color+'" font-size="12" font-weight="750">'+r.value+'%</text>';});barSvg.setAttribute("viewBox",'0 0 '+bw+' '+bh);barSvg.innerHTML=bars;}
  const ordered=[...series].sort((a,b)=>pollScore(b.candidate)-pollScore(a.candidate)||a.candidate.localeCompare(b.candidate,"fr")).slice(0,5);
  const previous=new Set([...host.querySelectorAll("input:checked")].map(x=>x.value));
  if(!host.dataset.ready){host.innerHTML=ordered.map((s,i)=>'<label style="display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:20px;padding:5px 9px;font-size:11px"><input type="checkbox" value="'+esc(s.candidate)+'" checked style="accent-color:'+palette[i%palette.length]+'">'+esc(s.candidate)+'</label>').join("");host.querySelectorAll("input").forEach(x=>x.addEventListener("change",drawPoll));host.dataset.ready="true";}else host.querySelectorAll("input").forEach(x=>x.checked=previous.has(x.value));
@@ -264,16 +284,16 @@ function drawPoll(){
  const parse=d=>new Date(d+"T12:00:00Z").getTime(),fmt=d=>{const z=new Date(d+"T12:00:00Z");return String(z.getUTCDate()).padStart(2,"0")+"/"+String(z.getUTCMonth()+1).padStart(2,"0");};
  const monthDates=["2026-11-01","2026-12-01","2027-01-01","2027-02-01","2027-03-01","2027-04-01","2027-05-02"];
  const dates=[...new Set([graphStart,...observedDates,...(POLL.presitrack&&POLL.presitrack.date?[POLL.presitrack.date]:[]),...monthDates,...events.map(e=>e.date),endDate])].filter(d=>parse(d)>=parse(graphStart)&&parse(d)<=parse(endDate)).sort();
- const w=960,h=500,left=65,right=28,top=30,bottom=72,max=40,plotH=h-top-bottom,plotW=w-left-right;
+ const maxObserved=Math.max(0,...ordered.flatMap(s=>s.points.filter(p=>p.value!==null&&p.value!==undefined&&p.date>=graphStart).map(p=>Number(p.value)+(Number(p.margin)||0))),...(POLL.presitrack&&POLL.presitrack.scenarios?POLL.presitrack.scenarios.flatMap(s=>s.results.map(r=>r.value)):[])),max=Math.max(40,Math.ceil((maxObserved+2)/5)*5),w=960,h=500,left=78,right=30,top=30,bottom=72,plotH=h-top-bottom,plotW=w-left-right;
  const x=d=>left+(parse(d)-parse(dates[0]))/(parse(dates[dates.length-1])-parse(dates[0]))*plotW;
  const y=v=>top+plotH*(1-Math.max(0,Math.min(max,v))/max);
  let out="";
- for(let t=0;t<=40;t+=5){const yy=y(t);out+='<line x1="'+left+'" y1="'+yy+'" x2="'+(w-right)+'" y2="'+yy+'" stroke="#34465e" /><text x="'+(left-12)+'" y="'+(yy+4)+'" fill="#9aabc0" text-anchor="end" font-size="11">'+t+'%</text>';}
+ for(let t=0;t<=max;t+=5){const yy=y(t);out+='<line x1="'+left+'" y1="'+yy+'" x2="'+(w-right)+'" y2="'+yy+'" stroke="#34465e" /><text x="'+(left-12)+'" y="'+(yy+4)+'" fill="#9aabc0" text-anchor="end" font-size="11">'+t+'%</text>';}
  monthDates.forEach(d=>{if(parse(d)>=parse(dates[0]))out+='<line x1="'+x(d)+'" y1="'+top+'" x2="'+x(d)+'" y2="'+(h-bottom+5)+'" stroke="#283950"/><text x="'+x(d)+'" y="'+(h-48)+'" fill="#aebdd0" text-anchor="middle" font-size="11">'+fmt(d)+'</text>';});
  activeEvents.forEach(e=>{out+='<line x1="'+x(e.date)+'" y1="'+top+'" x2="'+x(e.date)+'" y2="'+(h-bottom)+'" stroke="#e8c77a"  opacity=".8"/><text x="'+x(e.date)+'" y="'+(top+13+activeEvents.indexOf(e)%2*13)+'" fill="#e8c77a" text-anchor="middle" font-size="9">'+e.label+'</text>';});
  const endX=x(endDate);
  ordered.filter(s=>chosen.has(s.candidate)).forEach((s,index)=>{
-  const color=palette[index%palette.length],pts=s.points.filter(p=>p.value!==null&&p.value!==undefined&&p.date>=graphStart).sort((a,b)=>a.date.localeCompare(b.date));
+  const color=candidateColor(s.candidate),pts=s.points.filter(p=>p.value!==null&&p.value!==undefined&&p.date>=graphStart).sort((a,b)=>a.date.localeCompare(b.date));
   if(!pts.length)return;
   // Filtre de Kalman scalaire : marche aléatoire, bruit de mesure indicatif (sigma 1,5 pt).
   let state=Number(pts[0].value),variance=Math.pow(Number(pts[0].margin||3)/1.96,2),filtered=[{date:pts[0].date,value:state,variance}];
@@ -450,10 +470,10 @@ function initKiviat(){
 function drawKiviat(){
  const axes=[...new Set(rows.map(x=>x.theme))].sort((a,b)=>a.localeCompare(b,"fr"));
  const selected=["kiviatA","kiviatB","kiviatC","kiviatD","kiviatE"].map(id=>el(id).value).filter((v,i,a)=>v&&a.indexOf(v)===i);
- const colors=["#69d5d0","#8eb8ff","#e8c77a","#d69be8","#f29a78"],cx=450,cy=315,R=220,n=axes.length;
+ const colors=selected.map(candidateColor),cx=450,cy=315,R=220,n=axes.length;
  if(!n){el("kiviatChart").innerHTML="";el("kiviatNote").textContent="Aucun thème n’a été trouvé dans les propositions chargées. Vérifiez le flux Ratio 2027.";el("kiviatLegend").textContent="";el("kiviatCounts").innerHTML="";return;}
  const counts=selected.map(name=>({name,values:axes.map(t=>rows.filter(x=>candidateKey(x.candidate)===candidateKey(name)&&x.theme===t).length)}));
- const maxCount=Math.max(1,...counts.flatMap(c=>c.values));
+ const rawMax=Math.max(1,...counts.flatMap(c=>c.values)),maxCount=Math.max(4,Math.ceil(rawMax/4)*4);
  const point=(i,v)=>{const a=-Math.PI/2+2*Math.PI*i/n,r=R*v/maxCount;return [cx+Math.cos(a)*r,cy+Math.sin(a)*r];};
  let svg="";
  [25,50,75,100].forEach(v=>{const pts=axes.map((_,i)=>point(i,maxCount*v/100).join(",")).join(" ");svg+="<polygon points=\""+pts+"\" fill=\"none\" stroke=\"#33465e\" stroke-width=\"1\"/><text x=\""+(cx+5)+"\" y=\""+(cy-R*v/100-4)+"\" fill=\"#8192a8\" font-size=\"10\">"+Math.round(maxCount*v/100)+"</text>";});
@@ -485,8 +505,8 @@ function drawExpensePercentiles(){
  const stats=[...groups.entries()].map(([name,values])=>{values.sort((a,b)=>a-b);return {name,n:values.length,p10:percentile(values,.10),p25:percentile(values,.25),p50:percentile(values,.50),p75:percentile(values,.75),p90:percentile(values,.90)}}).filter(x=>x.n>=2).sort((a,b)=>pollScore(b.name)-pollScore(a.name)||a.name.localeCompare(b.name,"fr"));
  const svg=el("expenseChart"),summary=el("expenseSummary");
  if(!stats.length){svg.innerHTML="";summary.innerHTML='<span class="empty">Aucun montant annuel explicite et comparable n’a été trouvé pour ce filtre. Le graphique reste vide plutôt que de produire des estimations artificielles.</span>';return;}
- const max=Math.max(1,...stats.map(x=>x.p90)),w=960,left=210,right=90,top=24,row=48,bottom=38,h=Math.max(180,top+stats.length*row+bottom),pw=w-left-right;let html="";
- for(let i=0;i<=4;i++){const v=max*i/4,x=left+pw*i/4;html+='<line x1="'+x+'" y1="'+(top-8)+'" x2="'+x+'" y2="'+(h-bottom)+'" stroke="#34465e" stroke-dasharray="3 5"/><text x="'+x+'" y="'+(h-10)+'" fill="#9aabc0" text-anchor="middle" font-size="11">'+v.toLocaleString("fr-FR",{maximumFractionDigits:2})+'</text>';}
+ const rawMax=Math.max(0,...stats.map(x=>x.p90)),step=rawMax<=1?0.25:rawMax<=5?1:rawMax<=20?2.5:5,max=Math.max(step,Math.ceil(rawMax*1.08/step)*step),w=960,left=210,right=90,top=24,row=48,bottom=42,h=Math.max(180,top+stats.length*row+bottom),pw=w-left-right;let html="";
+ for(let i=0;i<=4;i++){const v=max*i/4,x=left+pw*i/4;html+='<line x1="'+x+'" y1="'+(top-8)+'" x2="'+x+'" y2="'+(h-bottom)+'" stroke="#52647b" stroke-opacity=".55"/><text x="'+x+'" y="'+(h-10)+'" fill="#c5d2e1" text-anchor="middle" font-size="11">'+v.toLocaleString("fr-FR",{maximumFractionDigits:2})+' Md€</text>';}
  stats.forEach((s,i)=>{const y=top+i*row+14,xx=v=>left+pw*v/max;html+='<text x="'+(left-12)+'" y="'+(y+4)+'" fill="#d5dfeb" text-anchor="end" font-size="12">'+esc(s.name)+'</text><line x1="'+xx(s.p10)+'" y1="'+y+'" x2="'+xx(s.p90)+'" y2="'+y+'" stroke="#8eb8ff" stroke-width="2"/><line x1="'+xx(s.p10)+'" y1="'+(y-6)+'" x2="'+xx(s.p10)+'" y2="'+(y+6)+'" stroke="#8eb8ff" stroke-width="2"/><line x1="'+xx(s.p90)+'" y1="'+(y-6)+'" x2="'+xx(s.p90)+'" y2="'+(y+6)+'" stroke="#8eb8ff" stroke-width="2"/><rect x="'+xx(s.p25)+'" y="'+(y-9)+'" width="'+Math.max(2,xx(s.p75)-xx(s.p25))+'" height="18" rx="4" fill="#69d5d0" fill-opacity=".35" stroke="#69d5d0"/><line x1="'+xx(s.p50)+'" y1="'+(y-10)+'" x2="'+xx(s.p50)+'" y2="'+(y+10)+'" stroke="#f2d58b" stroke-width="3"/><text x="'+(w-right+10)+'" y="'+(y+4)+'" fill="#9aabc0" font-size="10">'+s.n+' montants</text>';});
  svg.setAttribute("viewBox","0 0 "+w+" "+h);svg.innerHTML=html;
  summary.innerHTML="<strong>"+stats.length+" candidat(s)</strong> avec au moins deux montants annuels repérés · échelle en milliards d’euros par an · classement par médiane croissante.";
@@ -510,7 +530,7 @@ function drawProposalCompare(){
  const candidates=[a,b];
  const cards=candidates.map((name,index)=>{
   const items=rows.filter(x=>declaredCandidates.has(candidateKey(x.candidate))&&x.candidate===name&&(!theme||x.theme===theme)&&(proof==="toutes"||classifyProof(x.kind)===proof));
-  const color=index===0?"#69d5d0":"#8eb8ff";
+  const color=candidateColor(name);
   const content=items.length?items.map(x=>{
    const cls=proofClass(classifyProof(x.kind)),label=proofLabel(classifyProof(x.kind));
    return '<article class="item '+cls+'"><span class="tag '+cls+'">'+label+'</span>'+(x.title?'<strong>'+esc(x.title)+'</strong>':'')+(x.text&&x.text!==x.title?'<p>'+esc(x.text)+'</p>':(!x.title?'<p>'+esc(x.proposal)+'</p>':''))+(x.effect?'<p><strong>Effet annoncé :</strong> '+esc(x.effect)+'</p>':'')+(x.party?'<small>Parti : '+esc(x.party)+'</small>':'')+(x.year?'<small>Programme : '+esc(x.year)+'</small>':'')+(x.reference?'<small>Référence : '+esc(x.reference)+'</small>':'')+(x.page?'<small>Repère : '+esc(x.page)+'</small>':'')+(x.date?'<small>Contrôle : '+esc(x.date)+'</small>':'')+'<p><a href="'+safeUrl(x.source)+'" target="_blank" rel="noopener">'+esc(x.sourceLabel||"Consulter la référence documentaire")+' ↗</a></p>'+'</article>';
@@ -609,6 +629,9 @@ function renderIpsosBars(){
   if(!selector.dataset.ready){selector.addEventListener("change",()=>{const next=pt&&pt.scenarios.find(x=>x.id===selector.value);if(!next)return;POLL.latestScenarioId=next.id;POLL.results=next.results.map(r=>[r.candidate,null,r.value]);POLL.scenario=next.label;drawPoll();renderIpsosBars();});selector.dataset.ready="true";}
  }
 }async function load(){try{const p=await fetch("data/polls-ifop.json",{cache:"no-store"});if(p.ok){const d=await p.json();POLL.status=d.status||"withheld";POLL.notice=d.notice_url||POLL.notice;}}catch(e){}try{const a=await fetch("data/sondages-archives.json",{cache:"no-store"});if(a.ok){const d=await a.json();POLL.archive=d.items||[];POLL.archiveSource=d.source_url||"";POLL.archiveSources=d.sources||[];}}catch(e){}try{const ip=await fetch("data/polls-ipsos.json",{cache:"no-store"});if(ip.ok){const d=await ip.json();POLL.archive=POLL.archive.concat(d.items||[]);POLL.archiveSources=POLL.archiveSources.concat(d.sources||[]);POLL.series=d.series||[];POLL.historySources=d.history_sources||[];POLL.results=(d.items||[]).map(r=>[r.candidate,null,r.value]);POLL.date=(d.items||[])[0]?.date||"";POLL.scenario=d.latest_scenario||d.history_note||"";POLL.source=d.source_url||"";POLL.notice=d.notice_url||d.source_url||"";}}catch(e){}try{const pt=await fetch("data/polls-presitrack.json",{cache:"no-store"});if(pt.ok){const d=await pt.json();POLL.presitrack=d;POLL.latestScenarioId=d.default_scenario||"both-centre";const scenario=d.scenarios.find(x=>x.id===POLL.latestScenarioId);if(scenario){POLL.results=scenario.results.map(r=>[r.candidate,null,r.value]);POLL.date=d.date;POLL.scenario=scenario.label;POLL.source=d.source_url;POLL.notice=d.notice_url;}}}catch(e){}drawPoll();drawPollArchive();renderIpsosBars();try{const cr=await fetch("data/candidatures.json",{cache:"no-store"});if(cr.ok){await renderCandidates(await cr.json());populateKiviatCandidates();}else throw Error("HTTP "+cr.status)}catch(e){declaredCandidates=new Set();declaredCandidateNames=[];populateKiviatCandidates();el("candidateCards").innerHTML='<div class="error">Les statuts des candidatures ne sont pas accessibles : affichage des candidats suspendu.</div>'}el("lastCheck").textContent=" Vérification des sources : "+new Date().toLocaleDateString("fr-FR");try{const oral=await fetch("data/declarations-orales.json",{cache:"no-store"});if(oral.ok){const od=await oral.json();renderOralStatements(od);}else throw Error("HTTP "+oral.status);}catch(e){el("oralSummary").textContent="Le registre des déclarations est momentanément indisponible.";el("oralStatements").innerHTML="<div class=\"error\">Impossible de charger le fichier des déclarations.</div>";}try{let r=await fetch("data/programmes-2027.json",{cache:"no-store"}).then(r=>r.ok?r:fetch("https://www.ratio2027.fr/donnees/programmes-2027.json",{cache:"no-store"}));if(!r.ok)throw Error("HTTP "+r.status);let d=await r.json();rows=normalize(d);
+
+ // Propositions documentées formulées par Sarah Knafo et associées à la préparation de la campagne Zemmour.
+ try{const kn=await fetch("data/propositions-knafo-zemmour.json",{cache:"no-store"});if(kn.ok){const kd=await kn.json();const knRows=normalize(kd.items||[]);rows.push(...knRows);window.knafoProposalCount=knRows.length;window.knafoAttribution=kd.candidate_attribution||"";}else window.knafoProposalCount=0;}catch(err){window.knafoProposalCount=0;console.warn("Propositions Sarah Knafo indisponibles:",err)}
  // Les prises de parole vérifiées sont ajoutées au corpus, sans les confondre avec un programme écrit.
  try{const oralData=await fetch("data/declarations-orales.json",{cache:"no-store"}).then(r=>r.ok?r.json():null);if(oralData)rows.push(...normalizeOralProposals(oralData));}catch(err){console.warn("Import des prises de parole:",err)}
  // Les propositions collectives restent attribuées au parti, jamais à un candidat individuel.
