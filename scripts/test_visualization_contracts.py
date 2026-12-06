@@ -126,7 +126,7 @@ else:
         r'const archivePoints=\[\];[\s\S]*?observedDates=.*?ordered\.flatMap',
     )
     require(
-        "classement des candidats : score de la dernière vague Ipsos décroissant",
+        "classement des candidats : score de la dernière vague PrésiTrack décroissant",
         r"function sortCandidates\(names\).*?pollScore\(a\).*?pollScore\(b\)",
     )
     require(
