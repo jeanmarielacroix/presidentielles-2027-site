@@ -332,7 +332,7 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 <div class="proof-key-item"><span class="proof-bullet proof-non_qualifie" aria-hidden="true"></span>Source non qualifiée</div>
 </div>
 <div class="list"><div><span class="tag proof-programme_officiel">Programme officiel écrit</span><p class="sub">Engagement publié dans un programme ou document officiel du candidat.</p></div><div><span class="tag proof-proposition_ecrite">Proposition écrite hors programme</span><p class="sub">Mesure publiée séparément ou document partiel : ne pas l’assimiler au programme complet.</p></div><div><span class="tag proof-emission">Déclaration en émission</span><p class="sub">Citation, média, date et minutage si disponible.</p></div><div><span class="tag proof-debat_interview">Débat ou interview</span><p class="sub">Réponse formulée dans un échange, avec son contexte et sa référence.</p></div><div><span class="tag proof-analyse_journalistique">Analyse journalistique</span><p class="sub">Interprétation d’un média, jamais présentée comme un engagement direct.</p></div><div><span class="tag proof-non_qualifie">Source non qualifiée</span><p class="sub">Nature de la source insuffisamment documentée pour être classée dans les autres catégories.</p></div><p class="notice">Lecture par défaut : commencer par le programme officiel écrit. Une déclaration orale, une proposition isolée ou une analyse ne devient jamais un engagement du programme officiel.</p></div></div></div>
-<div class="card span12" id="sondages"><div class="eyebrow">Baromètre électoral · premier tour</div><div class="statrow"><div><h2>Intentions de vote Ipsos BVA</h2><p class="sub">Une seule représentation : barres horizontales des scores publiés pour le scénario indiqué.</p></div><span class="pill">Présitrack · vague 4 · novembre 2026</span></div><div id="pollSummary" class="notice">PrésiTrack 2027, quatrième vague : terrain du 9 au 10 novembre 2026, base de 982 inscrits. Les trois hypothèses de candidatures sont distinguées.</div><div><div class="poll-current"><h3>Classement des intentions de vote · dernière vague</h3><p class="sub">Vue instantanée des scores, classés du plus élevé au plus faible.</p><label class="poll-scenario-control">Hypothèse de candidature <select id="pollScenarioSelect"><option value="both-centre">Attal et Philippe candidats</option><option value="attal-centre">Attal candidat du centre</option><option value="philippe-centre">Philippe candidat du centre</option></select></label><svg id="pollBarChart" class="chart poll-bar-chart" role="img" aria-label="Classement des intentions de vote" viewBox="0 0 960 540"></svg></div><p class="sub">Historique des intentions de vote au premier tour.</p><div id="pollSeriesControls" class="toolbar" aria-label="Candidats affichés sur le graphique"></div><div class="toolbar" aria-label="Périmètre des séries de sondages"><span class="pill">Historique : Ipsos BVA · quatre vagues officielles · mai–octobre 2026</span><span class="pill">Dernière comparaison : PrésiTrack · 12 novembre 2026</span><span class="pill">Instituts et scénarios conservés séparément</span></div><svg id="pollChart" class="chart" role="img" aria-label="Historique des intentions de vote" viewBox="0 0 960 430"></svg><div class="legend kalman-legend" aria-label="Légende des marqueurs du graphique des intentions de vote"><span class="kalman-legend-item"><i class="kalman-point observed"></i>Point plein coloré : sondage observé (Ipsos BVA / Cluster17)</span><span class="kalman-legend-item"><i class="kalman-point filtered"></i>Petit point blanc cerclé : estimation lissée par Kalman</span><span class="kalman-legend-item"><i class="kalman-point projected"></i>Point sombre cerclé : projection conditionnelle de Kalman, non observée</span><span class="kalman-legend-item"><i class="kalman-point presitrack"></i>Losange doré : PrésiTrack, comparaison indépendante hors filtre</span><span class="kalman-legend-item"><i class="kalman-line observed-line"></i>Trait fin : liaison des observations</span><span class="kalman-legend-item"><i class="kalman-line filtered-line"></i>Trait : estimation lissée de Kalman</span><span class="kalman-legend-item"><i class="kalman-line projected-line"></i>Trait : projection conditionnelle</span><span class="kalman-legend-item"><i class="kalman-band"></i>Bande : intervalle d’incertitude indicatif à 95 %</span></div><div class="notice"><strong>Projection expérimentale, pas une prévision électorale.</strong></div><div class="proof-breakdown"><div class="proof-breakdown-title">Scénarios d’événements possibles — hypothèses, non annonces</div><div id="pollEventControls" class="toolbar"></div></div></div><div class="notice">La série de David Lisnard utilise les observations Cluster17 de l’archive, tandis que les quatre autres séries reposent sur Ipsos BVA. Les instituts et scénarios ne sont pas strictement homogènes : cette comparaison doit être lue avec prudence. Les sondages sont des mesures datées et ne constituent pas une prévision certaine.</div><span class="source" id="pollSource"><a href="https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf" target="_blank" rel="noopener">Notice officielle IFOP 10405</a></span>
+<div class="card span12" id="sondages"><div class="eyebrow">Baromètre électoral · premier tour</div><div class="statrow"><div><h2>Intentions de vote Ipsos BVA</h2><p class="sub">Résultats de l’enquête publiée le 6 décembre 2026, avec sélection explicite parmi les cinq hypothèses de premier tour.</p></div><span class="pill">Ipsos BVA · terrain 26 nov. – 3 déc. 2026</span></div><div id="pollSummary" class="notice">Chargement des cinq hypothèses Ipsos BVA…</div><div><div class="poll-current"><h3>Classement des intentions de vote · dernière vague</h3><p class="sub">Vue instantanée des scores, classés du plus élevé au plus faible.</p><label class="poll-scenario-control">Hypothèse Ipsos BVA <select id="pollScenarioSelect"><option value="">Chargement des hypothèses…</option></select></label><svg id="pollBarChart" class="chart poll-bar-chart" role="img" aria-label="Classement des intentions de vote" viewBox="0 0 960 540"></svg></div><label class="poll-scenario-control">Comparaison indépendante <select id="presitrackScenarioSelect"><option value="both-centre">PrésiTrack — Attal et Philippe</option><option value="attal-centre">PrésiTrack — Attal</option><option value="philippe-centre">PrésiTrack — Philippe</option></select></label><p class="sub">Historique Ipsos BVA antérieur (mai–octobre 2026) et projections conditionnelles recalculées depuis l’observation Ipsos du 6 décembre, pour le scénario sélectionné.</p><div id="pollSeriesControls" class="toolbar" aria-label="Candidats affichés sur le graphique"></div><div class="toolbar" aria-label="Périmètre des séries de sondages"><span class="pill">Historique : Ipsos BVA · mai–octobre 2026</span><span class="pill">Comparaison indépendante : PrésiTrack · 12 novembre 2026</span><span class="pill">Instituts et scénarios conservés séparément</span></div><svg id="pollChart" class="chart" role="img" aria-label="Historique des intentions de vote" viewBox="0 0 960 430"></svg><div class="legend kalman-legend" aria-label="Légende des marqueurs du graphique des intentions de vote"><span class="kalman-legend-item"><i class="kalman-point observed"></i>Point plein coloré : sondage observé (Ipsos BVA / Cluster17)</span><span class="kalman-legend-item"><i class="kalman-point filtered"></i>Petit point blanc cerclé : estimation lissée par Kalman</span><span class="kalman-legend-item"><i class="kalman-point projected"></i>Point sombre cerclé : projection conditionnelle de Kalman, non observée</span><span class="kalman-legend-item"><i class="kalman-point presitrack"></i>Losange doré : PrésiTrack, comparaison indépendante hors filtre</span><span class="kalman-legend-item"><i class="kalman-line observed-line"></i>Trait fin : liaison des observations</span><span class="kalman-legend-item"><i class="kalman-line filtered-line"></i>Trait : estimation lissée de Kalman</span><span class="kalman-legend-item"><i class="kalman-line projected-line"></i>Trait : projection conditionnelle</span><span class="kalman-legend-item"><i class="kalman-band"></i>Bande : intervalle d’incertitude indicatif à 95 %</span></div><div class="notice"><strong>Projection expérimentale, pas une prévision électorale.</strong></div><div class="proof-breakdown"><div class="proof-breakdown-title">Scénarios d’événements possibles — hypothèses, non annonces</div><div id="pollEventControls" class="toolbar"></div></div></div><div class="notice">Les observations historiques Ipsos BVA (mai–octobre) et Cluster17 (Lisnard) restent visuellement séparées de la nouvelle vague Ipsos. Les projections Kalman repartent du point du 6 décembre pour le scénario sélectionné ; les cinq hypothèses ne sont jamais fusionnées. PrésiTrack reste un repère indépendant hors filtre.</div><span class="source" id="pollSource"><a href="https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf" target="_blank" rel="noopener">Notice officielle IFOP 10405</a></span>
 <div class="poll-archive" id="pollArchivePanel" hidden>
 <h3>Archives détaillées des intentions de vote</h3>
 <p class="sub">Parcourez les observations actuellement conservées depuis septembre 2025. Les données IFOP soumises à accord exprès restent exclues ; les observations Ipsos sont attribuées et reliées à la publication d’origine.</p>
@@ -340,11 +340,11 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 <label>Institut<select id="pollArchiveInstitute"><option value="">Tous les instituts</option></select></label>
 <label>Hypothèse de premier tour<select id="pollArchiveHypothesis"><option value="">Toutes les hypothèses</option></select></label>
 <label>Publication à partir du<input id="pollArchiveFrom" type="date" value="2025-09-01"></label>
-<label>Publication jusqu’au<input id="pollArchiveTo" type="date" value="2026-12-03"></label>
+<label>Publication jusqu’au<input id="pollArchiveTo" type="date" value="2026-12-06"></label>
 </div>
 <div class="poll-archive-count" id="pollArchiveCount" aria-live="polite">Chargement des archives…</div>
 <div class="poll-archive-table" id="pollArchiveTable"><div class="loading">Chargement des résultats archivés…</div></div>
-<p class="poll-archive-note">Les scores de scénarios différents ne doivent pas être agrégés ni lus comme une évolution temporelle. Les données IFOP soumises à autorisation expresse ne sont pas reproduites. La notice officielle est accessible pour chaque observation conservée.</p>
+<p class="poll-archive-note">Les scores de scénarios différents ne doivent pas être agrégés ni lus comme une évolution temporelle. Les données IFOP soumises à autorisation expresse ne sont pas reproduites. Le document source est accessible pour chaque observation conservée.</p>
 </div></div>
 <div class="card span12" id="fiche-paie">
 <div class="eyebrow">Pouvoir d’achat · simulation personnalisable</div><h2>Impact des propositions sur la fiche de paie</h2>
@@ -403,7 +403,7 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 </div></div></section>
 <footer><div class="project-disclaimer"><strong>Exercice de programmation indépendant et non officiel.</strong> Ce site est réalisé à des fins expérimentales, pédagogiques et informatives. Il ne constitue ni un outil de prédiction électorale, ni une recommandation de vote. Les données, comparaisons et simulations sont présentées à titre indicatif et peuvent comporter des approximations.</div><p>Observatoire indépendant et non officiel. Les candidats et leurs équipes ne sont pas associés à ce site. Les sondages IFOP sont cités avec leur date, leur scénario et leur source ; aucun soutien de l'IFOP n'est suggéré. <span id="lastCheck"></span></p></footer></main>
 <script>
-const POLL={status:"withheld",series:[],historySources:[],archive:[],archiveSource:"",archiveSources:[],date:"",title:"Historique Ipsos BVA",scenario:"",source:"",notice:"",results:[],presitrack:null,latestScenarioId:"both-centre"};
+const POLL={status:"withheld",series:[],historySources:[],archive:[],archiveSource:"",archiveSources:[],date:"",ipsosDate:"",ipsosSourceUrl:"",ipsosScenarios:[],latestIpsosScenarioId:"",title:"Ipsos BVA — décembre 2026",scenario:"",source:"",notice:"",results:[],presitrack:null,latestPresitrackScenarioId:"both-centre"};
 const themes=["Pouvoir d'achat et travail","Économie, industrie et entreprises","Budget, dette et fiscalité","Retraites","Santé et protection sociale","Éducation et jeunesse","Logement","Sécurité et justice","Immigration","Écologie et énergie","Agriculture et alimentation","Institutions et démocratie","Europe et international","Défense","Numérique et recherche"];
 let rows=[];let declaredCandidates=new Set();let declaredCandidateNames=[];
 function candidateKey(s){return String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("fr").trim()}
@@ -458,8 +458,8 @@ function drawPoll(){
  const lastDate=(POLL.presitrack&&POLL.presitrack.date)||observedDates[observedDates.length-1]||POLL.date||"2026-11-30",endDate="2027-05-02";
  const parse=d=>new Date(d+"T12:00:00Z").getTime(),fmt=d=>{const z=new Date(d+"T12:00:00Z");return String(z.getUTCDate()).padStart(2,"0")+"/"+String(z.getUTCMonth()+1).padStart(2,"0");};
  const monthDates=["2026-11-01","2026-12-01","2027-01-01","2027-02-01","2027-03-01","2027-04-01","2027-05-02"];
- const dates=[...new Set([graphStart,...observedDates,...(POLL.presitrack&&POLL.presitrack.date?[POLL.presitrack.date]:[]),...monthDates,...events.map(e=>e.date),endDate])].filter(d=>parse(d)>=parse(graphStart)&&parse(d)<=parse(endDate)).sort();
- const maxObserved=Math.max(0,...ordered.flatMap(s=>s.points.filter(p=>p.value!==null&&p.value!==undefined&&p.date>=graphStart).map(p=>Number(p.value)+(Number(p.margin)||0))),...(POLL.presitrack&&POLL.presitrack.scenarios?POLL.presitrack.scenarios.flatMap(s=>s.results.map(r=>r.value)):[])),max=Math.max(40,Math.ceil((maxObserved+2)/5)*5),w=960,h=620,left=78,right=30,top=34,bottom=82,plotH=h-top-bottom,plotW=w-left-right;
+ const dates=[...new Set([graphStart,...observedDates,...(POLL.ipsosDate?[POLL.ipsosDate]:[]),...(POLL.presitrack&&POLL.presitrack.date?[POLL.presitrack.date]:[]),...monthDates,...events.map(e=>e.date),endDate])].filter(d=>parse(d)>=parse(graphStart)&&parse(d)<=parse(endDate)).sort();
+ const maxObserved=Math.max(0,...ordered.flatMap(s=>s.points.filter(p=>p.value!==null&&p.value!==undefined&&p.date>=graphStart).map(p=>Number(p.value)+(Number(p.margin)||0))),...(POLL.results||[]).map(r=>Number(r[2]??r[1])).filter(Number.isFinite),...(POLL.presitrack&&POLL.presitrack.scenarios?POLL.presitrack.scenarios.flatMap(s=>s.results.map(r=>r.value)):[])),max=Math.max(45,Math.ceil((maxObserved+8)/5)*5),w=960,h=620,left=78,right=30,top=34,bottom=82,plotH=h-top-bottom,plotW=w-left-right;
  const x=d=>left+(parse(d)-parse(dates[0]))/(parse(dates[dates.length-1])-parse(dates[0]))*plotW;
  const y=v=>top+plotH*(1-Math.max(0,Math.min(max,v))/max);
  let out="";
@@ -478,7 +478,7 @@ function drawPoll(){
   const lastObserved=pts[pts.length-1];
   const observedState=Number(lastObserved.value);
   const observedVariance=Math.pow(Number(lastObserved.margin||3)/1.96,2);
-  const futureDates=dates.filter(d=>parse(d)>parse(lastObserved.date));
+  const futureDates=[]; // L’ancienne série historique ne reçoit pas les nouveaux scores : hypothèses et vagues non comparables.
   let prev=parse(lastObserved.date),v=observedVariance;
   const forecast=[{date:lastObserved.date,value:observedState,variance:v}];
   futureDates.forEach(d=>{const days=Math.max(1,(parse(d)-prev)/86400000);v+=0.012*days;activeEvents.filter(e=>parse(e.date)>prev&&parse(e.date)<=parse(d)).forEach(e=>{v+=e.q;});forecast.push({date:d,value:observedState,variance:v});prev=parse(d);});
@@ -491,8 +491,33 @@ function drawPoll(){
   pts.forEach(p=>{out+='<circle cx="'+x(p.date)+'" cy="'+y(p.value)+'" r="5" fill="'+color+'" stroke="#0b1220" stroke-width="2"><title>'+esc(s.candidate)+' · '+fmt(p.date)+' : '+p.value+' % · marge ±'+Number(p.margin||0).toFixed(1)+' pt · base '+Number(p.sample_size||0).toLocaleString("fr-FR")+' · '+esc(p.scenario||"Scénario non précisé")+' · '+esc(p.source_label||"Source Ipsos BVA") +'</title></circle>';});
   filtered.forEach(p=>{out+='<circle cx="'+x(p.date)+'" cy="'+y(p.value)+'" r="2.8" fill="#fff" stroke="'+color+'" stroke-width="1.5"><title>Kalman : '+p.value.toFixed(1)+' %</title></circle>';});
  });
+ // Projection Kalman de la dernière vague Ipsos : une trajectoire indépendante par hypothèse.
+ const activeScenario=(POLL.ipsosScenarios||[]).find(s=>s.id===POLL.latestIpsosScenarioId);
+ if(activeScenario&&POLL.ipsosDate){
+  const ranked=(POLL.results||[]).map(r=>({candidate:r[0],value:Number(r[2]??r[1])})).filter(r=>Number.isFinite(r.value));
+  const topFour=ranked.filter(r=>candidateKey(r.candidate)!=="david lisnard").sort((a,b)=>b.value-a.value||a.candidate.localeCompare(b.candidate,"fr")).slice(0,4);
+  const lisnard=ranked.find(r=>candidateKey(r.candidate)==="david lisnard");
+  const selected=[...topFour,...(lisnard?[lisnard]:[])];
+  selected.forEach(r=>{
+   const color=candidateColor(r.candidate),initialVariance=Math.pow(3/1.96,2);
+   const future=dates.filter(d=>parse(d)>parse(POLL.ipsosDate));
+   let previous=parse(POLL.ipsosDate),variance=initialVariance;
+   const forecast=[{date:POLL.ipsosDate,value:r.value,variance}];
+   future.forEach(date=>{
+    const days=Math.max(1,(parse(date)-previous)/86400000);variance+=0.012*days;
+    activeEvents.filter(e=>parse(e.date)>previous&&parse(e.date)<=parse(date)).forEach(e=>{variance+=e.q;});
+    forecast.push({date,value:r.value,variance});previous=parse(date);
+   });
+   const upper=forecast.map(p=>x(p.date)+','+y(p.value+1.96*Math.sqrt(p.variance))).join(' ');
+   const lower=[...forecast].reverse().map(p=>x(p.date)+','+y(p.value-1.96*Math.sqrt(p.variance))).join(' ');
+   out+='<polygon points="'+upper+' '+lower+'" fill="'+color+'" opacity=".10"><title>Intervalle indicatif à 95 % — '+esc(r.candidate)+' — '+esc(activeScenario.label)+'</title></polygon>';
+   out+='<polyline points="'+forecast.map(p=>x(p.date)+','+y(p.value)).join(' ')+'" fill="none" stroke="'+color+'" stroke-width="1.5"><title>Projection Kalman conditionnelle depuis le 6 décembre — '+esc(r.candidate)+'</title></polyline>';
+   out+='<circle cx="'+x(POLL.ipsosDate)+'" cy="'+y(r.value)+'" r="5.5" fill="'+color+'" stroke="#0b1220" stroke-width="2"><title>Ipsos BVA · '+esc(activeScenario.label)+' · '+esc(r.candidate)+' : '+r.value+' % · observation du 6 décembre 2026</title></circle>';
+   forecast.slice(1).forEach(p=>{out+='<circle cx="'+x(p.date)+'" cy="'+y(p.value)+'" r="4.2" fill="#0b1220" stroke="'+color+'" stroke-width="2"><title>'+esc(r.candidate)+' · '+fmt(p.date)+' : '+p.value.toFixed(1)+' % projeté par Kalman, non observé</title></circle>';});
+  });
+ }
  // Dernière vague PrésiTrack : marqueurs en losange, indépendants du filtre Ipsos.
- const markerPt=POLL.presitrack,markerScenario=markerPt&&markerPt.scenarios&&markerPt.scenarios.find(s=>s.id===POLL.latestScenarioId);
+ const markerPt=POLL.presitrack,markerScenario=markerPt&&markerPt.scenarios&&markerPt.scenarios.find(s=>s.id===POLL.latestPresitrackScenarioId);
  if(markerPt&&markerScenario){
   markerScenario.results.forEach(p=>{
    const cx=x(markerPt.date),cy=y(p.value),r=6;
@@ -502,11 +527,13 @@ function drawPoll(){
  // Échéances électorales publiées : repères calendaires, pas des chocs géopolitiques.
  [{date:"2027-04-18",label:"1er tour"},{date:"2027-05-02",label:"2nd tour"}].forEach((e,i)=>{out+='<line x1="'+x(e.date)+'" y1="'+top+'" x2="'+x(e.date)+'" y2="'+(h-bottom)+'" stroke="#fff" stroke-width="0.9"  opacity=".8"/><text x="'+(x(e.date)-4-i*5)+'" y="'+(h-20)+'" fill="#fff" text-anchor="end" font-size="10">'+e.label+'</text>';});
  svg.setAttribute("viewBox",'0 0 '+w+' '+h);svg.innerHTML=out;
- const last=dates[dates.length-1]||POLL.date,pt=POLL.presitrack,ptScenario=pt&&pt.scenarios&&pt.scenarios.find(s=>s.id===POLL.latestScenarioId);
- el("pollSummary").innerHTML='<strong>Dernière vague : PrésiTrack du '+fmt(lastDate)+'</strong> · '+esc(ptScenario?ptScenario.label:"Hypothèse non précisée")+'<br><span class="source">L’historique Ipsos BVA (mai–octobre 2026) reste la seule série utilisée par le filtre de Kalman. Les losanges PrésiTrack représentent la vague 4 du 12 novembre 2026 (terrain du 9 au 10 novembre, base 982 inscrits) à titre de comparaison indépendante : ils ne sont pas assimilés aux observations Ipsos ni injectés dans le filtre. Trois scénarios PrésiTrack sont disponibles ; les hypothèses et bases ne doivent pas être confondues. La projection de Kalman jusqu’au 2 mai 2027 reste expérimentale et son incertitude augmente avec l’horizon.</span>';
+ const last=dates[dates.length-1]||POLL.date,pt=POLL.presitrack,ptScenario=pt&&pt.scenarios&&pt.scenarios.find(s=>s.id===POLL.latestPresitrackScenarioId);
+ const currentScenario=activeIpsosScenario(),expressedBase=currentScenario?.results?.[0]?.expressed_base;
+ el("pollSummary").innerHTML='<strong>Dernière enquête : Ipsos BVA, publiée le 6 décembre 2026</strong> · '+esc(POLL.scenario||"Hypothèse non sélectionnée")+'<br><span class="source">Terrain du 26 novembre au 3 décembre 2026 · échantillon de 12 490 inscrits · base exprimée pour cette hypothèse : '+(expressedBase?Number(expressedBase).toLocaleString("fr-FR"):"non précisée")+' répondants. Le filtre de Kalman est recalculé séparément pour les cinq hypothèses depuis leur observation du 6 décembre. Une seule vague comparable étant disponible dans chaque hypothèse, la trajectoire projetée est une extrapolation conditionnelle sans tendance temporelle estimée ; l’incertitude initiale de ±3 points est un paramètre du modèle, pas une marge Ipsos publiée. PrésiTrack du 12 novembre reste affiché en losanges indépendants, hors filtre.</span>';
  const historyLinks=(POLL.historySources||[]).map(s=>'<a href="'+safeUrl(s.url)+'" target="_blank" rel="noopener">'+esc(s.label)+'</a>').join(' · ');
  const ptLinks=pt?'<a href="'+safeUrl(pt.source_url)+'" target="_blank" rel="noopener">Rapport officiel PrésiTrack — vague 4</a> · <a href="'+safeUrl(pt.notice_url)+'" target="_blank" rel="noopener">Notice Commission des sondages</a> · <a href="'+safeUrl(pt.article_url)+'" target="_blank" rel="noopener">Les Echos</a>':'';
- el("pollSource").innerHTML='Historique Ipsos BVA : '+historyLinks+'. Dernière vague indépendante : '+ptLinks+'. Attribution obligatoire : « '+(pt?pt.attribution_required:"")+' ».';
+ const currentIpsosLink=POLL.ipsosSourceUrl?'<a href="'+safeUrl(POLL.ipsosSourceUrl)+'" target="_blank" rel="noopener">Rapport Ipsos BVA — vague du 3 décembre</a>':"";
+ el("pollSource").innerHTML='Dernier rapport : '+currentIpsosLink+'. Historique antérieur : '+historyLinks+'. Comparaison indépendante : '+ptLinks+'. Attribution PrésiTrack : « '+(pt?pt.attribution_required:"")+' ».';
 }
 
 function drawPollArchive(){
@@ -526,7 +553,7 @@ function drawPollArchive(){
  count.textContent=rows.length+" observation(s) affichée(s) sur "+items.length+" · "+new Set(rows.map(x=>x.source_id)).size+" enquête(s)";
  if(!rows.length){table.innerHTML='<p class="empty" style="padding:14px">Aucun résultat ne correspond à ces filtres.</p>';return;}
  const dateLabel=v=>{if(!v)return"—";const p=v.split("-");return p.length===3?p[2]+"/"+p[1]+"/"+p[0]:v;};
- const body=rows.map(x=>'<tr><td>'+dateLabel(x.published_at||x.date)+'</td><td>'+esc(x.institute)+'</td><td>'+esc(x.hypothesis)+'</td><td>'+esc(x.candidate)+'</td><td class="score">'+(x.value_display?esc(x.value_display):(x.value===null||x.value===undefined?'Non testé':Number(x.value).toLocaleString("fr-FR")+' %'))+'</td><td>'+(x.expressed_base??"Non précisée")+'</td><td title="'+esc(x.margin||"")+'">'+esc(x.margin||"Non précisée")+'</td><td><a href="'+safeUrl(x.source_url)+'" target="_blank" rel="noopener">Notice officielle</a></td></tr>').join("");
+ const body=rows.map(x=>'<tr><td>'+dateLabel(x.published_at||x.date)+'</td><td>'+esc(x.institute)+'</td><td>'+esc(x.hypothesis)+'</td><td>'+esc(x.candidate)+'</td><td class="score">'+(x.value_display?esc(x.value_display):(x.value===null||x.value===undefined?'Non testé':Number(x.value).toLocaleString("fr-FR")+' %'))+'</td><td>'+(x.expressed_base??"Non précisée")+'</td><td title="'+esc(x.margin||"")+'">'+esc(x.margin||"Non précisée")+'</td><td><a href="'+safeUrl(x.source_url)+'" target="_blank" rel="noopener">Document source</a></td></tr>').join("");
  table.innerHTML='<table><thead><tr><th>Publication</th><th>Institut</th><th>Hypothèse</th><th>Candidat</th><th>Score</th><th>Base exprimée</th><th>Marge indiquée</th><th>Source</th></tr></thead><tbody>'+body+'</tbody></table>';
 }
 
@@ -792,23 +819,38 @@ async function renderSourceFreshness(){
  }
 }
 
+function activeIpsosScenario(){return (POLL.ipsosScenarios||[]).find(x=>x.id===POLL.latestIpsosScenarioId)||POLL.ipsosScenarios?.[0]||null;}
+function applyIpsosScenario(id){
+ const scenario=(POLL.ipsosScenarios||[]).find(x=>x.id===id)||activeIpsosScenario();if(!scenario)return;
+ POLL.latestIpsosScenarioId=scenario.id;POLL.results=scenario.results.map(r=>[r.candidate,null,r.value]);
+ POLL.date=POLL.ipsosDate;POLL.scenario=scenario.label;POLL.source=POLL.ipsosSourceUrl;
+ drawPoll();renderIpsosBars();
+ if(window.updateBudgetTreemapCandidates)window.updateBudgetTreemapCandidates();
+ if(window.updateBudgetLedgerCandidates)window.updateBudgetLedgerCandidates();
+}
 function renderIpsosBars(){
- const fallback=[["Marine Le Pen",34],["Jean-Luc Mélenchon",17],["Raphaël Glucksmann",11],["Édouard Philippe",11],["David Lisnard",10],["Gabriel Attal",4],["Bruno Retailleau",4],["Marine Tondelier",3],["Éric Zemmour",3],["Nathalie Arthaud",1],["Fabien Roussel",1],["Nicolas Dupont-Aignan",1]];
- const data=((POLL.results||[]).length?POLL.results.map(r=>[r[0],Number(r[2]??r[1])]):fallback).sort((a,b)=>b[1]-a[1]);
+ const data=(POLL.results||[]).map(r=>[r[0],Number(r[2]??r[1])]).filter(r=>Number.isFinite(r[1])).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],"fr"));
  const svg=el("pollBarChart");if(!svg)return;
  const w=960,h=Math.max(470,22+data.length*37+28),left=245,right=70,top=22,row=37,max=40,pw=w-left-right;let s="";
  for(let t=0;t<=40;t+=5){const x=left+pw*t/max;s+='<line x1="'+x+'" y1="'+top+'" x2="'+x+'" y2="'+(h-28)+'" stroke="#34465e"/><text x="'+x+'" y="'+(h-8)+'" fill="#9aabc0" text-anchor="middle" font-size="12">'+t+'%</text>';}
  data.forEach((d,i)=>{const y=top+i*row+3,bw=pw*d[1]/max;s+='<text x="'+(left-12)+'" y="'+(y+19)+'" fill="#dce6f2" text-anchor="end" font-size="13">'+esc(d[0])+'</text><rect x="'+left+'" y="'+y+'" width="'+bw+'" height="24" rx="5" fill="'+candidateColor(d[0])+'"/><text x="'+(left+bw+9)+'" y="'+(y+18)+'" fill="'+candidateColor(d[0])+'" font-size="13" font-weight="750">'+String(d[1]).replace(".",",")+'%</text>';});
  svg.setAttribute("viewBox",'0 0 '+w+' '+h);svg.innerHTML=s;
- const pt=POLL.presitrack,scenario=pt&&pt.scenarios&&pt.scenarios.find(x=>x.id===POLL.latestScenarioId);
- const sum=el("pollSummary");
- if(sum&&pt&&scenario)sum.innerHTML='<strong>PrésiTrack 2027 · vague 4 · 12 novembre 2026</strong> · '+esc(scenario.label)+'. Terrain du 9 au 10 novembre 2026 ; 982 personnes inscrites sur les listes électorales, issues d’un échantillon représentatif de 1 017 adultes. '+scenario.non_expressed+' % n’expriment pas d’intention de vote. Marge d’incertitude globale publiée : 1,4 à 3,1 points. <a href="'+safeUrl(pt.source_url)+'" target="_blank" rel="noopener">Rapport officiel</a> · <a href="'+safeUrl(pt.notice_url)+'" target="_blank" rel="noopener">Notice de la Commission des sondages</a>. <strong>Attribution :</strong> '+esc(pt.attribution_required)+'.';
- const selector=el("pollScenarioSelect");
+ const scenario=activeIpsosScenario(),selector=el("pollScenarioSelect");
  if(selector){
-  selector.value=POLL.latestScenarioId||"both-centre";
-  if(!selector.dataset.ready){selector.addEventListener("change",()=>{const next=pt&&pt.scenarios.find(x=>x.id===selector.value);if(!next)return;POLL.latestScenarioId=next.id;POLL.results=next.results.map(r=>[r.candidate,null,r.value]);POLL.scenario=next.label;drawPoll();renderIpsosBars();if(window.updateBudgetTreemapCandidates)window.updateBudgetTreemapCandidates();if(window.updateBudgetLedgerCandidates)window.updateBudgetLedgerCandidates();});selector.dataset.ready="true";}
+  const options=(POLL.ipsosScenarios||[]).map(x=>'<option value="'+esc(x.id)+'">'+esc(x.label)+'</option>').join("");
+  if(selector.dataset.ready!=="true"){selector.innerHTML=options;selector.addEventListener("change",()=>applyIpsosScenario(selector.value));selector.dataset.ready="true";}
+  else if(selector.innerHTML!==options)selector.innerHTML=options;
+  selector.value=scenario?.id||"";
  }
-}async function load(){try{const p=await fetch("data/polls-ifop.json",{cache:"no-store"});if(p.ok){const d=await p.json();POLL.status=d.status||"withheld";POLL.notice=d.notice_url||POLL.notice;}}catch(e){}try{const a=await fetch("data/sondages-archives.json",{cache:"no-store"});if(a.ok){const d=await a.json();POLL.archive=d.items||[];POLL.archiveSource=d.source_url||"";POLL.archiveSources=d.sources||[];}}catch(e){}try{const ip=await fetch("data/polls-ipsos.json",{cache:"no-store"});if(ip.ok){const d=await ip.json();POLL.archive=POLL.archive.concat(d.items||[]);POLL.archiveSources=POLL.archiveSources.concat(d.sources||[]);POLL.series=d.series||[];POLL.historySources=d.history_sources||[];POLL.results=(d.items||[]).map(r=>[r.candidate,null,r.value]);POLL.date=(d.items||[])[0]?.date||"";POLL.scenario=d.latest_scenario||d.history_note||"";POLL.source=d.source_url||"";POLL.notice=d.notice_url||d.source_url||"";}}catch(e){}try{const pt=await fetch("data/polls-presitrack.json",{cache:"no-store"});if(pt.ok){const d=await pt.json();POLL.presitrack=d;POLL.latestScenarioId=d.default_scenario||"both-centre";const scenario=d.scenarios.find(x=>x.id===POLL.latestScenarioId);if(scenario){POLL.results=scenario.results.map(r=>[r.candidate,null,r.value]);POLL.date=d.date;POLL.scenario=scenario.label;POLL.source=d.source_url;POLL.notice=d.notice_url;}}}catch(e){}
+ const pt=POLL.presitrack,ptSelector=el("presitrackScenarioSelect");
+ if(ptSelector&&pt){
+  const ptOptions=(pt.scenarios||[]).map(x=>'<option value="'+esc(x.id)+'">'+esc(x.short_label||x.label)+'</option>').join("");
+  if(ptSelector.dataset.ready!=="true"){ptSelector.innerHTML=ptOptions;ptSelector.addEventListener("change",()=>{POLL.latestPresitrackScenarioId=ptSelector.value;drawPoll();});ptSelector.dataset.ready="true";}
+  else if(ptSelector.innerHTML!==ptOptions)ptSelector.innerHTML=ptOptions;
+  ptSelector.value=POLL.latestPresitrackScenarioId||pt.default_scenario;
+ }
+}
+async function load(){try{const p=await fetch("data/polls-ifop.json",{cache:"no-store"});if(p.ok){const d=await p.json();POLL.status=d.status||"withheld";POLL.notice=d.notice_url||POLL.notice;}}catch(e){}try{const a=await fetch("data/sondages-archives.json",{cache:"no-store"});if(a.ok){const d=await a.json();POLL.archive=d.items||[];POLL.archiveSource=d.source_url||"";POLL.archiveSources=d.sources||[];}}catch(e){}try{const ip=await fetch("data/polls-ipsos.json",{cache:"no-store"});if(ip.ok){const d=await ip.json();POLL.archive=POLL.archive.concat(d.items||[]);POLL.archiveSources=POLL.archiveSources.concat(d.sources||[]);POLL.series=d.series||[];POLL.historySources=d.history_sources||[];POLL.ipsosSourceUrl=d.source_url||"";POLL.ipsosDate=(d.items||[]).map(r=>r.published_at||r.date).filter(Boolean).sort().slice(-1)[0]||d.updated_at||"";const grouped=new Map();(d.items||[]).filter(r=>r.source_id==="ipsos-cevipof-lemonde-dec-2026"&&r.value!==null&&r.value!==undefined&&Number.isFinite(Number(r.value))).forEach(r=>{const key=String(r.hypothesis||"Hypothèse non précisée");if(!grouped.has(key))grouped.set(key,[]);grouped.get(key).push({candidate:r.candidate,value:Number(r.value),expressed_base:r.expressed_base,margin:r.margin,source_url:r.source_url});});POLL.ipsosScenarios=[...grouped.entries()].map(([label,results],i)=>({id:"ipsos-"+(i+1),label,results}));POLL.latestIpsosScenarioId=POLL.ipsosScenarios[0]?.id||"";POLL.notice=d.notice_url||d.source_url||"";if(POLL.latestIpsosScenarioId)applyIpsosScenario(POLL.latestIpsosScenarioId);}}catch(e){}try{const pt=await fetch("data/polls-presitrack.json",{cache:"no-store"});if(pt.ok){const d=await pt.json();POLL.presitrack=d;POLL.latestPresitrackScenarioId=d.default_scenario||"both-centre";POLL.presitrackSource=d.source_url||"";}}catch(e){}
  // La carte est initialisée avant le chargement asynchrone du baromètre : resynchroniser ses candidats une fois PrésiTrack disponible.
  if(window.updateBudgetTreemapCandidates)window.updateBudgetTreemapCandidates();if(window.updateBudgetLedgerCandidates)window.updateBudgetLedgerCandidates();
  const lisnardRows=(POLL.archive||[]).filter(r=>candidateKey(r.candidate)==="david lisnard"&&r.institute==="Cluster17"&&r.date).sort((a,b)=>a.date.localeCompare(b.date)||String(a.hypothesis||"").localeCompare(String(b.hypothesis||"")));
@@ -903,9 +945,8 @@ renderSourceFreshness();
  }
  function getBudgetTopTen(){
   const poll=typeof POLL!=="undefined"?POLL.presitrack:null;
-  const scenarioId=typeof POLL!=="undefined"?POLL.latestScenarioId:null;
-  const scenario=poll&&Array.isArray(poll.scenarios)?(poll.scenarios.find(x=>x.id===scenarioId)||poll.scenarios.find(x=>x.id===poll.default_scenario)):null;
-  const leaders=scenario&&Array.isArray(scenario.results)?scenario.results.filter(x=>x&&x.candidate&&x.value!==null&&x.value!==undefined&&Number.isFinite(Number(x.value))).sort((a,b)=>Number(b.value)-Number(a.value)).slice(0,10):[];
+  const scenario=typeof POLL!=="undefined"?activeIpsosScenario():null;
+  const leaders=(POLL.results||[]).map(r=>({candidate:r[0],value:Number(r[2]??r[1])})).filter(x=>x.candidate&&Number.isFinite(x.value)).sort((a,b)=>b.value-a.value).slice(0,10);
   return {scenario,leaders};
  }
  function renderBudgetLedger(){
@@ -978,15 +1019,13 @@ renderSourceFreshness();
  };
  window.updateBudgetTreemapCandidates=function(){
   const selector=document.getElementById('treemapCandidate');if(!selector)return;
-  const poll=typeof POLL!=='undefined'?POLL.presitrack:null;
-  const scenarioId=typeof POLL!=='undefined'?POLL.latestScenarioId:null;
-  const scenario=poll&&poll.scenarios&&poll.scenarios.find(x=>x.id===scenarioId);
-  const leaders=scenario&&Array.isArray(scenario.results)?scenario.results.filter(x=>x&&x.candidate&&Number.isFinite(Number(x.value))).sort((a,b)=>Number(b.value)-Number(a.value)).slice(0,5):[];
+  const scenario=typeof POLL!=='undefined'?activeIpsosScenario():null;
+  const leaders=(POLL.results||[]).map(r=>({candidate:r[0],value:Number(r[2]??r[1])})).filter(x=>x.candidate&&Number.isFinite(x.value)).sort((a,b)=>b.value-a.value).slice(0,5);
   const previous=selector.value;
   selector.innerHTML=leaders.length?leaders.map(x=>'<option value="'+esc(x.candidate)+'">'+esc(x.candidate)+' · '+esc(String(x.value).replace('.',','))+' %</option>').join(''):'<option value="">Classement des intentions indisponible</option>';
   selector.value=leaders.some(x=>x.candidate===previous)?previous:(leaders[0]?.candidate||'');
   const note=document.getElementById('treemapRankingNote');
-  if(note)note.textContent=leaders.length?'Cinq candidats affichés selon le scénario actif de PrésiTrack, vague '+poll.wave+' ('+scenario.label+'). Classement décroissant.':'Le classement des intentions de vote n’est pas disponible ; la carte est suspendue plutôt que d’afficher une sélection non vérifiée.';
+  if(note)note.textContent=leaders.length?'Cinq candidats affichés selon le scénario Ipsos BVA actif ('+(scenario?.label||"hypothèse non précisée")+' ). Classement décroissant.':'Le classement des intentions de vote n’est pas disponible ; la carte est suspendue plutôt que d’afficher une sélection non vérifiée.';
   if(leaders.length)drawBudgetTreemap();else{document.getElementById('budgetTreemap').innerHTML='';document.getElementById('treemapSummary').textContent='Classement des intentions de vote indisponible.';}
  };
 window.initBudgetTreemap=function(){
