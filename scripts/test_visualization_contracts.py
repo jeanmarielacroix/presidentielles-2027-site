@@ -75,7 +75,7 @@ else:
     )
     require(
         "historique des sondages : sélection des cinq premières séries",
-        r"const ordered=\[\.\.\.series\]\.sort\(.*?\)\.slice\(0,5\)",
+        r"topFiveNames=sortCandidates\(\(POLL\.results\|\|\[\]\)\.map\(r=>r\[0\]\)\).*?slice\(0,5\).*?topFiveNames\.map\(name=>series\.find\(s=>candidateKey\(s\.candidate\)===candidateKey\(name\)\)\)",
     )
     require(
         "horodatage : manifeste de génération affiché dans la page",
