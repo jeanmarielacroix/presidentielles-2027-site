@@ -138,6 +138,14 @@ else:
         r"function sortCandidates\(names\).*?pollScore\(a\).*?pollScore\(b\)",
     )
     require(
+        "intentions de vote et Kalman : couleur commune par candidat",
+        r"color=candidateColor\(r\.candidate\).*?const color=candidateColor\(s\.candidate\)",
+    )
+    require(
+        "historique Kalman : hauteur accrue pour séparer les courbes",
+        r"w=960,h=620,left=78,right=30,top=34,bottom=82,plotH=h-top-bottom",
+    )
+    require(
         "baromètre : résultats triés par valeur publiée",
         r"barResults=.*?\.sort\(\(a,b\)=>b\.value-a\.value",
     )
