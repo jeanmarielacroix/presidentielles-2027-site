@@ -94,7 +94,19 @@ else:
     )
     require(
         "historique : périmètre explicitement limité à Ipsos BVA",
-        r'Institut : Ipsos BVA.*?quatre vagues officielles.*?Hypothèses variables selon les vagues',
+        r'Historique : Ipsos BVA.*?quatre vagues officielles.*?Dernière comparaison : PrésiTrack.*?Instituts et scénarios conservés séparément',
+    )
+    require(
+        "dernière vague PrésiTrack chargée séparément",
+        r'fetch\("data/polls-presitrack\.json".*?POLL\.presitrack=d',
+    )
+    require(
+        "PrésiTrack : trois hypothèses accessibles",
+        r'id="pollScenarioSelect".*?both-centre.*?attal-centre.*?philippe-centre',
+    )
+    require(
+        "PrésiTrack : attribution obligatoire complète",
+        r'Sondage OpinionWay pour Les Echos et Radio classique',
     )
     require(
         "historique : points Ipsos observés reliés entre eux",
