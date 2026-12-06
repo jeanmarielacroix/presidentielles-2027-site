@@ -18,8 +18,8 @@ concurrency:
 
 jobs:
   deploy:
-    # Only the private build pipeline may publish production output.
-    if: startsWith(github.event.head_commit.message, 'publish: generated static site')
+    # The push trigger already restricts deployment to generated site changes on main.
+    # Do not gate on commit-message parsing: GitHub may omit or normalize event payload fields.
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
