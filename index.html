@@ -339,10 +339,15 @@ function drawPoll(){
   // Filtre de Kalman scalaire : marche aléatoire, bruit de mesure indicatif (sigma 1,5 pt).
   let state=Number(pts[0].value),variance=Math.pow(Number(pts[0].margin||3)/1.96,2),filtered=[{date:pts[0].date,value:state,variance}];
   for(let i=1;i<pts.length;i++){const days=Math.max(1,(parse(pts[i].date)-parse(pts[i-1].date))/86400000),predVar=variance+0.012*days,R=Math.pow(Number(pts[i].margin||3)/1.96,2),K=predVar/(predVar+R);state=state+K*(Number(pts[i].value)-state);variance=(1-K)*predVar;filtered.push({date:pts[i].date,value:state,variance});}
-  const last=filtered[filtered.length-1],futureDates=dates.filter(d=>parse(d)>parse(last.date));
-  let prev=parse(last.date),v=last.variance;
-  const forecast=[{date:last.date,value:last.value,variance:v}];
-  futureDates.forEach(d=>{const days=Math.max(1,(parse(d)-prev)/86400000);v+=0.012*days;activeEvents.filter(e=>parse(e.date)>prev&&parse(e.date)<=parse(d)).forEach(e=>{v+=e.q;});forecast.push({date:d,value:last.value,variance:v});prev=parse(d);});
+  // La projection repart de la dernière mesure brute réellement observée,
+  // jamais de l'estimation lissée ni d'une ancienne valeur projetée.
+  const lastObserved=pts[pts.length-1];
+  const observedState=Number(lastObserved.value);
+  const observedVariance=Math.pow(Number(lastObserved.margin||3)/1.96,2);
+  const futureDates=dates.filter(d=>parse(d)>parse(lastObserved.date));
+  let prev=parse(lastObserved.date),v=observedVariance;
+  const forecast=[{date:lastObserved.date,value:observedState,variance:v}];
+  futureDates.forEach(d=>{const days=Math.max(1,(parse(d)-prev)/86400000);v+=0.012*days;activeEvents.filter(e=>parse(e.date)>prev&&parse(e.date)<=parse(d)).forEach(e=>{v+=e.q;});forecast.push({date:d,value:observedState,variance:v});prev=parse(d);});
   const bandUpper=forecast.map(p=>x(p.date)+','+y(p.value+1.96*Math.sqrt(p.variance))).join(' '),bandLower=[...forecast].reverse().map(p=>x(p.date)+','+y(p.value-1.96*Math.sqrt(p.variance))).join(' ');
   out+='<polygon points="'+bandUpper+' '+bandLower+'" fill="'+color+'" opacity=".09"><title>Intervalle indicatif à 95 % — '+esc(s.candidate)+'</title></polygon>';
   if(pts.length>1)out+='<polyline points="'+pts.map(p=>x(p.date)+','+y(p.value)).join(' ')+'" fill="none" stroke="'+color+'" stroke-width="0.9" opacity=".55" stroke-linecap="round" stroke-linejoin="round"><title>Intentions Ipsos BVA observées reliées — '+esc(s.candidate)+'</title></polyline>';
