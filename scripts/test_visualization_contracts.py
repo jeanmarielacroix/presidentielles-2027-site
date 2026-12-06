@@ -56,8 +56,7 @@ else:
         if quick_themes != expected_quick_themes:
             errors.append("lecture rapide : la liste doit contenir exactement les 15 thèmes canoniques dans l'ordre")
 
-    # Poll-history rendering remains available for a future explicitly authorized dataset;
-    # current IFOP values and the dependent Kalman projection are withheld.
+    # Poll-history rendering uses only documented Ipsos BVA waves; IFOP data remain withheld.
     require(
         "archives des sondages : filtres par institut, hypothèse et période",
         r'id="pollArchiveInstitute".*?id="pollArchiveHypothesis".*?id="pollArchiveFrom".*?id="pollArchiveTo"',
@@ -72,7 +71,7 @@ else:
     )
     require(
         "résultats IFOP : blocage de l’affichage sans autorisation",
-        r'if\(POLL\.status==="withheld"\)[\s\S]*?return;',
+        r'if\(POLL\.status==="withheld"&&!\(POLL\.series\|\|\[\]\)\.length\)[\s\S]*?return;',
     )
     require(
         "historique des sondages : sélection des cinq premières séries",
@@ -86,24 +85,24 @@ else:
         errors.append("Kalman : les sélecteurs de date doivent être absents")
 
     require(
-        "historique : axe temporel commençant au 1er novembre 2026",
-        r'graphStart="2026-11-01".*?parse\(graphStart\)',
+        "historique : axe temporel commençant au 1er mai 2026",
+        r'graphStart="2026-05-01".*?parse\(graphStart\)',
     )
     require(
-        "historique : observations IFOP limitées au 1er novembre 2026 et après",
-        r'pts=s\.points\.filter\(.*?p\.date>="2026-11-01"',
+        "historique : observations Ipsos limitées à la période historique",
+        r'pts=s\.points\.filter\(.*?p\.date>=graphStart',
     )
     require(
-        "historique : périmètre explicitement limité à IFOP et à l’offre élargie",
-        r'Institut : IFOP.*?offre élargie.*?notice IFOP, page 8',
+        "historique : périmètre explicitement limité à Ipsos BVA",
+        r'Institut : Ipsos BVA.*?quatre vagues officielles.*?Hypothèses variables selon les vagues',
     )
     require(
-        "historique : points IFOP observés reliés entre eux",
-        r'if\(pts\.length>1\)out\+=[\s\S]*?Intentions IFOP observées reliées',
+        "historique : points Ipsos observés reliés entre eux",
+        r'if\(pts\.length>1\)out\+=[\s\S]*?Intentions Ipsos BVA observées reliées',
     )
     require(
-        "historique : filtre de Kalman recalculé sur les seules observations IFOP",
-        r'Filtre de Kalman scalaire[\s\S]*?for\(let i=1;i<pts\.length;i\+\+\)',
+        "historique : filtre de Kalman recalculé sur les seules observations Ipsos",
+        r'Filtre de Kalman scalaire[\s\S]*?for\(let i=1;i<pts\.length;i\+\+\).*?pts\[i\]\.margin',
     )
     require(
         "historique : traits affinés pour le lissage et la projection",
@@ -111,11 +110,11 @@ else:
     )
 
     require(
-        "historique : les archives multi-instituts ne sont pas injectées dans la série IFOP",
+        "historique : les archives multi-instituts ne sont pas injectées dans la série Ipsos",
         r'const archivePoints=\[\];[\s\S]*?observedDates=.*?ordered\.flatMap',
     )
     require(
-        "classement des candidats : score IFOP décroissant",
+        "classement des candidats : score de la dernière vague Ipsos décroissant",
         r"function sortCandidates\(names\).*?pollScore\(a\).*?pollScore\(b\)",
     )
     require(
