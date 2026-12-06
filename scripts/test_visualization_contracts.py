@@ -105,6 +105,18 @@ else:
         r'id="pollScenarioSelect".*?both-centre.*?attal-centre.*?philippe-centre',
     )
     require(
+        "palette des candidats stable et accessible",
+        r"function candidateColor\(name\).*?marine le pen.*?eric zemmour.*?return fixed\[key\]",
+    )
+    require(
+        "échelle Kalman adaptative avec marge",
+        r"maxObserved=Math\.max.*?Math\.ceil\(\(maxObserved\+2\)/5\)\*5",
+    )
+    require(
+        "propositions Sarah Knafo chargées dans le corpus Zemmour",
+        r'fetch\("data/propositions-knafo-zemmour\.json".*?rows\.push\(\.\.\.knRows\)',
+    )
+    require(
         "historique : points Ipsos observés reliés entre eux",
         r'if\(pts\.length>1\)out\+=[\s\S]*?Intentions Ipsos BVA observées reliées',
     )
