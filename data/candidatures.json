@@ -1,5 +1,7 @@
 {
   "updated_at": "2026-12-06",
+  "source_updated_at": "2026-12-06T05:44:32Z",
+  "source_commit": "271538e24f0842612cdd2cf9451535e8312fbfda",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — candidatures et statuts sourcés",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
