@@ -1383,4 +1383,32 @@ svg.append(el('rect',{x:685,y:top,width:42,height:H,rx:5,fill:'#cbd5e1',opacity:
 let rightY=top,centerOutY=top;
 destinations.forEach((d,i)=>{const h=d[1]*scale,y=rightY,cy=centerOutY;svg.append(band(727,1015,cy,cy+h,y,y+h,d[2]),el('rect',{x:1015,y,width:8,height:Math.max(h,.8),rx:2,fill:d[2]}));const ly=top+i*39+15;svg.append(el('text',{x:1050,y:ly,class:'fr-sankey-label'},d[0]),el('text',{x:1425,y:ly,'text-anchor':'end',class:'fr-sankey-value'},fmt(d[1])+' Md€'));rightY+=h;centerOutY+=h;});
 svg.append(el('text',{x:18,y:615,class:'fr-sankey-value'},'Entrées : '+fmt(totalIn)+' Md€ (recettes + déficit)'),el('text',{x:1425,y:615,'text-anchor':'end',class:'fr-sankey-value'},'Sorties : '+fmt(totalOut)+' Md€ (dépenses + écart d’arrondi de 2,5 Md€)'));
-})();</script></body></html>
+})();</script>
+<style>
+/* Numéro de rubrique visible dans le titre, y compris carte réduite */
+.card h2 .card-section-number{display:inline-flex;align-items:center;justify-content:center;min-width:2.05em;height:1.75em;margin-right:.55em;padding:0 .45em;border:1px solid #69d5d088;border-radius:7px;background:#0b1729;color:#8ce4d8;font-size:.72em;font-weight:850;line-height:1;font-variant-numeric:tabular-nums;vertical-align:.12em}
+</style>
+<script>
+/* Reprend les numéros du sommaire pour les afficher dans les titres des cartes. */
+(function(){
+ function numberCardHeadings(){
+  document.querySelectorAll('.site-toc .toc-links a[href^="#"]').forEach(function(link){
+   var targetId=link.getAttribute('href').slice(1);
+   var card=document.getElementById(targetId);
+   var index=link.querySelector('.toc-index');
+   var heading=card&&card.querySelector(':scope > h2, :scope > .statrow h2');
+   if(!heading||!index||heading.querySelector('.card-section-number'))return;
+   var number=document.createElement('span');
+   number.className='card-section-number';
+   number.textContent=index.textContent.trim();
+   number.setAttribute('aria-label','Rubrique '+number.textContent);
+   number.setAttribute('aria-hidden','true');
+   heading.insertBefore(number,heading.firstChild);
+  });
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',numberCardHeadings);
+ else numberCardHeadings();
+})();
+</script>
+
+</body></html>
