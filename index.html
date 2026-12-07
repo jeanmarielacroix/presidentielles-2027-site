@@ -786,7 +786,7 @@ function splitSectorTreemap(items,x,y,w,h,out=[]){
 function treemapLabel(item){
  const font=Math.max(8,Math.min(14,Math.floor(Math.min(item.w/7.1,item.h/4.3))));
  const maxChars=Math.max(4,Math.floor((item.w-16)/(font*.56)));
- const words=String(item.name).split(/\\s+/),lines=[];
+ const words=String(item.name).split(/\s+/),lines=[];
  const conjunctionIndex=words.findIndex(word=>word.toLocaleLowerCase("fr-FR")==="et");
  if(conjunctionIndex>0&&conjunctionIndex<words.length-1){
   lines.push(words.slice(0,conjunctionIndex).join(" "));
