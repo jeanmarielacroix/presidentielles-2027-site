@@ -787,13 +787,19 @@ function treemapLabel(item){
  const font=Math.max(8,Math.min(14,Math.floor(Math.min(item.w/7.1,item.h/4.3))));
  const maxChars=Math.max(4,Math.floor((item.w-16)/(font*.56)));
  const words=String(item.name).split(/\\s+/),lines=[];
- let line="";
- words.forEach(word=>{
-  const next=line?line+" "+word:word;
-  if(next.length<=maxChars||!line)line=next;
-  else{lines.push(line);line=word;}
- });
- if(line)lines.push(line);
+ const conjunctionIndex=words.findIndex(word=>word.toLocaleLowerCase("fr-FR")==="et");
+ if(conjunctionIndex>0&&conjunctionIndex<words.length-1){
+  lines.push(words.slice(0,conjunctionIndex).join(" "));
+  lines.push("et "+words.slice(conjunctionIndex+1).join(" "));
+ }else{
+  let line="";
+  words.forEach(word=>{
+   const next=line?line+" "+word:word;
+   if(next.length<=maxChars||!line)line=next;
+   else{lines.push(line);line=word;}
+  });
+  if(line)lines.push(line);
+ }
  if(lines.length>2){lines.length=2;const last=lines[1];lines[1]=last.length>=maxChars?last.slice(0,maxChars-1)+"…":last+"…";}
  const amount=item.value.toLocaleString("fr-FR",{maximumFractionDigits:0})+" €";
  const share=(item.value/10).toLocaleString("fr-FR",{minimumFractionDigits:1,maximumFractionDigits:1})+" %";
