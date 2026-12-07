@@ -754,17 +754,49 @@ function extractAnnualSpend(text){
  return out.filter(v=>v>0&&v<1000);
 }
 function splitSectorTreemap(items,x,y,w,h,out=[]){
- if(!items.length)return out;
- if(items.length===1){out.push({...items[0],x,y,w,h});return out;}
- const total=items.reduce((sum,item)=>sum+item.value,0);
- if(!(total>0))return out;
- let accumulated=0,cut=1;
- for(let i=0;i<items.length-1;i++){accumulated+=items[i].value;if(accumulated>=total/2){cut=i+1;break;}}
- const first=items.slice(0,cut),second=items.slice(cut);
- const ratio=first.reduce((sum,item)=>sum+item.value,0)/total;
- if(w>=h){const firstWidth=w*ratio;splitSectorTreemap(first,x,y,firstWidth,h,out);splitSectorTreemap(second,x+firstWidth,y,w-firstWidth,h,out);}
- else{const firstHeight=h*ratio;splitSectorTreemap(first,x,y,w,firstHeight,out);splitSectorTreemap(second,x,y+firstHeight,w,h-firstHeight,out);}
+ const values=items.filter(item=>item.value>0).slice().sort((a,b)=>b.value-a.value);
+ const total=values.reduce((sum,item)=>sum+item.value,0);
+ if(!values.length||!(total>0)||w<=0||h<=0)return out;
+ const worst=(row,side)=>{
+  const sum=row.reduce((n,item)=>n+item.value,0),min=Math.min(...row.map(item=>item.value)),max=Math.max(...row.map(item=>item.value));
+  if(!min||!sum||!side)return Infinity;
+  return Math.max((side*side*max)/(sum*sum),(sum*sum)/(side*side*min));
+ };
+ const placeRow=(row,rect)=>{
+  const sum=row.reduce((n,item)=>n+item.value,0);
+  if(rect.w>=rect.h){
+   const rowH=sum/(total/(rect.w*rect.h));
+   let cursor=rect.x;
+   row.forEach(item=>{const tileW=item.value/(total/(rect.w*rect.h))/rowH;out.push({...item,x:cursor,y:rect.y,w:tileW,h:rowH});cursor+=tileW;});
+   return {x:rect.x,y:rect.y+rowH,w:rect.w,h:rect.h-rowH};
+  }
+  const rowW=sum/(total/(rect.w*rect.h));
+  let cursor=rect.y;
+  row.forEach(item=>{const tileH=item.value/(total/(rect.w*rect.h))/rowW;out.push({...item,x:rect.x,y:cursor,w:rowW,h:tileH});cursor+=tileH;});
+  return {x:rect.x+rowW,y:rect.y,w:rect.w-rowW,h:rect.h};
+ };
+ let remaining=values.slice(),rect={x,y,w,h},row=[];
+ while(remaining.length){
+  const side=Math.min(rect.w,rect.h),candidate=remaining[0];
+  if(!row.length||worst([...row,candidate],side)<=worst(row,side)){row.push(candidate);remaining.shift();}
+  else{rect=placeRow(row,rect);row=[];}
+  if(rect.w<=0||rect.h<=0)break;
+ }
+ if(row.length)placeRow(row,rect);
  return out;
+}
+function treemapLabel(item){
+ const name=item.name;
+ const shortName=name.length>24?name.slice(0,22)+"…":name;
+ const font=Math.max(9,Math.min(14,Math.floor(Math.min(item.w/7.2,item.h/4.2))));
+ const compact=item.w<68||item.h<48;
+ const label=compact?(shortName.length>13?shortName.slice(0,12)+"…":shortName):shortName;
+ const amount=item.value.toLocaleString("fr-FR",{maximumFractionDigits:0})+" €";
+ const share=(item.value/10).toLocaleString("fr-FR",{minimumFractionDigits:1,maximumFractionDigits:1})+" %";
+ const showAmount=item.w>=76&&item.h>=40;
+ const x=item.x+Math.max(7,Math.min(13,item.w*.08));
+ const y=item.y+(compact?Math.max(17,item.h/2+font/3):Math.max(18,item.h*.38));
+ return '<text class="sector-treemap-label" x="'+x+'" y="'+y+'" font-size="'+font+'">'+esc(label)+'</text>'+(showAmount?'<text class="sector-treemap-value" x="'+x+'" y="'+(y+font+4)+'" font-size="'+Math.max(8,font-2)+'">'+esc(amount+' · '+share)+'</text>':'');
 }
 async function loadJusteRepartition(){
  const summary=el("expenseSummary"),svg=el("expenseChart"),detail=el("expenseDetail");
@@ -781,11 +813,8 @@ async function loadJusteRepartition(){
   summary.innerHTML='<div class="allocation-summary"><div class="allocation-kpi"><strong>1 000 €</strong><span>Base de répartition</span></div><div class="allocation-kpi"><strong>15</strong><span>Secteurs de dépenses publiques</span></div><div class="allocation-kpi"><strong>2026</strong><span>Année de prévision</span></div></div>';
   const format=item=>item.name+' · '+item.value.toLocaleString("fr-FR",{maximumFractionDigits:0})+' € sur 1 000 € · '+(item.value/10).toLocaleString("fr-FR",{minimumFractionDigits:1,maximumFractionDigits:1})+' %';
   svg.innerHTML=boxes.map((item,i)=>{
-   const amount=item.value.toLocaleString("fr-FR",{maximumFractionDigits:0})+' €';
-   const share=(item.value/10).toLocaleString("fr-FR",{minimumFractionDigits:1,maximumFractionDigits:1})+' %';
-   const label=item.name.length>25?item.name.slice(0,23)+'…':item.name;
-   const showLabel=item.w>145&&item.h>62;
-   return '<g class="sector-treemap-tile" tabindex="0" role="button" aria-label="'+esc(format(item))+'" aria-pressed="false" data-index="'+i+'"><title>'+esc(format(item))+'</title><rect x="'+(item.x+2)+'" y="'+(item.y+2)+'" width="'+Math.max(0,item.w-4)+'" height="'+Math.max(0,item.h-4)+'" rx="7" fill="'+colors[i%colors.length]+'"/>'+(showLabel?'<text class="sector-treemap-label" x="'+(item.x+13)+'" y="'+(item.y+29)+'">'+esc(label)+'</text><text class="sector-treemap-value" x="'+(item.x+13)+'" y="'+(item.y+51)+'">'+esc(amount)+' · '+esc(share)+'</text>':'')+'</g>';
+   const label=treemapLabel(item);
+   return '<g class="sector-treemap-tile" tabindex="0" role="button" aria-label="'+esc(format(item))+'" aria-pressed="false" data-index="'+i+'"><title>'+esc(format(item))+'</title><rect x="'+(item.x+2)+'" y="'+(item.y+2)+'" width="'+Math.max(0,item.w-4)+'" height="'+Math.max(0,item.h-4)+'" rx="7" fill="'+colors[i%colors.length]+'"/>'+label+'</g>';
   }).join("");
   const selectSector=i=>{
    const item=boxes[i];if(!item)return;
