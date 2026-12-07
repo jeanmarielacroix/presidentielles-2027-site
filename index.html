@@ -753,6 +753,19 @@ function extractAnnualSpend(text){
  for(let i=0;i<patterns.length;i++){let m;while((m=patterns[i].exec(s))!==null){let n=Number(m[1].replace(/\s/g,"").replace(",", "."));if(!Number.isFinite(n))continue;let scale=i===0?1e9:i===1?1e6:1;out.push(n*scale/1e9);}}
  return out.filter(v=>v>0&&v<1000);
 }
+function splitSectorTreemap(items,x,y,w,h,out=[]){
+ if(!items.length)return out;
+ if(items.length===1){out.push({...items[0],x,y,w,h});return out;}
+ const total=items.reduce((sum,item)=>sum+item.value,0);
+ if(!(total>0))return out;
+ let accumulated=0,cut=1;
+ for(let i=0;i<items.length-1;i++){accumulated+=items[i].value;if(accumulated>=total/2){cut=i+1;break;}}
+ const first=items.slice(0,cut),second=items.slice(cut);
+ const ratio=first.reduce((sum,item)=>sum+item.value,0)/total;
+ if(w>=h){const firstWidth=w*ratio;splitSectorTreemap(first,x,y,firstWidth,h,out);splitSectorTreemap(second,x+firstWidth,y,w-firstWidth,h,out);}
+ else{const firstHeight=h*ratio;splitSectorTreemap(first,x,y,w,firstHeight,out);splitSectorTreemap(second,x,y+firstHeight,w,h-firstHeight,out);}
+ return out;
+}
 async function loadJusteRepartition(){
  const summary=el("expenseSummary"),svg=el("expenseChart"),detail=el("expenseDetail");
  try{
@@ -764,7 +777,7 @@ async function loadJusteRepartition(){
   if(sectors.some(item=>!item.name||!Number.isFinite(Number(item.amount_eur_per_1000))||Number(item.amount_eur_per_1000)<0))throw new Error("Valeur de secteur invalide");
   const colors=["#176b87","#247a72","#397c55","#657d35","#9a7130","#a85d36","#a34b52","#80518d","#5c62a4","#3d6c9e","#327f91","#5c806b","#8a704c","#93627b","#657184"];
   const items=sectors.map(item=>({...item,value:Number(item.amount_eur_per_1000)})).sort((a,b)=>b.value-a.value);
-  const boxes=splitTreemap(items,0,0,1000,560,[]);
+  const boxes=splitSectorTreemap(items,0,0,1000,560,[]);
   summary.innerHTML='<div class="allocation-summary"><div class="allocation-kpi"><strong>1 000 €</strong><span>Base de répartition</span></div><div class="allocation-kpi"><strong>15</strong><span>Secteurs de dépenses publiques</span></div><div class="allocation-kpi"><strong>2026</strong><span>Année de prévision</span></div></div>';
   const format=item=>item.name+' · '+item.value.toLocaleString("fr-FR",{maximumFractionDigits:0})+' € sur 1 000 € · '+(item.value/10).toLocaleString("fr-FR",{minimumFractionDigits:1,maximumFractionDigits:1})+' %';
   svg.innerHTML=boxes.map((item,i)=>{
@@ -961,7 +974,7 @@ renderSourceFreshness();
    var heading=card.querySelector(':scope > h2, :scope > .statrow h2');
    if(!heading)return;
    var header=heading.closest('.statrow')||heading;
-   var keepOpen=card.id==='lecture-rapide'||card.id==='sondages'||card.id==='regle-lecture'||card.id==='budget-etat';
+   var keepOpen=card.id==='lecture-rapide'||card.id==='sondages'||card.id==='regle-lecture'||card.id==='budget-etat'||card.id==='expenses';
    var initiallyCollapsed=!keepOpen;
    card.classList.toggle('is-collapsed',initiallyCollapsed);
    function makeToggle(extraClass){
