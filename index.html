@@ -790,7 +790,7 @@ function treemapLabel(item){
  const conjunctionIndex=words.findIndex(word=>word.toLocaleLowerCase("fr-FR")==="et");
  if(conjunctionIndex>0&&conjunctionIndex<words.length-1){
   lines.push(words.slice(0,conjunctionIndex).join(" "));
-  lines.push("et "+words.slice(conjunctionIndex+1).join(" "));
+  lines.push(words.slice(conjunctionIndex+1).join(" "));
  }else{
   let line="";
   words.forEach(word=>{
