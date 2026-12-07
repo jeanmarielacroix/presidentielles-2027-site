@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "title": "Prévision de la répartition des dépenses publiques en France en 2026",
+  "year": 2026,
+  "total_eur_per_1000": 1000,
+  "retrieved_at": "2026-12-07",
+  "retrieved_at_fr": "7 décembre 2026",
+  "source_name": "Juste Répartition",
+  "source_url": "https://juste-repartition.fr/",
+  "methodology_url": "https://juste-repartition.fr/faq/",
+  "methodology_summary": "Les données Eurostat 2024, classées selon la nomenclature COFOG en 69 sous-secteurs, sont regroupées en 15 secteurs. Les dépenses de l’État et de la Sécurité sociale sont projetées à partir de crédits votés et de sous-jacents budgétaires ; les dépenses des collectivités évoluent selon la dépense locale totale. La charge de la dette est fixée selon les montants publiés pour 2025 et la prévision 2026.",
+  "scope": "Dépenses publiques consolidées de l’ensemble des administrations publiques : administrations publiques centrales, administrations publiques locales et administrations de sécurité sociale.",
+  "limitations": [
+    "Il s’agit d’une prévision 2026, pas d’un compte définitif ni d’une exécution constatée.",
+    "Les valeurs ne décrivent pas les programmes ou les engagements des candidats à l’élection présidentielle.",
+    "Le vote proposé par Juste Répartition est consultatif et ses résultats ne sont pas représentatifs de l’opinion de l’ensemble des Français.",
+    "La prévision sera révisée à la publication des données Eurostat 2025."
+  ],
+  "license_status": "Aucune licence de réutilisation explicite n’a été identifiée sur les pages consultées ; attribution et lien source conservés.",
+  "sectors": [
+    {
+      "name": "Retraites",
+      "amount_eur_per_1000": 258,
+      "share_percent": 25.8
+    },
+    {
+      "name": "Assurance-maladie et santé",
+      "amount_eur_per_1000": 209,
+      "share_percent": 20.9
+    },
+    {
+      "name": "Éducation",
+      "amount_eur_per_1000": 99,
+      "share_percent": 9.9
+    },
+    {
+      "name": "Transports et urbanisme",
+      "amount_eur_per_1000": 60,
+      "share_percent": 6
+    },
+    {
+      "name": "Services généraux",
+      "amount_eur_per_1000": 56,
+      "share_percent": 5.6
+    },
+    {
+      "name": "Soutien à l’économie",
+      "amount_eur_per_1000": 55,
+      "share_percent": 5.5
+    },
+    {
+      "name": "Charge de la dette",
+      "amount_eur_per_1000": 45,
+      "share_percent": 4.5
+    },
+    {
+      "name": "Famille",
+      "amount_eur_per_1000": 39,
+      "share_percent": 3.9
+    },
+    {
+      "name": "Défense",
+      "amount_eur_per_1000": 35,
+      "share_percent": 3.5
+    },
+    {
+      "name": "Autres solidarités",
+      "amount_eur_per_1000": 35,
+      "share_percent": 3.5
+    },
+    {
+      "name": "Chômage",
+      "amount_eur_per_1000": 28,
+      "share_percent": 2.8
+    },
+    {
+      "name": "Environnement et énergie",
+      "amount_eur_per_1000": 27,
+      "share_percent": 2.7
+    },
+    {
+      "name": "Culture et sport",
+      "amount_eur_per_1000": 24,
+      "share_percent": 2.4
+    },
+    {
+      "name": "Sécurité",
+      "amount_eur_per_1000": 22,
+      "share_percent": 2.2
+    },
+    {
+      "name": "Justice",
+      "amount_eur_per_1000": 8,
+      "share_percent": 0.8
+    }
+  ]
+}
