@@ -754,37 +754,33 @@ function extractAnnualSpend(text){
  return out.filter(v=>v>0&&v<1000);
 }
 function splitSectorTreemap(items,x,y,w,h,out=[]){
- const values=items.filter(item=>item.value>0).slice().sort((a,b)=>b.value-a.value);
- let remainingTotal=values.reduce((sum,item)=>sum+item.value,0);
- if(!values.length||!(remainingTotal>0)||w<=0||h<=0)return out;
- const worst=(row,side)=>{
-  const sum=row.reduce((n,item)=>n+item.value,0),min=Math.min(...row.map(item=>item.value)),max=Math.max(...row.map(item=>item.value));
-  if(!min||!sum||!side)return Infinity;
-  return Math.max((side*side*max)/(sum*sum),(sum*sum)/(side*side*min));
- };
- const placeRow=(row,rect)=>{
-  const sum=row.reduce((n,item)=>n+item.value,0);
-  if(rect.w>=rect.h){
-   const rowH=sum*rect.h/remainingTotal;
-   let cursor=rect.x;
-   row.forEach(item=>{const tileW=item.value*rect.w/sum;out.push({...item,x:cursor,y:rect.y,w:tileW,h:rowH});cursor+=tileW;});
-   remainingTotal-=sum;
-   return {x:rect.x,y:rect.y+rowH,w:rect.w,h:rect.h-rowH};
+ const values=items.filter(item=>Number(item.value)>0).slice().sort((a,b)=>b.value-a.value);
+ const total=values.reduce((sum,item)=>sum+Number(item.value),0);
+ if(!values.length||!(total>0)||w<=0||h<=0)return out;
+ const aspect=rect=>Math.max(rect.w,rect.h)/Math.max(1,Math.min(rect.w,rect.h));
+ const partition=(group,rect)=>{
+  if(group.length===1){out.push({...group[0],x:rect.x,y:rect.y,w:rect.w,h:rect.h});return;}
+  const groupTotal=group.reduce((sum,item)=>sum+Number(item.value),0);
+  let best=null;
+  for(let k=1;k<group.length;k++){
+   const leftTotal=group.slice(0,k).reduce((sum,item)=>sum+Number(item.value),0);
+   const ratio=leftTotal/groupTotal;
+   const candidates=[
+    {axis:"x",first:{x:rect.x,y:rect.y,w:rect.w*ratio,h:rect.h},second:{x:rect.x+rect.w*ratio,y:rect.y,w:rect.w*(1-ratio),h:rect.h}},
+    {axis:"y",first:{x:rect.x,y:rect.y,w:rect.w,h:rect.h*ratio},second:{x:rect.x,y:rect.y+rect.h*ratio,w:rect.w,h:rect.h*(1-ratio)}}
+   ];
+   candidates.forEach(candidate=>{
+    const smallestSide=Math.min(candidate.first.w,candidate.first.h,candidate.second.w,candidate.second.h);
+    const narrowPenalty=Math.max(0,105-smallestSide)/105;
+    const score=Math.max(aspect(candidate.first),aspect(candidate.second))+0.22*narrowPenalty;
+    if(!best||score<best.score)best={score,k,axis:candidate.axis,first:candidate.first,second:candidate.second};
+   });
   }
-  const rowW=sum*rect.w/remainingTotal;
-  let cursor=rect.y;
-  row.forEach(item=>{const tileH=item.value*rect.h/sum;out.push({...item,x:rect.x,y:cursor,w:rowW,h:tileH});cursor+=tileH;});
-  remainingTotal-=sum;
-  return {x:rect.x+rowW,y:rect.y,w:rect.w-rowW,h:rect.h};
+  if(!best)return;
+  partition(group.slice(0,best.k),best.first);
+  partition(group.slice(best.k),best.second);
  };
- let remaining=values.slice(),rect={x,y,w,h},row=[];
- while(remaining.length){
-  const side=Math.min(rect.w,rect.h),candidate=remaining[0];
-  if(!row.length||worst([...row,candidate],side)<=worst(row,side)){row.push(candidate);remaining.shift();}
-  else{rect=placeRow(row,rect);row=[];}
-  if(rect.w<=0||rect.h<=0)break;
- }
- if(row.length)placeRow(row,rect);
+ partition(values,{x,y,w,h});
  return out;
 }
 function treemapLabel(item){
