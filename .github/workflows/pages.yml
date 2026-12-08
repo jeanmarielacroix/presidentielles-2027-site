@@ -46,12 +46,8 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: site-dist
-          # A rerun reuses the same workflow run and can leave the previous
-          # attempt's artifact behind. Make each attempt's artifact unique.
-          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+          name: github-pages
 
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-        with:
-          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
