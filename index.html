@@ -265,7 +265,22 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 :root[data-theme="light"] .toc-link-copy small{color:#5d7084}
 :root[data-theme="light"] .toc-total{background:#d9eeeb;color:#17645e!important;border-color:#9fc8c4}
 #budgetSmbCompare,#budgetSmbMonthly{width:100%;min-width:0;height:auto;display:block}.budget-smb-monthly .budget-smb-chart-wrap{margin-top:14px;margin-bottom:20px}.budget-smb-monthly #budgetSmbMonthly .budget-smb-axis{font-size:11px}.budget-smb-subgrid>div{min-width:0;overflow:hidden}.budget-smb-subgrid svg{width:100%;min-width:0;height:auto;display:block}.budget-smb-subgrid .expense-controls{position:relative;z-index:1}.budget-smb-chart-wrap{scrollbar-gutter:auto}
-</style></head>
+</style><style>
+.card-title-index{display:inline-flex;align-items:center;justify-content:center;min-width:2.1em;margin-right:.55em;padding:.12em .42em;border:1px solid #69d5d088;border-radius:7px;background:#102b35;color:#9cf3e7;font-size:.72em;font-weight:850;vertical-align:.12em;font-variant-numeric:tabular-nums}
+.fr-budget-sankey{margin:22px 0;padding:18px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#142338,#0d1726);overflow:hidden}
+.fr-budget-sankey h3{margin:0 0 5px}
+.fr-budget-sankey .sub{margin-top:0}
+.fr-budget-sankey-scroll{width:100%;max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain}
+.fr-budget-sankey svg{display:block;width:100%;min-width:980px;height:auto}
+.fr-sankey-label{fill:var(--text);font-size:13px;font-weight:650}
+.fr-sankey-value{fill:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
+.fr-sankey-band{opacity:.58;stroke:#0b1220;stroke-width:1;transition:opacity .15s ease}
+.fr-sankey-band:hover{opacity:.9}
+.fr-sankey-head{fill:var(--accent);font-size:14px;font-weight:800;letter-spacing:.04em}
+.fr-sankey-note{font-size:12px;color:var(--muted);margin:10px 0 0}
+@media(max-width:600px){.fr-budget-sankey{padding:12px}.fr-budget-sankey svg{min-width:900px}}
+</style>
+</head>
 <body><header><div class="brand">OBSERVATOIRE <span>2027</span></div><div class="header-actions"><nav><a href="#candidats">Candidats</a><a href="#comparateur">Programmes</a><a href="#sondages">Sondages</a><a href="#declarations">Émissions</a><a href="#methode">Méthodologie</a><a href="#sources">Sources</a></nav><label class="theme-control" for="themePreference"><span>Thème</span><select id="themePreference" aria-label="Choisir le thème d’affichage"><option value="auto">Automatique</option><option value="light">Jour</option><option value="dark">Nuit</option></select></label></div></header>
 <main class="wrap"><section class="hero"><div class="eyebrow">Élection présidentielle française · 2027</div><h1>Comparer les propositions.<br><span style="color:var(--accent)">Comprendre les sources.</span></h1><p>Un observatoire documentaire indépendant : les programmes écrits sont séparés des déclarations en émissions, et les intentions de vote sont présentées avec leur méthodologie et leurs marges d'incertitude.</p><div class="meta"><span class="pill" id="updated">Sondage IFOP publié le 1er décembre 2026</span><span class="pill" id="pageGenerated">Page générée : chargement…</span><span class="pill">Mise à jour automatisée chaque semaine</span><span class="pill">Aucun classement ni recommandation de vote</span></div></section>
 <nav class="site-toc" aria-label="Sommaire">
@@ -377,6 +392,12 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
   <div class="fr-budget-kpi deficit"><span>Déficit public</span><strong>152,5 Md€</strong><small>5,1 % du PIB · 2025</small></div>
   <div class="fr-budget-kpi debt"><span>Dette publique · estimation actualisée</span><strong id="frBudgetLiveDebt">Chargement…</strong><small id="frBudgetLiveMeta">Projection pédagogique · API publique</small></div>
  </div>
+ <section class="fr-budget-sankey" aria-labelledby="frBudgetSankeyTitle">
+  <h3 id="frBudgetSankeyTitle">Sankey · d’où viennent les recettes et où vont les dépenses ?</h3>
+  <p class="sub">Flux agrégés des administrations publiques, en milliards d’euros par an (ordres de grandeur 2025). Les recettes et le déficit alimentent un financement consolidé, ensuite ventilé par fonction de dépense.</p>
+  <div class="fr-budget-sankey-scroll"><svg id="frBudgetSankey" viewBox="0 0 1450 650" role="img" aria-labelledby="frBudgetSankeyTitle frBudgetSankeyDesc"></svg></div>
+  <p id="frBudgetSankeyDesc" class="fr-sankey-note">Les rubans sont proportionnels aux montants agrégés. Source : <a href="https://dettedelafrance.fr/budget-de-la-france" target="_blank" rel="noopener">dettedelafrance.fr — Budget de la France</a>, données publiques et nomenclature fonctionnelle COFOG. Montants arrondis : les recettes (~1 450 Md€) et dépenses (~1 600 Md€) sont des ordres de grandeur, pas une ventilation comptable exhaustive. Le déficit affiché est inclus dans les ressources pour équilibrer visuellement les flux.</p>
+ </section>
  <div class="fr-budget-debt-note"><strong>Repère officiel INSEE :</strong> 3 595,5 Md€, soit 119,0 % du PIB à fin du 2ᵉ trimestre 2026. Le compteur actualisé est une projection pédagogique, pas une mesure officielle.</div>
  <div class="fr-budget-section">
   <div><h3>Où va l’argent public ?</h3><p class="sub">Dépenses par fonction, en milliards d’euros. Ordres de grandeur arrondis.</p></div>
@@ -1364,6 +1385,89 @@ window.initBudgetTreemap=function(){
    metaEl.textContent=(Number.isFinite(ratio)?fmt(ratio)+' % du PIB · ':'')+'projection pédagogique · actualisée '+asOf;
   })
   .catch(()=>{debtEl.textContent='≈ 3 661 Md€';metaEl.textContent='Estimation pédagogique au 6 décembre 2026 · API momentanément indisponible';});
+})();
+</script>
+<script>
+(()=> {
+ const toc=[...document.querySelectorAll('.toc-links a[href^="#"]')];
+ toc.forEach(a=>{
+  const id=a.getAttribute('href').slice(1);
+  const number=a.querySelector('.toc-index')?.textContent?.trim();
+  const card=document.getElementById(id);
+  if(!card||!number)return;
+  card.dataset.tocNumber=number;
+  const title=card.querySelector('h2');
+  if(title&&!title.querySelector('.card-title-index')){
+   const badge=document.createElement('span');
+   badge.className='card-title-index';
+   badge.textContent=number;
+   badge.setAttribute('aria-label','Rubrique '+number);
+   title.insertBefore(badge,title.firstChild);
+  }
+ });
+ const svg=document.getElementById('frBudgetSankey');
+ if(!svg)return;
+ const NS='http://www.w3.org/2000/svg';
+ const node=(tag,attrs,text)=>{
+  const item=document.createElementNS(NS,tag);
+  Object.entries(attrs||{}).forEach(([key,value])=>item.setAttribute(key,value));
+  if(text!==undefined)item.textContent=text;
+  return item;
+ };
+ const fmt=value=>Number(value).toLocaleString('fr-FR',{maximumFractionDigits:1});
+ const resources=[
+  ['Cotisations sociales',470,'#60a5fa'],['TVA',205,'#38bdf8'],['CSG / CRDS',135,'#818cf8'],
+  ['Impôt sur le revenu',95,'#a78bfa'],['Impôt sur les sociétés',60,'#c084fc'],
+  ['Taxes foncières',50,'#fb923c'],['TICPE',33,'#fbbf24'],['Successions et donations',18,'#f472b6'],
+  ['Autres impôts et taxes',184,'#f87171'],['Autres recettes publiques',200,'#94a3b8'],
+  ['Financement par déficit',152.5,'#e8c77a']
+ ];
+ const expenses=[
+  ['Protection sociale',830,'#60a5fa'],['Services généraux',185,'#94a3b8'],['Éducation',165,'#38bdf8'],
+  ['Affaires économiques',135,'#a78bfa'],['Sécurité, défense et justice',110,'#818cf8'],
+  ['Charge des intérêts',53,'#e8c77a'],['Logement et collectivités',50,'#fb923c'],
+  ['Environnement',35,'#34d399'],['Culture, sports et loisirs',25,'#c084fc'],
+  ['Affaires étrangères',12,'#f472b6']
+ ];
+ const totalIn=resources.reduce((sum,item)=>sum+item[1],0);
+ const totalOut=expenses.reduce((sum,item)=>sum+item[1],0);
+ const top=75,height=490,scale=height/Math.max(totalIn,totalOut),center=top+height/2;
+ svg.replaceChildren();
+ svg.setAttribute('viewBox','0 0 1450 650');
+ svg.append(
+  node('text',{x:18,y:28,class:'fr-sankey-head'},'ORIGINE DES RESSOURCES'),
+  node('text',{x:1050,y:28,class:'fr-sankey-head'},'AFFECTATION DES DÉPENSES')
+ );
+ let y=top;
+ resources.forEach((item,index)=>{
+  const h=item[1]*scale;
+  const path='M 355 '+y+' C 500 '+y+', 565 '+center+', 685 '+center+' L 685 '+center+' C 565 '+center+', 500 '+(y+h)+', 355 '+(y+h)+' Z';
+  const band=node('path',{d:path,fill:item[2],class:'fr-sankey-band'});
+  band.appendChild(node('title',{},item[0]+' : '+fmt(item[1])+' Md€'));
+  svg.append(band,node('rect',{x:347,y,width:9,height:Math.max(h,1),rx:2,fill:item[2]}));
+  const labelY=top+index*32+15;
+  svg.append(node('text',{x:18,y:labelY,class:'fr-sankey-label'},item[0]),node('text',{x:320,y:labelY,'text-anchor':'end',class:'fr-sankey-value'},fmt(item[1])+' Md€'));
+  y+=h;
+ });
+ svg.append(
+  node('rect',{x:685,y:top,width:42,height:height,rx:8,fill:'#cbd5e1',opacity:.8}),
+  node('text',{x:706,y:center,'text-anchor':'middle',class:'fr-sankey-label',transform:'rotate(-90 706 '+center+')'},'FINANCEMENT CONSOLIDÉ')
+ );
+ y=top;
+ expenses.forEach((item,index)=>{
+  const h=item[1]*scale;
+  const path='M 727 '+center+' C 840 '+center+', 890 '+y+', 1015 '+y+' L 1015 '+(y+h)+' C 890 '+(y+h)+', 840 '+center+', 727 '+center+' Z';
+  const band=node('path',{d:path,fill:item[2],class:'fr-sankey-band'});
+  band.appendChild(node('title',{},item[0]+' : '+fmt(item[1])+' Md€'));
+  svg.append(band,node('rect',{x:1015,y,width:9,height:Math.max(h,1),rx:2,fill:item[2]}));
+  const labelY=top+index*43+15;
+  svg.append(node('text',{x:1050,y:labelY,class:'fr-sankey-label'},item[0]),node('text',{x:1425,y:labelY,'text-anchor':'end',class:'fr-sankey-value'},fmt(item[1])+' Md€'));
+  y+=h;
+ });
+ svg.append(
+  node('text',{x:18,y:605,class:'fr-sankey-value'},'Recettes ≈ 1 450 Md€ + déficit ≈ 152,5 Md€ = 1 602,5 Md€'),
+  node('text',{x:1425,y:605,'text-anchor':'end',class:'fr-sankey-value'},'Dépenses agrégées ≈ 1 600 Md€ · ventilation arrondie')
+ );
 })();
 </script>
 </body></html>
