@@ -285,11 +285,45 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 .fr-sankey-table summary{cursor:pointer;font-weight:700;padding:8px 0}
 .fr-sankey-head{fill:var(--accent);font-size:14px;font-weight:800;letter-spacing:.04em}
 .fr-sankey-note{font-size:12px;color:var(--muted);margin:10px 0 0}
+.global-search-panel{margin:18px 0 24px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.global-search-toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end}
+.global-search-toolbar label{grid-column:1/-1;font-weight:750}
+.global-search-toolbar input{min-width:0;width:100%}
+.global-search-toolbar button{min-height:42px}
+.global-search-filters{margin-top:10px}
+.global-search-filters summary{cursor:pointer;color:var(--muted);font-size:13px;padding:6px 0}
+.global-search-filters .toolbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:8px}
+.global-search-filters label{display:grid;gap:5px;font-size:12px;color:var(--muted)}
+.global-search-filters select{width:100%;min-width:0}
+.global-search-results{display:grid;gap:7px;max-height:360px;overflow:auto}
+.global-search-results a{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:9px;color:var(--text);text-decoration:none;background:#ffffff06}
+.global-search-results a:hover,.global-search-results a:focus-visible{border-color:var(--accent);outline:2px solid transparent}
+.global-search-results strong{display:block}
+.global-search-results small{display:block;color:var(--muted);margin-top:3px}
+.global-search-hit{outline:3px solid var(--accent)!important;outline-offset:3px;background:#d9a44118!important}
+@media(max-width:700px){.global-search-filters .toolbar{grid-template-columns:1fr}.global-search-toolbar{grid-template-columns:minmax(0,1fr) auto}}
+
 @media(max-width:600px){.fr-budget-sankey{padding:12px}.fr-budget-sankey svg{min-width:900px}}
 </style>
 </head>
 <body><header><div class="brand">OBSERVATOIRE <span>2027</span></div><div class="header-actions"><nav><a href="#candidats">Candidats</a><a href="#comparateur">Programmes</a><a href="#sondages">Sondages</a><a href="#declarations">Émissions</a><a href="#methode">Méthodologie</a><a href="#sources">Sources</a></nav><label class="theme-control" for="themePreference"><span>Thème</span><select id="themePreference" aria-label="Choisir le thème d’affichage"><option value="auto">Automatique</option><option value="light">Jour</option><option value="dark">Nuit</option></select></label></div></header>
 <main class="wrap"><section class="hero"><div class="eyebrow">Élection présidentielle française · 2027</div><h1>Comparer les propositions.<br><span style="color:var(--accent)">Comprendre les sources.</span></h1><p>Un observatoire documentaire indépendant : les programmes écrits sont séparés des déclarations en émissions, et les intentions de vote sont présentées avec leur méthodologie et leurs marges d'incertitude.</p><div class="meta"><span class="pill" id="updated">Sondage IFOP publié le 1er décembre 2026</span><span class="pill" id="pageGenerated">Page générée : chargement…</span><span class="pill">Mise à jour automatisée chaque semaine</span><span class="pill">Aucun classement ni recommandation de vote</span></div></section>
+<section id="global-search-panel" class="global-search-panel" aria-labelledby="global-search-title">
+ <div class="global-search-toolbar">
+  <label id="global-search-title" for="globalSearchInput">Recherche dans tout l’observatoire</label>
+  <input id="globalSearchInput" type="search" placeholder="Candidat, proposition, thème, source, mot-clé…" aria-label="Rechercher dans les cartes, propositions et sources">
+  <button id="globalSearchClear" type="button" class="secondary">Effacer</button>
+ </div>
+ <details class="global-search-filters"><summary>Affiner par candidat, thème ou type de source</summary>
+  <div class="toolbar">
+   <label for="globalSearchCandidate">Candidat ou parti<select id="globalSearchCandidate"><option value="">Tous</option></select></label>
+   <label for="globalSearchTheme">Thème<select id="globalSearchTheme"><option value="">Tous</option></select></label>
+   <label for="globalSearchType">Type de résultat<select id="globalSearchType"><option value="">Tous les types</option><option value="programme_officiel">Programme officiel écrit</option><option value="proposition_ecrite">Proposition écrite hors programme</option><option value="emission">Déclaration en émission</option><option value="debat_interview">Débat ou interview</option><option value="analyse_journalistique">Analyse journalistique</option><option value="non_qualifie">Type non qualifié</option><option value="presitracker_measure">Mesure PresiTracker</option><option value="source_registry">Source du registre</option><option value="card">Carte de l’observatoire</option></select></label>
+  </div>
+ </details>
+ <p id="globalSearchSummary" class="source" aria-live="polite">Saisissez un terme ou choisissez un filtre pour rechercher dans les données chargées.</p>
+ <div id="globalSearchResults" class="global-search-results" role="list" aria-live="polite"></div>
+</section>
 <nav class="site-toc" aria-label="Sommaire">
 <div class="site-toc-layout">
  <div class="toc-main">
@@ -405,7 +439,7 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
   <div class="fr-budget-sankey-scroll"><svg id="frBudgetSankey" viewBox="0 0 1450 650" role="img" aria-labelledby="frBudgetSankeyTitle frBudgetSankeyDesc"></svg></div>
   <div id="frBudgetSankeyDetail" class="fr-sankey-detail" aria-live="polite"><strong>Sélectionnez un ruban</strong><span>Au survol, au clic ou au clavier : montant, part du total et explication du flux.</span></div>
   <details class="fr-sankey-table"><summary>Consulter le tableau complet des flux (accessible sans survol)</summary><div class="tablewrap"><table><thead><tr><th>Nature</th><th>Flux</th><th>Montant 2025</th><th>Part du total</th><th>Note méthodologique</th></tr></thead><tbody id="frBudgetSankeyTable"></tbody></table></div></details>
-  <p id="frBudgetSankeyDesc" class="fr-sankey-note">France · administrations publiques réunies · année 2025 · milliards d’euros courants. Première étape de consolidation : les transferts courants entre administrations (496,0 Md€) sont retirés des deux côtés. Le nœud central est un repère de lecture, pas une caisse unique. Les montants ne constituent pas encore le total complètement consolidé : les transferts en capital et intérêts internes ne sont pas tous éliminés. Sources : <a href="https://factamundi.com/dossiers/dette-france/recettes-depenses/" target="_blank" rel="noopener">Facta Mundi — Recettes et dépenses, données Insee édition août 2026</a> · <a href="https://www.insee.fr/fr/statistiques/8988845" target="_blank" rel="noopener">Insee — Comptes des administrations publiques 2025</a>. Les retraites et réversions sont une estimation de Facta Mundi à partir des proportions 2024 ; les dépenses affichées totalisent 0,1 Md€ de moins que les ressources et le déficit en raison des arrondis publiés.</p>
+  <p id="frBudgetSankeyDesc" class="fr-sankey-note">France · administrations publiques réunies · année 2025 · milliards d’euros courants. Première étape de consolidation : les transferts courants entre administrations (496,0 Md€) sont retirés des deux côtés. Le nœud central est un repère de lecture, pas une caisse unique. Les montants ne constituent pas encore le total complètement consolidé : les transferts en capital et intérêts internes ne sont pas tous éliminés. Sources : <a href="https://factamundi.com/dossiers/dette-france/recettes-depenses/" target="_blank" rel="noopener">Facta Mundi — Recettes et dépenses, données Insee édition août 2026</a> · <a href="https://www.insee.fr/fr/statistiques/8988833" target="_blank" rel="noopener">Insee — Comptes des administrations publiques 2025, tableaux 7.301 à 7.306</a> · <a href="https://www.insee.fr/fr/statistiques/8988845" target="_blank" rel="noopener">Insee — Dépenses et recettes des administrations publiques, tableau 3.201</a>. Les retraites et réversions sont une estimation de Facta Mundi à partir des proportions 2024 ; les dépenses affichées totalisent 0,1 Md€ de moins que les ressources et le déficit en raison des arrondis publiés.</p>
  </section>
  <div class="fr-budget-debt-note"><strong>Repère officiel INSEE :</strong> 3 595,5 Md€, soit 119,0 % du PIB à fin du 2ᵉ trimestre 2026. Le compteur actualisé est une projection pédagogique, pas une mesure officielle.</div>
  <div class="fr-budget-section">
@@ -710,8 +744,9 @@ function renderPresiTrackerProgrammes(data){
    const state=m.status==="active"?"En vigueur":m.status==="abandoned"?"Abandonnée":m.status==="withdrawn"?"Retirée":m.status||"État non précisé";
    const sources=(m.sources||[]).map(src=>{const url=safeUrl(src.url);return url?'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(src.title||"Source")+'</a><small> · '+esc(src.publisher||"")+(src.date?" · "+esc(src.date):"")+'</small>':'<span>'+esc(src.title||"Source sans lien")+'</span>';}).join("<br>");
    const history=(m.history||[]).map(h=>(h.date||"Date non précisée")+" — "+(h.type||"changement")).join(" · ");
-   return '<article class="item"><div class="oral-entry-head"><strong>'+esc(m.title)+'</strong><span class="tag '+(m.status==="active"?"official":"partial")+'">'+esc(state)+'</span></div><div class="oral-entry-meta">'+esc(m.candidate)+' · '+esc(m.theme)+' · '+(m.subtheme_key?esc(m.subtheme_key):"Sous-thème non précisé")+' · première source : '+esc(m.first_seen||"date non renseignée")+(m.last_changed&&m.last_changed!==m.first_seen?" · modifiée : "+esc(m.last_changed):"")+'</div><p>'+esc(m.detail||"Aucun détail complémentaire fourni.")+'</p><div class="source">'+(sources||"Aucune source individuelle fournie dans l’export.")+'</div>'+(history?'<small>Historique : '+esc(history)+'</small>':"")+'</article>';
+   return '<article id="presi-measure-'+all.indexOf(m)+'" class="item"><div class="oral-entry-head"><strong>'+esc(m.title)+'</strong><span class="tag '+(m.status==="active"?"official":"partial")+'">'+esc(state)+'</span></div><div class="oral-entry-meta">'+esc(m.candidate)+' · '+esc(m.theme)+' · '+(m.subtheme_key?esc(m.subtheme_key):"Sous-thème non précisé")+' · première source : '+esc(m.first_seen||"date non renseignée")+(m.last_changed&&m.last_changed!==m.first_seen?" · modifiée : "+esc(m.last_changed):"")+'</div><p>'+esc(m.detail||"Aucun détail complémentaire fourni.")+'</p><div class="source">'+(sources||"Aucune source individuelle fournie dans l’export.")+'</div>'+(history?'<small>Historique : '+esc(history)+'</small>':"")+'</article>';
   }).join("")||'<p class="empty">Aucune mesure ne correspond à ces filtres. Cela ne signifie pas une absence de position.</p>';
+  refreshGlobalSearch();
   if(filtered.length>100)host.insertAdjacentHTML("beforeend",'<p class="notice">Affichage limité aux 100 premiers résultats. Affinez les filtres pour consulter le reste du corpus.</p>');
  };
  [theme,candidate,status].forEach(control=>control.addEventListener("change",draw));
@@ -910,7 +945,7 @@ function drawProposalCompare(){
  const countB=rows.filter(x=>x.candidate===b&&(!theme||x.theme===theme)&&declaredCandidates.has(candidateKey(x.candidate))&&(proof==="toutes"||classifyProof(x.kind)===proof)).length;
  summary.textContent="Comparaison documentaire · "+(proof==="toutes"?"toutes les preuves":proofLabel(proof))+" : "+countA+" élément(s) pour "+a+" et "+countB+" pour "+b+". Les volumes reflètent le corpus indexé, pas l’ambition ou la qualité des programmes.";
 }
-function render(){const candidate=el("candidateFilter").value,th=el("themeFilter").value,sourceType=el("sourceTypeFilter").value,q=el("proposalTextFilter").value.trim().toLocaleLowerCase("fr");const normText=v=>String(v||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLocaleLowerCase("fr");let shown=rows.filter(x=>(x.sourceScope==="party"?!candidate:declaredCandidates.has(candidateKey(x.candidate)))&&(!candidate||x.candidate===candidate)&&(!th||x.theme===th)&&(!sourceType||classifyProof(x.kind)===sourceType)&&(!q||normText([x.title,x.text,x.proposal,x.effect,x.party].join(" ")).includes(normText(q)))).sort((a,b)=>pollScore(b.candidate)-pollScore(a.candidate)||a.candidate.localeCompare(b.candidate,"fr")||a.theme.localeCompare(b.theme,"fr"));el("matrix").innerHTML=shown.slice(0,600).map(x=>{let proof=classifyProof(x.kind),cls=proofClass(proof),label=proofLabel(proof);return `<tr><td class="theme">${esc(x.theme)}</td><td class="candidate">${esc(x.candidate)}</td><td><span class="tag ${cls}">${label}</span></td><td>${x.title?`<strong>${esc(x.title)}</strong>`:""}${x.text&&x.text!==x.title?`<p>${esc(x.text)}</p>`:(!x.title?esc(x.proposal):"")}${x.effect?`<p><strong>Effet annoncé :</strong> ${esc(x.effect)}</p>`:""}<span class="source">${x.party?"Parti : "+esc(x.party)+" · ":""}${x.year?"Programme : "+esc(x.year)+" · ":""}${x.reference?"Référence : "+esc(x.reference)+" · ":""}${x.page?"Repère : "+esc(x.page)+" · ":""}${x.date?"Contrôle : "+esc(x.date):""}</span></td><td><a href="${safeUrl(x.source)}" target="_blank" rel="noopener">${esc(x.sourceLabel||"Consulter la référence")} ↗</a></td></tr>`}).join("")||'<tr><td colspan="5" class="empty">Aucune proposition trouvée dans ce filtre. Cela ne signifie pas que le candidat n’a pas de position.</td></tr>'}
+function render(){const candidate=el("candidateFilter").value,th=el("themeFilter").value,sourceType=el("sourceTypeFilter").value,q=el("proposalTextFilter").value.trim().toLocaleLowerCase("fr");const normText=v=>String(v||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLocaleLowerCase("fr");const forcedIndex=Number.isInteger(window.globalSearchFocusRowIndex)?window.globalSearchFocusRowIndex:-1;let shown=rows.filter(x=>rows.indexOf(x)===forcedIndex||(x.sourceScope==="party"?!candidate:declaredCandidates.has(candidateKey(x.candidate)))&&(!candidate||x.candidate===candidate)&&(!th||x.theme===th)&&(!sourceType||classifyProof(x.kind)===sourceType)&&(!q||normText([x.title,x.text,x.proposal,x.effect,x.party].join(" ")).includes(normText(q)))).sort((a,b)=>pollScore(b.candidate)-pollScore(a.candidate)||a.candidate.localeCompare(b.candidate,"fr")||a.theme.localeCompare(b.theme,"fr"));window.globalSearchFocusRowIndex=-1;const visible=shown.slice(0,600);if(forcedIndex>=0&&rows[forcedIndex]&&!visible.includes(rows[forcedIndex]))visible.push(rows[forcedIndex]);el("matrix").innerHTML=visible.map(x=>{let proof=classifyProof(x.kind),cls=proofClass(proof),label=proofLabel(proof);return `<tr id="proposal-row-${rows.indexOf(x)}"><td class="theme">${esc(x.theme)}</td><td class="candidate">${esc(x.candidate)}</td><td><span class="tag ${cls}">${label}</span></td><td>${x.title?`<strong>${esc(x.title)}</strong>`:""}${x.text&&x.text!==x.title?`<p>${esc(x.text)}</p>`:(!x.title?esc(x.proposal):"")}${x.effect?`<p><strong>Effet annoncé :</strong> ${esc(x.effect)}</p>`:""}<span class="source">${x.party?"Parti : "+esc(x.party)+" · ":""}${x.year?"Programme : "+esc(x.year)+" · ":""}${x.reference?"Référence : "+esc(x.reference)+" · ":""}${x.page?"Repère : "+esc(x.page)+" · ":""}${x.date?"Contrôle : "+esc(x.date):""}</span></td><td><a href="${safeUrl(x.source)}" target="_blank" rel="noopener">${esc(x.sourceLabel||"Consulter la référence")} ↗</a></td></tr>`}).join("")||'<tr><td colspan="5" class="empty">Aucune proposition trouvée dans ce filtre. Cela ne signifie pas que le candidat n’a pas de position.</td></tr>'}
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}function safeUrl(s){try{let u=new URL(s,location.href);return ["https:","http:"].includes(u.protocol)?esc(u.href):"#"}catch{return "#"}}
 
 function renderOralStatements(data){
@@ -955,12 +990,93 @@ function renderCandidates(data){
 }
 
 async function loadPageGeneration(){const host=el("pageGenerated");if(!host)return;try{const response=await fetch("data/build-info.json",{cache:"no-store"});if(!response.ok)throw Error("HTTP "+response.status);const data=await response.json();const date=new Date(data.generated_at);if(!Number.isFinite(date.getTime()))throw Error("date invalide");host.textContent="Page générée le "+date.toLocaleString("fr-FR",{dateStyle:"long",timeStyle:"short",timeZone:"Europe/Paris"})+" (heure de Paris)";}catch(error){host.textContent="Date de génération indisponible";}}
+let sourceRegistryForSearch=[];
+function searchNormalize(value){return String(value??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("fr").trim();}
+function searchSlug(value){return searchNormalize(value).replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")||"source";}
+function refreshGlobalSearch(){
+ const input=el("globalSearchInput"),results=el("globalSearchResults"),summary=el("globalSearchSummary");
+ if(!input||!results||!summary)return;
+ const q=searchNormalize(input.value),candidate=el("globalSearchCandidate").value,theme=el("globalSearchTheme").value,type=el("globalSearchType").value;
+ const records=[];
+ (rows||[]).forEach((item,index)=>{
+  const proof=classifyProof(item.kind);
+  records.push({kind:"proposal",index,candidate:item.candidate||item.party||"",theme:item.theme||"",type:proof,title:item.title||item.proposal||item.text||"Proposition",text:[item.title,item.text,item.proposal,item.effect,item.party,item.reference,item.sourceLabel,item.date].join(" "),matchText:item.title||item.text||item.proposal||"",sourceScope:item.sourceScope||"",target:"proposal-row-"+index,meta:[item.candidate,item.theme,proofLabel(proof),item.sourceLabel].filter(Boolean).join(" · ")});
+ });
+ const presiItems=presitrackerProgrammeData&&Array.isArray(presitrackerProgrammeData.items)?presitrackerProgrammeData.items:[];
+ presiItems.forEach((item,index)=>records.push({kind:"presitracker",index,candidate:item.candidate||"",theme:item.theme||"",type:"presitracker_measure",title:item.title||"Mesure PresiTracker",text:[item.candidate,item.theme,item.title,item.detail,...(item.sources||[]).map(source=>[source.title,source.publisher,source.date].join(" "))].join(" "),matchText:item.title||item.detail||"",target:"presi-measure-"+index,meta:[item.candidate,item.theme,"PresiTracker"].filter(Boolean).join(" · ")}));
+ (sourceRegistryForSearch||[]).forEach(source=>records.push({kind:"source",title:source.name||source.id||"Source",text:[source.name,source.id,source.producer,source.dataset,source.source_url,source.methodology_url,source.notice_url,source.data_url,source.attribution,source.scope,source.limitations,source.license,source.freshness_status].join(" "),target:"source-row-"+searchSlug(source.id||source.name),meta:[source.producer,source.publication_date||source.last_updated_at,source.license].filter(Boolean).join(" · ")}));
+ document.querySelectorAll("main .card[id]").forEach(card=>{
+  const heading=card.querySelector(":scope > h2, :scope > .statrow h2");
+  const title=heading?heading.textContent.trim():card.id;
+  const text=[...card.querySelectorAll(":scope > p, :scope > .sub, :scope > h3")].map(node=>node.textContent).join(" ");
+  records.push({kind:"card",title,text:[title,text].join(" "),target:card.id,meta:"Carte de l’observatoire"});
+ });
+ const candidateOptions=[...new Set(records.filter(r=>r.kind==="proposal"||r.kind==="presitracker").map(r=>r.candidate).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"fr"));
+ const themeOptions=[...new Set(records.filter(r=>r.kind==="proposal"||r.kind==="presitracker").map(r=>r.theme).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"fr"));
+ const candidateSelect=el("globalSearchCandidate"),themeSelect=el("globalSearchTheme");
+ const updateOptions=(select,values,label)=>{const current=select.value;select.innerHTML='<option value="">'+label+'</option>'+values.map(value=>'<option value="'+esc(value)+'">'+esc(value)+'</option>').join("");if(values.includes(current))select.value=current;};
+ updateOptions(candidateSelect,candidateOptions,"Tous");
+ updateOptions(themeSelect,themeOptions,"Tous");
+ const active=Boolean(q||candidate||theme||type);
+ if(!active){summary.textContent="Saisissez un terme ou choisissez un filtre pour rechercher dans les données chargées.";results.innerHTML="";return;}
+ const filtered=records.filter(record=>{
+  if(q&&!searchNormalize([record.title,record.text,record.meta].join(" ")).includes(q))return false;
+  if(candidate&&(!["proposal","presitracker"].includes(record.kind)||searchNormalize(record.candidate)!==searchNormalize(candidate)))return false;
+  if(theme&&(!["proposal","presitracker"].includes(record.kind)||searchNormalize(record.theme)!==searchNormalize(theme)))return false;
+  if(type==="source_registry"&&record.kind!=="source")return false;
+  if(type==="card"&&record.kind!=="card")return false;
+  if(type==="presitracker_measure"&&record.kind!=="presitracker")return false;
+  if(type&&type!=="source_registry"&&type!=="card"&&type!=="presitracker_measure"&&(record.kind!=="proposal"||record.type!==type))return false;
+  return true;
+ });
+ summary.textContent=filtered.length.toLocaleString("fr-FR")+" résultat(s) · "+records.length.toLocaleString("fr-FR")+" éléments indexés"+(filtered.length>30?" · 30 premiers affichés":"");
+ results.innerHTML=filtered.slice(0,30).map(record=>'<a role="listitem" href="#'+esc(record.target)+'" data-global-kind="'+record.kind+'" data-global-index="'+(record.index??"")+'" data-global-candidate="'+esc(record.candidate||"")+'" data-global-theme="'+esc(record.theme||"")+'" data-global-type="'+esc(record.type||"")+'" data-global-match="'+esc(record.matchText||"")+'"><strong>'+esc(record.title)+'</strong><small>'+esc(record.meta||record.kind)+'</small><small>'+esc(String(record.text||"").slice(0,190))+'</small></a>').join("")||'<div class="empty">Aucun résultat ne correspond à cette recherche et à ces filtres.</div>';
+}
+function initGlobalSearch(){
+ const input=el("globalSearchInput"),results=el("globalSearchResults"),clear=el("globalSearchClear");
+ if(!input||input.dataset.ready==="true")return;
+ [input,el("globalSearchCandidate"),el("globalSearchTheme"),el("globalSearchType")].forEach(control=>control.addEventListener(control===input?"input":"change",refreshGlobalSearch));
+ clear.addEventListener("click",()=>{input.value="";el("globalSearchCandidate").value="";el("globalSearchTheme").value="";el("globalSearchType").value="";refreshGlobalSearch();input.focus();});
+ results.addEventListener("click",event=>{
+  const link=event.target.closest("a[data-global-kind]");if(!link)return;
+  event.preventDefault();
+  const kind=link.dataset.globalKind,index=Number(link.dataset.globalIndex),candidate=link.dataset.globalCandidate,theme=link.dataset.globalTheme,type=link.dataset.globalType;
+  let targetId="";
+  if(kind==="proposal"){
+   const party=rows[index]&&rows[index].sourceScope==="party";
+   el("candidateFilter").value=party?"":candidate;
+   el("themeFilter").value=theme;
+   el("sourceTypeFilter").value=type;
+   el("proposalTextFilter").value=link.dataset.globalMatch||"";
+   window.globalSearchFocusRowIndex=index;
+   render();
+   targetId="proposal-row-"+index;
+  }else if(kind==="presitracker"){
+   const search=el("presiSearch");if(search){el("presiTheme").value="";el("presiCandidate").value="";el("presiStatus").value="";search.value=link.dataset.globalMatch||"";search.dispatchEvent(new Event("input",{bubbles:true}));}
+   targetId="presi-measure-"+index;
+  }else targetId=link.getAttribute("href").slice(1);
+  const target=document.getElementById(targetId);
+  if(target){
+   const card=target.classList.contains("card")?target:target.closest(".card");
+   if(card&&card.classList.contains("is-collapsed")){
+    card.classList.remove("is-collapsed");
+    const heading=card.querySelector(":scope > h2, :scope > .statrow h2");
+    card.querySelectorAll(":scope > .section-toggle").forEach(button=>{button.textContent="Réduire";button.setAttribute("aria-expanded","true");button.setAttribute("aria-label","Réduire la section "+(heading?heading.textContent.trim():""));});
+   }
+   target.classList.add("global-search-hit");
+   target.scrollIntoView({behavior:window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"center"});
+   history.replaceState(null,"","#"+targetId);
+  }
+ });
+ input.dataset.ready="true";
+ refreshGlobalSearch();
+}
 async function renderSourceFreshness(){
  const host=el("sourceFreshness");if(!host)return;
  try{
   const response=await fetch("data/sources.json",{cache:"no-store"});
   if(!response.ok)throw Error("HTTP "+response.status);
-  const registry=await response.json(),sources=Array.isArray(registry.sources)?registry.sources:[];
+  const registry=await response.json(),sources=Array.isArray(registry.sources)?registry.sources:[];sourceRegistryForSearch=sources;
   host.innerHTML=sources.map(source=>{
    const rawDate=source.last_updated_at||source.publication_date||"";
    const parsed=rawDate?new Date(rawDate):null;
@@ -973,8 +1089,9 @@ async function renderSourceFreshness(){
    const dateLabel=hasDate?parsed.toLocaleDateString("fr-FR"):"Non communiquée";
    const retrieved=source.retrieved_at?new Date(source.retrieved_at).toLocaleString("fr-FR"):"Non disponible";
    const threshold=Number.isFinite(maxAge)?" · seuil indicatif : "+maxAge+" jours":"";
-   return '<article class="item"><strong>'+esc(source.name||source.id)+'</strong><small>'+esc(status)+threshold+'</small><small>Dernière mise à jour source : '+esc(dateLabel)+'</small><small>Récupération : '+esc(retrieved)+'</small><small>'+esc(source.freshness_status||"Statut non précisé")+'</small><small>Licence : '+esc(source.license||"Non précisée")+' · Attribution : '+esc(source.attribution||"Non précisée")+'</small></article>';
+   return '<article class="item" id="source-row-'+searchSlug(source.id||source.name)+'"><strong>'+esc(source.name||source.id)+'</strong><small>'+esc(status)+threshold+'</small><small>Dernière mise à jour source : '+esc(dateLabel)+'</small><small>Récupération : '+esc(retrieved)+'</small><small>'+esc(source.freshness_status||"Statut non précisé")+'</small><small>Licence : '+esc(source.license||"Non précisée")+' · Attribution : '+esc(source.attribution||"Non précisée")+'</small></article>';
   }).join("")||'<div class="empty">Aucune source enregistrée.</div>';
+  refreshGlobalSearch();
  }catch(error){
   host.innerHTML='<div class="empty">Le registre de fraîcheur est momentanément indisponible. Les dates ne sont pas estimées.</div>';
  }
@@ -1026,6 +1143,7 @@ async function load(){try{const p=await fetch("data/polls-ifop.json",{cache:"no-
  // Le tableau et le comparateur sont prioritaires : un graphique défaillant ne doit
  // jamais remettre le compteur à zéro ni empêcher l’affichage des propositions.
  render();
+ refreshGlobalSearch();
  try{initProposalCompare()}catch(err){console.error("Comparateur de propositions:",err);el("proposalCompareSummary").textContent="Erreur d’affichage du comparateur : "+err.message}
  try{initKiviat()}catch(err){console.error("Kiviat:",err);if(el("kiviatNote"))el("kiviatNote").textContent="Graphique indisponible : "+err.message}
  try{window.initBudgetTreemap&&window.initBudgetTreemap()}catch(err){console.error("Treemap:",err)}
@@ -1036,6 +1154,7 @@ async function load(){try{const p=await fetch("data/polls-ifop.json",{cache:"no-
 loadJusteRepartition();el("themeFilter").addEventListener("change",render);el("candidateFilter").addEventListener("change",render);el("sourceTypeFilter").addEventListener("change",render);el("proposalTextFilter").addEventListener("input",render);loadPageGeneration();
 load();
 renderSourceFreshness();
+initGlobalSearch();
 </script>
 <script>
 // Commandes accessibles pour replier/déplier les sections sans perdre les filtres.
@@ -1426,7 +1545,8 @@ window.initBudgetTreemap=function(){
  const fmt=value=>Number(value).toLocaleString('fr-FR',{minimumFractionDigits:1,maximumFractionDigits:1});
  const share=value=>(Number(value)/1760.8*100).toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2})+' %';
  const sourceUrl='https://factamundi.com/dossiers/dette-france/recettes-depenses/';
- const inseeUrl='https://www.insee.fr/fr/statistiques/8988845';
+ const inseeUrl='https://www.insee.fr/fr/statistiques/8988833';
+ const inseeCashUrl='https://www.insee.fr/fr/statistiques/8988845';
  const resources=[
   {label:'Cotisations sociales',value:498.7,color:'#60a5fa',kind:'Recette',note:'Cotisations sociales des administrations publiques, y compris les cotisations imputées.'},
   {label:'Impôts sur la production (TVA comprise)',value:470.4,color:'#38bdf8',kind:'Recette',note:'Impôts sur la production ; agrégat comprenant notamment la TVA.'},
@@ -1437,11 +1557,11 @@ window.initBudgetTreemap=function(){
  ];
  const expenses=[
   {label:'Retraites et réversions (estimation)',value:416.6,color:'#60a5fa',kind:'Dépense',note:'Estimation Facta Mundi : proportion vieillesse et survivants de 2024 appliquée aux prestations 2025.'},
-  {label:'Rémunérations des agents',value:370.0,color:'#38bdf8',kind:'Dépense',note:'Rémunérations publiques, incluant les cotisations employeur réelles ou imputées.'},
+  {label:'Rémunérations des agents',value:370.0,color:'#38bdf8',kind:'Dépense',note:'Rémunérations publiques : paies brutes et cotisations employeur, réelles ou imputées.'},
   {label:'Autres dépenses',value:237.1,color:'#818cf8',kind:'Dépense',note:'Postes de dépenses regroupés dans la présentation source.'},
   {label:'Prestations achetées pour les ménages',value:190.1,color:'#a78bfa',kind:'Dépense',note:'Prestations en nature achetées pour les ménages, dont remboursements de soins et médicaments.'},
   {label:'Achats de fonctionnement',value:177.4,color:'#94a3b8',kind:'Dépense',note:'Achats nécessaires au fonctionnement des administrations publiques.'},
-  {label:'Autres prestations monétaires',value:164.3,color:'#f472b6',kind:'Dépense',note:'Prestations monétaires autres que le proxy estimé des retraites et réversions.'},
+  {label:'Autres prestations monétaires (estimation par différence)',value:164.3,color:'#f472b6',kind:'Dépense',note:'Solde obtenu par différence après estimation des prestations vieillesse et survivants ; le total des prestations monétaires est conservé.'},
   {label:'Investissements et actifs',value:137.7,color:'#34d399',kind:'Dépense',note:'Formation de capital et acquisitions nettes d’actifs non produits.'},
   {label:'Intérêts versés',value:67.5,color:'#e8c77a',kind:'Dépense',note:'Intérêts versés par les administrations publiques.'}
  ];
@@ -1465,7 +1585,7 @@ window.initBudgetTreemap=function(){
  const showFlow=item=>{
   const detail=document.getElementById('frBudgetSankeyDetail');
   if(detail){
-   detail.innerHTML='<strong>'+esc(item.kind)+' · '+esc(item.label)+'</strong><span>'+fmt(item.value)+' Md€ · '+share(item.value)+' du total de référence (1 760,8 Md€). '+esc(item.note)+'</span><div class="source">Année 2025 · <a href="'+sourceUrl+'" target="_blank" rel="noopener">Détail et méthode Facta Mundi</a> · <a href="'+inseeUrl+'" target="_blank" rel="noopener">Comptes Insee</a></div>';
+   detail.innerHTML='<strong>'+esc(item.kind)+' · '+esc(item.label)+'</strong><span>'+fmt(item.value)+' Md€ · '+share(item.value)+' du total de référence (1 760,8 Md€). '+esc(item.note)+'</span><div class="source">Année 2025 · <a href="'+sourceUrl+'" target="_blank" rel="noopener">Détail et méthode Facta Mundi</a> · <a href="'+inseeUrl+'" target="_blank" rel="noopener">Comptes Insee 7.301–7.306</a> · <a href="'+inseeCashUrl+'" target="_blank" rel="noopener">Tableau Insee 3.201</a></div>';
   }
   svg.querySelectorAll('.fr-sankey-band').forEach(path=>path.classList.toggle('is-selected',path.dataset.flow===item.label));
  };
