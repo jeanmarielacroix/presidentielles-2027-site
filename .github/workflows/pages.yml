@@ -42,6 +42,7 @@ jobs:
           find site-dist -type f ! -name '*.html' ! -name '*.json' -print -quit | grep -q . && exit 1 || true
           test -s site-dist/index.html
 
+      # Keep one github-pages artifact per run; if deployment fails, start a new workflow run rather than retrying this job in-place.
       - name: Upload static site artifact
         uses: actions/upload-pages-artifact@v3
         with:
