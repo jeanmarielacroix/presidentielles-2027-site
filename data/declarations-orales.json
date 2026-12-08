@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07",
-  "source_updated_at": "2026-12-07T05:47:56Z",
-  "source_commit": "7a55be8201f3fa2c48bb76769979dd393419760a",
+  "updated_at": "2026-12-08",
+  "source_updated_at": "2026-12-08T15:12:29Z",
+  "source_commit": "3d3e6ad0b13dee6a2fb701736426be7c7b4456a3",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -1605,6 +1605,56 @@
       "excerpt": "Mélody Delmur propose de faire de la santé mentale « une véritable priorité nationale ». Entretien à Sud Radio publié le 13 octobre 2026.",
       "source_url": "https://www.sudradio.fr/sud-radio/a-20-ans-cette-fille-dagriculteurs-se-lance-dans-la-course-a-lelysee",
       "theme": "san"
+    },
+    {
+      "candidate": "Martin Dupuy",
+      "media": "La Provence",
+      "programme": "Tous les projets de loi soumis chaque mois au référendum des citoyens",
+      "date": "2026-11-24",
+      "timestamp": "",
+      "excerpt": "Les textes relevant du domaine de la loi seraient élaborés par les ministères à partir des « Doléances Citoyennes », sans obligation juridique de reprendre les demandes exprimées, puis soumis aux citoyens en début de mois, avec une période de débat public et de vote jusqu'à la fin du mois. Les seules réponses possibles seraient « OUI » et « NON », à la majorité absolue sans quorum ; chaque projet serait accompagné de documents sur son financement et son impact chiffré. Le Gouvernement conserverait le pouvoir de prendre des décrets sans référendum. Mesure présentée dans le programme Répop2027 et rapportée par La Provence le 24 novembre 2026.",
+      "source_url": "https://www.laprovence.com/article/region/19524222326924/presidentielle-2027-ce-candidat-vauclusien-qui-veut-etre-le-dernier-des-presidents-de-la-republique",
+      "theme": "inst"
+    },
+    {
+      "candidate": "Martin Dupuy",
+      "media": "La Provence",
+      "programme": "Suppression de la fonction de président de la République après une transition d'environ douze mois",
+      "date": "2026-11-24",
+      "timestamp": "",
+      "excerpt": "Martin Dupuy propose qu'à l'entrée en application du nouveau système référendaire, la Constitution de la VIe République soit adoptée et que le président de la République quitte ses fonctions sans être remplacé. Il déclare à La Provence : « Je me laisse un an pour mettre tout en place avant de démissionner pour que ce système prenne le relais. » Mesure présentée dans le programme Répop2027 et rapportée par La Provence le 24 novembre 2026.",
+      "source_url": "https://www.laprovence.com/article/region/19524222326924/presidentielle-2027-ce-candidat-vauclusien-qui-veut-etre-le-dernier-des-presidents-de-la-republique",
+      "theme": "inst"
+    },
+    {
+      "candidate": "Martin Dupuy",
+      "media": "La Provence",
+      "programme": "Constitution transitoire soumise à référendum dès l'investiture, puis nouvelle Constitution de la VIe République",
+      "date": "2026-11-24",
+      "timestamp": "",
+      "excerpt": "Dès l'investiture, en mai 2027, une Constitution transitoire reprenant celle de la Ve République, à l'exception de la suspension du Parlement, serait soumise à référendum. La Constitution définitive de la VIe République reprendrait l'essentiel de la Constitution actuelle et ne modifierait que l'organisation et la répartition des pouvoirs. Pendant la transition, aucune grande réforme sociétale ne serait engagée. Mesure présentée dans le programme Répop2027.",
+      "source_url": "https://www.laprovence.com/article/region/19524222326924/presidentielle-2027-ce-candidat-vauclusien-qui-veut-etre-le-dernier-des-presidents-de-la-republique",
+      "theme": "inst"
+    },
+    {
+      "candidate": "Martin Dupuy",
+      "media": "La Provence",
+      "programme": "Ministres élus directement par les citoyens pour cinq ans, selon la méthode de Condorcet",
+      "date": "2026-11-24",
+      "timestamp": "",
+      "excerpt": "Les ministres seraient élus directement par les citoyens pour des mandats de cinq ans renouvelables sans limite, selon la méthode de Condorcet. Les candidats devraient justifier de dix ans d'expérience professionnelle dans un secteur relevant du ministère visé, d'un casier judiciaire vierge et de parrainages citoyens ; ils se présenteraient en binôme avec un suppléant, et seuls les cinq candidats ayant le plus de parrainages seraient retenus. Quatre à cinq ministères seraient renouvelés chaque année à partir de 2030. Mesure présentée dans le programme Répop2027 et rapportée par La Provence le 24 novembre 2026.",
+      "source_url": "https://www.laprovence.com/article/region/19524222326924/presidentielle-2027-ce-candidat-vauclusien-qui-veut-etre-le-dernier-des-presidents-de-la-republique",
+      "theme": "inst"
+    },
+    {
+      "candidate": "Martin Dupuy",
+      "media": "La Provence",
+      "programme": "Référendum de révocation d'un ministre déclenché par 3 millions de signatures en trois mois",
+      "date": "2026-11-24",
+      "timestamp": "",
+      "excerpt": "Un référendum de révocation d'un ministre serait déclenché par des signatures authentifiées sur la Plateforme Numérique Citoyenne, seuil prévu « sous réserve de modification » à 3 millions de signatures sur trois mois glissants. La révocation serait acquise à la majorité absolue sans quorum et le suppléant prendrait aussitôt ses fonctions ; un ministre non révoqué ne pourrait faire l'objet d'une nouvelle demande pendant 365 jours. Mesure présentée dans le programme Répop2027 et rapportée par La Provence le 24 novembre 2026.",
+      "source_url": "https://www.laprovence.com/article/region/19524222326924/presidentielle-2027-ce-candidat-vauclusien-qui-veut-etre-le-dernier-des-presidents-de-la-republique",
+      "theme": "inst"
     },
     {
       "candidate": "Raphaël Glucksmann",

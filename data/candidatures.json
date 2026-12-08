@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07",
-  "source_updated_at": "2026-12-07T05:47:56Z",
-  "source_commit": "7a55be8201f3fa2c48bb76769979dd393419760a",
+  "updated_at": "2026-12-08",
+  "source_updated_at": "2026-12-08T15:12:29Z",
+  "source_commit": "3d3e6ad0b13dee6a2fb701736426be7c7b4456a3",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — candidatures et statuts sourcés",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -238,6 +238,14 @@
       "status_date": "2026-07-07",
       "party": "Rassemblement national",
       "source_url": "https://fr.euronews.com/2026/07/07/je-suis-candidate-a-lelection-presidentielle-annonce-marine-le-pen-sur-tf1"
+    },
+    {
+      "name": "Martin Dupuy",
+      "status": "Candidature déclarée",
+      "withdrawal_date": null,
+      "status_date": "2026-11-24",
+      "party": "Répop2027",
+      "source_url": "https://www.laprovence.com/article/region/19524222326924/presidentielle-2027-ce-candidat-vauclusien-qui-veut-etre-le-dernier-des-presidents-de-la-republique"
     },
     {
       "name": "Matthieu Pigasse",

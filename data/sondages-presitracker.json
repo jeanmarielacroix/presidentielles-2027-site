@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07",
-  "source_updated_at": "2026-12-07T05:47:56Z",
-  "source_commit": "7a55be8201f3fa2c48bb76769979dd393419760a",
+  "updated_at": "2026-12-08",
+  "source_updated_at": "2026-12-08T15:12:29Z",
+  "source_commit": "3d3e6ad0b13dee6a2fb701736426be7c7b4456a3",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — sondages publiés, hypothèses séparées",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -14159,6 +14159,358 @@
       ],
       "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
       "report_url": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf"
+    },
+    {
+      "id": "ipsos-bva-2026-12-03",
+      "institute": "Ipsos bva",
+      "sponsors": [
+        "Le Monde",
+        "CEVIPOF",
+        "Fondation Jean Jaurès",
+        "Institut Montaigne",
+        "CESI École d’ingénieurs"
+      ],
+      "fieldwork_start": "2026-11-26",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-06",
+      "round": 1,
+      "hypothesis": "Hypothèse : G. Attal, E. Philippe, D. Lisnard, B. Retailleau",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 0.5
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 17.5
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 2
+        },
+        {
+          "candidate": "Marine Tondelier",
+          "value": 2.5
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 11
+        },
+        {
+          "candidate": "Natacha Polony",
+          "value": 1
+        },
+        {
+          "candidate": "Teddy Riner",
+          "value": 1.5
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 2.5
+        },
+        {
+          "candidate": "Gabriel Attal",
+          "value": 3
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 7.5
+        },
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 3
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 13.5
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 2
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 29.5
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        }
+      ],
+      "notice_url": null,
+      "report_url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf"
+    },
+    {
+      "id": "ipsos-bva-2026-12-03",
+      "institute": "Ipsos bva",
+      "sponsors": [
+        "Le Monde",
+        "CEVIPOF",
+        "Fondation Jean Jaurès",
+        "Institut Montaigne",
+        "CESI École d’ingénieurs"
+      ],
+      "fieldwork_start": "2026-11-26",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-06",
+      "round": 1,
+      "hypothesis": "Hypothèse : E. Philippe, D. Lisnard",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 0.5
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 17.5
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 2
+        },
+        {
+          "candidate": "Marine Tondelier",
+          "value": 3
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 12
+        },
+        {
+          "candidate": "Teddy Riner",
+          "value": 2
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 3
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 9.5
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 15.5
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 2
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 30
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        }
+      ],
+      "notice_url": null,
+      "report_url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf"
+    },
+    {
+      "id": "ipsos-bva-2026-12-03",
+      "institute": "Ipsos bva",
+      "sponsors": [
+        "Le Monde",
+        "CEVIPOF",
+        "Fondation Jean Jaurès",
+        "Institut Montaigne",
+        "CESI École d’ingénieurs"
+      ],
+      "fieldwork_start": "2026-11-26",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-06",
+      "round": 1,
+      "hypothesis": "Hypothèse : G. Attal, D. Lisnard",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 0.5
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 17.5
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 2
+        },
+        {
+          "candidate": "Marine Tondelier",
+          "value": 3
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 13
+        },
+        {
+          "candidate": "Teddy Riner",
+          "value": 2
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 3.5
+        },
+        {
+          "candidate": "Gabriel Attal",
+          "value": 6
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 17
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 2
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 30.5
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        }
+      ],
+      "notice_url": null,
+      "report_url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf"
+    },
+    {
+      "id": "ipsos-bva-2026-12-03",
+      "institute": "Ipsos bva",
+      "sponsors": [
+        "Le Monde",
+        "CEVIPOF",
+        "Fondation Jean Jaurès",
+        "Institut Montaigne",
+        "CESI École d’ingénieurs"
+      ],
+      "fieldwork_start": "2026-11-26",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-06",
+      "round": 1,
+      "hypothesis": "Hypothèse : E. Philippe, B. Retailleau",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 0.5
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 17.5
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 2
+        },
+        {
+          "candidate": "Marine Tondelier",
+          "value": 3
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 13
+        },
+        {
+          "candidate": "Teddy Riner",
+          "value": 2.5
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 3.5
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 12
+        },
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 7
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 2
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 33.5
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3.5
+        }
+      ],
+      "notice_url": null,
+      "report_url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf"
+    },
+    {
+      "id": "ipsos-bva-2026-12-03",
+      "institute": "Ipsos bva",
+      "sponsors": [
+        "Le Monde",
+        "CEVIPOF",
+        "Fondation Jean Jaurès",
+        "Institut Montaigne",
+        "CESI École d’ingénieurs"
+      ],
+      "fieldwork_start": "2026-11-26",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-06",
+      "round": 1,
+      "hypothesis": "Hypothèse : G. Attal, B. Retailleau",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 0.5
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 17.5
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 2
+        },
+        {
+          "candidate": "Marine Tondelier",
+          "value": 3
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 14
+        },
+        {
+          "candidate": "Teddy Riner",
+          "value": 3
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 4
+        },
+        {
+          "candidate": "Gabriel Attal",
+          "value": 7.5
+        },
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 9
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 2
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 34
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3.5
+        }
+      ],
+      "notice_url": null,
+      "report_url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf"
     }
   ]
 }
