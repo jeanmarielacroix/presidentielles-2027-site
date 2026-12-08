@@ -274,8 +274,15 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 .fr-budget-sankey svg{display:block;width:100%;min-width:980px;height:auto}
 .fr-sankey-label{fill:var(--text);font-size:13px;font-weight:650}
 .fr-sankey-value{fill:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
-.fr-sankey-band{opacity:.58;stroke:#0b1220;stroke-width:1;transition:opacity .15s ease}
-.fr-sankey-band:hover{opacity:.9}
+.fr-sankey-band{opacity:.58;stroke:#0b1220;stroke-width:1;transition:opacity .15s ease;cursor:pointer}
+.fr-sankey-band:hover,.fr-sankey-band:focus,.fr-sankey-band.is-selected{opacity:1;stroke:#fff;stroke-width:2.2;outline:none}
+.fr-sankey-detail{margin:12px 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#ffffff08;min-height:58px}
+.fr-sankey-detail strong{display:block;margin-bottom:4px}
+.fr-sankey-table{margin-top:12px}
+.fr-sankey-table table{min-width:720px}
+.fr-sankey-table th,.fr-sankey-table td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:left}
+.fr-sankey-table td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fr-sankey-table summary{cursor:pointer;font-weight:700;padding:8px 0}
 .fr-sankey-head{fill:var(--accent);font-size:14px;font-weight:800;letter-spacing:.04em}
 .fr-sankey-note{font-size:12px;color:var(--muted);margin:10px 0 0}
 @media(max-width:600px){.fr-budget-sankey{padding:12px}.fr-budget-sankey svg{min-width:900px}}
@@ -393,10 +400,12 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
   <div class="fr-budget-kpi debt"><span>Dette publique · estimation actualisée</span><strong id="frBudgetLiveDebt">Chargement…</strong><small id="frBudgetLiveMeta">Projection pédagogique · API publique</small></div>
  </div>
  <section class="fr-budget-sankey" aria-labelledby="frBudgetSankeyTitle">
-  <h3 id="frBudgetSankeyTitle">Sankey · d’où viennent les recettes et où vont les dépenses ?</h3>
-  <p class="sub">Flux agrégés des administrations publiques, en milliards d’euros par an (ordres de grandeur 2025). Les recettes et le déficit alimentent un financement consolidé, ensuite ventilé par fonction de dépense.</p>
+  <h3 id="frBudgetSankeyTitle">Sankey · d’où viennent les ressources et où vont les usages ?</h3>
+  <p class="sub">Comptes des administrations publiques réunies · France · 2025 · milliards d’euros courants. Les rubans représentent les grandes catégories de ressources, le déficit à financer et les usages publics ; leur largeur est proportionnelle aux montants publiés.</p>
   <div class="fr-budget-sankey-scroll"><svg id="frBudgetSankey" viewBox="0 0 1450 650" role="img" aria-labelledby="frBudgetSankeyTitle frBudgetSankeyDesc"></svg></div>
-  <p id="frBudgetSankeyDesc" class="fr-sankey-note">Les rubans sont proportionnels aux montants agrégés. Source : <a href="https://dettedelafrance.fr/budget-de-la-france" target="_blank" rel="noopener">dettedelafrance.fr — Budget de la France</a>, données publiques et nomenclature fonctionnelle COFOG. Montants arrondis : les recettes (~1 450 Md€) et dépenses (~1 600 Md€) sont des ordres de grandeur, pas une ventilation comptable exhaustive. Le déficit affiché est inclus dans les ressources pour équilibrer visuellement les flux.</p>
+  <div id="frBudgetSankeyDetail" class="fr-sankey-detail" aria-live="polite"><strong>Sélectionnez un ruban</strong><span>Au survol, au clic ou au clavier : montant, part du total et explication du flux.</span></div>
+  <details class="fr-sankey-table"><summary>Consulter le tableau complet des flux (accessible sans survol)</summary><div class="tablewrap"><table><thead><tr><th>Nature</th><th>Flux</th><th>Montant 2025</th><th>Part du total</th><th>Note méthodologique</th></tr></thead><tbody id="frBudgetSankeyTable"></tbody></table></div></details>
+  <p id="frBudgetSankeyDesc" class="fr-sankey-note">France · administrations publiques réunies · année 2025 · milliards d’euros courants. Première étape de consolidation : les transferts courants entre administrations (496,0 Md€) sont retirés des deux côtés. Le nœud central est un repère de lecture, pas une caisse unique. Les montants ne constituent pas encore le total complètement consolidé : les transferts en capital et intérêts internes ne sont pas tous éliminés. Sources : <a href="https://factamundi.com/dossiers/dette-france/recettes-depenses/" target="_blank" rel="noopener">Facta Mundi — Recettes et dépenses, données Insee édition août 2026</a> · <a href="https://www.insee.fr/fr/statistiques/8988845" target="_blank" rel="noopener">Insee — Comptes des administrations publiques 2025</a>. Les retraites et réversions sont une estimation de Facta Mundi à partir des proportions 2024 ; les dépenses affichées totalisent 0,1 Md€ de moins que les ressources et le déficit en raison des arrondis publiés.</p>
  </section>
  <div class="fr-budget-debt-note"><strong>Repère officiel INSEE :</strong> 3 595,5 Md€, soit 119,0 % du PIB à fin du 2ᵉ trimestre 2026. Le compteur actualisé est une projection pédagogique, pas une mesure officielle.</div>
  <div class="fr-budget-section">
@@ -1414,60 +1423,96 @@ window.initBudgetTreemap=function(){
   if(text!==undefined)item.textContent=text;
   return item;
  };
- const fmt=value=>Number(value).toLocaleString('fr-FR',{maximumFractionDigits:1});
+ const fmt=value=>Number(value).toLocaleString('fr-FR',{minimumFractionDigits:1,maximumFractionDigits:1});
+ const share=value=>(Number(value)/1760.8*100).toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2})+' %';
+ const sourceUrl='https://factamundi.com/dossiers/dette-france/recettes-depenses/';
+ const inseeUrl='https://www.insee.fr/fr/statistiques/8988845';
  const resources=[
-  ['Cotisations sociales',470,'#60a5fa'],['TVA',205,'#38bdf8'],['CSG / CRDS',135,'#818cf8'],
-  ['Impôt sur le revenu',95,'#a78bfa'],['Impôt sur les sociétés',60,'#c084fc'],
-  ['Taxes foncières',50,'#fb923c'],['TICPE',33,'#fbbf24'],['Successions et donations',18,'#f472b6'],
-  ['Autres impôts et taxes',184,'#f87171'],['Autres recettes publiques',200,'#94a3b8'],
-  ['Financement par déficit',152.5,'#e8c77a']
+  {label:'Cotisations sociales',value:498.7,color:'#60a5fa',kind:'Recette',note:'Cotisations sociales des administrations publiques, y compris les cotisations imputées.'},
+  {label:'Impôts sur la production (TVA comprise)',value:470.4,color:'#38bdf8',kind:'Recette',note:'Impôts sur la production ; agrégat comprenant notamment la TVA.'},
+  {label:'Impôts sur le revenu et le patrimoine',value:411.6,color:'#818cf8',kind:'Recette',note:'Agrégat des impôts sur le revenu et le patrimoine.'},
+  {label:'Ventes et production propre',value:130.1,color:'#a78bfa',kind:'Recette',note:'Ventes de biens et services et production propre des administrations.'},
+  {label:'Autres recettes',value:98.4,color:'#94a3b8',kind:'Recette',note:'Autres recettes publiques regroupées dans la présentation source.'},
+  {label:'Déficit à financer',value:151.6,color:'#e8c77a',kind:'Financement',note:'Besoin net de financement de l’année ; ce montant n’est pas le montant des emprunts émis.'}
  ];
  const expenses=[
-  ['Protection sociale',830,'#60a5fa'],['Services généraux',185,'#94a3b8'],['Éducation',165,'#38bdf8'],
-  ['Affaires économiques',135,'#a78bfa'],['Sécurité, défense et justice',110,'#818cf8'],
-  ['Charge des intérêts',53,'#e8c77a'],['Logement et collectivités',50,'#fb923c'],
-  ['Environnement',35,'#34d399'],['Culture, sports et loisirs',25,'#c084fc'],
-  ['Affaires étrangères',12,'#f472b6']
+  {label:'Retraites et réversions (estimation)',value:416.6,color:'#60a5fa',kind:'Dépense',note:'Estimation Facta Mundi : proportion vieillesse et survivants de 2024 appliquée aux prestations 2025.'},
+  {label:'Rémunérations des agents',value:370.0,color:'#38bdf8',kind:'Dépense',note:'Rémunérations publiques, incluant les cotisations employeur réelles ou imputées.'},
+  {label:'Autres dépenses',value:237.1,color:'#818cf8',kind:'Dépense',note:'Postes de dépenses regroupés dans la présentation source.'},
+  {label:'Prestations achetées pour les ménages',value:190.1,color:'#a78bfa',kind:'Dépense',note:'Prestations en nature achetées pour les ménages, dont remboursements de soins et médicaments.'},
+  {label:'Achats de fonctionnement',value:177.4,color:'#94a3b8',kind:'Dépense',note:'Achats nécessaires au fonctionnement des administrations publiques.'},
+  {label:'Autres prestations monétaires',value:164.3,color:'#f472b6',kind:'Dépense',note:'Prestations monétaires autres que le proxy estimé des retraites et réversions.'},
+  {label:'Investissements et actifs',value:137.7,color:'#34d399',kind:'Dépense',note:'Formation de capital et acquisitions nettes d’actifs non produits.'},
+  {label:'Intérêts versés',value:67.5,color:'#e8c77a',kind:'Dépense',note:'Intérêts versés par les administrations publiques.'}
  ];
- const totalIn=resources.reduce((sum,item)=>sum+item[1],0);
- const totalOut=expenses.reduce((sum,item)=>sum+item[1],0);
- const top=75,height=490,scale=height/Math.max(totalIn,totalOut),center=top+height/2;
+ const totalRevenue=resources.filter(item=>item.kind==='Recette').reduce((sum,item)=>sum+item.value,0);
+ const deficit=resources.find(item=>item.kind==='Financement').value;
+ const totalIn=resources.reduce((sum,item)=>sum+item.value,0);
+ const totalOut=expenses.reduce((sum,item)=>sum+item.value,0);
+ const roundingGap=Number((totalIn-totalOut).toFixed(1));
+ if(Math.abs(totalRevenue-1609.2)>0.001||Math.abs(deficit-151.6)>0.001||Math.abs(totalIn-1760.8)>0.001||Math.abs(roundingGap-0.1)>0.001){
+  console.error('Sankey : les totaux de référence 2025 ne sont pas réconciliés.',{totalRevenue,deficit,totalIn,totalOut,roundingGap});
+ }
+ const top=75,height=490,scale=height/totalIn,center=top+height/2;
+ const flows=[...resources.map(item=>({...item,side:'Ressources'})),...expenses.map(item=>({...item,side:'Usages'}))];
  svg.replaceChildren();
  svg.setAttribute('viewBox','0 0 1450 650');
+ svg.setAttribute('aria-label','Sankey des recettes, du déficit et des usages publics en France en 2025. Les rubans sont proportionnels aux montants en milliards d’euros.');
  svg.append(
-  node('text',{x:18,y:28,class:'fr-sankey-head'},'ORIGINE DES RESSOURCES'),
-  node('text',{x:1050,y:28,class:'fr-sankey-head'},'AFFECTATION DES DÉPENSES')
+  node('text',{x:18,y:28,class:'fr-sankey-head'},'RESSOURCES ET FINANCEMENT'),
+  node('text',{x:1050,y:28,class:'fr-sankey-head'},'USAGES PUBLICS')
  );
- let y=top;
- resources.forEach((item,index)=>{
-  const h=item[1]*scale;
-  const path='M 355 '+y+' C 500 '+y+', 565 '+center+', 685 '+center+' L 685 '+center+' C 565 '+center+', 500 '+(y+h)+', 355 '+(y+h)+' Z';
-  const band=node('path',{d:path,fill:item[2],class:'fr-sankey-band'});
-  band.appendChild(node('title',{},item[0]+' : '+fmt(item[1])+' Md€'));
-  svg.append(band,node('rect',{x:347,y,width:9,height:Math.max(h,1),rx:2,fill:item[2]}));
-  const labelY=top+index*32+15;
-  svg.append(node('text',{x:18,y:labelY,class:'fr-sankey-label'},item[0]),node('text',{x:320,y:labelY,'text-anchor':'end',class:'fr-sankey-value'},fmt(item[1])+' Md€'));
-  y+=h;
- });
+ const showFlow=item=>{
+  const detail=document.getElementById('frBudgetSankeyDetail');
+  if(detail){
+   detail.innerHTML='<strong>'+esc(item.kind)+' · '+esc(item.label)+'</strong><span>'+fmt(item.value)+' Md€ · '+share(item.value)+' du total de référence (1 760,8 Md€). '+esc(item.note)+'</span><div class="source">Année 2025 · <a href="'+sourceUrl+'" target="_blank" rel="noopener">Détail et méthode Facta Mundi</a> · <a href="'+inseeUrl+'" target="_blank" rel="noopener">Comptes Insee</a></div>';
+  }
+  svg.querySelectorAll('.fr-sankey-band').forEach(path=>path.classList.toggle('is-selected',path.dataset.flow===item.label));
+ };
+ const renderFlow=(item,index,side)=>{
+  const left=side==='Ressources',h=item.value*scale,yStart=left?renderFlow.leftY:renderFlow.rightY;
+  const pathData=left
+   ?'M 355 '+yStart+' C 500 '+yStart+', 565 '+center+', 685 '+center+' L 685 '+center+' C 565 '+center+', 500 '+(yStart+h)+', 355 '+(yStart+h)+' Z'
+   :'M 727 '+center+' C 840 '+center+', 890 '+yStart+', 1015 '+yStart+' L 1015 '+(yStart+h)+' C 890 '+(yStart+h)+', 840 '+center+', 727 '+center+' Z';
+  const band=node('path',{d:pathData,fill:item.color,class:'fr-sankey-band',tabindex:'0',role:'button','aria-label':item.kind+' : '+item.label+', '+fmt(item.value)+' milliards d’euros, '+share(item.value),'data-flow':item.label});
+  band.appendChild(node('title',{},item.label+' : '+fmt(item.value)+' Md€ · '+share(item.value)));
+  band.addEventListener('pointerenter',()=>showFlow(item));
+  band.addEventListener('focus',()=>showFlow(item));
+  band.addEventListener('click',()=>showFlow(item));
+  band.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();showFlow(item);}});
+  if(left){
+   svg.append(band,node('rect',{x:347,y:yStart,width:9,height:Math.max(h,1),rx:2,fill:item.color}));
+   const labelY=top+index*76+15;
+   svg.append(node('text',{x:18,y:labelY,class:'fr-sankey-label'},item.label),node('text',{x:320,y:labelY,'text-anchor':'end',class:'fr-sankey-value'},fmt(item.value)+' Md€'));
+   renderFlow.leftY+=h;
+  }else{
+   svg.append(band,node('rect',{x:1015,y:yStart,width:9,height:Math.max(h,1),rx:2,fill:item.color}));
+   const labelY=top+index*55+15;
+   svg.append(node('text',{x:1050,y:labelY,class:'fr-sankey-label'},item.label),node('text',{x:1425,y:labelY,'text-anchor':'end',class:'fr-sankey-value'},fmt(item.value)+' Md€'));
+   renderFlow.rightY+=h;
+  }
+ };
+ renderFlow.leftY=top;renderFlow.rightY=top;
+ resources.forEach((item,index)=>renderFlow(item,index,'Ressources'));
  svg.append(
   node('rect',{x:685,y:top,width:42,height:height,rx:8,fill:'#cbd5e1',opacity:.8}),
-  node('text',{x:706,y:center,'text-anchor':'middle',class:'fr-sankey-label',transform:'rotate(-90 706 '+center+')'},'FINANCEMENT CONSOLIDÉ')
+  node('text',{x:706,y:center,'text-anchor':'middle',class:'fr-sankey-label',transform:'rotate(-90 706 '+center+')'},'BILAN PUBLIC')
  );
- y=top;
- expenses.forEach((item,index)=>{
-  const h=item[1]*scale;
-  const path='M 727 '+center+' C 840 '+center+', 890 '+y+', 1015 '+y+' L 1015 '+(y+h)+' C 890 '+(y+h)+', 840 '+center+', 727 '+center+' Z';
-  const band=node('path',{d:path,fill:item[2],class:'fr-sankey-band'});
-  band.appendChild(node('title',{},item[0]+' : '+fmt(item[1])+' Md€'));
-  svg.append(band,node('rect',{x:1015,y,width:9,height:Math.max(h,1),rx:2,fill:item[2]}));
-  const labelY=top+index*43+15;
-  svg.append(node('text',{x:1050,y:labelY,class:'fr-sankey-label'},item[0]),node('text',{x:1425,y:labelY,'text-anchor':'end',class:'fr-sankey-value'},fmt(item[1])+' Md€'));
-  y+=h;
- });
- svg.append(
-  node('text',{x:18,y:605,class:'fr-sankey-value'},'Recettes ≈ 1 450 Md€ + déficit ≈ 152,5 Md€ = 1 602,5 Md€'),
-  node('text',{x:1425,y:605,'text-anchor':'end',class:'fr-sankey-value'},'Dépenses agrégées ≈ 1 600 Md€ · ventilation arrondie')
- );
+ expenses.forEach((item,index)=>renderFlow(item,index,'Usages'));
+ const table=document.getElementById('frBudgetSankeyTable');
+ if(table){
+  table.innerHTML=flows.map(item=>'<tr><td>'+esc(item.kind)+'</td><td>'+esc(item.label)+'</td><td class="num">'+fmt(item.value)+' Md€</td><td class="num">'+share(item.value)+'</td><td>'+esc(item.note)+'</td></tr>').join('');
+ }
+ const gap=document.createElementNS(NS,'text');
+ gap.setAttribute('x','18');gap.setAttribute('y','605');gap.setAttribute('class','fr-sankey-value');
+ gap.textContent='Recettes : '+fmt(totalRevenue)+' Md€ · déficit : '+fmt(deficit)+' Md€ · total ressources : '+fmt(totalIn)+' Md€';
+ svg.append(gap);
+ const outNote=document.createElementNS(NS,'text');
+ outNote.setAttribute('x','1425');outNote.setAttribute('y','605');outNote.setAttribute('text-anchor','end');outNote.setAttribute('class','fr-sankey-value');
+ outNote.textContent='Usages : '+fmt(totalOut)+' Md€ · écart d’arrondi : '+fmt(roundingGap)+' Md€';
+ svg.append(outNote);
+ const detail=document.getElementById('frBudgetSankeyDetail');
+ if(detail)detail.innerHTML='<strong>Vue d’ensemble · France, 2025</strong><span>Recettes '+fmt(totalRevenue)+' Md€ + déficit '+fmt(deficit)+' Md€ = ressources '+fmt(totalIn)+' Md€. Usages '+fmt(totalOut)+' Md€ ; écart d’arrondi publié '+fmt(roundingGap)+' Md€. Sélectionnez un ruban pour consulter son détail.</span><div class="source">Comptes Insee, édition août 2026 · première étape de consolidation des transferts courants.</div>';
 })();
 </script>
 </body></html>
