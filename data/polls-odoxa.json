@@ -1,0 +1,914 @@
+{
+  "updated_at": "2026-12-09",
+  "source_id": "odoxa-presidentielle-2026-12-08",
+  "source_name": "Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs — intentions de vote présidentielle 2027, vague de décembre 2026",
+  "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+  "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+  "published_at": "2026-12-08",
+  "fieldwork_start": "2026-12-02",
+  "fieldwork_end": "2026-12-03",
+  "total_sample": 1302,
+  "sample_size": 1202,
+  "methodology": "Enquête en ligne réalisée les 2 et 3 décembre 2026 auprès de 1 302 personnes représentatives de la population française âgée de 18 ans et plus, dont 1 202 inscrits sur les listes électorales. Méthode des quotas (sexe, âge, profession), après stratification par région et catégorie d’agglomération. Résultats de premier tour établis parmi les inscrits comptant aller voter et ayant exprimé un choix ; bases exprimées propres à chaque hypothèse : 929, 881 et 889. Second tour : bases 841, 770, 774 et 868.",
+  "margin": "Notice officielle : marge d’erreur à 95 % de ±1,4 à ±3,1 points selon le score. Ne pas attribuer une marge individuelle uniforme.",
+  "attribution": "Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs. Les résultats sont reproduits avec attribution et liens vers le rapport et la notice officiels.",
+  "scenarios": [
+    {
+      "id": "odoxa-2026-12-08-1t-philippe-lisnard",
+      "type": "1er tour",
+      "label": "1er tour — Édouard Philippe et David Lisnard",
+      "expressed_base": 929,
+      "results": [
+        [
+          "Marine Le Pen",
+          30.5
+        ],
+        [
+          "Jean-Luc Mélenchon",
+          19.5
+        ],
+        [
+          "David Lisnard",
+          17.5
+        ],
+        [
+          "Raphaël Glucksmann",
+          11.5
+        ],
+        [
+          "Édouard Philippe",
+          9
+        ],
+        [
+          "Éric Zemmour",
+          3.5
+        ],
+        [
+          "Teddy Riner",
+          3
+        ],
+        [
+          "Marine Tondelier",
+          2
+        ],
+        [
+          "Nicolas Dupont-Aignan",
+          2
+        ],
+        [
+          "Fabien Roussel",
+          1
+        ],
+        [
+          "Nathalie Arthaud",
+          0.5
+        ]
+      ]
+    },
+    {
+      "id": "odoxa-2026-12-08-1t-philippe",
+      "type": "1er tour",
+      "label": "1er tour — Édouard Philippe seul pour la droite et le centre",
+      "expressed_base": 881,
+      "results": [
+        [
+          "Marine Le Pen",
+          37
+        ],
+        [
+          "Jean-Luc Mélenchon",
+          21
+        ],
+        [
+          "Édouard Philippe",
+          15.5
+        ],
+        [
+          "Raphaël Glucksmann",
+          13
+        ],
+        [
+          "Éric Zemmour",
+          5
+        ],
+        [
+          "Teddy Riner",
+          3
+        ],
+        [
+          "Nicolas Dupont-Aignan",
+          2
+        ],
+        [
+          "Marine Tondelier",
+          1.5
+        ],
+        [
+          "Fabien Roussel",
+          1
+        ],
+        [
+          "Nathalie Arthaud",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "odoxa-2026-12-08-1t-lisnard",
+      "type": "1er tour",
+      "label": "1er tour — David Lisnard seul pour la droite et le centre",
+      "expressed_base": 889,
+      "results": [
+        [
+          "Marine Le Pen",
+          31.5
+        ],
+        [
+          "Jean-Luc Mélenchon",
+          21
+        ],
+        [
+          "David Lisnard",
+          20
+        ],
+        [
+          "Raphaël Glucksmann",
+          14
+        ],
+        [
+          "Éric Zemmour",
+          4.5
+        ],
+        [
+          "Teddy Riner",
+          3.5
+        ],
+        [
+          "Nicolas Dupont-Aignan",
+          2
+        ],
+        [
+          "Marine Tondelier",
+          1.5
+        ],
+        [
+          "Fabien Roussel",
+          1
+        ],
+        [
+          "Nathalie Arthaud",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "odoxa-2026-12-08-2t-philippe",
+      "type": "2nd tour",
+      "label": "2nd tour — Édouard Philippe face à Marine Le Pen",
+      "expressed_base": 841,
+      "results": [
+        [
+          "Marine Le Pen",
+          53.5
+        ],
+        [
+          "Édouard Philippe",
+          46.5
+        ]
+      ]
+    },
+    {
+      "id": "odoxa-2026-12-08-2t-melenchon",
+      "type": "2nd tour",
+      "label": "2nd tour — Jean-Luc Mélenchon face à Marine Le Pen",
+      "expressed_base": 770,
+      "results": [
+        [
+          "Marine Le Pen",
+          64
+        ],
+        [
+          "Jean-Luc Mélenchon",
+          36
+        ]
+      ]
+    },
+    {
+      "id": "odoxa-2026-12-08-2t-lisnard",
+      "type": "2nd tour",
+      "label": "2nd tour — David Lisnard face à Marine Le Pen",
+      "expressed_base": 774,
+      "results": [
+        [
+          "David Lisnard",
+          53
+        ],
+        [
+          "Marine Le Pen",
+          47
+        ]
+      ]
+    },
+    {
+      "id": "odoxa-2026-12-08-2t-glucksmann",
+      "type": "2nd tour",
+      "label": "2nd tour — Raphaël Glucksmann face à Marine Le Pen",
+      "expressed_base": 868,
+      "results": [
+        [
+          "Marine Le Pen",
+          54
+        ],
+        [
+          "Raphaël Glucksmann",
+          46
+        ]
+      ]
+    }
+  ],
+  "items": [
+    {
+      "candidate": "Marine Le Pen",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 30.5,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe et David Lisnard",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 929,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Jean-Luc Mélenchon",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 19.5,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe et David Lisnard",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 929,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "David Lisnard",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 17.5,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe et David Lisnard",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 929,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Raphaël Glucksmann",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 11.5,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe et David Lisnard",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 929,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Édouard Philippe",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 9,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe et David Lisnard",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 929,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Éric Zemmour",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 3.5,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe et David Lisnard",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 929,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Teddy Riner",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 3,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe et David Lisnard",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 929,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Marine Tondelier",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 2,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe et David Lisnard",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 929,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Nicolas Dupont-Aignan",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 2,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe et David Lisnard",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 929,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Fabien Roussel",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 1,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe et David Lisnard",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 929,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Nathalie Arthaud",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 0.5,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe et David Lisnard",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 929,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Marine Le Pen",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 37,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 881,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Jean-Luc Mélenchon",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 21,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 881,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Édouard Philippe",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 15.5,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 881,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Raphaël Glucksmann",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 13,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 881,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Éric Zemmour",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 5,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 881,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Teddy Riner",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 3,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 881,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Nicolas Dupont-Aignan",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 2,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 881,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Marine Tondelier",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 1.5,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 881,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Fabien Roussel",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 1,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 881,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Nathalie Arthaud",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 1,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — Édouard Philippe seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 881,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Marine Le Pen",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 31.5,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — David Lisnard seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 889,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Jean-Luc Mélenchon",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 21,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — David Lisnard seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 889,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "David Lisnard",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 20,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — David Lisnard seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 889,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Raphaël Glucksmann",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 14,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — David Lisnard seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 889,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Éric Zemmour",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 4.5,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — David Lisnard seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 889,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Teddy Riner",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 3.5,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — David Lisnard seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 889,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Nicolas Dupont-Aignan",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 2,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — David Lisnard seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 889,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Marine Tondelier",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 1.5,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — David Lisnard seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 889,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Fabien Roussel",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 1,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — David Lisnard seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 889,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Nathalie Arthaud",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 1,
+      "institute": "Odoxa",
+      "hypothesis": "1er tour — David Lisnard seul pour la droite et le centre",
+      "scenario_type": "1er tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 889,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Marine Le Pen",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 53.5,
+      "institute": "Odoxa",
+      "hypothesis": "2nd tour — Édouard Philippe face à Marine Le Pen",
+      "scenario_type": "2nd tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 841,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Édouard Philippe",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 46.5,
+      "institute": "Odoxa",
+      "hypothesis": "2nd tour — Édouard Philippe face à Marine Le Pen",
+      "scenario_type": "2nd tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 841,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Marine Le Pen",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 64,
+      "institute": "Odoxa",
+      "hypothesis": "2nd tour — Jean-Luc Mélenchon face à Marine Le Pen",
+      "scenario_type": "2nd tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 770,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Jean-Luc Mélenchon",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 36,
+      "institute": "Odoxa",
+      "hypothesis": "2nd tour — Jean-Luc Mélenchon face à Marine Le Pen",
+      "scenario_type": "2nd tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 770,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "David Lisnard",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 53,
+      "institute": "Odoxa",
+      "hypothesis": "2nd tour — David Lisnard face à Marine Le Pen",
+      "scenario_type": "2nd tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 774,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Marine Le Pen",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 47,
+      "institute": "Odoxa",
+      "hypothesis": "2nd tour — David Lisnard face à Marine Le Pen",
+      "scenario_type": "2nd tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 774,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Marine Le Pen",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 54,
+      "institute": "Odoxa",
+      "hypothesis": "2nd tour — Raphaël Glucksmann face à Marine Le Pen",
+      "scenario_type": "2nd tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 868,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    },
+    {
+      "candidate": "Raphaël Glucksmann",
+      "date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "published_at": "2026-12-08",
+      "value": 46,
+      "institute": "Odoxa",
+      "hypothesis": "2nd tour — Raphaël Glucksmann face à Marine Le Pen",
+      "scenario_type": "2nd tour",
+      "source_id": "odoxa-presidentielle-2026-12-08",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": 868,
+      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+    }
+  ],
+  "sources": [
+    {
+      "id": "odoxa-presidentielle-2026-12-08",
+      "name": "Odoxa — Intentions de vote des Français à l’élection présidentielle 2027, vague de décembre 2026",
+      "institute": "Odoxa",
+      "publication_date": "2026-12-08",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "sample_size": 1202,
+      "total_sample": 1302,
+      "expressed_base": null,
+      "hypothesis": "Trois hypothèses de premier tour et quatre duels de second tour, conservés séparément.",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "report_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "methodology": "Enquête en ligne par quotas ; 1 302 personnes interrogées dont 1 202 inscrites. Bases exprimées par scénario conservées dans chaque observation.",
+      "margin": "Marge d’erreur à 95 % : ±1,4 à ±3,1 points selon le score et la base utile, notice officielle.",
+      "scope": "3 scénarios de premier tour et 4 scénarios de second tour. Aucun mélange ni moyenne entre configurations.",
+      "limitations": "Les résultats ne concernent que les listes et duels effectivement testés. Les valeurs absentes d’un scénario restent non mesurées."
+    }
+  ]
+}
