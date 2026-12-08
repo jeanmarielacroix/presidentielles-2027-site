@@ -10,7 +10,7 @@
   "total_sample": 1302,
   "sample_size": 1202,
   "methodology": "Enquête en ligne réalisée les 2 et 3 décembre 2026 auprès de 1 302 personnes représentatives de la population française âgée de 18 ans et plus, dont 1 202 inscrits sur les listes électorales. Méthode des quotas (sexe, âge, profession), après stratification par région et catégorie d’agglomération. Résultats de premier tour établis parmi les inscrits comptant aller voter et ayant exprimé un choix ; bases exprimées propres à chaque hypothèse : 929, 881 et 889. Second tour : bases 841, 770, 774 et 868.",
-  "margin": "Notice officielle : marge d’erreur à 95 % de ±1,4 à ±3,1 points selon le score. Ne pas attribuer une marge individuelle uniforme.",
+  "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme.",
   "attribution": "Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs. Les résultats sont reproduits avec attribution et liens vers le rapport et la notice officiels.",
   "scenarios": [
     {
@@ -242,7 +242,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 929,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Jean-Luc Mélenchon",
@@ -259,7 +259,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 929,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "David Lisnard",
@@ -276,7 +276,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 929,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Raphaël Glucksmann",
@@ -293,7 +293,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 929,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Édouard Philippe",
@@ -310,7 +310,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 929,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Éric Zemmour",
@@ -327,7 +327,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 929,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Teddy Riner",
@@ -344,7 +344,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 929,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Marine Tondelier",
@@ -361,7 +361,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 929,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Nicolas Dupont-Aignan",
@@ -378,7 +378,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 929,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Fabien Roussel",
@@ -395,7 +395,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 929,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Nathalie Arthaud",
@@ -412,7 +412,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 929,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Marine Le Pen",
@@ -429,7 +429,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 881,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Jean-Luc Mélenchon",
@@ -446,7 +446,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 881,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Édouard Philippe",
@@ -463,7 +463,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 881,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Raphaël Glucksmann",
@@ -480,7 +480,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 881,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Éric Zemmour",
@@ -497,7 +497,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 881,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Teddy Riner",
@@ -514,7 +514,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 881,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Nicolas Dupont-Aignan",
@@ -531,7 +531,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 881,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Marine Tondelier",
@@ -548,7 +548,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 881,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Fabien Roussel",
@@ -565,7 +565,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 881,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Nathalie Arthaud",
@@ -582,7 +582,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 881,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Marine Le Pen",
@@ -599,7 +599,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 889,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Jean-Luc Mélenchon",
@@ -616,7 +616,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 889,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "David Lisnard",
@@ -633,7 +633,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 889,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Raphaël Glucksmann",
@@ -650,7 +650,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 889,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Éric Zemmour",
@@ -667,7 +667,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 889,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Teddy Riner",
@@ -684,7 +684,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 889,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Nicolas Dupont-Aignan",
@@ -701,7 +701,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 889,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Marine Tondelier",
@@ -718,7 +718,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 889,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Fabien Roussel",
@@ -735,7 +735,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 889,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Nathalie Arthaud",
@@ -752,7 +752,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 889,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Marine Le Pen",
@@ -769,7 +769,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 841,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Édouard Philippe",
@@ -786,7 +786,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 841,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Marine Le Pen",
@@ -803,7 +803,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 770,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Jean-Luc Mélenchon",
@@ -820,7 +820,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 770,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "David Lisnard",
@@ -837,7 +837,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 774,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Marine Le Pen",
@@ -854,7 +854,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 774,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Marine Le Pen",
@@ -871,7 +871,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 868,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     },
     {
       "candidate": "Raphaël Glucksmann",
@@ -888,7 +888,7 @@
       "sample_size": 1202,
       "total_sample": 1302,
       "expressed_base": 868,
-      "margin": "Marge d’erreur à 95 % indiquée dans la notice officielle : ±1,4 à ±3,1 points selon le score et la base utile."
+      "margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme."
     }
   ],
   "sources": [
