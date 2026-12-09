@@ -272,6 +272,21 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 .fr-budget-sankey .sub{margin-top:0}
 .fr-budget-sankey-scroll{width:100%;max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain}
 .fr-budget-sankey svg{display:block;width:100%;min-width:980px;height:auto}
+.fr-sankey-mobile{display:none;gap:18px;margin-top:14px}
+.fr-sankey-mobile-section{padding:12px;border:1px solid #ffffff20;border-radius:12px;background:#ffffff08}
+.fr-sankey-mobile-section h4{margin:0 0 10px;font-size:14px;color:var(--accent)}
+.fr-sankey-mobile-item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 12px;align-items:center;padding:8px 0;border-bottom:1px solid #ffffff16}
+.fr-sankey-mobile-item:last-child{border-bottom:0}
+.fr-sankey-mobile-item strong{font-size:12px;line-height:1.35;font-weight:650}
+.fr-sankey-mobile-item .value{font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--muted)}
+.fr-sankey-mobile-track{grid-column:1/-1;height:10px;border-radius:99px;background:#ffffff12;overflow:hidden}
+.fr-sankey-mobile-ribbon{height:100%;border-radius:99px;min-width:2px}
+.fr-sankey-mobile-total{display:flex;justify-content:space-between;gap:10px;margin-top:10px;padding-top:9px;border-top:1px solid #ffffff25;font-size:12px;font-weight:750}
+@media(max-width:600px){
+ .fr-budget-sankey{padding:12px}
+ .fr-budget-sankey-scroll{display:none}
+ .fr-sankey-mobile{display:grid}
+}
 .fr-sankey-label{fill:var(--text);font-size:13px;font-weight:650}
 .fr-sankey-value{fill:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
 .fr-sankey-band{opacity:.58;stroke:#0b1220;stroke-width:1;transition:opacity .15s ease;cursor:pointer}
@@ -303,7 +318,6 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 .global-search-hit{outline:3px solid var(--accent)!important;outline-offset:3px;background:#d9a44118!important}
 @media(max-width:700px){.global-search-filters .toolbar{grid-template-columns:1fr}.global-search-toolbar{grid-template-columns:minmax(0,1fr) auto}}
 
-@media(max-width:600px){.fr-budget-sankey{padding:12px}.fr-budget-sankey svg{min-width:900px}}
 </style>
 </head>
 <body><header><div class="brand">OBSERVATOIRE <span>2027</span></div><div class="header-actions"><nav><a href="#candidats">Candidats</a><a href="#comparateur">Programmes</a><a href="#sondages">Sondages</a><a href="#declarations">Émissions</a><a href="#methode">Méthodologie</a><a href="#sources">Sources</a></nav><label class="theme-control" for="themePreference"><span>Thème</span><select id="themePreference" aria-label="Choisir le thème d’affichage"><option value="auto">Automatique</option><option value="light">Jour</option><option value="dark">Nuit</option></select></label></div></header>
@@ -437,6 +451,7 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
   <h3 id="frBudgetSankeyTitle">Sankey · d’où viennent les ressources et où vont les usages ?</h3>
   <p class="sub">Comptes des administrations publiques réunies · France · 2025 · milliards d’euros courants. Les rubans représentent les grandes catégories de ressources, le déficit à financer et les usages publics ; leur largeur est proportionnelle aux montants publiés.</p>
   <div class="fr-budget-sankey-scroll"><svg id="frBudgetSankey" viewBox="0 0 1450 650" role="img" aria-labelledby="frBudgetSankeyTitle frBudgetSankeyDesc"></svg></div>
+  <div id="frBudgetSankeyMobile" class="fr-sankey-mobile" aria-label="Répartition des ressources et des dépenses, présentation mobile"></div>
   <div id="frBudgetSankeyDetail" class="fr-sankey-detail" aria-live="polite"><strong>Sélectionnez un ruban</strong><span>Au survol, au clic ou au clavier : montant, part du total et explication du flux.</span></div>
   <details class="fr-sankey-table"><summary>Consulter le tableau complet des flux (accessible sans survol)</summary><div class="tablewrap"><table><thead><tr><th>Nature</th><th>Flux</th><th>Montant 2025</th><th>Part du total</th><th>Note méthodologique</th></tr></thead><tbody id="frBudgetSankeyTable"></tbody></table></div></details>
   <p id="frBudgetSankeyDesc" class="fr-sankey-note">France · administrations publiques réunies · année 2025 · milliards d’euros courants. Première étape de consolidation : les transferts courants entre administrations (496,0 Md€) sont retirés des deux côtés. Le nœud central est un repère de lecture, pas une caisse unique. Les montants ne constituent pas encore le total complètement consolidé : les transferts en capital et intérêts internes ne sont pas tous éliminés. Sources : <a href="https://factamundi.com/dossiers/dette-france/recettes-depenses/" target="_blank" rel="noopener">Facta Mundi — Recettes et dépenses, données Insee édition août 2026</a> · <a href="https://www.insee.fr/fr/statistiques/8988833" target="_blank" rel="noopener">Insee — Comptes des administrations publiques 2025, tableaux 7.301 à 7.306</a> · <a href="https://www.insee.fr/fr/statistiques/8988845" target="_blank" rel="noopener">Insee — Dépenses et recettes des administrations publiques, tableau 3.201</a>. Les retraites et réversions sont une estimation de Facta Mundi à partir des proportions 2024 ; les dépenses affichées totalisent 0,1 Md€ de moins que les ressources et le déficit en raison des arrondis publiés.</p>
@@ -1628,6 +1643,12 @@ window.initBudgetTreemap=function(){
   node('text',{x:706,y:center,'text-anchor':'middle',class:'fr-sankey-label',transform:'rotate(-90 706 '+center+')'},'BILAN PUBLIC')
  );
  expenses.forEach((item,index)=>renderFlow(item,index,'Usages'));
+ const mobile=document.getElementById('frBudgetSankeyMobile');
+ if(mobile){
+  const maxFlow=Math.max(...flows.map(item=>item.value));
+  const section=(title,items,totalLabel,totalValue)=>'<section class="fr-sankey-mobile-section"><h4>'+title+'</h4>'+items.map(item=>'<div class="fr-sankey-mobile-item"><strong>'+esc(item.label)+'</strong><span class="value">'+fmt(item.value)+' Md€</span><div class="fr-sankey-mobile-track" role="img" aria-label="'+esc(item.label)+' : '+fmt(item.value)+' milliards d’euros"><div class="fr-sankey-mobile-ribbon" style="width:'+Math.max(1,item.value/maxFlow*100)+'%;background:'+item.color+'"></div></div></div>').join('')+'<div class="fr-sankey-mobile-total"><span>'+totalLabel+'</span><span>'+fmt(totalValue)+' Md€</span></div></section>';
+  mobile.innerHTML=section('Ressources et financement',resources,'Total des ressources',totalIn)+section('Usages publics',expenses,'Total des usages',totalOut);
+ }
  const table=document.getElementById('frBudgetSankeyTable');
  if(table){
   table.innerHTML=flows.map(item=>'<tr><td>'+esc(item.kind)+'</td><td>'+esc(item.label)+'</td><td class="num">'+fmt(item.value)+' Md€</td><td class="num">'+share(item.value)+'</td><td>'+esc(item.note)+'</td></tr>').join('');
