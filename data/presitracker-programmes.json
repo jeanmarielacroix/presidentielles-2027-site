@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08",
-  "source_updated_at": "2026-12-08T15:12:29Z",
-  "source_commit": "3d3e6ad0b13dee6a2fb701736426be7c7b4456a3",
+  "updated_at": "2026-12-09",
+  "source_updated_at": "2026-12-09T06:51:11Z",
+  "source_commit": "36181dd3825c0f658ba36b27909002a787c2b9d4",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — mesures programmatiques mesure par mesure",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -14919,6 +14919,43 @@
           "type": "ajout",
           "sourceIds": [
             "publicsenat-2026-08-27-dette-retraites-fiscalite-que-retenir"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glucksmann-ent-etat-urgence-industriel",
+      "candidate_id": "glucksmann",
+      "candidate": "Raphaël Glucksmann",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ent",
+      "theme": "Entreprises, travail et emploi",
+      "subtheme_key": "ent-industrie",
+      "title": "« État d'urgence industriel »",
+      "detail": "Raphaël Glucksmann s'engage à mettre en œuvre un « état d'urgence industriel ». Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat ; le programme doit être présenté en début d'année 2027.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-06",
+      "last_changed": "2026-12-06",
+      "source_ids": [
+        "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+      ],
+      "sources": [
+        {
+          "id": "publicsenat-2026-12-06-glucksmann-premier-grand-meeting",
+          "title": "« Jupiter c’est fini, place au collectif ! » : très offensif, Raphaël Glucksmann réussit son premier grand meeting de campagne",
+          "publisher": "Public Sénat",
+          "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+          "kind": "presse",
+          "date": "2026-12-06"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "type": "ajout",
+          "sourceIds": [
+            "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
           ]
         }
       ]
@@ -38824,6 +38861,43 @@
       ]
     },
     {
+      "id": "glucksmann-inst-dissolution-assemblee",
+      "candidate_id": "glucksmann",
+      "candidate": "Raphaël Glucksmann",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "inst",
+      "theme": "Institutions et démocratie",
+      "subtheme_key": "inst-parlement",
+      "title": "Dissolution de l'Assemblée nationale après l'élection",
+      "detail": "Raphaël Glucksmann annonce qu'il dissoudrait l'Assemblée nationale s'il est élu, après l'établissement de la proportionnelle aux élections législatives. Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat ; le programme doit être présenté en début d'année 2027.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-06",
+      "last_changed": "2026-12-06",
+      "source_ids": [
+        "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+      ],
+      "sources": [
+        {
+          "id": "publicsenat-2026-12-06-glucksmann-premier-grand-meeting",
+          "title": "« Jupiter c’est fini, place au collectif ! » : très offensif, Raphaël Glucksmann réussit son premier grand meeting de campagne",
+          "publisher": "Public Sénat",
+          "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+          "kind": "presse",
+          "date": "2026-12-06"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "type": "ajout",
+          "sourceIds": [
+            "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+          ]
+        }
+      ]
+    },
+    {
       "id": "glucksmann-inst-vote-16-ans",
       "candidate_id": "glucksmann",
       "candidate": "Raphaël Glucksmann",
@@ -38917,6 +38991,43 @@
       ]
     },
     {
+      "id": "glucksmann-inst-loi-pluriannuelle-finances-locales",
+      "candidate_id": "glucksmann",
+      "candidate": "Raphaël Glucksmann",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "inst",
+      "theme": "Institutions et démocratie",
+      "subtheme_key": "inst-decentralisation",
+      "title": "Loi pluriannuelle des finances locales",
+      "detail": "Raphaël Glucksmann s'engage à proposer une loi pluriannuelle des finances locales. Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat ; le programme doit être présenté en début d'année 2027.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-06",
+      "last_changed": "2026-12-06",
+      "source_ids": [
+        "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+      ],
+      "sources": [
+        {
+          "id": "publicsenat-2026-12-06-glucksmann-premier-grand-meeting",
+          "title": "« Jupiter c’est fini, place au collectif ! » : très offensif, Raphaël Glucksmann réussit son premier grand meeting de campagne",
+          "publisher": "Public Sénat",
+          "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+          "kind": "presse",
+          "date": "2026-12-06"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "type": "ajout",
+          "sourceIds": [
+            "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+          ]
+        }
+      ]
+    },
+    {
       "id": "glucksmann-inst-etat-urgence-ecologique",
       "candidate_id": "glucksmann",
       "candidate": "Raphaël Glucksmann",
@@ -38949,6 +39060,80 @@
           "type": "ajout",
           "sourceIds": [
             "blick-2026-11-09-glucksmann-200-milliards-ecologie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glucksmann-inst-proportionnelle-legislatives",
+      "candidate_id": "glucksmann",
+      "candidate": "Raphaël Glucksmann",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "inst",
+      "theme": "Institutions et démocratie",
+      "subtheme_key": "inst-scrutin",
+      "title": "Scrutin proportionnel aux élections législatives",
+      "detail": "Raphaël Glucksmann propose d'établir la proportionnelle aux élections législatives, avant de dissoudre l'Assemblée nationale s'il est élu. Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat ; le programme doit être présenté en début d'année 2027.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-06",
+      "last_changed": "2026-12-06",
+      "source_ids": [
+        "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+      ],
+      "sources": [
+        {
+          "id": "publicsenat-2026-12-06-glucksmann-premier-grand-meeting",
+          "title": "« Jupiter c’est fini, place au collectif ! » : très offensif, Raphaël Glucksmann réussit son premier grand meeting de campagne",
+          "publisher": "Public Sénat",
+          "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+          "kind": "presse",
+          "date": "2026-12-06"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "type": "ajout",
+          "sourceIds": [
+            "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glucksmann-inst-suppression-49-3",
+      "candidate_id": "glucksmann",
+      "candidate": "Raphaël Glucksmann",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "inst",
+      "theme": "Institutions et démocratie",
+      "subtheme_key": "inst-parlement",
+      "title": "Suppression de l'article 49.3",
+      "detail": "Raphaël Glucksmann propose de supprimer l'article 49.3 de la Constitution. Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat ; le programme doit être présenté en début d'année 2027.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-06",
+      "last_changed": "2026-12-06",
+      "source_ids": [
+        "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+      ],
+      "sources": [
+        {
+          "id": "publicsenat-2026-12-06-glucksmann-premier-grand-meeting",
+          "title": "« Jupiter c’est fini, place au collectif ! » : très offensif, Raphaël Glucksmann réussit son premier grand meeting de campagne",
+          "publisher": "Public Sénat",
+          "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+          "kind": "presse",
+          "date": "2026-12-06"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "type": "ajout",
+          "sourceIds": [
+            "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
           ]
         }
       ]
