@@ -332,7 +332,7 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 .global-search-hit{outline:3px solid var(--accent)!important;outline-offset:3px;background:#d9a44118!important}
 @media(max-width:700px){.global-search-filters .toolbar{grid-template-columns:1fr}.global-search-toolbar{grid-template-columns:minmax(0,1fr) auto}}
 
-</style>
+.poll-archive-latest{margin:18px 0;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--panel2)}.poll-archive-latest h4{margin:0 0 10px;color:var(--accent)}.poll-archive-latest ol{margin:0;padding-left:22px;display:grid;gap:10px}.poll-archive-latest li{padding:2px 0}.poll-archive-latest li strong,.poll-archive-latest li span{display:block}.poll-archive-latest li span{color:var(--muted);font-size:12px}.poll-archive-latest li a{font-size:12px;margin-top:2px;display:inline-block}</style>
 </head>
 <body><header><div class="brand">OBSERVATOIRE <span>2027</span></div><div class="header-actions"><nav><a href="#candidats">Candidats</a><a href="#comparateur">Programmes</a><a href="#sondages">Sondages</a><a href="#declarations">Émissions</a><a href="#methode">Méthodologie</a><a href="#sources">Sources</a></nav><label class="theme-control" for="themePreference"><span>Thème</span><select id="themePreference" aria-label="Choisir le thème d’affichage"><option value="auto">Automatique</option><option value="light">Jour</option><option value="dark">Nuit</option></select></label></div></header>
 <main class="wrap"><section class="hero"><div class="eyebrow">Élection présidentielle française · 2027</div><h1>Comparer les propositions.<br><span style="color:var(--accent)">Comprendre les sources.</span></h1><p>Un observatoire documentaire indépendant : les programmes écrits sont séparés des déclarations en émissions, et les intentions de vote sont présentées avec leur méthodologie et leurs marges d'incertitude.</p><div class="meta"><span class="pill" id="updated">Sondage IFOP publié le 1er décembre 2026</span><span class="pill" id="pageGenerated">Page générée : chargement…</span><span class="pill">Mise à jour automatisée chaque semaine</span><span class="pill">Aucun classement ni recommandation de vote</span></div></section>
@@ -432,6 +432,7 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
  <div class="poll-archive" id="pollArchivePanel" hidden>
 <h3>Archives détaillées des intentions de vote</h3>
 <p class="sub">Parcourez les observations actuellement conservées depuis septembre 2025. Les données IFOP soumises à accord exprès restent exclues ; les observations Ipsos sont attribuées et reliées à la publication d’origine.</p>
+<div id="pollArchiveLatest" class="poll-archive-latest" aria-label="Cinq dernières enquêtes"></div>
 <div class="poll-archive-controls" aria-label="Filtres des archives de sondages">
 <label>Institut<select id="pollArchiveInstitute"><option value="">Tous les instituts</option></select></label>
 <label>Hypothèse de premier tour<select id="pollArchiveHypothesis"><option value="">Toutes les hypothèses</option></select></label>
@@ -693,6 +694,7 @@ function drawPoll(){
 
 function drawPollArchive(){
  const items=POLL.archive||[],institute=el("pollArchiveInstitute"),hypothesis=el("pollArchiveHypothesis"),from=el("pollArchiveFrom"),to=el("pollArchiveTo"),count=el("pollArchiveCount"),table=el("pollArchiveTable");
+ const latest=el("pollArchiveLatest");if(latest){const groups=new Map();items.forEach(row=>{const sid=row.source_id||((row.institute||"Institut")+"|"+(row.published_at||row.date));const date=row.published_at||row.date||"";if(!groups.has(sid))groups.set(sid,{id:sid,date,institute:row.institute||"Institut non précisé",name:"",url:row.source_url||"",rows:0});const g=groups.get(sid);if(date>g.date)g.date=date;if(!g.url&&row.source_url)g.url=row.source_url;g.rows++;});(POLL.archiveSources||[]).forEach(src=>{const g=groups.get(src.id);if(g){g.name=src.name||src.label||"";g.date=src.publication_date||g.date;g.url=src.notice_url||src.url||g.url;}});const top=[...groups.values()].sort((a,b)=>b.date.localeCompare(a.date)||a.institute.localeCompare(b.institute,"fr")).slice(0,5);const fmt=d=>d?d.split("-").reverse().join("/"):"Date inconnue";latest.innerHTML="<h4>Les cinq dernières enquêtes archivées</h4><ol>"+top.map(g=>"<li><strong>"+esc(fmt(g.date))+" — "+esc(g.name||g.institute)+"</strong><span>"+esc(g.institute)+" · "+g.rows+" résultats enregistrés</span>"+(g.url?'<a href="'+safeUrl(g.url)+'" target="_blank" rel="noopener">Notice / rapport</a>':"")+"</li>").join("")+"</ol>";}
  if(!institute||!hypothesis||!from||!to||!count||!table)return;
  const options=(select,values,label)=>{const current=select.value;select.innerHTML='<option value="">'+label+'</option>'+values.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join("");if(values.includes(current))select.value=current;};
  if(!institute.dataset.ready){
