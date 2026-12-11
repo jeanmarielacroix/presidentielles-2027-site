@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10",
-  "source_updated_at": "2026-12-10T05:40:08Z",
-  "source_commit": "563d8c306e24107e0b41232e2a7a0a4e93973a95",
+  "updated_at": "2026-12-11",
+  "source_updated_at": "2026-12-11T06:10:13Z",
+  "source_commit": "861151c10b744889fe173163a6c1054915275ca2",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -2419,20 +2419,20 @@
     {
       "candidate": "David Lisnard",
       "media": "Le Crayon",
-      "programme": "Gel des pensions supérieures à 2 200 € par mois",
+      "programme": "Désindexation partielle et provisoire des pensions supérieures à 2 200 € par mois",
       "date": "2026-10-11",
       "timestamp": "",
-      "excerpt": "David Lisnard propose de geler les pensions de retraite supérieures à 2 200 € par mois, et non l'ensemble des pensions, précisé dans l'émission « Objectif Élysée 2027 » (CNews et Europe 1) du 27 octobre 2026. Dans un entretien au Crayon publié le 11 octobre 2026, il proposait de ne plus indexer les pensions à partir d'environ 2 000 € par mois et d'affecter le différentiel à l'amorçage d'un étage obligatoire de retraite par capitalisation.",
+      "excerpt": "David Lisnard propose une désindexation « partielle et provisoire » des pensions de retraite supérieures à 2 200 € par mois, qu'il présente comme « la mesure la moins douloureuse », dans l'émission « L'Heure de vérité » de France 2 le 10 décembre 2026, selon l'AFP reprise par Sud Radio et Reuters repris par Boursorama. Dans l'émission « Objectif Élysée 2027 » (CNews et Europe 1) du 27 octobre 2026, il proposait de geler les pensions supérieures à 2 200 € par mois. Dans un entretien au Crayon publié le 11 octobre 2026, il proposait de ne plus indexer les pensions à partir d'environ 2 000 € par mois et d'affecter le différentiel à l'amorçage d'un étage obligatoire de retraite par capitalisation.",
       "source_url": "https://www.youtube.com/watch?v=SdILU6uwqTs",
       "theme": "ret"
     },
     {
       "candidate": "David Lisnard",
       "media": "Europe 1",
-      "programme": "Gel des pensions supérieures à 2 200 € par mois",
+      "programme": "Désindexation partielle et provisoire des pensions supérieures à 2 200 € par mois",
       "date": "2026-10-27",
       "timestamp": "",
-      "excerpt": "David Lisnard propose de geler les pensions de retraite supérieures à 2 200 € par mois, et non l'ensemble des pensions, précisé dans l'émission « Objectif Élysée 2027 » (CNews et Europe 1) du 27 octobre 2026. Dans un entretien au Crayon publié le 11 octobre 2026, il proposait de ne plus indexer les pensions à partir d'environ 2 000 € par mois et d'affecter le différentiel à l'amorçage d'un étage obligatoire de retraite par capitalisation.",
+      "excerpt": "David Lisnard propose une désindexation « partielle et provisoire » des pensions de retraite supérieures à 2 200 € par mois, qu'il présente comme « la mesure la moins douloureuse », dans l'émission « L'Heure de vérité » de France 2 le 10 décembre 2026, selon l'AFP reprise par Sud Radio et Reuters repris par Boursorama. Dans l'émission « Objectif Élysée 2027 » (CNews et Europe 1) du 27 octobre 2026, il proposait de geler les pensions supérieures à 2 200 € par mois. Dans un entretien au Crayon publié le 11 octobre 2026, il proposait de ne plus indexer les pensions à partir d'environ 2 000 € par mois et d'affecter le différentiel à l'amorçage d'un étage obligatoire de retraite par capitalisation.",
       "source_url": "https://europe1.fr/politique/en-direct-emeutes-parcoursup-primaire-a-droite-ce-quil-faut-retenir-de-linterview-de-david-lisnard-dans-objectif-elysee-2027-1186743",
       "theme": "ret"
     },

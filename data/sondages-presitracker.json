@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10",
-  "source_updated_at": "2026-12-10T05:40:08Z",
-  "source_commit": "563d8c306e24107e0b41232e2a7a0a4e93973a95",
+  "updated_at": "2026-12-11",
+  "source_updated_at": "2026-12-11T06:10:13Z",
+  "source_commit": "861151c10b744889fe173163a6c1054915275ca2",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — sondages publiés, hypothèses séparées",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -14793,6 +14793,399 @@
       ],
       "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
       "report_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf"
+    },
+    {
+      "id": "ifop-2026-12-09",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Sud Radio"
+      ],
+      "fieldwork_start": "2026-12-07",
+      "fieldwork_end": "2026-12-09",
+      "published_at": "2026-12-10",
+      "round": 1,
+      "hypothesis": "Hypothèse offre élargie (Nathalie Arthaud : tiret dans la notice)",
+      "results": [
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 18
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 2
+        },
+        {
+          "candidate": "Marine Tondelier",
+          "value": 1.5
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 10
+        },
+        {
+          "candidate": "Gabriel Attal",
+          "value": 3
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 7
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 1.5
+        },
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 2
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 17
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 1.5
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 31
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        },
+        {
+          "candidate": "Natacha Polony",
+          "value": 1
+        },
+        {
+          "candidate": "Teddy Riner",
+          "value": 1.5
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "report_url": null
+    },
+    {
+      "id": "ifop-2026-12-09",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Sud Radio"
+      ],
+      "fieldwork_start": "2026-12-07",
+      "fieldwork_end": "2026-12-09",
+      "published_at": "2026-12-10",
+      "round": 1,
+      "hypothesis": "Hypothèse avec quatre candidats de la droite et du centre",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 0.5
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 18.5
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 2
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 11
+        },
+        {
+          "candidate": "Gabriel Attal",
+          "value": 3
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 7
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 2
+        },
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 2
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 18
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 1
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 32
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "report_url": null
+    },
+    {
+      "id": "ifop-2026-12-09",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Sud Radio"
+      ],
+      "fieldwork_start": "2026-12-07",
+      "fieldwork_end": "2026-12-09",
+      "published_at": "2026-12-10",
+      "round": 1,
+      "hypothesis": "Hypothèse Édouard Philippe et David Lisnard",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 0.5
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 18.5
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 2
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 12
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 9
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 3
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 19
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 1
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 32
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "report_url": null
+    },
+    {
+      "id": "ifop-2026-12-09",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Sud Radio"
+      ],
+      "fieldwork_start": "2026-12-07",
+      "fieldwork_end": "2026-12-09",
+      "published_at": "2026-12-10",
+      "round": 1,
+      "hypothesis": "Édouard Philippe candidat unique de la droite et du centre",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 20
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 3.5
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 15.5
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 17
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 3
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 35
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 5
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "report_url": null
+    },
+    {
+      "id": "ifop-2026-12-09",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Sud Radio"
+      ],
+      "fieldwork_start": "2026-12-07",
+      "fieldwork_end": "2026-12-09",
+      "published_at": "2026-12-10",
+      "round": 1,
+      "hypothesis": "David Lisnard candidat unique de la droite et du centre",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 0.5
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 21
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 3
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 15
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 23
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 2
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 32
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3.5
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "report_url": null
+    },
+    {
+      "id": "ifop-2026-12-09-t2",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Sud Radio"
+      ],
+      "fieldwork_start": "2026-12-07",
+      "fieldwork_end": "2026-12-09",
+      "published_at": "2026-12-10",
+      "round": 2,
+      "hypothesis": "2nd tour – Mélenchon / Le Pen",
+      "results": [
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 33
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 67
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "report_url": null
+    },
+    {
+      "id": "ifop-2026-12-09-t2",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Sud Radio"
+      ],
+      "fieldwork_start": "2026-12-07",
+      "fieldwork_end": "2026-12-09",
+      "published_at": "2026-12-10",
+      "round": 2,
+      "hypothesis": "2nd tour – Glucksmann / Le Pen",
+      "results": [
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 44
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 56
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "report_url": null
+    },
+    {
+      "id": "ifop-2026-12-09-t2",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Sud Radio"
+      ],
+      "fieldwork_start": "2026-12-07",
+      "fieldwork_end": "2026-12-09",
+      "published_at": "2026-12-10",
+      "round": 2,
+      "hypothesis": "2nd tour – Philippe / Le Pen",
+      "results": [
+        {
+          "candidate": "Édouard Philippe",
+          "value": 43
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 57
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "report_url": null
+    },
+    {
+      "id": "ifop-2026-12-09-t2",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Sud Radio"
+      ],
+      "fieldwork_start": "2026-12-07",
+      "fieldwork_end": "2026-12-09",
+      "published_at": "2026-12-10",
+      "round": 2,
+      "hypothesis": "2nd tour – Lisnard / Le Pen",
+      "results": [
+        {
+          "candidate": "David Lisnard",
+          "value": 50
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 50
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "report_url": null
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10",
-  "source_updated_at": "2026-12-10T05:40:08Z",
-  "source_commit": "563d8c306e24107e0b41232e2a7a0a4e93973a95",
+  "updated_at": "2026-12-11",
+  "source_updated_at": "2026-12-11T06:10:13Z",
+  "source_commit": "861151c10b744889fe173163a6c1054915275ca2",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — mesures programmatiques mesure par mesure",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -15331,7 +15331,9 @@
       "last_changed": "2026-10-19",
       "source_ids": [
         "edouardphilippe-nd-edouard-philippe-pour-une-france-plus",
-        "publicsenat-2026-11-18-philippe-projet-massif-serieux"
+        "publicsenat-2026-11-18-philippe-projet-massif-serieux",
+        "sudradio-2026-12-09-philippe-pari-de-la-verite",
+        "yahoo-2026-12-09-philippe-pari-de-la-verite"
       ],
       "sources": [
         {
@@ -15349,6 +15351,22 @@
           "url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
           "kind": "presse",
           "date": "2026-11-18"
+        },
+        {
+          "id": "sudradio-2026-12-09-philippe-pari-de-la-verite",
+          "title": "\"Le pari de la vérité\" : le livre-programme d'Édouard Philippe pour espérer redonner un second souffle à sa candidature",
+          "publisher": "Sud Radio (AFP)",
+          "url": "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir",
+          "kind": "presse",
+          "date": "2026-12-09"
+        },
+        {
+          "id": "yahoo-2026-12-09-philippe-pari-de-la-verite",
+          "title": "Présidentielle : Édouard Philippe, le \"pari de la vérité\" pour rebondir",
+          "publisher": "Yahoo Actualités (AFP)",
+          "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-%C3%A9douard-philippe-pari-v%C3%A9rit%C3%A9-080108512.html",
+          "kind": "presse",
+          "date": "2026-12-09"
         }
       ],
       "history": [
@@ -19109,7 +19127,8 @@
         "davidlisnard-2026-07-04-grand-meeting-saint-raphael",
         "nouvelleenergie-2026-08-31-discours-de-la-gagne",
         "unenouvelleenergie-2026-10-03-programme-chiffre",
-        "boursorama-2026-11-03-lisnard-gouvernement-commando"
+        "boursorama-2026-11-03-lisnard-gouvernement-commando",
+        "sudradio-2026-12-10-lisnard-antidote-aux-extremes"
       ],
       "sources": [
         {
@@ -19151,6 +19170,14 @@
           "url": "https://www.boursorama.com/actualite-economique/actualites/presidentielle-s-il-est-elu-david-lisnard-promet-un-gouvernement-commando-1cb64e97d1d7a1cd0b8fbe7d59d6eb90",
           "kind": "presse",
           "date": "2026-11-03"
+        },
+        {
+          "id": "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+          "title": "David Lisnard se pose en antidote aux extrêmes et défend son programme libéral",
+          "publisher": "Sud Radio (AFP)",
+          "url": "https://www.sudradio.fr/societe/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes",
+          "kind": "presse",
+          "date": "2026-12-10"
         }
       ],
       "history": [
@@ -19330,6 +19357,53 @@
       ]
     },
     {
+      "id": "lisnard-fin-400000-fonctionnaires-en-moins",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "fin",
+      "theme": "Finances publiques et dette",
+      "subtheme_key": "fin-etat",
+      "title": "Réduction de 400 000 du nombre de fonctionnaires",
+      "detail": "David Lisnard propose de réduire de 400 000 le nombre de fonctionnaires, par un « vrai plan de management participatif » donnant la parole aux agents de terrain, sans calendrier précisé par les sources. Déclaré dans l'émission « L'Heure de vérité » de France 2 le 10 décembre 2026, selon l'AFP reprise par Sud Radio et selon Reuters repris par Boursorama.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "source_ids": [
+        "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+        "boursorama-2026-12-10-lisnard-brigue-l-elysee"
+      ],
+      "sources": [
+        {
+          "id": "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+          "title": "David Lisnard se pose en antidote aux extrêmes et défend son programme libéral",
+          "publisher": "Sud Radio (AFP)",
+          "url": "https://www.sudradio.fr/societe/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes",
+          "kind": "presse",
+          "date": "2026-12-10"
+        },
+        {
+          "id": "boursorama-2026-12-10-lisnard-brigue-l-elysee",
+          "title": "France-Lisnard brigue l'Elysée en \"antidote aux extrêmes\" et en \"adversaire du conformisme\"",
+          "publisher": "Boursorama (Reuters)",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/france-lisnard-brigue-l-elysee-en-antidote-aux-extremes-et-en-adversaire-du-conformisme-82dac1c5b9d6cbf4244b587c72f083b1",
+          "kind": "presse",
+          "date": "2026-12-10"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "type": "ajout",
+          "sourceIds": [
+            "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+            "boursorama-2026-12-10-lisnard-brigue-l-elysee"
+          ]
+        }
+      ]
+    },
+    {
       "id": "lisnard-fin-repartition-economies",
       "candidate_id": "lisnard",
       "candidate": "David Lisnard",
@@ -19401,7 +19475,8 @@
       "source_ids": [
         "europe1-2026-05-27-aujourd-hui-en-france-on-depouille",
         "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux",
-        "unenouvelleenergie-2026-08-18-normes-et-agences"
+        "unenouvelleenergie-2026-08-18-normes-et-agences",
+        "boursorama-2026-12-10-lisnard-brigue-l-elysee"
       ],
       "sources": [
         {
@@ -19427,6 +19502,14 @@
           "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-des-normes-et-des-agences-de-l-etat/",
           "kind": "programme",
           "date": "2026-08-18"
+        },
+        {
+          "id": "boursorama-2026-12-10-lisnard-brigue-l-elysee",
+          "title": "France-Lisnard brigue l'Elysée en \"antidote aux extrêmes\" et en \"adversaire du conformisme\"",
+          "publisher": "Boursorama (Reuters)",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/france-lisnard-brigue-l-elysee-en-antidote-aux-extremes-et-en-adversaire-du-conformisme-82dac1c5b9d6cbf4244b587c72f083b1",
+          "kind": "presse",
+          "date": "2026-12-10"
         }
       ],
       "history": [
@@ -28538,6 +28621,53 @@
       ]
     },
     {
+      "id": "lisnard-imm-decheance-nationalite-binationaux",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "imm",
+      "theme": "Immigration",
+      "subtheme_key": "imm-nationalite",
+      "title": "Déchéance de nationalité des binationaux naturalisés auteurs d'infractions graves et répétées",
+      "detail": "David Lisnard propose de déchoir de la nationalité française les binationaux récemment naturalisés qui commettent des infractions « graves et répétées », selon l'AFP reprise par Sud Radio ; Reuters, repris par Boursorama, rapporte une déchéance visant les délinquants multirécidivistes ayant une double nationalité. Déclaré dans l'émission « L'Heure de vérité » de France 2 le 10 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "source_ids": [
+        "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+        "boursorama-2026-12-10-lisnard-brigue-l-elysee"
+      ],
+      "sources": [
+        {
+          "id": "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+          "title": "David Lisnard se pose en antidote aux extrêmes et défend son programme libéral",
+          "publisher": "Sud Radio (AFP)",
+          "url": "https://www.sudradio.fr/societe/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes",
+          "kind": "presse",
+          "date": "2026-12-10"
+        },
+        {
+          "id": "boursorama-2026-12-10-lisnard-brigue-l-elysee",
+          "title": "France-Lisnard brigue l'Elysée en \"antidote aux extrêmes\" et en \"adversaire du conformisme\"",
+          "publisher": "Boursorama (Reuters)",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/france-lisnard-brigue-l-elysee-en-antidote-aux-extremes-et-en-adversaire-du-conformisme-82dac1c5b9d6cbf4244b587c72f083b1",
+          "kind": "presse",
+          "date": "2026-12-10"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "type": "ajout",
+          "sourceIds": [
+            "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+            "boursorama-2026-12-10-lisnard-brigue-l-elysee"
+          ]
+        }
+      ]
+    },
+    {
       "id": "lisnard-imm-expulsion-condamnes-fiches-s",
       "candidate_id": "lisnard",
       "candidate": "David Lisnard",
@@ -28878,6 +29008,43 @@
           "type": "ajout",
           "sourceIds": [
             "unenouvelleenergie-nd-immigration-le-projet-de-david-lisnard"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lisnard-imm-titres-sejour-100000",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "imm",
+      "theme": "Immigration",
+      "subtheme_key": "imm-regularisation",
+      "title": "Titres de séjour limités à 100 000 par an",
+      "detail": "David Lisnard propose de limiter à 100 000 par an le nombre de titres de séjour délivrés, proposition qu'il dit réitérer. Déclaré dans l'émission « L'Heure de vérité » de France 2 le 10 décembre 2026, selon l'AFP reprise par Sud Radio.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "source_ids": [
+        "sudradio-2026-12-10-lisnard-antidote-aux-extremes"
+      ],
+      "sources": [
+        {
+          "id": "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+          "title": "David Lisnard se pose en antidote aux extrêmes et défend son programme libéral",
+          "publisher": "Sud Radio (AFP)",
+          "url": "https://www.sudradio.fr/societe/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes",
+          "kind": "presse",
+          "date": "2026-12-10"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "type": "ajout",
+          "sourceIds": [
+            "sudradio-2026-12-10-lisnard-antidote-aux-extremes"
           ]
         }
       ]
@@ -39677,6 +39844,53 @@
       ]
     },
     {
+      "id": "philippe-inst-votations-annuelles",
+      "candidate_id": "philippe",
+      "candidate": "Édouard Philippe",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "inst",
+      "theme": "Institutions et démocratie",
+      "subtheme_key": "inst-referendum",
+      "title": "Votations annuelles sur de grandes orientations",
+      "detail": "Édouard Philippe propose de « mieux associer les Français à l'exercice du pouvoir » par le retour du référendum et des « votations annuelles sur de grandes orientations », sans modalités précisées par la source. Figure dans son livre « Le Pari de la vérité » (JC Lattès), publié le 9 décembre 2026, selon l'AFP reprise par Sud Radio et Yahoo Actualités.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-09",
+      "last_changed": "2026-12-09",
+      "source_ids": [
+        "sudradio-2026-12-09-philippe-pari-de-la-verite",
+        "yahoo-2026-12-09-philippe-pari-de-la-verite"
+      ],
+      "sources": [
+        {
+          "id": "sudradio-2026-12-09-philippe-pari-de-la-verite",
+          "title": "\"Le pari de la vérité\" : le livre-programme d'Édouard Philippe pour espérer redonner un second souffle à sa candidature",
+          "publisher": "Sud Radio (AFP)",
+          "url": "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir",
+          "kind": "presse",
+          "date": "2026-12-09"
+        },
+        {
+          "id": "yahoo-2026-12-09-philippe-pari-de-la-verite",
+          "title": "Présidentielle : Édouard Philippe, le \"pari de la vérité\" pour rebondir",
+          "publisher": "Yahoo Actualités (AFP)",
+          "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-%C3%A9douard-philippe-pari-v%C3%A9rit%C3%A9-080108512.html",
+          "kind": "presse",
+          "date": "2026-12-09"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "type": "ajout",
+          "sourceIds": [
+            "sudradio-2026-12-09-philippe-pari-de-la-verite",
+            "yahoo-2026-12-09-philippe-pari-de-la-verite"
+          ]
+        }
+      ]
+    },
+    {
       "id": "zemmour-inst-privatisation-audiovisuel-public",
       "candidate_id": "zemmour",
       "candidate": "Éric Zemmour",
@@ -49767,6 +49981,43 @@
       ]
     },
     {
+      "id": "lisnard-etr-pas-de-troupes-ukraine",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "etr",
+      "theme": "Politique étrangère",
+      "subtheme_key": "etr-ukraine",
+      "title": "Opposition à l'envoi de troupes combattantes françaises en Ukraine",
+      "detail": "David Lisnard s'oppose à l'envoi de troupes combattantes françaises en Ukraine (« Il ne faut pas devenir belligérant ») et estime que l'accord mettant fin au conflit « ne peut pas être une victoire de la Russie ». Déclaré dans l'émission « L'Heure de vérité » de France 2 le 10 décembre 2026, selon Reuters repris par Boursorama.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "source_ids": [
+        "boursorama-2026-12-10-lisnard-brigue-l-elysee"
+      ],
+      "sources": [
+        {
+          "id": "boursorama-2026-12-10-lisnard-brigue-l-elysee",
+          "title": "France-Lisnard brigue l'Elysée en \"antidote aux extrêmes\" et en \"adversaire du conformisme\"",
+          "publisher": "Boursorama (Reuters)",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/france-lisnard-brigue-l-elysee-en-antidote-aux-extremes-et-en-adversaire-du-conformisme-82dac1c5b9d6cbf4244b587c72f083b1",
+          "kind": "presse",
+          "date": "2026-12-10"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "type": "ajout",
+          "sourceIds": [
+            "boursorama-2026-12-10-lisnard-brigue-l-elysee"
+          ]
+        }
+      ]
+    },
+    {
       "id": "lisnard-etr-revision-accord-1968",
       "candidate_id": "lisnard",
       "candidate": "David Lisnard",
@@ -53044,16 +53295,18 @@
       "theme_key": "ret",
       "theme": "Retraites et protection sociale",
       "subtheme_key": "ret-pensions",
-      "title": "Gel des pensions supérieures à 2 200 € par mois",
-      "detail": "David Lisnard propose de geler les pensions de retraite supérieures à 2 200 € par mois, et non l'ensemble des pensions, précisé dans l'émission « Objectif Élysée 2027 » (CNews et Europe 1) du 27 octobre 2026. Dans un entretien au Crayon publié le 11 octobre 2026, il proposait de ne plus indexer les pensions à partir d'environ 2 000 € par mois et d'affecter le différentiel à l'amorçage d'un étage obligatoire de retraite par capitalisation.",
+      "title": "Désindexation partielle et provisoire des pensions supérieures à 2 200 € par mois",
+      "detail": "David Lisnard propose une désindexation « partielle et provisoire » des pensions de retraite supérieures à 2 200 € par mois, qu'il présente comme « la mesure la moins douloureuse », dans l'émission « L'Heure de vérité » de France 2 le 10 décembre 2026, selon l'AFP reprise par Sud Radio et Reuters repris par Boursorama. Dans l'émission « Objectif Élysée 2027 » (CNews et Europe 1) du 27 octobre 2026, il proposait de geler les pensions supérieures à 2 200 € par mois. Dans un entretien au Crayon publié le 11 octobre 2026, il proposait de ne plus indexer les pensions à partir d'environ 2 000 € par mois et d'affecter le différentiel à l'amorçage d'un étage obligatoire de retraite par capitalisation.",
       "kind": "declaration",
       "status": "active",
       "first_seen": "2026-08-03",
-      "last_changed": "2026-10-29",
+      "last_changed": "2026-12-11",
       "source_ids": [
         "lecrayon-2026-10-11-lisnard-plan-200-milliards",
         "unenouvelleenergie-2026-08-03-retraite-capitalisation",
-        "europe1-2026-10-27-lisnard-objectif-elysee-2027"
+        "europe1-2026-10-27-lisnard-objectif-elysee-2027",
+        "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+        "boursorama-2026-12-10-lisnard-brigue-l-elysee"
       ],
       "sources": [
         {
@@ -53079,6 +53332,22 @@
           "url": "https://europe1.fr/politique/en-direct-emeutes-parcoursup-primaire-a-droite-ce-quil-faut-retenir-de-linterview-de-david-lisnard-dans-objectif-elysee-2027-1186743",
           "kind": "entretien",
           "date": "2026-10-27"
+        },
+        {
+          "id": "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+          "title": "David Lisnard se pose en antidote aux extrêmes et défend son programme libéral",
+          "publisher": "Sud Radio (AFP)",
+          "url": "https://www.sudradio.fr/societe/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes",
+          "kind": "presse",
+          "date": "2026-12-10"
+        },
+        {
+          "id": "boursorama-2026-12-10-lisnard-brigue-l-elysee",
+          "title": "France-Lisnard brigue l'Elysée en \"antidote aux extrêmes\" et en \"adversaire du conformisme\"",
+          "publisher": "Boursorama (Reuters)",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/france-lisnard-brigue-l-elysee-en-antidote-aux-extremes-et-en-adversaire-du-conformisme-82dac1c5b9d6cbf4244b587c72f083b1",
+          "kind": "presse",
+          "date": "2026-12-10"
         }
       ],
       "history": [
@@ -53097,6 +53366,17 @@
           "note": "Seuil porté d'environ 2 000 € à 2 200 € par mois, dans l'émission « Objectif Élysée 2027 » du 27 octobre 2026, selon Europe 1.",
           "sourceIds": [
             "europe1-2026-10-27-lisnard-objectif-elysee-2027"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "type": "modification",
+          "before": "Gel des pensions supérieures à 2 200 € par mois — David Lisnard propose de geler les pensions de retraite supérieures à 2 200 € par mois, et non l'ensemble des pensions, précisé dans l'émission « Objectif Élysée 2027 » (CNews et Europe 1) du 27 octobre 2026. Dans un entretien au Crayon publié le 11 octobre 2026, il proposait de ne plus indexer les pensions à partir d'environ 2 000 € par mois et d'affecter le différentiel à l'amorçage d'un étage obligatoire de retraite par capitalisation.",
+          "after": "Désindexation partielle et provisoire des pensions supérieures à 2 200 € par mois — David Lisnard propose une désindexation « partielle et provisoire » des pensions de retraite supérieures à 2 200 € par mois, qu'il présente comme « la mesure la moins douloureuse », dans l'émission « L'Heure de vérité » de France 2 le 10 décembre 2026, selon l'AFP reprise par Sud Radio et Reuters repris par Boursorama. Dans l'émission « Objectif Élysée 2027 » (CNews et Europe 1) du 27 octobre 2026, il proposait de geler les pensions supérieures à 2 200 € par mois. Dans un entretien au Crayon publié le 11 octobre 2026, il proposait de ne plus indexer les pensions à partir d'environ 2 000 € par mois et d'affecter le différentiel à l'amorçage d'un étage obligatoire de retraite par capitalisation.",
+          "note": "Le gel annoncé le 27 octobre devient une désindexation partielle et provisoire, au même seuil de 2 200 €.",
+          "sourceIds": [
+            "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+            "boursorama-2026-12-10-lisnard-brigue-l-elysee"
           ]
         }
       ]
@@ -53154,7 +53434,9 @@
       "last_changed": "2026-08-31",
       "source_ids": [
         "nouvelleenergie-2026-08-31-discours-de-la-gagne",
-        "unenouvelleenergie-2026-10-03-securite-sociale"
+        "unenouvelleenergie-2026-10-03-securite-sociale",
+        "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+        "boursorama-2026-12-10-lisnard-brigue-l-elysee"
       ],
       "sources": [
         {
@@ -53172,6 +53454,22 @@
           "url": "https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-supprimer-la-securite-sociale/",
           "kind": "programme",
           "date": "2026-10-03"
+        },
+        {
+          "id": "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+          "title": "David Lisnard se pose en antidote aux extrêmes et défend son programme libéral",
+          "publisher": "Sud Radio (AFP)",
+          "url": "https://www.sudradio.fr/societe/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes",
+          "kind": "presse",
+          "date": "2026-12-10"
+        },
+        {
+          "id": "boursorama-2026-12-10-lisnard-brigue-l-elysee",
+          "title": "France-Lisnard brigue l'Elysée en \"antidote aux extrêmes\" et en \"adversaire du conformisme\"",
+          "publisher": "Boursorama (Reuters)",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/france-lisnard-brigue-l-elysee-en-antidote-aux-extremes-et-en-adversaire-du-conformisme-82dac1c5b9d6cbf4244b587c72f083b1",
+          "kind": "presse",
+          "date": "2026-12-10"
         }
       ],
       "history": [
@@ -57129,7 +57427,9 @@
       "source_ids": [
         "lcp-2026-09-30-retraites-edouard-philippe-veut-porter-l",
         "edouardphilippe-nd-edouard-philippe-pour-une-france-plus",
-        "publicsenat-2026-11-18-philippe-projet-massif-serieux"
+        "publicsenat-2026-11-18-philippe-projet-massif-serieux",
+        "sudradio-2026-12-09-philippe-pari-de-la-verite",
+        "yahoo-2026-12-09-philippe-pari-de-la-verite"
       ],
       "sources": [
         {
@@ -57155,6 +57455,22 @@
           "url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
           "kind": "presse",
           "date": "2026-11-18"
+        },
+        {
+          "id": "sudradio-2026-12-09-philippe-pari-de-la-verite",
+          "title": "\"Le pari de la vérité\" : le livre-programme d'Édouard Philippe pour espérer redonner un second souffle à sa candidature",
+          "publisher": "Sud Radio (AFP)",
+          "url": "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir",
+          "kind": "presse",
+          "date": "2026-12-09"
+        },
+        {
+          "id": "yahoo-2026-12-09-philippe-pari-de-la-verite",
+          "title": "Présidentielle : Édouard Philippe, le \"pari de la vérité\" pour rebondir",
+          "publisher": "Yahoo Actualités (AFP)",
+          "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-%C3%A9douard-philippe-pari-v%C3%A9rit%C3%A9-080108512.html",
+          "kind": "presse",
+          "date": "2026-12-09"
         }
       ],
       "history": [
