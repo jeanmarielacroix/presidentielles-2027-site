@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11",
-  "source_updated_at": "2026-12-11T06:10:13Z",
-  "source_commit": "861151c10b744889fe173163a6c1054915275ca2",
+  "updated_at": "2026-12-12",
+  "source_updated_at": "2026-12-12T07:04:29Z",
+  "source_commit": "b1b5391858e136ad97d68c81ffefaab8818a4e7d",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — sondages publiés, hypothèses séparées",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -15185,6 +15185,197 @@
         }
       ],
       "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "report_url": null
+    },
+    {
+      "id": "opinionway-2026-12-09-les-echos",
+      "institute": "OpinionWay",
+      "sponsors": [
+        "Les Echos",
+        "Radio Classique"
+      ],
+      "fieldwork_start": "2026-12-08",
+      "fieldwork_end": "2026-12-09",
+      "published_at": "2026-12-10",
+      "round": 1,
+      "hypothesis": "Hypothèse 1 : Gabriel Attal et Édouard Philippe candidats (moins de 1 % : Teddy Riner)",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 18
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 1
+        },
+        {
+          "candidate": "Marine Tondelier",
+          "value": 1
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 12
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 1
+        },
+        {
+          "candidate": "Gabriel Attal",
+          "value": 2
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 7
+        },
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 3
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 16
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 1
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 34
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
+      "report_url": null
+    },
+    {
+      "id": "opinionway-2026-12-09-les-echos",
+      "institute": "OpinionWay",
+      "sponsors": [
+        "Les Echos",
+        "Radio Classique"
+      ],
+      "fieldwork_start": "2026-12-08",
+      "fieldwork_end": "2026-12-09",
+      "published_at": "2026-12-10",
+      "round": 1,
+      "hypothesis": "Hypothèse 2 : Édouard Philippe candidat du centre (moins de 1 % : Teddy Riner)",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 17
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 1
+        },
+        {
+          "candidate": "Marine Tondelier",
+          "value": 1
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 12
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 2
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 9
+        },
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 3
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 16
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 1
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 34
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
+      "report_url": null
+    },
+    {
+      "id": "opinionway-2026-12-09-les-echos",
+      "institute": "OpinionWay",
+      "sponsors": [
+        "Les Echos",
+        "Radio Classique"
+      ],
+      "fieldwork_start": "2026-12-08",
+      "fieldwork_end": "2026-12-09",
+      "published_at": "2026-12-10",
+      "round": 1,
+      "hypothesis": "Hypothèse 3 : Philippe et Lisnard candidats sans Attal et Retailleau (moins de 1 % : Teddy Riner)",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 18
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 2
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 12
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 2
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 8
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 18
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 1
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 35
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
       "report_url": null
     }
   ]

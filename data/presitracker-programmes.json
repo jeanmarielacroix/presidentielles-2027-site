@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11",
-  "source_updated_at": "2026-12-11T06:10:13Z",
-  "source_commit": "861151c10b744889fe173163a6c1054915275ca2",
+  "updated_at": "2026-12-12",
+  "source_updated_at": "2026-12-12T07:04:29Z",
+  "source_commit": "b1b5391858e136ad97d68c81ffefaab8818a4e7d",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — mesures programmatiques mesure par mesure",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -18983,6 +18983,43 @@
           "type": "ajout",
           "sourceIds": [
             "publicsenat-2026-10-12-presidentielle-2027-bruno-retailleau"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retailleau-fin-collectif-budgetaire",
+      "candidate_id": "retailleau",
+      "candidate": "Bruno Retailleau",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "fin",
+      "theme": "Finances publiques et dette",
+      "subtheme_key": "fin-economies",
+      "title": "Projet de loi de finances rectificative (« collectif budgétaire ») en cas d'élection",
+      "detail": "Bruno Retailleau annonce que, s'il est élu président de la République, il fera « un collectif budgétaire », soit un projet de loi de finances rectificative, estimant que le budget en cours d'examen sera adopté par le 49.3, selon Public Sénat (9 décembre 2026). La source ne précise ni le contenu ni le calendrier de ce collectif.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-09",
+      "last_changed": "2026-12-09",
+      "source_ids": [
+        "publicsenat-2026-12-09-retailleau-propositions-concretes"
+      ],
+      "sources": [
+        {
+          "id": "publicsenat-2026-12-09-retailleau-propositions-concretes",
+          "title": "Présidentielle : « Les Français ont le droit de connaître les propositions concrètes, pas seulement les images, des uns et des autres », lance Bruno Retailleau",
+          "publisher": "Public Sénat",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-les-francais-ont-le-droit-de-connaitre-les-propositions-concretes-pas-seulement-les-images-des-uns-et-des-autres-lance-bruno-retailleau",
+          "kind": "presse",
+          "date": "2026-12-09"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "type": "ajout",
+          "sourceIds": [
+            "publicsenat-2026-12-09-retailleau-propositions-concretes"
           ]
         }
       ]
