@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12",
-  "source_updated_at": "2026-12-12T07:04:29Z",
-  "source_commit": "b1b5391858e136ad97d68c81ffefaab8818a4e7d",
+  "updated_at": "2026-12-13",
+  "source_updated_at": "2026-12-13T05:35:31Z",
+  "source_commit": "66a16cadd45adab74b3f114ad0624b71a03be6b1",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — mesures programmatiques mesure par mesure",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -44380,7 +44380,8 @@
       "first_seen": "2026-11-27",
       "last_changed": "2026-11-27",
       "source_ids": [
-        "lcp-2026-11-27-ce-que-promet-marine-le-pen-aux-outre-mer"
+        "lcp-2026-11-27-ce-que-promet-marine-le-pen-aux-outre-mer",
+        "outremers360-2026-11-27-le-pen-projet-outre-mer"
       ],
       "sources": [
         {
@@ -44388,6 +44389,14 @@
           "title": "Pouvoir d'achat, sécurité, aller-retour dans l'Hexagone: Ce que promet Marine Le Pen aux outre-mer pour 2027",
           "publisher": "LCP",
           "url": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux",
+          "kind": "presse",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "outremers360-2026-11-27-le-pen-projet-outre-mer",
+          "title": "Présidentielle 2027 : Marine Le Pen présente son projet pour les Outre-mer structuré autour de la vie chère, de la sécurité et de la souveraineté maritime",
+          "publisher": "Outremers 360",
+          "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime",
           "kind": "presse",
           "date": "2026-11-27"
         }
@@ -44440,6 +44449,43 @@
       ]
     },
     {
+      "id": "lepen-log-conseil-interministeriel-outre-mer",
+      "candidate_id": "lepen",
+      "candidate": "Marine Le Pen",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-outre-mer",
+      "title": "Conseil interministériel consacré aux outre-mer au moins deux fois par an",
+      "detail": "Marine Le Pen propose de réunir un conseil interministériel consacré aux outre-mer « deux fois par an au moins », aux côtés de la création d'un ministère d'État des Outre-mer et du domaine maritime. Présenté lors de sa conférence de presse consacrée aux outre-mer du 27 novembre 2026, selon Outremers 360.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-11-27",
+      "last_changed": "2026-11-27",
+      "source_ids": [
+        "outremers360-2026-11-27-le-pen-projet-outre-mer"
+      ],
+      "sources": [
+        {
+          "id": "outremers360-2026-11-27-le-pen-projet-outre-mer",
+          "title": "Présidentielle 2027 : Marine Le Pen présente son projet pour les Outre-mer structuré autour de la vie chère, de la sécurité et de la souveraineté maritime",
+          "publisher": "Outremers 360",
+          "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime",
+          "kind": "presse",
+          "date": "2026-11-27"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-27",
+          "type": "ajout",
+          "sourceIds": [
+            "outremers360-2026-11-27-le-pen-projet-outre-mer"
+          ]
+        }
+      ]
+    },
+    {
       "id": "lepen-log-ministere-etat-outre-mer",
       "candidate_id": "lepen",
       "candidate": "Marine Le Pen",
@@ -44454,7 +44500,8 @@
       "first_seen": "2026-11-27",
       "last_changed": "2026-11-27",
       "source_ids": [
-        "lcp-2026-11-27-ce-que-promet-marine-le-pen-aux-outre-mer"
+        "lcp-2026-11-27-ce-que-promet-marine-le-pen-aux-outre-mer",
+        "outremers360-2026-11-27-le-pen-projet-outre-mer"
       ],
       "sources": [
         {
@@ -44462,6 +44509,14 @@
           "title": "Pouvoir d'achat, sécurité, aller-retour dans l'Hexagone: Ce que promet Marine Le Pen aux outre-mer pour 2027",
           "publisher": "LCP",
           "url": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux",
+          "kind": "presse",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "outremers360-2026-11-27-le-pen-projet-outre-mer",
+          "title": "Présidentielle 2027 : Marine Le Pen présente son projet pour les Outre-mer structuré autour de la vie chère, de la sécurité et de la souveraineté maritime",
+          "publisher": "Outremers 360",
+          "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime",
           "kind": "presse",
           "date": "2026-11-27"
         }
@@ -44491,7 +44546,8 @@
       "first_seen": "2026-11-27",
       "last_changed": "2026-11-27",
       "source_ids": [
-        "lcp-2026-11-27-ce-que-promet-marine-le-pen-aux-outre-mer"
+        "lcp-2026-11-27-ce-que-promet-marine-le-pen-aux-outre-mer",
+        "outremers360-2026-11-27-le-pen-projet-outre-mer"
       ],
       "sources": [
         {
@@ -44499,6 +44555,14 @@
           "title": "Pouvoir d'achat, sécurité, aller-retour dans l'Hexagone: Ce que promet Marine Le Pen aux outre-mer pour 2027",
           "publisher": "LCP",
           "url": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux",
+          "kind": "presse",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "outremers360-2026-11-27-le-pen-projet-outre-mer",
+          "title": "Présidentielle 2027 : Marine Le Pen présente son projet pour les Outre-mer structuré autour de la vie chère, de la sécurité et de la souveraineté maritime",
+          "publisher": "Outremers 360",
+          "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime",
           "kind": "presse",
           "date": "2026-11-27"
         }
@@ -44639,7 +44703,8 @@
       "first_seen": "2026-11-27",
       "last_changed": "2026-11-27",
       "source_ids": [
-        "lcp-2026-11-27-ce-que-promet-marine-le-pen-aux-outre-mer"
+        "lcp-2026-11-27-ce-que-promet-marine-le-pen-aux-outre-mer",
+        "outremers360-2026-11-27-le-pen-projet-outre-mer"
       ],
       "sources": [
         {
@@ -44647,6 +44712,14 @@
           "title": "Pouvoir d'achat, sécurité, aller-retour dans l'Hexagone: Ce que promet Marine Le Pen aux outre-mer pour 2027",
           "publisher": "LCP",
           "url": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux",
+          "kind": "presse",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "outremers360-2026-11-27-le-pen-projet-outre-mer",
+          "title": "Présidentielle 2027 : Marine Le Pen présente son projet pour les Outre-mer structuré autour de la vie chère, de la sécurité et de la souveraineté maritime",
+          "publisher": "Outremers 360",
+          "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime",
           "kind": "presse",
           "date": "2026-11-27"
         }
