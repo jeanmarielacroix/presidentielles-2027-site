@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13",
-  "source_updated_at": "2026-12-13T05:35:31Z",
-  "source_commit": "66a16cadd45adab74b3f114ad0624b71a03be6b1",
+  "updated_at": "2026-12-14",
+  "source_updated_at": "2026-12-14T06:18:35Z",
+  "source_commit": "4ee22506c2f873bf51017a15695db6400838722e",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — sondages publiés, hypothèses séparées",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -15377,6 +15377,387 @@
       ],
       "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
       "report_url": null
+    },
+    {
+      "id": "elabe-2026-12-11",
+      "institute": "Elabe",
+      "sponsors": [
+        "BFMTV",
+        "La Tribune Dimanche"
+      ],
+      "fieldwork_start": "2026-12-10",
+      "fieldwork_end": "2026-12-11",
+      "published_at": "2026-12-12",
+      "round": 1,
+      "hypothesis": "Configuration 1 : offre large",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 1.5
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 17
+        },
+        {
+          "candidate": "Marine Tondelier",
+          "value": 1.5
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 11.5
+        },
+        {
+          "candidate": "Natacha Polony",
+          "value": 1.5
+        },
+        {
+          "candidate": "Teddy Riner",
+          "value": 1.5
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 2
+        },
+        {
+          "candidate": "Gabriel Attal",
+          "value": 3
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 6.5
+        },
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 2.5
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 14.5
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 3
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 30
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "report_url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+    },
+    {
+      "id": "elabe-2026-12-11",
+      "institute": "Elabe",
+      "sponsors": [
+        "BFMTV",
+        "La Tribune Dimanche"
+      ],
+      "fieldwork_start": "2026-12-10",
+      "fieldwork_end": "2026-12-11",
+      "published_at": "2026-12-12",
+      "round": 1,
+      "hypothesis": "Configuration 2 : Raphaël Glucksmann, Édouard Philippe et David Lisnard candidats",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1.5
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 2
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 18.5
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 13
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 9.5
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 18
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 3
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 31
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3.5
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "report_url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+    },
+    {
+      "id": "elabe-2026-12-11",
+      "institute": "Elabe",
+      "sponsors": [
+        "BFMTV",
+        "La Tribune Dimanche"
+      ],
+      "fieldwork_start": "2026-12-10",
+      "fieldwork_end": "2026-12-11",
+      "published_at": "2026-12-12",
+      "round": 1,
+      "hypothesis": "Configuration 3 : François Hollande, Édouard Philippe et David Lisnard candidats",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 3
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 20
+        },
+        {
+          "candidate": "François Hollande",
+          "value": 8
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 10.5
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 19.5
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 3
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 32
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "report_url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+    },
+    {
+      "id": "elabe-2026-12-11",
+      "institute": "Elabe",
+      "sponsors": [
+        "BFMTV",
+        "La Tribune Dimanche"
+      ],
+      "fieldwork_start": "2026-12-10",
+      "fieldwork_end": "2026-12-11",
+      "published_at": "2026-12-12",
+      "round": 1,
+      "hypothesis": "Configuration 4 : Raphaël Glucksmann et David Lisnard candidats",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 2.5
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 19
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 17
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 21
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 3.5
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 33
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "report_url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+    },
+    {
+      "id": "elabe-2026-12-11",
+      "institute": "Elabe",
+      "sponsors": [
+        "BFMTV",
+        "La Tribune Dimanche"
+      ],
+      "fieldwork_start": "2026-12-10",
+      "fieldwork_end": "2026-12-11",
+      "published_at": "2026-12-12",
+      "round": 1,
+      "hypothesis": "Configuration 5 : Raphaël Glucksmann et Édouard Philippe candidats",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 3
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 19
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 15.5
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 15.5
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 3.5
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 38.5
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 4
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "report_url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+    },
+    {
+      "id": "elabe-2026-12-11-t2",
+      "institute": "Elabe",
+      "sponsors": [
+        "BFMTV",
+        "La Tribune Dimanche"
+      ],
+      "fieldwork_start": "2026-12-10",
+      "fieldwork_end": "2026-12-11",
+      "published_at": "2026-12-12",
+      "round": 2,
+      "hypothesis": "2nd tour : Mélenchon / Le Pen",
+      "results": [
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 32.5
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 67.5
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "report_url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+    },
+    {
+      "id": "elabe-2026-12-11-t2",
+      "institute": "Elabe",
+      "sponsors": [
+        "BFMTV",
+        "La Tribune Dimanche"
+      ],
+      "fieldwork_start": "2026-12-10",
+      "fieldwork_end": "2026-12-11",
+      "published_at": "2026-12-12",
+      "round": 2,
+      "hypothesis": "2nd tour : Glucksmann / Le Pen",
+      "results": [
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 44
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 56
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "report_url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+    },
+    {
+      "id": "elabe-2026-12-11-t2",
+      "institute": "Elabe",
+      "sponsors": [
+        "BFMTV",
+        "La Tribune Dimanche"
+      ],
+      "fieldwork_start": "2026-12-10",
+      "fieldwork_end": "2026-12-11",
+      "published_at": "2026-12-12",
+      "round": 2,
+      "hypothesis": "2nd tour : Philippe / Le Pen",
+      "results": [
+        {
+          "candidate": "Édouard Philippe",
+          "value": 44
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 56
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "report_url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+    },
+    {
+      "id": "elabe-2026-12-11-t2",
+      "institute": "Elabe",
+      "sponsors": [
+        "BFMTV",
+        "La Tribune Dimanche"
+      ],
+      "fieldwork_start": "2026-12-10",
+      "fieldwork_end": "2026-12-11",
+      "published_at": "2026-12-12",
+      "round": 2,
+      "hypothesis": "2nd tour : Lisnard / Le Pen",
+      "results": [
+        {
+          "candidate": "David Lisnard",
+          "value": 50.5
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 49.5
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "report_url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
     }
   ]
 }
