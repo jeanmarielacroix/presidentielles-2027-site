@@ -1,11 +1,17 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-14",
   "status": "withheld",
   "source_id": "ifop-presidentielle-2027-v8",
-  "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-  "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-  "publication_date": "2026-12-01",
+  "source_name": "Ifop-Fiducial pour LCI et Sud Radio — enquête présidentielle n°123014, publiée le 10 décembre 2026",
+  "source_url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123014-resultats-ensemble.pdf",
+  "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+  "publication_url": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+  "publication_date": "2026-12-10",
+  "fieldwork_start": "2026-12-07",
+  "fieldwork_end": "2026-12-09",
+  "total_sample": 2020,
+  "sample_size": 1884,
   "results": [],
   "series": [],
-  "message": "Résultats non reproduits : la notice IFOP 10405 interdit toute publication totale ou partielle sans accord exprès de l’IFOP. Aucune autorisation de reproduction n’est documentée dans le projet."
+  "message": "Enquête identifiée et documentée (5 hypothèses de premier tour, 4 duels). Les scores ne sont pas reproduits ni injectés dans les séries tant que l’autorisation expresse de reproduction exigée par les garde-fous du projet n’est pas documentée. Liens vers rapport et notice officiels fournis pour consultation."
 }
