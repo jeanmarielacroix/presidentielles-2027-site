@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14",
-  "source_updated_at": "2026-12-14T06:18:35Z",
-  "source_commit": "4ee22506c2f873bf51017a15695db6400838722e",
+  "updated_at": "2026-12-15",
+  "source_updated_at": "2026-12-15T20:14:28Z",
+  "source_commit": "28bc230db1e5bd1ca726b004bd5ceea636f3ca0b",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -2172,7 +2172,7 @@
       "programme": "Alignement par la baisse de la CSG des actifs sur celle des inactifs",
       "date": "2026-08-31",
       "timestamp": "",
-      "excerpt": "David Lisnard propose d'aligner à la baisse le taux de CSG des actifs sur celui des inactifs (taux qu'il cite de mémoire : 9,2 % et 6,6 %), en le finançant par la réduction d'un tiers, puis de moitié, d'organismes publics qu'il juge inutiles. Annoncé au discours de La Gagne (Cannes) fin août 2026, selon le site de Nouvelle Énergie.",
+      "excerpt": "David Lisnard propose d'aligner à la baisse le taux de CSG des actifs sur celui des inactifs (taux qu'il cite de mémoire : 9,2 % et 6,6 %), en le finançant par la réduction d'un tiers, puis de moitié, d'organismes publics qu'il juge inutiles. Annoncé au discours de La Gagne (Cannes) fin août 2026, selon le site de Nouvelle Énergie. Lors de son meeting de Lyon le 13 décembre 2026, il promet de diminuer de trois points la CSG des actifs pour augmenter leur salaire net, selon Lyon Mag.",
       "source_url": "https://www.youtube.com/watch?v=farhPyvt18Y",
       "theme": "fis"
     },
@@ -2182,7 +2182,7 @@
       "programme": "Alignement par la baisse de la CSG des actifs sur celle des inactifs",
       "date": "2026-10-27",
       "timestamp": "",
-      "excerpt": "David Lisnard propose d'aligner à la baisse le taux de CSG des actifs sur celui des inactifs (taux qu'il cite de mémoire : 9,2 % et 6,6 %), en le finançant par la réduction d'un tiers, puis de moitié, d'organismes publics qu'il juge inutiles. Annoncé au discours de La Gagne (Cannes) fin août 2026, selon le site de Nouvelle Énergie.",
+      "excerpt": "David Lisnard propose d'aligner à la baisse le taux de CSG des actifs sur celui des inactifs (taux qu'il cite de mémoire : 9,2 % et 6,6 %), en le finançant par la réduction d'un tiers, puis de moitié, d'organismes publics qu'il juge inutiles. Annoncé au discours de La Gagne (Cannes) fin août 2026, selon le site de Nouvelle Énergie. Lors de son meeting de Lyon le 13 décembre 2026, il promet de diminuer de trois points la CSG des actifs pour augmenter leur salaire net, selon Lyon Mag.",
       "source_url": "https://europe1.fr/politique/en-direct-emeutes-parcoursup-primaire-a-droite-ce-quil-faut-retenir-de-linterview-de-david-lisnard-dans-objectif-elysee-2027-1186743",
       "theme": "fis"
     },
@@ -2698,12 +2698,42 @@
     },
     {
       "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Rapport de force avec les centrales d'achat",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose un rapport de force avec les centrales d'achat de la grande distribution, notamment pour empêcher que des centrales européennes contournent le droit français. Selon Pleinchamp, le 14 octobre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "agr"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Clauses miroirs sur les importations agricoles",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose des clauses miroirs imposant aux produits importés les normes environnementales appliquées aux agriculteurs français. Selon Pleinchamp, le 14 octobre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "agr"
+    },
+    {
+      "candidate": "Natacha Polony",
       "media": "Sud Radio",
       "programme": "Commande publique des cantines confiée aux producteurs français",
       "date": "2026-09-15",
       "timestamp": "",
       "excerpt": "Natacha Polony propose de donner la priorité aux producteurs français dans la commande publique, notamment pour les cantines et les collectivités, afin de garantir une alimentation maîtrisée. Entretien à Sud Radio du 15 septembre 2026.",
       "source_url": "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
+      "theme": "agr"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Commande publique des cantines confiée aux producteurs français",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose de donner la priorité aux producteurs français dans la commande publique, notamment pour les cantines et les collectivités, afin de garantir une alimentation maîtrisée. Entretien à Sud Radio du 15 septembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
       "theme": "agr"
     },
     {
@@ -2715,6 +2745,16 @@
       "excerpt": "Natacha Polony s'oppose à la création d'un marché unique de la défense, qu'elle juge dangereux pour les entreprises françaises du secteur. Entretien à Sud Radio du 15 septembre 2026.",
       "source_url": "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
       "theme": "def"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Salaire net augmenté de 250 € par mois jusqu'à 4 500 € brut",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose d'augmenter de 250 euros le salaire net mensuel jusqu'à 4 500 euros brut, financé par des économies sur les niches fiscales et sur les aides aux entreprises non conditionnées et par le basculement d'une partie des cotisations sociales vers une CSG à assiette élargie. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026. Lors de l'annonce de sa candidature, le 14 octobre 2026, elle proposait une hausse des salaires de 20 à 30 %, selon LCP.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "eco"
     },
     {
       "candidate": "Natacha Polony",
@@ -2754,6 +2794,16 @@
       "timestamp": "",
       "excerpt": "Natacha Polony défend une « véritable politique urgente de défense du nucléaire ». Entretien à Sud Radio du 15 septembre 2026.",
       "source_url": "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
+      "theme": "ecol"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Soutien au nucléaire",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony défend une « véritable politique urgente de défense du nucléaire ». Entretien à Sud Radio du 15 septembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
       "theme": "ecol"
     },
     {
@@ -2848,6 +2898,16 @@
     },
     {
       "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Salaires des enseignants augmentés de 20 à 30 %",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose d'augmenter les salaires des enseignants « entre 20 et 30 % », en contrepartie d'un temps de travail qui comptabiliserait « autre chose que simplement le temps passé devant les élèves ». Entretien à Sud Radio publié le 14 octobre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "edu"
+    },
+    {
+      "candidate": "Natacha Polony",
       "media": "Sud Radio",
       "programme": "Centres éducatifs fermés pour les jeunes qui commencent à dériver",
       "date": "2026-10-14",
@@ -2855,6 +2915,446 @@
       "excerpt": "Natacha Polony se dit favorable à « des centres éducatifs fermés qui fonctionnent réellement pour les jeunes qui commencent à dériver ». Entretien à Sud Radio publié le 14 octobre 2026.",
       "source_url": "https://www.sudradio.fr/sud-radio/no-future-et-irresponsabilite-generalisee-les-declarations-chocs-et-les-solutions-de-natacha-polony-pour-les-lycees-et-leducation",
       "theme": "sec"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Création d'une banque publique ouverte à tous, sans frais de gestion",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose de créer une banque publique ouverte à tous les Français, sans frais de gestion, dont les fonds contribueraient à alimenter le fonds souverain qu'elle propose. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "eco"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Séparation des banques de dépôt et des banques d'investissement",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose de séparer les banques de dépôt des banques d'investissement. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "eco"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Fonds souverain d'au moins 400 Md€ pour l'industrie",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose un fonds souverain doté d'au moins 400 milliards d'euros, alimenté notamment par l'épargne des Français grâce à des incitations fiscales, avec l'objectif d'un million d'emplois industriels directs. Le discours du 12 décembre 2026 mentionne 40 milliards d'euros investis par an pendant dix ans et l'échéance de 2037 ; le document « 15 mesures pour changer la France » mentionne 27 milliards d'euros par an sur quinze ans et l'échéance de 2040. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "ent"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Commissariat au Plan chargé de la planification stratégique",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose de refaire du Commissariat au Plan « un véritable instrument de planification stratégique », mobilisant les compétences scientifiques, industrielles et économiques. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "ent"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Programme industriel de navires marchands à propulsion nucléaire",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose d'engager un programme industriel de navires marchands à propulsion nucléaire (porte-conteneurs, pétroliers). Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "ent"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Présomption de salariat pour les travailleurs des plateformes",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose que la présomption de salariat protège les travailleurs des plateformes « lorsqu'il existe un lien de subordination ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "ent"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Mêmes droits pour les salariés de la sous-traitance que chez les donneurs d'ordres",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose que les salariés de la sous-traitance bénéficient des mêmes droits et protections que ceux des donneurs d'ordres, que les contrats de sous-traitance garantissent la couverture des coûts réels, et que les donneurs d'ordres assument leur responsabilité financière lorsqu'ils imposent de travailler à perte. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "ent"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "« Nouveau pacte gaullien de Participation »",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose d'ouvrir le chantier d'un « nouveau pacte gaullien de Participation », reposant sur la participation des salariés aux résultats, au capital et aux responsabilités. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "ent"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "30 Md€ d'économies sur les niches fiscales",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose de revoir les niches fiscales, avec un objectif de 30 milliards d'euros d'économies, en supprimant les dispositifs qu'elle juge inefficaces et en recentrant les autres. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "fis"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose de réformer la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros, en préservant les actifs industriels et productifs. Le document « 15 mesures pour changer la France » en attend 5 milliards d'euros de recettes supplémentaires. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "fis"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Nouvelles tranches d'impôt sur le revenu",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose d'« amplifier la progressivité de l'impôt sur le revenu en ajoutant de nouvelles tranches ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "fis"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Contribution sociale sur les gains de l'intelligence artificielle et de la robotisation",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose une contribution sociale sur les gains issus de l'intelligence artificielle et de la robotisation lorsqu'ils alimentent les dividendes, pour financer la protection sociale, dont les retraites, et la reconversion professionnelle. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "fis"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Déficit public sous 3 % du PIB d'ici 2032",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony se fixe pour objectif de ramener le déficit public sous 3 % du PIB d'ici 2032 et de retrouver une balance commerciale à l'équilibre d'ici 2035. Elle annonce un programme « intégralement chiffré » pour janvier 2027. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "fin"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Loi de programmation sur le grand âge et l'autonomie",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose une loi de programmation sur le grand âge et l'autonomie, votée dès la première année du quinquennat avec des moyens garantis sur dix ans, des places dédiées aux personnes handicapées vieillissantes et un droit au répit financé pour les aidants familiaux. Plan Handicap, version du 1er décembre 2026 ; discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "ret"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Écoles normales recréées pour former les enseignants",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose de recréer des Écoles normales pour la formation des enseignants. Le document « 15 mesures pour changer la France » y ajoute une formation continue intégrée au service, avec un objectif de 100 heures annuelles. Proposition « Écoliers », d'après sa vidéo du 4 septembre 2026 ; discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "edu"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Certifications nationales anonymes de la sixième à la terminale",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose des certifications nationales anonymes permettant aux élèves de connaître leur niveau réel. Le document « 15 mesures pour changer la France » précise qu'elles iraient de la sixième à la terminale, seraient conçues par un organisme public indépendant, présentées quand l'élève est prêt et autant de fois qu'il le souhaite, et serviraient de repères pour l'accès au supérieur. Proposition « Écoliers », d'après sa vidéo du 4 septembre 2026 ; discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "edu"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Tutorat et groupes à effectifs réduits pour les élèves en difficulté",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose des « groupes de compétences évolutifs », du tutorat et des effectifs réduits pour les élèves en difficulté. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "edu"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Planification à dix ans des besoins en compétences",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose de « reconstruire l'enseignement technique et professionnel » et de planifier à dix ans les besoins de la nation en compétences et en qualifications. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "edu"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Effort de recherche et développement porté à 3 % du PIB",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose de porter l'effort national de recherche et développement à 3 % du PIB au cours du quinquennat. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "edu"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Service territorial obligatoire de trois ans pour les nouveaux médecins",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose un service territorial obligatoire de trois ans pour les nouveaux médecins, afin de déployer 20 000 médecins supplémentaires dans les territoires sous-dotés. Le document « 15 mesures pour changer la France » précise qu'il concerne les spécialités en tension et vise 10 000 généralistes et 10 000 spécialistes. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "san"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "4 000 places supplémentaires par an en médecine",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose d'ouvrir 4 000 places supplémentaires par an en études de médecine. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "san"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Revalorisation des internes et des consultations des généralistes",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose, en contrepartie du service territorial obligatoire, une hausse de la rémunération des internes et des consultations des médecins généralistes. Le document « 15 mesures pour changer la France » mentionne « une revalorisation des rémunérations des internes de 2 500 à 3 000 € nets mensuels ». Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "san"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Infirmières en pratique avancée déployées sur tout le territoire",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony s'engage à « déployer des infirmières en pratique avancée partout sur le territoire ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "san"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Centres publics de santé avec des médecins salariés",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose de développer les centres publics de santé, où les médecins pourront exercer comme salariés, et de reconstruire les capacités hospitalières. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "san"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Plan « médicament » appuyé sur la Pharmacie centrale des armées",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony s'engage à lancer un grand plan « médicament » et à s'appuyer sur la Pharmacie centrale des armées « pour produire les médicaments essentiels qui manquent ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "san"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Rétablissement de l'EPRUS",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose de remettre en place l'EPRUS, l'établissement de préparation et de réponse aux urgences sanitaires. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "san"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Loi de programmation de la puissance maritime 2027-2037",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose une loi de programmation de la puissance maritime française pour 2027-2037, avec des moyens navals et aériens présents dans chaque bassin ultramarin, pour la surveillance des eaux et la lutte contre la pêche illégale, les trafics et les pollutions. Programme Outre-mer, version du 29 novembre 2026 ; discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "def"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Réciprocité commerciale et taxe carbone sur les importations extra-européennes",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose d'instaurer la réciprocité commerciale et une taxe carbone sur les importations extra-européennes dans les filières vitales, y compris sur les produits finis. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "eur"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Droits de douane : 90 % de la part nationale au pays de destination",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose d'exiger une réforme de la décision européenne sur les ressources propres pour que 90 % de la part nationale des recettes douanières reviennent au pays de destination finale des marchandises et 10 % au pays d'entrée. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "eur"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "« Indépendance diplomatique » et dialogue entre les nations",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony dit vouloir « renouer avec la tradition française d'indépendance diplomatique, de dialogue entre les nations et de recherche de la paix ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "etr"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "EDF, « grand service public national monopolistique »",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose de rendre à EDF « sa vocation de grand service public national monopolistique ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "ecol"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Relance du programme nucléaire et de la recherche sur la quatrième génération",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose de relancer le programme nucléaire, notamment les recherches sur les réacteurs de quatrième génération, ASTRID, le thorium et la fusion. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "ecol"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Programmation ferroviaire de long terme",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose une programmation ferroviaire de long terme : rénovation des infrastructures existantes, examen de la réouverture de certaines lignes, développement des dessertes régionales et des trains de nuit, place accrue du fret. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "ecol"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Réexamen des concessions autoroutières",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose de réexaminer le fonctionnement des concessions autoroutières, la rémunération des concessionnaires et « les possibilités de retour de ces infrastructures dans le giron public ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "ecol"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Référendum d'initiative citoyenne",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose un référendum d'initiative citoyenne inspiré du modèle suisse : un million de signatures pour soumettre une révision constitutionnelle, 500 000 pour proposer une loi, 500 000 recueillies en cent jours pour demander l'abrogation d'une loi nouvellement adoptée. Le document « 15 mesures pour changer la France » précise des délais de dix-huit mois et d'un an pour les deux premières initiatives et exclut les lois budgétaires. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "inst"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Encadrement du pantouflage et protection des lanceurs d'alerte",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose de lutter contre la corruption et les conflits d'intérêts, d'« encadrer strictement le pantouflage » et de « protéger véritablement les lanceurs d'alerte ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "inst"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Loyers plafonnés par un système national de points et gelés cinq ans",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose, sur le modèle néerlandais, un système national de points fixant le loyer maximal des logements selon leurs caractéristiques et leur qualité réelle, et un gel des loyers plafonnés pendant cinq ans, sauf amélioration du logement. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "log"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Réglementation stricte des meublés touristiques en zone tendue",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose de réglementer strictement les locations de type Airbnb en zone tendue, de mobiliser les bureaux vacants et de taxer davantage la multipropriété dans les zones de pénurie. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "log"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Plan national de construction de logements",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose un plan national de construction de logements, notamment sociaux et familiaux, la simplification des procédures et des moyens financiers et des incitations rendus aux communes pour construire. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "log"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Objectif : plus aucun enfant à la rue à la rentrée 2027",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony se fixe pour objectif, en mobilisant l'État, les collectivités et les associations, « qu'à la rentrée 2027, plus aucun enfant ne soit contraint de dormir dans la rue en France ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "log"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Outre-mer : eau potable en continu d'ici 2032 et loi de rattrapage des infrastructures",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose une loi de rattrapage des infrastructures des Outre-mer, avec calendriers et résultats contrôlés, et un plan d'urgence financé par l'État pour garantir l'accès à l'eau potable 24 heures sur 24 à tous les Français d'outre-mer d'ici 2032. Programme Outre-mer, version du 29 novembre 2026 ; discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "log"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Fonds souverain de développement productif des Outre-mer",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose un fonds souverain de développement productif des Outre-mer, d'une capacité d'intervention « envisagée de 5 milliards d'euros sur dix ans, à expertiser », pour l'industrie, la transformation alimentaire, les biotechnologies, l'énergie et les métiers de la mer. Programme Outre-mer, version du 29 novembre 2026 ; discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "log"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Plan décennal de souveraineté agricole et alimentaire",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose un plan décennal de reconstruction de la souveraineté agricole et alimentaire, dont la première exigence est que les agriculteurs vivent de leur travail, par une meilleure répartition de la valeur au sein des filières. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "agr"
+    },
+    {
+      "candidate": "Natacha Polony",
+      "media": "Site de campagne de Natacha Polony",
+      "programme": "Transmission des exploitations et installation des jeunes agriculteurs facilitées",
+      "date": "2026-12-12",
+      "timestamp": "",
+      "excerpt": "Natacha Polony propose de faciliter la transmission des exploitations et l'installation des jeunes agriculteurs, et de développer la recherche agronomique. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "source_url": "https://www.npolony.fr/discours/premier-meeting",
+      "theme": "agr"
     },
     {
       "candidate": "Bruno Retailleau",

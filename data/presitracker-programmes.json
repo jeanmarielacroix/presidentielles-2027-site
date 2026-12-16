@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14",
-  "source_updated_at": "2026-12-14T06:18:35Z",
-  "source_commit": "4ee22506c2f873bf51017a15695db6400838722e",
+  "updated_at": "2026-12-15",
+  "source_updated_at": "2026-12-15T20:14:28Z",
+  "source_commit": "28bc230db1e5bd1ca726b004bd5ceea636f3ca0b",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — mesures programmatiques mesure par mesure",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -5319,7 +5319,8 @@
       "first_seen": "2026-10-14",
       "last_changed": "2026-10-14",
       "source_ids": [
-        "pleinchamp-2026-10-14-natacha-polony-candidate-son-projet-po"
+        "pleinchamp-2026-10-14-natacha-polony-candidate-son-projet-po",
+        "npolony-2026-12-12-discours-premier-meeting"
       ],
       "sources": [
         {
@@ -5329,6 +5330,14 @@
           "url": "https://www.pleinchamp.com/actualite/natacha-polony-candidate-a-l-elysee-avec-l-agriculture-comme-champ-de-bataille",
           "kind": "presse",
           "date": "2026-10-14"
+        },
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
         }
       ],
       "history": [
@@ -5356,7 +5365,9 @@
       "first_seen": "2026-09-15",
       "last_changed": "2026-09-15",
       "source_ids": [
-        "sudradio-2026-09-15-natacha-polony-le-rn-ne-dit"
+        "sudradio-2026-09-15-natacha-polony-le-rn-ne-dit",
+        "npolony-2026-05-30-projet-paysans",
+        "npolony-2026-12-12-discours-premier-meeting"
       ],
       "sources": [
         {
@@ -5366,6 +5377,22 @@
           "url": "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
           "kind": "entretien",
           "date": "2026-09-15"
+        },
+        {
+          "id": "npolony-2026-05-30-projet-paysans",
+          "title": "Sans paysan, il y a moins de France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/paysans",
+          "kind": "programme",
+          "date": "2026-05-30"
+        },
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
         }
       ],
       "history": [
@@ -5411,6 +5438,43 @@
           "type": "ajout",
           "sourceIds": [
             "pleinchamp-2026-10-14-natacha-polony-candidate-son-projet-po"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-agr-revenu-minimum-garanti",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "agr",
+      "theme": "Agriculture et alimentation",
+      "subtheme_key": "agr-revenus",
+      "title": "Loi sur le revenu agricole minimum garanti",
+      "detail": "Natacha Polony propose « une loi sur le revenu agricole minimum garanti » : aucun agriculteur à temps plein ne gagnerait moins que le SMIC, une partie des aides de la PAC pouvant être réorientée vers un complément de revenu pour les exploitations familiales et les petites et moyennes fermes. Proposition « Paysans », d'après sa vidéo du 30 mai 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-05-30",
+      "last_changed": "2026-05-30",
+      "source_ids": [
+        "npolony-2026-05-30-projet-paysans"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-05-30-projet-paysans",
+          "title": "Sans paysan, il y a moins de France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/paysans",
+          "kind": "programme",
+          "date": "2026-05-30"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-05-30",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-05-30-projet-paysans"
           ]
         }
       ]
@@ -5490,6 +5554,90 @@
       ]
     },
     {
+      "id": "polony-agr-outre-mer-transformer-sur-place",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "agr",
+      "theme": "Agriculture et alimentation",
+      "subtheme_key": "agr-alimentation",
+      "title": "Outre-mer : plan « transformer sur place »",
+      "detail": "Natacha Polony propose pour les Outre-mer un plan « transformer sur place » (conserveries, ateliers de transformation, filières agroalimentaires locales, labels ultramarins), la protection des terres agricoles et une place accrue des produits locaux dans la restauration collective. Proposition « Paysans », d'après sa vidéo du 30 mai 2026 ; programme Outre-mer, version du 29 novembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-05-30",
+      "last_changed": "2026-05-30",
+      "source_ids": [
+        "npolony-2026-05-30-projet-paysans",
+        "npolony-2026-11-29-projet-outre-mer"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-05-30-projet-paysans",
+          "title": "Sans paysan, il y a moins de France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/paysans",
+          "kind": "programme",
+          "date": "2026-05-30"
+        },
+        {
+          "id": "npolony-2026-11-29-projet-outre-mer",
+          "title": "Outre-mer : aux avant-postes — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/outre-mer",
+          "kind": "programme",
+          "date": "2026-11-29"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-05-30",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-05-30-projet-paysans",
+            "npolony-2026-11-29-projet-outre-mer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-agr-plan-decennal-souverainete-alimentaire",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "agr",
+      "theme": "Agriculture et alimentation",
+      "subtheme_key": "agr-revenus",
+      "title": "Plan décennal de souveraineté agricole et alimentaire",
+      "detail": "Natacha Polony propose un plan décennal de reconstruction de la souveraineté agricole et alimentaire, dont la première exigence est que les agriculteurs vivent de leur travail, par une meilleure répartition de la valeur au sein des filières. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
       "id": "polony-agr-planification-eau",
       "candidate_id": "polony",
       "candidate": "Natacha Polony",
@@ -5541,7 +5689,8 @@
       "first_seen": "2026-10-14",
       "last_changed": "2026-10-14",
       "source_ids": [
-        "pleinchamp-2026-10-14-natacha-polony-candidate-son-projet-po"
+        "pleinchamp-2026-10-14-natacha-polony-candidate-son-projet-po",
+        "npolony-2026-12-12-discours-premier-meeting"
       ],
       "sources": [
         {
@@ -5551,6 +5700,14 @@
           "url": "https://www.pleinchamp.com/actualite/natacha-polony-candidate-a-l-elysee-avec-l-agriculture-comme-champ-de-bataille",
           "kind": "presse",
           "date": "2026-10-14"
+        },
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
         }
       ],
       "history": [
@@ -5601,6 +5758,43 @@
       ]
     },
     {
+      "id": "polony-agr-transmission-installation-jeunes",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "agr",
+      "theme": "Agriculture et alimentation",
+      "subtheme_key": "agr-installation",
+      "title": "Transmission des exploitations et installation des jeunes agriculteurs facilitées",
+      "detail": "Natacha Polony propose de faciliter la transmission des exploitations et l'installation des jeunes agriculteurs, et de développer la recherche agronomique. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
       "id": "polony-agr-tracabilite-plats-prepares",
       "candidate_id": "polony",
       "candidate": "Natacha Polony",
@@ -5633,6 +5827,43 @@
           "type": "ajout",
           "sourceIds": [
             "pleinchamp-2026-10-14-natacha-polony-candidate-son-projet-po"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-agr-choc-simplification",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "agr",
+      "theme": "Agriculture et alimentation",
+      "subtheme_key": "agr-normes",
+      "title": "« Choc de simplification agricole »",
+      "detail": "Natacha Polony propose un « choc de simplification agricole » : deux normes supprimées pour une créée, un guichet unique, des contrôles coordonnés uniques, et un temps administratif des exploitants divisé par deux en cinq ans. Proposition « Paysans », d'après sa vidéo du 30 mai 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-05-30",
+      "last_changed": "2026-05-30",
+      "source_ids": [
+        "npolony-2026-05-30-projet-paysans"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-05-30-projet-paysans",
+          "title": "Sans paysan, il y a moins de France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/paysans",
+          "kind": "programme",
+          "date": "2026-05-30"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-05-30",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-05-30-projet-paysans"
           ]
         }
       ]
@@ -8685,6 +8916,53 @@
       ]
     },
     {
+      "id": "polony-def-loi-programmation-puissance-maritime",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "def",
+      "theme": "Défense",
+      "subtheme_key": "def-budget",
+      "title": "Loi de programmation de la puissance maritime 2027-2037",
+      "detail": "Natacha Polony propose une loi de programmation de la puissance maritime française pour 2027-2037, avec des moyens navals et aériens présents dans chaque bassin ultramarin, pour la surveillance des eaux et la lutte contre la pêche illégale, les trafics et les pollutions. Programme Outre-mer, version du 29 novembre 2026 ; discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "source_ids": [
+        "npolony-2026-11-29-projet-outre-mer",
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-29-projet-outre-mer",
+          "title": "Outre-mer : aux avant-postes — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/outre-mer",
+          "kind": "programme",
+          "date": "2026-11-29"
+        },
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-29-projet-outre-mer",
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
       "id": "polony-def-opposition-marche-unique-defense",
       "candidate_id": "polony",
       "candidate": "Natacha Polony",
@@ -10422,6 +10700,43 @@
       ]
     },
     {
+      "id": "lisnard-ent-exoneration-jeunes-entrepreneurs",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ent",
+      "theme": "Entreprises, travail et emploi",
+      "subtheme_key": "ent-pme",
+      "title": "Douze mois d'exonération de cotisations sociales pour les jeunes entrepreneurs",
+      "detail": "David Lisnard propose douze mois d'exonération de cotisations sociales pour les jeunes entrepreneurs. Annoncé lors de son meeting de Lyon (Eurexpo) le 13 décembre 2026, selon Lyon Mag.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_changed": "2026-12-13",
+      "source_ids": [
+        "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+      ],
+      "sources": [
+        {
+          "id": "lyonmag-2026-12-13-lisnard-candidature-de-rupture",
+          "title": "À Lyon, David Lisnard défend sa \"candidature de rupture\" pour 2027",
+          "publisher": "Lyon Mag",
+          "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+          "kind": "presse",
+          "date": "2026-12-13"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "ajout",
+          "sourceIds": [
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+          ]
+        }
+      ]
+    },
+    {
       "id": "lisnard-ent-moratoire-normes",
       "candidate_id": "lisnard",
       "candidate": "David Lisnard",
@@ -10557,7 +10872,8 @@
       "last_changed": "2026-08-31",
       "source_ids": [
         "nouvelleenergie-2026-08-31-discours-de-la-gagne",
-        "unenouvelleenergie-2026-10-03-assouplir-les-35-heures"
+        "unenouvelleenergie-2026-10-03-assouplir-les-35-heures",
+        "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
       ],
       "sources": [
         {
@@ -10575,6 +10891,14 @@
           "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-assouplir-les-35-heures/",
           "kind": "programme",
           "date": "2026-10-03"
+        },
+        {
+          "id": "lyonmag-2026-12-13-lisnard-candidature-de-rupture",
+          "title": "À Lyon, David Lisnard défend sa \"candidature de rupture\" pour 2027",
+          "publisher": "Lyon Mag",
+          "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+          "kind": "presse",
+          "date": "2026-12-13"
         }
       ],
       "history": [
@@ -14248,6 +14572,164 @@
       ]
     },
     {
+      "id": "polony-ent-commissariat-au-plan",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ent",
+      "theme": "Entreprises, travail et emploi",
+      "subtheme_key": "ent-industrie",
+      "title": "Commissariat au Plan chargé de la planification stratégique",
+      "detail": "Natacha Polony propose de refaire du Commissariat au Plan « un véritable instrument de planification stratégique », mobilisant les compétences scientifiques, industrielles et économiques. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ent-fonds-souverain-400-milliards",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ent",
+      "theme": "Entreprises, travail et emploi",
+      "subtheme_key": "ent-industrie",
+      "title": "Fonds souverain d'au moins 400 Md€ pour l'industrie",
+      "detail": "Natacha Polony propose un fonds souverain doté d'au moins 400 milliards d'euros, alimenté notamment par l'épargne des Français grâce à des incitations fiscales, avec l'objectif d'un million d'emplois industriels directs. Le discours du 12 décembre 2026 mentionne 40 milliards d'euros investis par an pendant dix ans et l'échéance de 2037 ; le document « 15 mesures pour changer la France » mentionne 27 milliards d'euros par an sur quinze ans et l'échéance de 2040. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting",
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ent-loi-programmation-industrielle",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ent",
+      "theme": "Entreprises, travail et emploi",
+      "subtheme_key": "ent-industrie",
+      "title": "Loi de programmation industrielle et technologique",
+      "detail": "Natacha Polony propose une loi de programmation industrielle et technologique orientant les investissements vers sept filières stratégiques. Document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_changed": "2026-12-15",
+      "source_ids": [
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ent-sous-traitance-memes-droits",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ent",
+      "theme": "Entreprises, travail et emploi",
+      "subtheme_key": "ent-droit-travail",
+      "title": "Mêmes droits pour les salariés de la sous-traitance que chez les donneurs d'ordres",
+      "detail": "Natacha Polony propose que les salariés de la sous-traitance bénéficient des mêmes droits et protections que ceux des donneurs d'ordres, que les contrats de sous-traitance garantissent la couverture des coûts réels, et que les donneurs d'ordres assument leur responsabilité financière lorsqu'ils imposent de travailler à perte. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
       "id": "polony-ent-commande-publique-production-francaise",
       "candidate_id": "polony",
       "candidate": "Natacha Polony",
@@ -14262,7 +14744,9 @@
       "first_seen": "2026-10-14",
       "last_changed": "2026-10-14",
       "source_ids": [
-        "lcp-2026-10-14-natacha-polony-annonce-sa-candidature-a"
+        "lcp-2026-10-14-natacha-polony-annonce-sa-candidature-a",
+        "npolony-2026-08-23-projet-produire",
+        "npolony-nd-15-mesures-pour-changer-la-france"
       ],
       "sources": [
         {
@@ -14272,6 +14756,22 @@
           "url": "https://lcp.fr/actualites/natacha-polony-annonce-sa-candidature-a-l-election-presidentielle-443808",
           "kind": "presse",
           "date": "2026-10-14"
+        },
+        {
+          "id": "npolony-2026-08-23-projet-produire",
+          "title": "La France doit recommencer à produire",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/produire",
+          "kind": "programme",
+          "date": "2026-08-23"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
         }
       ],
       "history": [
@@ -14280,6 +14780,154 @@
           "type": "ajout",
           "sourceIds": [
             "lcp-2026-10-14-natacha-polony-annonce-sa-candidature-a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ent-participations-etat-secteurs-strategiques",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ent",
+      "theme": "Entreprises, travail et emploi",
+      "subtheme_key": "ent-industrie",
+      "title": "Prises de participation de l'État quand l'intérêt stratégique l'exige",
+      "detail": "Natacha Polony propose que l'État puisse « prendre des participations », commander, investir et protéger quand l'intérêt stratégique l'exige, dans le cadre d'une planification industrielle dont elle cite neuf priorités : énergie, nucléaire, électronique, médicaments, machine-outil, intelligence artificielle, agriculture, défense, transport. Proposition « Produire », d'après sa vidéo du 23 août 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-08-23",
+      "last_changed": "2026-08-23",
+      "source_ids": [
+        "npolony-2026-08-23-projet-produire"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-08-23-projet-produire",
+          "title": "La France doit recommencer à produire",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/produire",
+          "kind": "programme",
+          "date": "2026-08-23"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-08-23",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-08-23-projet-produire"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ent-navires-marchands-propulsion-nucleaire",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ent",
+      "theme": "Entreprises, travail et emploi",
+      "subtheme_key": "ent-industrie",
+      "title": "Programme industriel de navires marchands à propulsion nucléaire",
+      "detail": "Natacha Polony propose d'engager un programme industriel de navires marchands à propulsion nucléaire (porte-conteneurs, pétroliers). Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ent-presomption-salariat-plateformes",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ent",
+      "theme": "Entreprises, travail et emploi",
+      "subtheme_key": "ent-droit-travail",
+      "title": "Présomption de salariat pour les travailleurs des plateformes",
+      "detail": "Natacha Polony propose que la présomption de salariat protège les travailleurs des plateformes « lorsqu'il existe un lien de subordination ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ent-pacte-participation",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ent",
+      "theme": "Entreprises, travail et emploi",
+      "subtheme_key": "ent-dialogue",
+      "title": "« Nouveau pacte gaullien de Participation »",
+      "detail": "Natacha Polony propose d'ouvrir le chantier d'un « nouveau pacte gaullien de Participation », reposant sur la participation des salariés aux résultats, au capital et aux responsabilités. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
           ]
         }
       ]
@@ -17879,6 +18527,80 @@
       ]
     },
     {
+      "id": "polony-eur-recettes-douanieres-pays-destination",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "eur",
+      "theme": "Europe",
+      "subtheme_key": "eur-budget",
+      "title": "Droits de douane : 90 % de la part nationale au pays de destination",
+      "detail": "Natacha Polony propose d'exiger une réforme de la décision européenne sur les ressources propres pour que 90 % de la part nationale des recettes douanières reviennent au pays de destination finale des marchandises et 10 % au pays d'entrée. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-eur-maintien-euro-politique-monetaire",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "eur",
+      "theme": "Europe",
+      "subtheme_key": "eur-appartenance",
+      "title": "Maintien dans l'euro et « vision française » à la BCE",
+      "detail": "Natacha Polony écarte une sortie de l'euro (« il ne s'agit surtout pas de sortir de l'euro ») et propose que le gouvernement construise des majorités avec les pays partageant les préoccupations françaises et que la Banque de France porte « une véritable vision française au sein de la Banque centrale européenne, dans le respect des traités ». Proposition « Monnaie », d'après sa vidéo du 4 juillet 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-07-04",
+      "last_changed": "2026-07-04",
+      "source_ids": [
+        "npolony-2026-07-04-projet-monnaie"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-07-04-projet-monnaie",
+          "title": "Une France qui retrouve sa place à la table",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/monnaie",
+          "kind": "programme",
+          "date": "2026-07-04"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-07-04",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-07-04-projet-monnaie"
+          ]
+        }
+      ]
+    },
+    {
       "id": "polony-eur-preference-communautaire",
       "candidate_id": "polony",
       "candidate": "Natacha Polony",
@@ -17911,6 +18633,43 @@
           "type": "ajout",
           "sourceIds": [
             "pleinchamp-2026-10-14-natacha-polony-candidate-son-projet-po"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-eur-taxe-carbone-importations-reciprocite",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "eur",
+      "theme": "Europe",
+      "subtheme_key": "eur-commerce",
+      "title": "Réciprocité commerciale et taxe carbone sur les importations extra-européennes",
+      "detail": "Natacha Polony propose d'instaurer la réciprocité commerciale et une taxe carbone sur les importations extra-européennes dans les filières vitales, y compris sur les produits finis. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
           ]
         }
       ]
@@ -19165,7 +19924,8 @@
         "nouvelleenergie-2026-08-31-discours-de-la-gagne",
         "unenouvelleenergie-2026-10-03-programme-chiffre",
         "boursorama-2026-11-03-lisnard-gouvernement-commando",
-        "sudradio-2026-12-10-lisnard-antidote-aux-extremes"
+        "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+        "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
       ],
       "sources": [
         {
@@ -19215,6 +19975,14 @@
           "url": "https://www.sudradio.fr/societe/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes",
           "kind": "presse",
           "date": "2026-12-10"
+        },
+        {
+          "id": "lyonmag-2026-12-13-lisnard-candidature-de-rupture",
+          "title": "À Lyon, David Lisnard défend sa \"candidature de rupture\" pour 2027",
+          "publisher": "Lyon Mag",
+          "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+          "kind": "presse",
+          "date": "2026-12-13"
         }
       ],
       "history": [
@@ -19260,6 +20028,43 @@
           "type": "ajout",
           "sourceIds": [
             "unenouvelleenergie-nd-etre-maitre-de-notre-destin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lisnard-fin-silence-administration-vaut-accord",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "fin",
+      "theme": "Finances publiques et dette",
+      "subtheme_key": "fin-etat",
+      "title": "Généralisation du principe selon lequel le silence de l'administration vaut accord",
+      "detail": "David Lisnard propose de généraliser le principe selon lequel le silence de l'administration vaut accord, et d'empêcher les services publics de réclamer plusieurs fois des documents dont ils disposent déjà. Annoncé lors de son meeting de Lyon (Eurexpo) le 13 décembre 2026, selon Lyon Mag.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_changed": "2026-12-13",
+      "source_ids": [
+        "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+      ],
+      "sources": [
+        {
+          "id": "lyonmag-2026-12-13-lisnard-candidature-de-rupture",
+          "title": "À Lyon, David Lisnard défend sa \"candidature de rupture\" pour 2027",
+          "publisher": "Lyon Mag",
+          "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+          "kind": "presse",
+          "date": "2026-12-13"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "ajout",
+          "sourceIds": [
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
           ]
         }
       ]
@@ -21847,6 +22652,53 @@
       ]
     },
     {
+      "id": "polony-fin-deficit-sous-3-pourcent-2032",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "fin",
+      "theme": "Finances publiques et dette",
+      "subtheme_key": "fin-regles",
+      "title": "Déficit public sous 3 % du PIB d'ici 2032",
+      "detail": "Natacha Polony se fixe pour objectif de ramener le déficit public sous 3 % du PIB d'ici 2032 et de retrouver une balance commerciale à l'équilibre d'ici 2035. Elle annonce un programme « intégralement chiffré » pour janvier 2027. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting",
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
       "id": "polony-fin-reforme-etat",
       "candidate_id": "polony",
       "candidate": "Natacha Polony",
@@ -21861,7 +22713,8 @@
       "first_seen": "2026-09-15",
       "last_changed": "2026-09-15",
       "source_ids": [
-        "sudradio-2026-09-15-natacha-polony-le-rn-ne-dit"
+        "sudradio-2026-09-15-natacha-polony-le-rn-ne-dit",
+        "npolony-nd-15-mesures-pour-changer-la-france"
       ],
       "sources": [
         {
@@ -21871,6 +22724,14 @@
           "url": "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
           "kind": "entretien",
           "date": "2026-09-15"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
         }
       ],
       "history": [
@@ -23328,15 +24189,16 @@
       "theme": "Fiscalité",
       "subtheme_key": "fis-revenu",
       "title": "Alignement par la baisse de la CSG des actifs sur celle des inactifs",
-      "detail": "David Lisnard propose d'aligner à la baisse le taux de CSG des actifs sur celui des inactifs (taux qu'il cite de mémoire : 9,2 % et 6,6 %), en le finançant par la réduction d'un tiers, puis de moitié, d'organismes publics qu'il juge inutiles. Annoncé au discours de La Gagne (Cannes) fin août 2026, selon le site de Nouvelle Énergie.",
+      "detail": "David Lisnard propose d'aligner à la baisse le taux de CSG des actifs sur celui des inactifs (taux qu'il cite de mémoire : 9,2 % et 6,6 %), en le finançant par la réduction d'un tiers, puis de moitié, d'organismes publics qu'il juge inutiles. Annoncé au discours de La Gagne (Cannes) fin août 2026, selon le site de Nouvelle Énergie. Lors de son meeting de Lyon le 13 décembre 2026, il promet de diminuer de trois points la CSG des actifs pour augmenter leur salaire net, selon Lyon Mag.",
       "kind": "declaration",
       "status": "active",
       "first_seen": "2026-08-31",
-      "last_changed": "2026-08-31",
+      "last_changed": "2026-12-15",
       "source_ids": [
         "nouvelleenergie-2026-08-31-discours-de-la-gagne",
         "unenouvelleenergie-2026-10-03-travail-paie-plus",
-        "europe1-2026-10-27-lisnard-objectif-elysee-2027"
+        "europe1-2026-10-27-lisnard-objectif-elysee-2027",
+        "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
       ],
       "sources": [
         {
@@ -23362,6 +24224,14 @@
           "url": "https://europe1.fr/politique/en-direct-emeutes-parcoursup-primaire-a-droite-ce-quil-faut-retenir-de-linterview-de-david-lisnard-dans-objectif-elysee-2027-1186743",
           "kind": "entretien",
           "date": "2026-10-27"
+        },
+        {
+          "id": "lyonmag-2026-12-13-lisnard-candidature-de-rupture",
+          "title": "À Lyon, David Lisnard défend sa \"candidature de rupture\" pour 2027",
+          "publisher": "Lyon Mag",
+          "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+          "kind": "presse",
+          "date": "2026-12-13"
         }
       ],
       "history": [
@@ -23370,6 +24240,16 @@
           "type": "ajout",
           "sourceIds": [
             "nouvelleenergie-2026-08-31-discours-de-la-gagne"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "type": "modification",
+          "before": "Alignement par la baisse de la CSG des actifs sur celle des inactifs — David Lisnard propose d'aligner à la baisse le taux de CSG des actifs sur celui des inactifs (taux qu'il cite de mémoire : 9,2 % et 6,6 %), en le finançant par la réduction d'un tiers, puis de moitié, d'organismes publics qu'il juge inutiles. Annoncé au discours de La Gagne (Cannes) fin août 2026, selon le site de Nouvelle Énergie.",
+          "after": "Alignement par la baisse de la CSG des actifs sur celle des inactifs — David Lisnard propose d'aligner à la baisse le taux de CSG des actifs sur celui des inactifs (taux qu'il cite de mémoire : 9,2 % et 6,6 %), en le finançant par la réduction d'un tiers, puis de moitié, d'organismes publics qu'il juge inutiles. Annoncé au discours de La Gagne (Cannes) fin août 2026, selon le site de Nouvelle Énergie. Lors de son meeting de Lyon le 13 décembre 2026, il promet de diminuer de trois points la CSG des actifs pour augmenter leur salaire net, selon Lyon Mag.",
+          "note": "Ampleur de la baisse précisée : trois points.",
+          "sourceIds": [
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
           ]
         }
       ]
@@ -23437,7 +24317,8 @@
       "source_ids": [
         "davidlisnard-2026-01-21-meeting-de-paris",
         "unenouvelleenergie-nd-reussir-une-nouvelle-ambition",
-        "unenouvelleenergie-2026-08-03-200-milliards-economies"
+        "unenouvelleenergie-2026-08-03-200-milliards-economies",
+        "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
       ],
       "sources": [
         {
@@ -23463,6 +24344,14 @@
           "url": "https://www.unenouvelleenergie.fr/questions/que-ferait-david-lisnard-des-200-milliards-d-economies/",
           "kind": "programme",
           "date": "2026-08-03"
+        },
+        {
+          "id": "lyonmag-2026-12-13-lisnard-candidature-de-rupture",
+          "title": "À Lyon, David Lisnard défend sa \"candidature de rupture\" pour 2027",
+          "publisher": "Lyon Mag",
+          "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+          "kind": "presse",
+          "date": "2026-12-13"
         }
       ],
       "history": [
@@ -23526,6 +24415,43 @@
           "type": "ajout",
           "sourceIds": [
             "davidlisnard-2026-01-21-meeting-de-paris"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lisnard-fis-suppression-part-etat-accise-electricite",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "fis",
+      "theme": "Fiscalité",
+      "subtheme_key": "fis-consommation",
+      "title": "Suppression de la part de l'accise sur l'électricité revenant à l'État",
+      "detail": "David Lisnard propose de supprimer la part de l'accise sur l'électricité revenant à l'État. Annoncé lors de son meeting de Lyon (Eurexpo) le 13 décembre 2026, selon Lyon Mag.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_changed": "2026-12-13",
+      "source_ids": [
+        "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+      ],
+      "sources": [
+        {
+          "id": "lyonmag-2026-12-13-lisnard-candidature-de-rupture",
+          "title": "À Lyon, David Lisnard défend sa \"candidature de rupture\" pour 2027",
+          "publisher": "Lyon Mag",
+          "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+          "kind": "presse",
+          "date": "2026-12-13"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "ajout",
+          "sourceIds": [
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
           ]
         }
       ]
@@ -26822,6 +27748,221 @@
       ]
     },
     {
+      "id": "polony-fis-niches-fiscales-30-milliards",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "fis",
+      "theme": "Fiscalité",
+      "subtheme_key": "fis-revenu",
+      "title": "30 Md€ d'économies sur les niches fiscales",
+      "detail": "Natacha Polony propose de revoir les niches fiscales, avec un objectif de 30 milliards d'euros d'économies, en supprimant les dispositifs qu'elle juge inefficaces et en recentrant les autres. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting",
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-fis-csg-assiette-elargie",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "fis",
+      "theme": "Fiscalité",
+      "subtheme_key": "fis-revenu",
+      "title": "Basculement de cotisations sociales vers une CSG à assiette élargie",
+      "detail": "Natacha Polony propose de basculer progressivement des cotisations sociales salariales et patronales vers une CSG à assiette élargie, qui aurait vocation à terme à financer l'ensemble de la protection sociale. Document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_changed": "2026-12-15",
+      "source_ids": [
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-fis-contribution-gains-ia-robotisation",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "fis",
+      "theme": "Fiscalité",
+      "subtheme_key": "fis-entreprises",
+      "title": "Contribution sociale sur les gains de l'intelligence artificielle et de la robotisation",
+      "detail": "Natacha Polony propose une contribution sociale sur les gains issus de l'intelligence artificielle et de la robotisation lorsqu'ils alimentent les dividendes, pour financer la protection sociale, dont les retraites, et la reconversion professionnelle. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting",
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-fis-nouvelles-tranches-impot-revenu",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "fis",
+      "theme": "Fiscalité",
+      "subtheme_key": "fis-revenu",
+      "title": "Nouvelles tranches d'impôt sur le revenu",
+      "detail": "Natacha Polony propose d'« amplifier la progressivité de l'impôt sur le revenu en ajoutant de nouvelles tranches ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-fis-hauts-patrimoines-heritages",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "fis",
+      "theme": "Fiscalité",
+      "subtheme_key": "fis-patrimoine",
+      "title": "Réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros",
+      "detail": "Natacha Polony propose de réformer la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros, en préservant les actifs industriels et productifs. Le document « 15 mesures pour changer la France » en attend 5 milliards d'euros de recettes supplémentaires. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting",
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
       "id": "polony-fis-taxe-superprofits-carburants",
       "candidate_id": "polony",
       "candidate": "Natacha Polony",
@@ -28953,7 +30094,8 @@
       "first_seen": "2026-10-19",
       "last_changed": "2026-10-19",
       "source_ids": [
-        "unenouvelleenergie-nd-reussir-une-nouvelle-ambition"
+        "unenouvelleenergie-nd-reussir-une-nouvelle-ambition",
+        "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
       ],
       "sources": [
         {
@@ -28963,6 +30105,14 @@
           "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
           "kind": "programme",
           "date": ""
+        },
+        {
+          "id": "lyonmag-2026-12-13-lisnard-candidature-de-rupture",
+          "title": "À Lyon, David Lisnard défend sa \"candidature de rupture\" pour 2027",
+          "publisher": "Lyon Mag",
+          "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+          "kind": "presse",
+          "date": "2026-12-13"
         }
       ],
       "history": [
@@ -31307,6 +32457,265 @@
           "type": "ajout",
           "sourceIds": [
             "sudradio-2026-09-15-natacha-polony-le-rn-ne-dit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-imm-externalisation-demandes-asile",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "imm",
+      "theme": "Immigration",
+      "subtheme_key": "imm-asile",
+      "title": "Externalisation des demandes d'asile",
+      "detail": "Natacha Polony propose l'externalisation des demandes d'asile. Document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_changed": "2026-12-15",
+      "source_ids": [
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-imm-immigration-etudiante-besoins",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "imm",
+      "theme": "Immigration",
+      "subtheme_key": "imm-integration",
+      "title": "Immigration étudiante adaptée aux besoins économiques et stratégiques",
+      "detail": "Natacha Polony propose d'adapter l'immigration étudiante aux besoins économiques et stratégiques de la Nation. Document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_changed": "2026-12-15",
+      "source_ids": [
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-imm-mayotte-moyens-maritimes-passeurs",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "imm",
+      "theme": "Immigration",
+      "subtheme_key": "imm-frontieres",
+      "title": "Mayotte : moyens maritimes renforcés et démantèlement des filières de passeurs",
+      "detail": "Natacha Polony propose, à Mayotte, de renforcer les moyens maritimes et de démanteler les filières de passeurs, en y associant la reconstruction des services publics, des écoles, des réseaux d'eau et des logements. Programme Outre-mer, version du 29 novembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "source_ids": [
+        "npolony-2026-11-29-projet-outre-mer"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-29-projet-outre-mer",
+          "title": "Outre-mer : aux avant-postes — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/outre-mer",
+          "kind": "programme",
+          "date": "2026-11-29"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-29-projet-outre-mer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-imm-regroupement-familial-conditions",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "imm",
+      "theme": "Immigration",
+      "subtheme_key": "imm-regularisation",
+      "title": "Regroupement familial conditionné à cinq ans de résidence et à des revenus de 2 SMIC",
+      "detail": "Natacha Polony propose de conditionner le regroupement familial à cinq années de résidence et à des revenus professionnels équivalents à 2 SMIC bruts, dans un « Grand Plan immigration » qu'elle dit inspiré de la méthode danoise. Document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_changed": "2026-12-15",
+      "source_ids": [
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-imm-renegociation-schengen",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "imm",
+      "theme": "Immigration",
+      "subtheme_key": "imm-frontieres",
+      "title": "Renégociation des accords de Schengen",
+      "detail": "Natacha Polony propose une renégociation des accords de Schengen. Document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_changed": "2026-12-15",
+      "source_ids": [
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-imm-delit-sejour-irregulier",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "imm",
+      "theme": "Immigration",
+      "subtheme_key": "imm-frontieres",
+      "title": "Rétablissement du délit de séjour irrégulier",
+      "detail": "Natacha Polony propose de rétablir le délit de séjour irrégulier. Document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_changed": "2026-12-15",
+      "source_ids": [
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-imm-visas-aide-developpement-oqtf",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "imm",
+      "theme": "Immigration",
+      "subtheme_key": "imm-frontieres",
+      "title": "Visas et aide au développement conditionnés à l'exécution des OQTF",
+      "detail": "Natacha Polony propose de conditionner la délivrance des visas et l'aide publique au développement à la coopération des pays d'origine dans l'exécution des obligations de quitter le territoire français (OQTF). Document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_changed": "2026-12-15",
+      "source_ids": [
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-nd-15-mesures-pour-changer-la-france"
           ]
         }
       ]
@@ -38843,6 +40252,127 @@
       ]
     },
     {
+      "id": "polony-inst-corse-capacite-action-locale",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "inst",
+      "theme": "Institutions et démocratie",
+      "subtheme_key": "inst-decentralisation",
+      "title": "Corse : levier fiscal et clause de compétence générale",
+      "detail": "Natacha Polony propose de donner « une réelle capacité d'action locale » à la collectivité et aux communes de Corse, en citant le levier fiscal et la clause de compétence générale. Proposition « Corse », d'après sa vidéo du 20 juin 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-06-20",
+      "last_changed": "2026-06-20",
+      "source_ids": [
+        "npolony-2026-06-20-projet-corse"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-06-20-projet-corse",
+          "title": "Des solutions à appliquer patiemment, dans la durée, avec respect",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/corse",
+          "kind": "programme",
+          "date": "2026-06-20"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-06-20",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-06-20-projet-corse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-inst-pantouflage-lanceurs-alerte",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "inst",
+      "theme": "Institutions et démocratie",
+      "subtheme_key": "inst-ethique",
+      "title": "Encadrement du pantouflage et protection des lanceurs d'alerte",
+      "detail": "Natacha Polony propose de lutter contre la corruption et les conflits d'intérêts, d'« encadrer strictement le pantouflage » et de « protéger véritablement les lanceurs d'alerte ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-inst-referendum-initiative-citoyenne",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "inst",
+      "theme": "Institutions et démocratie",
+      "subtheme_key": "inst-referendum",
+      "title": "Référendum d'initiative citoyenne",
+      "detail": "Natacha Polony propose un référendum d'initiative citoyenne inspiré du modèle suisse : un million de signatures pour soumettre une révision constitutionnelle, 500 000 pour proposer une loi, 500 000 recueillies en cent jours pour demander l'abrogation d'une loi nouvellement adoptée. Le document « 15 mesures pour changer la France » précise des délais de dix-huit mois et d'un an pour les deux premières initiatives et exclut les lois budgétaires. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting",
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
       "id": "dupontaignan-inst-500-deputes",
       "candidate_id": "dupontaignan",
       "candidate": "Nicolas Dupont-Aignan",
@@ -43333,7 +44863,8 @@
       "first_seen": "2026-11-06",
       "last_changed": "2026-11-06",
       "source_ids": [
-        "lcp-2026-11-06-ce-qui-change-programme-melenchon"
+        "lcp-2026-11-06-ce-qui-change-programme-melenchon",
+        "arabnews-2026-12-14-melenchon-martinique"
       ],
       "sources": [
         {
@@ -43343,6 +44874,14 @@
           "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
           "kind": "presse",
           "date": "2026-11-06"
+        },
+        {
+          "id": "arabnews-2026-12-14-melenchon-martinique",
+          "title": "En meeting depuis la Martinique, Mélenchon adresse un «0/20» à Lisnard",
+          "publisher": "Arab News en français (AFP)",
+          "url": "https://www.arabnews.fr/france/en-meeting-depuis-la-martinique-m%C3%A9lenchon-adresse-un-020-%C3%A0-lisnard-3000888",
+          "kind": "presse",
+          "date": "2026-12-14"
         }
       ],
       "history": [
@@ -45516,6 +47055,547 @@
           "type": "ajout",
           "sourceIds": [
             "lesecologistes-2026-07-13-programme-pour-une-prosperite-ecol"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-log-outre-mer-continuite-territoriale",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-outre-mer",
+      "title": "Continuité territoriale : fret et tarifs des télécommunications",
+      "detail": "Natacha Polony propose de réduire les surcoûts du fret et des transports entre l'Hexagone et les Outre-mer, et de faire converger les prix du téléphone, des forfaits mobiles et d'Internet vers ceux de l'Hexagone. Programme Outre-mer, version du 29 novembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "source_ids": [
+        "npolony-2026-11-29-projet-outre-mer"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-29-projet-outre-mer",
+          "title": "Outre-mer : aux avant-postes — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/outre-mer",
+          "kind": "programme",
+          "date": "2026-11-29"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-29-projet-outre-mer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-log-outre-mer-fonds-souverain-productif",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-outre-mer",
+      "title": "Fonds souverain de développement productif des Outre-mer",
+      "detail": "Natacha Polony propose un fonds souverain de développement productif des Outre-mer, d'une capacité d'intervention « envisagée de 5 milliards d'euros sur dix ans, à expertiser », pour l'industrie, la transformation alimentaire, les biotechnologies, l'énergie et les métiers de la mer. Programme Outre-mer, version du 29 novembre 2026 ; discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "source_ids": [
+        "npolony-2026-11-29-projet-outre-mer",
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-29-projet-outre-mer",
+          "title": "Outre-mer : aux avant-postes — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/outre-mer",
+          "kind": "programme",
+          "date": "2026-11-29"
+        },
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-29-projet-outre-mer",
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-log-inventaire-plan-decennal-infrastructures",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-territoires",
+      "title": "Inventaire national et plan décennal de remise à niveau des infrastructures",
+      "detail": "Natacha Polony propose d'établir « un grand inventaire national de l'état réel de nos infrastructures » (routes, ponts, voies ferrées, réseaux, bâtiments publics) et d'engager « un plan décennal de remise à niveau ». Proposition « Entretien », d'après sa vidéo du 23 août 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-08-23",
+      "last_changed": "2026-08-23",
+      "source_ids": [
+        "npolony-2026-08-23-projet-entretien"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-08-23-projet-entretien",
+          "title": "Une maintenance différée ne disparaît jamais",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/entretien",
+          "kind": "programme",
+          "date": "2026-08-23"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-08-23",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-08-23-projet-entretien"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-log-encadrement-loyers-points-gel-5-ans",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-locatif",
+      "title": "Loyers plafonnés par un système national de points et gelés cinq ans",
+      "detail": "Natacha Polony propose, sur le modèle néerlandais, un système national de points fixant le loyer maximal des logements selon leurs caractéristiques et leur qualité réelle, et un gel des loyers plafonnés pendant cinq ans, sauf amélioration du logement. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting",
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-log-aucun-enfant-a-la-rue-2027",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-social",
+      "title": "Objectif : plus aucun enfant à la rue à la rentrée 2027",
+      "detail": "Natacha Polony se fixe pour objectif, en mobilisant l'État, les collectivités et les associations, « qu'à la rentrée 2027, plus aucun enfant ne soit contraint de dormir dans la rue en France ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-log-outre-mer-octroi-de-mer",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-outre-mer",
+      "title": "Octroi de mer supprimé progressivement sur les produits sans équivalent local",
+      "detail": "Natacha Polony propose de maintenir l'octroi de mer lorsqu'il protège une production locale, de le supprimer progressivement sur les produits importés sans équivalent local et de compenser intégralement les pertes de recettes des collectivités. Programme Outre-mer, version du 29 novembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "source_ids": [
+        "npolony-2026-11-29-projet-outre-mer"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-29-projet-outre-mer",
+          "title": "Outre-mer : aux avant-postes — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/outre-mer",
+          "kind": "programme",
+          "date": "2026-11-29"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-29-projet-outre-mer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-log-outre-mer-autonomie-fiscale-communes",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-outre-mer",
+      "title": "Outre-mer : autonomie fiscale des communes",
+      "detail": "Natacha Polony propose de restaurer « une véritable autonomie fiscale des communes », de simplifier les normes et de garantir les moyens correspondant aux compétences exercées. Programme Outre-mer, version du 29 novembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "source_ids": [
+        "npolony-2026-11-29-projet-outre-mer"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-29-projet-outre-mer",
+          "title": "Outre-mer : aux avant-postes — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/outre-mer",
+          "kind": "programme",
+          "date": "2026-11-29"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-29-projet-outre-mer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-log-outre-mer-logement",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-outre-mer",
+      "title": "Outre-mer : construction et réhabilitation de logements",
+      "detail": "Natacha Polony propose de construire des logements sociaux et intermédiaires dans les Outre-mer, de mobiliser le foncier public, de rénover les logements vacants habitables et de faciliter la sortie de l'indivision. Programme Outre-mer, version du 29 novembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "source_ids": [
+        "npolony-2026-11-29-projet-outre-mer"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-29-projet-outre-mer",
+          "title": "Outre-mer : aux avant-postes — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/outre-mer",
+          "kind": "programme",
+          "date": "2026-11-29"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-29-projet-outre-mer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-log-outre-mer-monopoles-vie-chere",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-outre-mer",
+      "title": "Outre-mer : contrôle des centrales d'achat, des exclusivités et des marges",
+      "detail": "Natacha Polony propose de contrôler les centrales d'achat, les exclusivités d'importation, les marges et les coûts logistiques dans les Outre-mer, et d'y renforcer la DGCCRF et les moyens d'enquête de l'Autorité de la concurrence. Programme Outre-mer, version du 29 novembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "source_ids": [
+        "npolony-2026-11-29-projet-outre-mer"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-29-projet-outre-mer",
+          "title": "Outre-mer : aux avant-postes — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/outre-mer",
+          "kind": "programme",
+          "date": "2026-11-29"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-29-projet-outre-mer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-log-outre-mer-eau-potable-2032",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-outre-mer",
+      "title": "Outre-mer : eau potable en continu d'ici 2032 et loi de rattrapage des infrastructures",
+      "detail": "Natacha Polony propose une loi de rattrapage des infrastructures des Outre-mer, avec calendriers et résultats contrôlés, et un plan d'urgence financé par l'État pour garantir l'accès à l'eau potable 24 heures sur 24 à tous les Français d'outre-mer d'ici 2032. Programme Outre-mer, version du 29 novembre 2026 ; discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "source_ids": [
+        "npolony-2026-11-29-projet-outre-mer",
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-29-projet-outre-mer",
+          "title": "Outre-mer : aux avant-postes — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/outre-mer",
+          "kind": "programme",
+          "date": "2026-11-29"
+        },
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-29-projet-outre-mer",
+            "npolony-2026-12-12-discours-premier-meeting",
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-log-outre-mer-energie-sortie-fioul",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-outre-mer",
+      "title": "Outre-mer : péréquation tarifaire maintenue et sortie progressive du fioul",
+      "detail": "Natacha Polony propose de maintenir la péréquation nationale des tarifs de l'électricité dans les Outre-mer, d'y développer les énergies locales, le stockage et la géothermie lorsque son potentiel est établi, et de programmer la sortie progressive du fioul. Programme Outre-mer, version du 29 novembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "source_ids": [
+        "npolony-2026-11-29-projet-outre-mer"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-29-projet-outre-mer",
+          "title": "Outre-mer : aux avant-postes — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/outre-mer",
+          "kind": "programme",
+          "date": "2026-11-29"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-29-projet-outre-mer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-log-plan-national-construction",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-construction",
+      "title": "Plan national de construction de logements",
+      "detail": "Natacha Polony propose un plan national de construction de logements, notamment sociaux et familiaux, la simplification des procédures et des moyens financiers et des incitations rendus aux communes pour construire. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting",
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-log-meubles-touristiques-zone-tendue",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-locatif",
+      "title": "Réglementation stricte des meublés touristiques en zone tendue",
+      "detail": "Natacha Polony propose de réglementer strictement les locations de type Airbnb en zone tendue, de mobiliser les bureaux vacants et de taxer davantage la multipropriété dans les zones de pénurie. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting",
+            "npolony-nd-15-mesures-pour-changer-la-france"
           ]
         }
       ]
@@ -49279,6 +51359,117 @@
       ]
     },
     {
+      "id": "polony-num-continuite-usage-objets-connectes",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "num",
+      "theme": "Numérique, IA et souveraineté technologique",
+      "subtheme_key": "num-souverainete",
+      "title": "Continuité d'usage des objets connectés",
+      "detail": "Natacha Polony propose d'imposer progressivement, dans un cadre français et européen, que la fonction essentielle des objets connectés fonctionne sans dépendre des serveurs du fabricant, avec des solutions autonomes en cas de fermeture. Proposition « Alexandrie », d'après sa vidéo du 18 novembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-18",
+      "source_ids": [
+        "npolony-2026-11-18-projet-alexandrie"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-18-projet-alexandrie",
+          "title": "Alexandrie : vous achetez le jeu… mais vous appartient-il vraiment ?",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/alexandrie",
+          "kind": "programme",
+          "date": "2026-11-18"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-18",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-18-projet-alexandrie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-num-licences-numeriques-information-recours",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "num",
+      "theme": "Numérique, IA et souveraineté technologique",
+      "subtheme_key": "num-souverainete",
+      "title": "Information et recours renforcés sur les licences numériques",
+      "detail": "Natacha Polony propose que chacun connaisse avant l'achat les dépendances techniques, la durée de service garantie et les conditions de fin d'accès d'un bien numérique, de renforcer les recours et les remboursements, et de défendre en Europe le principe qu'un jeu, un film ou une musique vendus ne puissent être rendus inutilisables sans solution raisonnable. Proposition « Alexandrie », d'après sa vidéo du 18 novembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-18",
+      "source_ids": [
+        "npolony-2026-11-18-projet-alexandrie"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-18-projet-alexandrie",
+          "title": "Alexandrie : vous achetez le jeu… mais vous appartient-il vraiment ?",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/alexandrie",
+          "kind": "programme",
+          "date": "2026-11-18"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-18",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-18-projet-alexandrie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-num-programme-alexandrie",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "num",
+      "theme": "Numérique, IA et souveraineté technologique",
+      "subtheme_key": "num-souverainete",
+      "title": "Programme « Alexandrie » de conservation numérique",
+      "detail": "Natacha Polony propose un programme national « Alexandrie » : stockage public sécurisé en France, renforcement de la BnF et des institutions patrimoniales, dépôt technique pour préserver les œuvres numériques et leurs archives, cadre juridique adapté. Proposition « Alexandrie », d'après sa vidéo du 18 novembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-18",
+      "source_ids": [
+        "npolony-2026-11-18-projet-alexandrie"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-18-projet-alexandrie",
+          "title": "Alexandrie : vous achetez le jeu… mais vous appartient-il vraiment ?",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/alexandrie",
+          "kind": "programme",
+          "date": "2026-11-18"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-18",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-18-projet-alexandrie"
+          ]
+        }
+      ]
+    },
+    {
       "id": "arthaud-num-ia-besoins-humains",
       "candidate_id": "arthaud",
       "candidate": "Nathalie Arthaud",
@@ -52133,6 +54324,43 @@
       ]
     },
     {
+      "id": "polony-etr-independance-diplomatique",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "etr",
+      "theme": "Politique étrangère",
+      "subtheme_key": "etr-diplomatie",
+      "title": "« Indépendance diplomatique » et dialogue entre les nations",
+      "detail": "Natacha Polony dit vouloir « renouer avec la tradition française d'indépendance diplomatique, de dialogue entre les nations et de recherche de la paix ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
       "id": "arthaud-etr-opposition-armes-ukraine",
       "candidate_id": "arthaud",
       "candidate": "Nathalie Arthaud",
@@ -53609,7 +55837,8 @@
       "source_ids": [
         "unenouvelleenergie-nd-reussir-une-nouvelle-ambition",
         "lecrayon-2026-10-11-lisnard-plan-200-milliards",
-        "unenouvelleenergie-2026-08-03-retraite-capitalisation"
+        "unenouvelleenergie-2026-08-03-retraite-capitalisation",
+        "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
       ],
       "sources": [
         {
@@ -53635,6 +55864,14 @@
           "url": "https://www.unenouvelleenergie.fr/questions/david-lisnard-est-il-favorable-a-la-retraite-par-capitalisation/",
           "kind": "programme",
           "date": "2026-08-03"
+        },
+        {
+          "id": "lyonmag-2026-12-13-lisnard-candidature-de-rupture",
+          "title": "À Lyon, David Lisnard défend sa \"candidature de rupture\" pour 2027",
+          "publisher": "Lyon Mag",
+          "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+          "kind": "presse",
+          "date": "2026-12-13"
         }
       ],
       "history": [
@@ -56479,6 +58716,349 @@
       ]
     },
     {
+      "id": "polony-ret-mdph-continuite-droits",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ret",
+      "theme": "Retraites et protection sociale",
+      "subtheme_key": "ret-dependance",
+      "title": "Aides versées dès le dépôt du dossier et droits prolongés pendant l'instruction",
+      "detail": "Natacha Polony propose que les aides essentielles liées au handicap soient débloquées dès le dépôt d'un dossier complet puis régularisées, que les droits soient prolongés automatiquement pendant l'instruction d'un renouvellement, et de créer un « passeport autonomie » regroupant les besoins reconnus et les droits en cours. Plan Handicap, version du 1er décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
+      "source_ids": [
+        "npolony-2026-12-01-projet-handicap"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-01-projet-handicap",
+          "title": "Handicap : une France qui n’oublie personne — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/handicap",
+          "kind": "programme",
+          "date": "2026-12-01"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-01",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-01-projet-handicap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ret-bilans-depistage-100-pourcent",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ret",
+      "theme": "Retraites et protection sociale",
+      "subtheme_key": "ret-dependance",
+      "title": "Bilans de dépistage remboursés à 100 % dès la suspicion d'un trouble",
+      "detail": "Natacha Polony propose de prendre en charge à 100 % les bilans de dépistage dès la suspicion d'un trouble, sans attendre une décision de la MDPH, et de renforcer les plateformes de repérage et de diagnostic dans chaque département. Plan Handicap, version du 1er décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
+      "source_ids": [
+        "npolony-2026-12-01-projet-handicap"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-01-projet-handicap",
+          "title": "Handicap : une France qui n’oublie personne — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/handicap",
+          "kind": "programme",
+          "date": "2026-12-01"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-01",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-01-projet-handicap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ret-conge-handicap-16-semaines",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ret",
+      "theme": "Retraites et protection sociale",
+      "subtheme_key": "ret-dependance",
+      "title": "Congé handicap rémunéré de 16 semaines",
+      "detail": "Natacha Polony propose un congé handicap de 16 semaines, ouvert aux deux parents et aux proches aidants, indemnisé en fonction du salaire dès le premier jour, renouvelable et assorti d'une garantie de retour dans l'emploi. Plan Handicap, version du 1er décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
+      "source_ids": [
+        "npolony-2026-12-01-projet-handicap"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-01-projet-handicap",
+          "title": "Handicap : une France qui n’oublie personne — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/handicap",
+          "kind": "programme",
+          "date": "2026-12-01"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-01",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-01-projet-handicap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ret-droit-opposable-garde-6-mois",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ret",
+      "theme": "Retraites et protection sociale",
+      "subtheme_key": "ret-famille",
+      "title": "Droit opposable à une solution de garde dès six mois",
+      "detail": "Natacha Polony propose un droit national et opposable à une solution de garde pour chaque enfant dès l'âge de six mois, avec 200 000 places d'accueil supplémentaires d'ici 2032 et une priorité aux familles monoparentales. Document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_changed": "2026-12-15",
+      "source_ids": [
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ret-aides-techniques-delais",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ret",
+      "theme": "Retraites et protection sociale",
+      "subtheme_key": "ret-dependance",
+      "title": "Délais réduits pour les fauteuils roulants et les autres aides techniques",
+      "detail": "Natacha Polony propose d'engager dès le début du quinquennat une concertation pour réduire les délais de prescription, d'essai et de livraison des aides techniques (fauteuils roulants, appareils auditifs, aides visuelles), avec une charte de suivi préventif des pannes. Plan Handicap, version du 1er décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
+      "source_ids": [
+        "npolony-2026-12-01-projet-handicap"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-01-projet-handicap",
+          "title": "Handicap : une France qui n’oublie personne — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/handicap",
+          "kind": "programme",
+          "date": "2026-12-01"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-01",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-01-projet-handicap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ret-desindexation-pensions-2500",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ret",
+      "theme": "Retraites et protection sociale",
+      "subtheme_key": "ret-pensions",
+      "title": "Désindexation des pensions de retraite supérieures à 2 500 € par mois",
+      "detail": "Natacha Polony propose de désindexer les pensions de retraite supérieures à 2 500 euros par mois. Document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_changed": "2026-12-15",
+      "source_ids": [
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ret-loi-programmation-grand-age-autonomie",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ret",
+      "theme": "Retraites et protection sociale",
+      "subtheme_key": "ret-dependance",
+      "title": "Loi de programmation sur le grand âge et l'autonomie",
+      "detail": "Natacha Polony propose une loi de programmation sur le grand âge et l'autonomie, votée dès la première année du quinquennat avec des moyens garantis sur dix ans, des places dédiées aux personnes handicapées vieillissantes et un droit au répit financé pour les aidants familiaux. Plan Handicap, version du 1er décembre 2026 ; discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
+      "source_ids": [
+        "npolony-2026-12-01-projet-handicap",
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-01-projet-handicap",
+          "title": "Handicap : une France qui n’oublie personne — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/handicap",
+          "kind": "programme",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-01",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-01-projet-handicap",
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ret-aah-cumul-salaire",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ret",
+      "theme": "Retraites et protection sociale",
+      "subtheme_key": "ret-dependance",
+      "title": "Part de l'allocation aux adultes handicapés conservée en cas d'emploi",
+      "detail": "Natacha Polony propose de réformer l'allocation aux adultes handicapés pour que ses bénéficiaires en conservent une part lorsqu'ils travaillent, fixée par une grille progressive selon les dépenses liées au handicap restant à leur charge, en milieu ordinaire comme en ESAT. Plan Handicap, version du 1er décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
+      "source_ids": [
+        "npolony-2026-12-01-projet-handicap"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-01-projet-handicap",
+          "title": "Handicap : une France qui n’oublie personne — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/handicap",
+          "kind": "programme",
+          "date": "2026-12-01"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-01",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-01-projet-handicap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ret-accessibilite-fonds-national-handicap",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ret",
+      "theme": "Retraites et protection sociale",
+      "subtheme_key": "ret-dependance",
+      "title": "Plan « Transports pour tous » et Fonds national handicap",
+      "detail": "Natacha Polony propose un plan national « Transports pour tous » de mise en accessibilité des gares et des réseaux de métro, et un Fonds national handicap « de plusieurs centaines de millions d'euros » pour l'accessibilité des espaces et bâtiments publics, avec priorité aux communes rurales et aux villes moyennes. Plan Handicap, version du 1er décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
+      "source_ids": [
+        "npolony-2026-12-01-projet-handicap"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-01-projet-handicap",
+          "title": "Handicap : une France qui n’oublie personne — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/handicap",
+          "kind": "programme",
+          "date": "2026-12-01"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-01",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-01-projet-handicap"
+          ]
+        }
+      ]
+    },
+    {
       "id": "dupontaignan-ret-100000-places-creche",
       "candidate_id": "dupontaignan",
       "candidate": "Nicolas Dupont-Aignan",
@@ -58126,6 +60706,43 @@
       ]
     },
     {
+      "id": "lisnard-san-guichet-unique-secu-complementaires",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "san",
+      "theme": "Santé",
+      "subtheme_key": "san-organisation",
+      "title": "Guichet unique entre la Sécurité sociale et les complémentaires",
+      "detail": "David Lisnard propose de mettre fin à la double gestion entre la Sécurité sociale et les complémentaires par un guichet unique, au libre choix des assurés. Annoncé lors de son meeting de Lyon (Eurexpo) le 13 décembre 2026, selon Lyon Mag.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_changed": "2026-12-13",
+      "source_ids": [
+        "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+      ],
+      "sources": [
+        {
+          "id": "lyonmag-2026-12-13-lisnard-candidature-de-rupture",
+          "title": "À Lyon, David Lisnard défend sa \"candidature de rupture\" pour 2027",
+          "publisher": "Lyon Mag",
+          "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+          "kind": "presse",
+          "date": "2026-12-13"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "ajout",
+          "sourceIds": [
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+          ]
+        }
+      ]
+    },
+    {
       "id": "lisnard-san-maisons-de-sante-canton",
       "candidate_id": "lisnard",
       "candidate": "David Lisnard",
@@ -58306,7 +60923,8 @@
       "first_seen": "2026-10-19",
       "last_changed": "2026-10-19",
       "source_ids": [
-        "unenouvelleenergie-nd-sante-le-projet-de-david-lisnard"
+        "unenouvelleenergie-nd-sante-le-projet-de-david-lisnard",
+        "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
       ],
       "sources": [
         {
@@ -58316,6 +60934,14 @@
           "url": "https://www.unenouvelleenergie.fr/notre-programme/sante/",
           "kind": "programme",
           "date": ""
+        },
+        {
+          "id": "lyonmag-2026-12-13-lisnard-candidature-de-rupture",
+          "title": "À Lyon, David Lisnard défend sa \"candidature de rupture\" pour 2027",
+          "publisher": "Lyon Mag",
+          "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+          "kind": "presse",
+          "date": "2026-12-13"
         }
       ],
       "history": [
@@ -60175,6 +62801,406 @@
       ]
     },
     {
+      "id": "polony-san-places-medecine-4000",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "san",
+      "theme": "Santé",
+      "subtheme_key": "san-acces",
+      "title": "4 000 places supplémentaires par an en médecine",
+      "detail": "Natacha Polony propose d'ouvrir 4 000 places supplémentaires par an en études de médecine. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting",
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-san-centres-publics-sante",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "san",
+      "theme": "Santé",
+      "subtheme_key": "san-acces",
+      "title": "Centres publics de santé avec des médecins salariés",
+      "detail": "Natacha Polony propose de développer les centres publics de santé, où les médecins pourront exercer comme salariés, et de reconstruire les capacités hospitalières. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-san-chu-corse",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "san",
+      "theme": "Santé",
+      "subtheme_key": "san-hopital",
+      "title": "Construction d'un CHU en Corse",
+      "detail": "Natacha Polony cite « la construction d'un CHU » parmi ses propositions pour la Corse. Proposition « Corse », d'après sa vidéo du 20 juin 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-06-20",
+      "last_changed": "2026-06-20",
+      "source_ids": [
+        "npolony-2026-06-20-projet-corse"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-06-20-projet-corse",
+          "title": "Des solutions à appliquer patiemment, dans la durée, avec respect",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/corse",
+          "kind": "programme",
+          "date": "2026-06-20"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-06-20",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-06-20-projet-corse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-san-infirmieres-pratique-avancee",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "san",
+      "theme": "Santé",
+      "subtheme_key": "san-acces",
+      "title": "Infirmières en pratique avancée déployées sur tout le territoire",
+      "detail": "Natacha Polony s'engage à « déployer des infirmières en pratique avancée partout sur le territoire ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-san-medecin-traitant-6-mois-maisons-sante",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "san",
+      "theme": "Santé",
+      "subtheme_key": "san-acces",
+      "title": "Médecin ou équipe traitante sous six mois pour les patients les plus fragiles",
+      "detail": "Natacha Polony propose de garantir aux patients les plus fragiles un médecin ou une équipe traitante sous six mois, et de créer ou labelliser 500 maisons de santé. Proposition « Médecin », d'après sa vidéo du 23 novembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-23",
+      "last_changed": "2026-11-23",
+      "source_ids": [
+        "npolony-2026-11-23-projet-medecin"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-23-projet-medecin",
+          "title": "Arrêter de laisser chaque patient chercher seul sa solution",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/medecin",
+          "kind": "programme",
+          "date": "2026-11-23"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-23",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-23-projet-medecin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-san-plan-urgence-psychiatrie",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "san",
+      "theme": "Santé",
+      "subtheme_key": "san-acces",
+      "title": "Plan d'urgence contre les déserts psychiatriques",
+      "detail": "Natacha Polony propose un plan d'urgence contre les déserts psychiatriques (bourses d'installation, primes territoriales, postes garantis pour les jeunes psychiatres en zones sous-dotées), une transition coordonnée entre pédopsychiatrie et psychiatrie adulte de 16 à 25 ans et le développement de la pair-aidance. Plan Handicap, version du 1er décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
+      "source_ids": [
+        "npolony-2026-12-01-projet-handicap"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-01-projet-handicap",
+          "title": "Handicap : une France qui n’oublie personne — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/handicap",
+          "kind": "programme",
+          "date": "2026-12-01"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-01",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-01-projet-handicap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-san-plan-medicament-pharmacie-centrale-armees",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "san",
+      "theme": "Santé",
+      "subtheme_key": "san-prevention",
+      "title": "Plan « médicament » appuyé sur la Pharmacie centrale des armées",
+      "detail": "Natacha Polony s'engage à lancer un grand plan « médicament » et à s'appuyer sur la Pharmacie centrale des armées « pour produire les médicaments essentiels qui manquent ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-san-revalorisation-internes-generalistes",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "san",
+      "theme": "Santé",
+      "subtheme_key": "san-acces",
+      "title": "Revalorisation des internes et des consultations des généralistes",
+      "detail": "Natacha Polony propose, en contrepartie du service territorial obligatoire, une hausse de la rémunération des internes et des consultations des médecins généralistes. Le document « 15 mesures pour changer la France » mentionne « une revalorisation des rémunérations des internes de 2 500 à 3 000 € nets mensuels ». Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting",
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-san-retablissement-eprus",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "san",
+      "theme": "Santé",
+      "subtheme_key": "san-organisation",
+      "title": "Rétablissement de l'EPRUS",
+      "detail": "Natacha Polony propose de remettre en place l'EPRUS, l'établissement de préparation et de réponse aux urgences sanitaires. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-san-service-territorial-obligatoire-medecins",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "san",
+      "theme": "Santé",
+      "subtheme_key": "san-acces",
+      "title": "Service territorial obligatoire de trois ans pour les nouveaux médecins",
+      "detail": "Natacha Polony propose un service territorial obligatoire de trois ans pour les nouveaux médecins, afin de déployer 20 000 médecins supplémentaires dans les territoires sous-dotés. Le document « 15 mesures pour changer la France » précise qu'il concerne les spécialités en tension et vise 10 000 généralistes et 10 000 spécialistes. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting",
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
       "id": "arthaud-san-moyens-hopitaux",
       "candidate_id": "arthaud",
       "candidate": "Nathalie Arthaud",
@@ -61708,6 +64734,43 @@
           "note": "Proposition chiffrée dans l'émission « Objectif Élysée 2027 » du 27 octobre 2026, selon Europe 1.",
           "sourceIds": [
             "europe1-2026-10-27-lisnard-objectif-elysee-2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lisnard-sec-analyse-video-ia",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "sec",
+      "theme": "Sécurité et justice",
+      "subtheme_key": "sec-police",
+      "title": "Généralisation de l'analyse vidéo par intelligence artificielle",
+      "detail": "David Lisnard propose de généraliser l'analyse vidéo par intelligence artificielle pour faciliter les interpellations lors de violences. Annoncé lors de son meeting de Lyon (Eurexpo) le 13 décembre 2026, selon Lyon Mag.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_changed": "2026-12-13",
+      "source_ids": [
+        "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+      ],
+      "sources": [
+        {
+          "id": "lyonmag-2026-12-13-lisnard-candidature-de-rupture",
+          "title": "À Lyon, David Lisnard défend sa \"candidature de rupture\" pour 2027",
+          "publisher": "Lyon Mag",
+          "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+          "kind": "presse",
+          "date": "2026-12-13"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "ajout",
+          "sourceIds": [
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
           ]
         }
       ]
@@ -64730,6 +67793,228 @@
           "type": "ajout",
           "sourceIds": [
             "sudradio-2026-10-14-polony-propositions-lycees-education"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-sec-parquet-national-crimes-sexuels",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "sec",
+      "theme": "Sécurité et justice",
+      "subtheme_key": "sec-justice",
+      "title": "Filière judiciaire dédiée aux crimes sexuels et parquet national spécialisé",
+      "detail": "Natacha Polony propose de créer « une filière judiciaire dédiée aux crimes sexuels, dotée de moyens propres » et « un parquet national spécialisé », et de former les professionnels en première ligne (policiers, magistrats, enseignants, personnels éducatifs et sociaux). Proposition « Enfants », d'après ses propos du 6 juin 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-06-06",
+      "last_changed": "2026-06-06",
+      "source_ids": [
+        "npolony-2026-06-06-projet-enfants"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-06-06-projet-enfants",
+          "title": "Protéger les enfants, priorité absolue de la justice",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/enfants",
+          "kind": "programme",
+          "date": "2026-06-06"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-06-06",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-06-06-projet-enfants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-sec-imprescriptibilite-violences-sexuelles-mineurs",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "sec",
+      "theme": "Sécurité et justice",
+      "subtheme_key": "sec-justice",
+      "title": "Imprescriptibilité des viols et agressions sexuelles sur mineurs",
+      "detail": "Natacha Polony propose de rendre imprescriptibles les viols et agressions sexuelles commis sur des mineurs, dans le cadre d'une « grande cause du quinquennat » contre la pédocriminalité et l'inceste. Document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_changed": "2026-12-15",
+      "source_ids": [
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-sec-interdiction-travail-contact-enfants",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "sec",
+      "theme": "Sécurité et justice",
+      "subtheme_key": "sec-peines",
+      "title": "Interdiction de travailler au contact d'enfants après une condamnation pour violences sexuelles sur mineurs",
+      "detail": "Natacha Polony propose d'interdire à toute personne condamnée pour violences sexuelles sur mineurs de travailler au contact d'enfants, avec un contrôle systématique des antécédents judiciaires des professionnels et des bénévoles. Document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_changed": "2026-12-15",
+      "source_ids": [
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-sec-ordonnance-surete-enfant",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "sec",
+      "theme": "Sécurité et justice",
+      "subtheme_key": "sec-justice",
+      "title": "Ordonnance de sûreté de l'enfant dans les vingt-quatre heures",
+      "detail": "Natacha Polony propose une ordonnance de sûreté de l'enfant pour protéger les enfants en danger dans les vingt-quatre heures, le doublement des unités d'accueil pédiatrique de l'enfance en danger, et un accès gratuit aux soins psychotraumatiques et à un avocat spécialisé pour chaque enfant victime. Document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_changed": "2026-12-15",
+      "source_ids": [
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-sec-outre-mer-narcotrafic-moyens",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "sec",
+      "theme": "Sécurité et justice",
+      "subtheme_key": "sec-criminalite",
+      "title": "Outre-mer : moyens renforcés contre le narcotrafic et les violences armées",
+      "detail": "Natacha Polony propose de renforcer police judiciaire, justice, douanes, surveillance maritime et contrôles portuaires en Martinique, en Guadeloupe et en Guyane, de saisir les biens des trafiquants et de favoriser leur réaffectation sociale. Programme Outre-mer, version du 29 novembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "source_ids": [
+        "npolony-2026-11-29-projet-outre-mer"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-29-projet-outre-mer",
+          "title": "Outre-mer : aux avant-postes — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/outre-mer",
+          "kind": "programme",
+          "date": "2026-11-29"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-29-projet-outre-mer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-sec-peines-planchers-premiere-condamnation",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "sec",
+      "theme": "Sécurité et justice",
+      "subtheme_key": "sec-peines",
+      "title": "Peines planchers de prison ferme dès la première condamnation pour violence ou narcotrafic",
+      "detail": "Natacha Polony propose des peines planchers de prison ferme, « courtes, immédiates et incompressibles », dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic, sans attendre la récidive. Document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_changed": "2026-12-15",
+      "source_ids": [
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-nd-15-mesures-pour-changer-la-france"
           ]
         }
       ]
@@ -71650,6 +74935,265 @@
       ]
     },
     {
+      "id": "polony-ecol-edf-monopole-service-public",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ecol",
+      "theme": "Écologie et énergie",
+      "subtheme_key": "ecol-nucleaire",
+      "title": "EDF, « grand service public national monopolistique »",
+      "detail": "Natacha Polony propose de rendre à EDF « sa vocation de grand service public national monopolistique ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ecol-filiere-bombardiers-eau",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ecol",
+      "theme": "Écologie et énergie",
+      "subtheme_key": "ecol-climat",
+      "title": "Filière française de bombardiers d'eau",
+      "detail": "Natacha Polony propose de construire « une véritable filière française de bombardiers d'eau » et de constituer la première flotte européenne de lutte contre les incendies. Proposition « Forêts », d'après sa vidéo du 14 juillet 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-07-14",
+      "last_changed": "2026-07-14",
+      "source_ids": [
+        "npolony-2026-07-14-projet-forets"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-07-14-projet-forets",
+          "title": "Une forêt qui ne brûle pas est un investissement",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/forets",
+          "kind": "programme",
+          "date": "2026-07-14"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-07-14",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-07-14-projet-forets"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ecol-transport-collectif-minimal-bassin-de-vie",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ecol",
+      "theme": "Écologie et énergie",
+      "subtheme_key": "ecol-transports",
+      "title": "Niveau minimal de transport collectif dans chaque bassin de vie",
+      "detail": "Natacha Polony propose de garantir dans chaque bassin de vie un niveau minimal de transport collectif. Proposition « Train », d'après sa vidéo du 17 novembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-17",
+      "last_changed": "2026-11-17",
+      "source_ids": [
+        "npolony-2026-11-17-projet-train"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-17-projet-train",
+          "title": "Le train doit de nouveau relier nos territoires",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/train",
+          "kind": "programme",
+          "date": "2026-11-17"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-17",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-17-projet-train"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ecol-fret-ferroviaire-25-pourcent",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ecol",
+      "theme": "Écologie et énergie",
+      "subtheme_key": "ecol-transports",
+      "title": "Part du rail portée de 9 à 25 % des marchandises transportées",
+      "detail": "Natacha Polony propose de faire passer le rail de 9 à 25 % des marchandises transportées, en investissant « au moins 2 milliards d'euros supplémentaires dans les infrastructures et les terminaux ». Proposition « Train », d'après sa vidéo du 17 novembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-17",
+      "last_changed": "2026-11-17",
+      "source_ids": [
+        "npolony-2026-11-17-projet-train"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-17-projet-train",
+          "title": "Le train doit de nouveau relier nos territoires",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/train",
+          "kind": "programme",
+          "date": "2026-11-17"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-17",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-17-projet-train"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ecol-plan-adaptation-chaleur",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ecol",
+      "theme": "Écologie et énergie",
+      "subtheme_key": "ecol-climat",
+      "title": "Plan national d'adaptation climatique contre la chaleur",
+      "detail": "Natacha Polony propose un plan national d'adaptation climatique « fondé sur la climatisation raisonnée du pays » (protection des bâtiments, pompes à chaleur réversibles), avec pour priorités les écoles, les crèches, les hôpitaux, les EHPAD et les logements sociaux. Proposition « Canicules », d'après sa vidéo du 22 juin 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-06-22",
+      "last_changed": "2026-06-22",
+      "source_ids": [
+        "npolony-2026-06-22-projet-canicules"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-06-22-projet-canicules",
+          "title": "La protection contre la chaleur doit devenir un service public",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/canicules",
+          "kind": "programme",
+          "date": "2026-06-22"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-06-22",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-06-22-projet-canicules"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ecol-plan-forets-onf",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ecol",
+      "theme": "Écologie et énergie",
+      "subtheme_key": "ecol-biodiversite",
+      "title": "Plan national de protection des forêts et moyens rendus à l'ONF",
+      "detail": "Natacha Polony propose « un grand plan national de protection des forêts » et de « redonner des moyens humains et financiers à l'Office national des forêts ». Proposition « Forêts », d'après sa vidéo du 14 juillet 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-07-14",
+      "last_changed": "2026-07-14",
+      "source_ids": [
+        "npolony-2026-07-14-projet-forets"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-07-14-projet-forets",
+          "title": "Une forêt qui ne brûle pas est un investissement",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/forets",
+          "kind": "programme",
+          "date": "2026-07-14"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-07-14",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-07-14-projet-forets"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ecol-programmation-ferroviaire",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ecol",
+      "theme": "Écologie et énergie",
+      "subtheme_key": "ecol-transports",
+      "title": "Programmation ferroviaire de long terme",
+      "detail": "Natacha Polony propose une programmation ferroviaire de long terme : rénovation des infrastructures existantes, examen de la réouverture de certaines lignes, développement des dessertes régionales et des trains de nuit, place accrue du fret. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
       "id": "polony-ecol-refus-privatisation-barrages",
       "candidate_id": "polony",
       "candidate": "Natacha Polony",
@@ -71682,6 +75226,43 @@
           "type": "ajout",
           "sourceIds": [
             "sudradio-2026-09-15-natacha-polony-le-rn-ne-dit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ecol-relance-programme-nucleaire-4e-generation",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ecol",
+      "theme": "Écologie et énergie",
+      "subtheme_key": "ecol-nucleaire",
+      "title": "Relance du programme nucléaire et de la recherche sur la quatrième génération",
+      "detail": "Natacha Polony propose de relancer le programme nucléaire, notamment les recherches sur les réacteurs de quatrième génération, ASTRID, le thorium et la fusion. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
           ]
         }
       ]
@@ -71724,6 +75305,43 @@
       ]
     },
     {
+      "id": "polony-ecol-concessions-autoroutieres-reexamen",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ecol",
+      "theme": "Écologie et énergie",
+      "subtheme_key": "ecol-transports",
+      "title": "Réexamen des concessions autoroutières",
+      "detail": "Natacha Polony propose de réexaminer le fonctionnement des concessions autoroutières, la rémunération des concessionnaires et « les possibilités de retour de ces infrastructures dans le giron public ». Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
       "id": "polony-ecol-soutien-nucleaire",
       "candidate_id": "polony",
       "candidate": "Natacha Polony",
@@ -71738,7 +75356,8 @@
       "first_seen": "2026-09-15",
       "last_changed": "2026-09-15",
       "source_ids": [
-        "sudradio-2026-09-15-natacha-polony-le-rn-ne-dit"
+        "sudradio-2026-09-15-natacha-polony-le-rn-ne-dit",
+        "npolony-2026-12-12-discours-premier-meeting"
       ],
       "sources": [
         {
@@ -71748,6 +75367,14 @@
           "url": "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
           "kind": "entretien",
           "date": "2026-09-15"
+        },
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
         }
       ],
       "history": [
@@ -71756,6 +75383,53 @@
           "type": "ajout",
           "sourceIds": [
             "sudradio-2026-09-15-natacha-polony-le-rn-ne-dit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-ecol-grand-plan-eau",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ecol",
+      "theme": "Écologie et énergie",
+      "subtheme_key": "ecol-biodiversite",
+      "title": "« Grand Plan Eau » : canalisations rénovées et réutilisation des eaux usées multipliée par dix",
+      "detail": "Natacha Polony propose une politique nationale de l'eau adaptée à chaque bassin versant, un plan d'investissement dans les canalisations et une stratégie d'économie, de stockage et de réutilisation de l'eau. Le document « 15 mesures pour changer la France » y ajoute la multiplication par dix de la réutilisation des eaux usées traitées d'ici 2030 et une protection renforcée des nappes phréatiques. Proposition « Eau », d'après sa vidéo du 19 novembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-11-19",
+      "last_changed": "2026-11-19",
+      "source_ids": [
+        "npolony-2026-11-19-projet-eau",
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-11-19-projet-eau",
+          "title": "L’eau ne doit plus être une politique de crise",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/eau",
+          "kind": "programme",
+          "date": "2026-11-19"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-19",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-11-19-projet-eau",
+            "npolony-nd-15-mesures-pour-changer-la-france"
           ]
         }
       ]
@@ -73562,7 +77236,8 @@
       "last_changed": "2026-07-04",
       "source_ids": [
         "davidlisnard-2026-07-04-grand-meeting-saint-raphael",
-        "unenouvelleenergie-2026-08-18-allocation-unique"
+        "unenouvelleenergie-2026-08-18-allocation-unique",
+        "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
       ],
       "sources": [
         {
@@ -73580,6 +77255,14 @@
           "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-regrouper-les-aides-sociales-en-une-allocation-unique/",
           "kind": "programme",
           "date": "2026-08-18"
+        },
+        {
+          "id": "lyonmag-2026-12-13-lisnard-candidature-de-rupture",
+          "title": "À Lyon, David Lisnard défend sa \"candidature de rupture\" pour 2027",
+          "publisher": "Lyon Mag",
+          "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+          "kind": "presse",
+          "date": "2026-12-13"
         }
       ],
       "history": [
@@ -76710,6 +80393,43 @@
       ]
     },
     {
+      "id": "polony-eco-banque-publique-sans-frais",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "eco",
+      "theme": "Économie et pouvoir d'achat",
+      "subtheme_key": "eco-epargne",
+      "title": "Création d'une banque publique ouverte à tous, sans frais de gestion",
+      "detail": "Natacha Polony propose de créer une banque publique ouverte à tous les Français, sans frais de gestion, dont les fonds contribueraient à alimenter le fonds souverain qu'elle propose. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
       "id": "polony-eco-hausse-salaires-20-30",
       "candidate_id": "polony",
       "candidate": "Natacha Polony",
@@ -76717,14 +80437,16 @@
       "theme_key": "eco",
       "theme": "Économie et pouvoir d'achat",
       "subtheme_key": "eco-salaires",
-      "title": "Hausse des salaires de 20 à 30 %",
-      "detail": "Natacha Polony propose une hausse des salaires de 20 à 30 %. Annonce de candidature du 14 octobre 2026, selon LCP.",
+      "title": "Salaire net augmenté de 250 € par mois jusqu'à 4 500 € brut",
+      "detail": "Natacha Polony propose d'augmenter de 250 euros le salaire net mensuel jusqu'à 4 500 euros brut, financé par des économies sur les niches fiscales et sur les aides aux entreprises non conditionnées et par le basculement d'une partie des cotisations sociales vers une CSG à assiette élargie. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026. Lors de l'annonce de sa candidature, le 14 octobre 2026, elle proposait une hausse des salaires de 20 à 30 %, selon LCP.",
       "kind": "declaration",
       "status": "active",
       "first_seen": "2026-10-14",
-      "last_changed": "2026-10-14",
+      "last_changed": "2026-12-15",
       "source_ids": [
-        "lcp-2026-10-14-natacha-polony-annonce-sa-candidature-a"
+        "lcp-2026-10-14-natacha-polony-annonce-sa-candidature-a",
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
       ],
       "sources": [
         {
@@ -76734,6 +80456,22 @@
           "url": "https://lcp.fr/actualites/natacha-polony-annonce-sa-candidature-a-l-election-presidentielle-443808",
           "kind": "presse",
           "date": "2026-10-14"
+        },
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
         }
       ],
       "history": [
@@ -76742,6 +80480,54 @@
           "type": "ajout",
           "sourceIds": [
             "lcp-2026-10-14-natacha-polony-annonce-sa-candidature-a"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "type": "modification",
+          "before": "Hausse des salaires de 20 à 30 %",
+          "after": "Salaire net augmenté de 250 € par mois jusqu'à 4 500 € brut",
+          "note": "La hausse des salaires annoncée en pourcentage le 14 octobre 2026 est formulée en montant lors du meeting du 12 décembre 2026 et dans le document « 15 mesures pour changer la France » : 250 € nets par mois jusqu'à 4 500 € brut. La fourchette de 20 à 30 % n'y figure plus pour l'ensemble des salaires.",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting",
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-eco-separation-banques-depot-investissement",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "eco",
+      "theme": "Économie et pouvoir d'achat",
+      "subtheme_key": "eco-epargne",
+      "title": "Séparation des banques de dépôt et des banques d'investissement",
+      "detail": "Natacha Polony propose de séparer les banques de dépôt des banques d'investissement. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
           ]
         }
       ]
@@ -76761,7 +80547,8 @@
       "first_seen": "2026-09-15",
       "last_changed": "2026-09-15",
       "source_ids": [
-        "sudradio-2026-09-15-natacha-polony-le-rn-ne-dit"
+        "sudradio-2026-09-15-natacha-polony-le-rn-ne-dit",
+        "npolony-2026-09-23-projet-carburants"
       ],
       "sources": [
         {
@@ -76771,6 +80558,14 @@
           "url": "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
           "kind": "entretien",
           "date": "2026-09-15"
+        },
+        {
+          "id": "npolony-2026-09-23-projet-carburants",
+          "title": "Une taxe flottante sur les carburants",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/carburants",
+          "kind": "programme",
+          "date": "2026-09-23"
         }
       ],
       "history": [
@@ -83428,6 +87223,248 @@
       ]
     },
     {
+      "id": "polony-edu-apprentissage-statut-scolaire",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "edu",
+      "theme": "Éducation et enseignement supérieur",
+      "subtheme_key": "edu-pro",
+      "title": "Apprentissage sous statut scolaire dans les lycées professionnels",
+      "detail": "Natacha Polony propose de développer l'apprentissage sous statut scolaire dans les lycées professionnels. Document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_changed": "2026-12-15",
+      "source_ids": [
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-edu-certifications-nationales-anonymes",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "edu",
+      "theme": "Éducation et enseignement supérieur",
+      "subtheme_key": "edu-examens",
+      "title": "Certifications nationales anonymes de la sixième à la terminale",
+      "detail": "Natacha Polony propose des certifications nationales anonymes permettant aux élèves de connaître leur niveau réel. Le document « 15 mesures pour changer la France » précise qu'elles iraient de la sixième à la terminale, seraient conçues par un organisme public indépendant, présentées quand l'élève est prêt et autant de fois qu'il le souhaite, et serviraient de repères pour l'accès au supérieur. Proposition « Écoliers », d'après sa vidéo du 4 septembre 2026 ; discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-09-04",
+      "last_changed": "2026-09-04",
+      "source_ids": [
+        "npolony-2026-09-04-projet-ecoliers",
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-09-04-projet-ecoliers",
+          "title": "Ton avenir n’est pas écrit à ta naissance",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/ecoliers",
+          "kind": "programme",
+          "date": "2026-09-04"
+        },
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-09-04",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-09-04-projet-ecoliers",
+            "npolony-2026-12-12-discours-premier-meeting",
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-edu-solution-scolaire-enfants-handicapes",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "edu",
+      "theme": "Éducation et enseignement supérieur",
+      "subtheme_key": "edu-ecole",
+      "title": "Classes ULIS et places en IME ouvertes selon les besoins",
+      "detail": "Natacha Polony propose d'ouvrir des classes ULIS et des places en IME partout où les besoins ne sont pas couverts, de recruter davantage d'accompagnants et d'équiper les écoles pour le sport adapté. Plan Handicap, version du 1er décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
+      "source_ids": [
+        "npolony-2026-12-01-projet-handicap"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-01-projet-handicap",
+          "title": "Handicap : une France qui n’oublie personne — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/handicap",
+          "kind": "programme",
+          "date": "2026-12-01"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-01",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-01-projet-handicap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-edu-recherche-3-pourcent-pib",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "edu",
+      "theme": "Éducation et enseignement supérieur",
+      "subtheme_key": "edu-sup",
+      "title": "Effort de recherche et développement porté à 3 % du PIB",
+      "detail": "Natacha Polony propose de porter l'effort national de recherche et développement à 3 % du PIB au cours du quinquennat. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-edu-methodes-syllabique-enseignement-explicite",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "edu",
+      "theme": "Éducation et enseignement supérieur",
+      "subtheme_key": "edu-ecole",
+      "title": "Enseignement explicite et méthode syllabique à l'école primaire",
+      "detail": "Natacha Polony propose de s'appuyer sur « l'enseignement explicite », « la méthode syllabique pour la lecture » et « la progression structurée des apprentissages », et d'évaluer les méthodes pour ne conserver que celles qui fonctionnent. Proposition « Écoliers », d'après sa vidéo du 4 septembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-09-04",
+      "last_changed": "2026-09-04",
+      "source_ids": [
+        "npolony-2026-09-04-projet-ecoliers"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-09-04-projet-ecoliers",
+          "title": "Ton avenir n’est pas écrit à ta naissance",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/ecoliers",
+          "kind": "programme",
+          "date": "2026-09-04"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-09-04",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-09-04-projet-ecoliers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-edu-secondaire-integre-technique",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "edu",
+      "theme": "Éducation et enseignement supérieur",
+      "subtheme_key": "edu-ecole",
+      "title": "Enseignement secondaire « plus intégré, plus souple », ouvert à la technique",
+      "detail": "Natacha Polony propose de construire progressivement « un enseignement secondaire plus intégré, plus souple », où tous les élèves découvrent aussi « la technique, les arts, la fabrication, le geste », sans être enfermés trop tôt dans une filière. Proposition « La main », d'après sa vidéo du 4 septembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-09-04",
+      "last_changed": "2026-09-04",
+      "source_ids": [
+        "npolony-2026-09-04-projet-main"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-09-04-projet-main",
+          "title": "L’intelligence de la main et l’intelligence de l’esprit",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/main",
+          "kind": "programme",
+          "date": "2026-09-04"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-09-04",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-09-04-projet-main"
+          ]
+        }
+      ]
+    },
+    {
       "id": "polony-edu-fermeture-filieres-sans-debouches",
       "candidate_id": "polony",
       "candidate": "Natacha Polony",
@@ -83442,7 +87479,8 @@
       "first_seen": "2026-10-14",
       "last_changed": "2026-10-14",
       "source_ids": [
-        "sudradio-2026-10-14-polony-propositions-lycees-education"
+        "sudradio-2026-10-14-polony-propositions-lycees-education",
+        "npolony-nd-15-mesures-pour-changer-la-france"
       ],
       "sources": [
         {
@@ -83452,6 +87490,14 @@
           "url": "https://www.sudradio.fr/sud-radio/no-future-et-irresponsabilite-generalisee-les-declarations-chocs-et-les-solutions-de-natacha-polony-pour-les-lycees-et-leducation",
           "kind": "entretien",
           "date": "2026-10-14"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
         }
       ],
       "history": [
@@ -83516,7 +87562,8 @@
       "first_seen": "2026-10-14",
       "last_changed": "2026-10-14",
       "source_ids": [
-        "sudradio-2026-10-14-polony-propositions-lycees-education"
+        "sudradio-2026-10-14-polony-propositions-lycees-education",
+        "npolony-2026-09-04-projet-ecoliers"
       ],
       "sources": [
         {
@@ -83526,6 +87573,14 @@
           "url": "https://www.sudradio.fr/sud-radio/no-future-et-irresponsabilite-generalisee-les-declarations-chocs-et-les-solutions-de-natacha-polony-pour-les-lycees-et-leducation",
           "kind": "entretien",
           "date": "2026-10-14"
+        },
+        {
+          "id": "npolony-2026-09-04-projet-ecoliers",
+          "title": "Ton avenir n’est pas écrit à ta naissance",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/ecoliers",
+          "kind": "programme",
+          "date": "2026-09-04"
         }
       ],
       "history": [
@@ -83534,6 +87589,117 @@
           "type": "ajout",
           "sourceIds": [
             "sudradio-2026-10-14-polony-propositions-lycees-education"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-edu-moratoire-fermetures-ecoles-rurales",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "edu",
+      "theme": "Éducation et enseignement supérieur",
+      "subtheme_key": "edu-ecole",
+      "title": "Moratoire sur les fermetures d'écoles rurales",
+      "detail": "Natacha Polony propose « un moratoire sur les fermetures d'écoles rurales » pendant la réorganisation de la carte scolaire, dans le cadre de la loi de programmation de l'école sur dix ans. Proposition « Écoliers », d'après sa vidéo du 4 septembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-09-04",
+      "last_changed": "2026-09-04",
+      "source_ids": [
+        "npolony-2026-09-04-projet-ecoliers"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-09-04-projet-ecoliers",
+          "title": "Ton avenir n’est pas écrit à ta naissance",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/ecoliers",
+          "kind": "programme",
+          "date": "2026-09-04"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-09-04",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-09-04-projet-ecoliers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-edu-loi-programmation-superieur-15-ans",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "edu",
+      "theme": "Éducation et enseignement supérieur",
+      "subtheme_key": "edu-sup",
+      "title": "Places du supérieur orientées vers les métiers en besoin, loi de programmation à 15 ans",
+      "detail": "Natacha Polony propose d'ouvrir en priorité des places dans les formations supérieures menant aux métiers dont la France a le plus besoin (professions médicales et paramédicales, ingénieurs et techniciens, professeurs), dans le cadre d'une loi de programmation à 15 ans et d'un pilotage renforcé des universités par l'État, avec priorité d'accès au logement étudiant et bourses renforcées pour ces étudiants. Document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_changed": "2026-12-15",
+      "source_ids": [
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-edu-enseignement-professionnel-planification-10-ans",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "edu",
+      "theme": "Éducation et enseignement supérieur",
+      "subtheme_key": "edu-pro",
+      "title": "Planification à dix ans des besoins en compétences",
+      "detail": "Natacha Polony propose de « reconstruire l'enseignement technique et professionnel » et de planifier à dix ans les besoins de la nation en compétences et en qualifications. Discours du premier meeting, Paris, 12 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting"
           ]
         }
       ]
@@ -83553,7 +87719,9 @@
       "first_seen": "2026-10-14",
       "last_changed": "2026-10-14",
       "source_ids": [
-        "sudradio-2026-10-14-polony-propositions-lycees-education"
+        "sudradio-2026-10-14-polony-propositions-lycees-education",
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
       ],
       "sources": [
         {
@@ -83563,6 +87731,22 @@
           "url": "https://www.sudradio.fr/sud-radio/no-future-et-irresponsabilite-generalisee-les-declarations-chocs-et-les-solutions-de-natacha-polony-pour-les-lycees-et-leducation",
           "kind": "entretien",
           "date": "2026-10-14"
+        },
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
         }
       ],
       "history": [
@@ -83571,6 +87755,184 @@
           "type": "ajout",
           "sourceIds": [
             "sudradio-2026-10-14-polony-propositions-lycees-education"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-edu-aesh-fonctionnaires",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "edu",
+      "theme": "Éducation et enseignement supérieur",
+      "subtheme_key": "edu-ecole",
+      "title": "Statut de fonctionnaire pour les AESH",
+      "detail": "Natacha Polony propose de créer un statut de fonctionnaire pour les accompagnants d'élèves en situation de handicap (AESH) et une école nationale de formation, avec formation rémunérée, stages et tutorat. Elle dit soutenir la création d'un corps de catégorie B votée en première lecture par l'Assemblée nationale le 29 octobre 2026. Plan Handicap, version du 1er décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
+      "source_ids": [
+        "npolony-2026-12-01-projet-handicap"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-01-projet-handicap",
+          "title": "Handicap : une France qui n’oublie personne — Le projet de Natacha Polony",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/handicap",
+          "kind": "programme",
+          "date": "2026-12-01"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-01",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-01-projet-handicap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-edu-suppression-voies-technologiques-bac",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "edu",
+      "theme": "Éducation et enseignement supérieur",
+      "subtheme_key": "edu-examens",
+      "title": "Suppression des voies technologiques du baccalauréat",
+      "detail": "Natacha Polony propose de supprimer les voies technologiques du baccalauréat et de rendre leurs disciplines (économie-gestion, sciences et techniques industrielles, sciences médico-sociales) accessibles à tous les lycéens. Document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_changed": "2026-12-15",
+      "source_ids": [
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-edu-groupes-effectifs-reduits-difficulte",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "edu",
+      "theme": "Éducation et enseignement supérieur",
+      "subtheme_key": "edu-ecole",
+      "title": "Tutorat et groupes à effectifs réduits pour les élèves en difficulté",
+      "detail": "Natacha Polony propose des « groupes de compétences évolutifs », du tutorat et des effectifs réduits pour les élèves en difficulté. Discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_changed": "2026-12-12",
+      "source_ids": [
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-12-12-discours-premier-meeting",
+            "npolony-nd-15-mesures-pour-changer-la-france"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polony-edu-ecoles-normales",
+      "candidate_id": "polony",
+      "candidate": "Natacha Polony",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "edu",
+      "theme": "Éducation et enseignement supérieur",
+      "subtheme_key": "edu-enseignants",
+      "title": "Écoles normales recréées pour former les enseignants",
+      "detail": "Natacha Polony propose de recréer des Écoles normales pour la formation des enseignants. Le document « 15 mesures pour changer la France » y ajoute une formation continue intégrée au service, avec un objectif de 100 heures annuelles. Proposition « Écoliers », d'après sa vidéo du 4 septembre 2026 ; discours du premier meeting, Paris, 12 décembre 2026 ; document « 15 mesures pour changer la France », décembre 2026.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-09-04",
+      "last_changed": "2026-09-04",
+      "source_ids": [
+        "npolony-2026-09-04-projet-ecoliers",
+        "npolony-2026-12-12-discours-premier-meeting",
+        "npolony-nd-15-mesures-pour-changer-la-france"
+      ],
+      "sources": [
+        {
+          "id": "npolony-2026-09-04-projet-ecoliers",
+          "title": "Ton avenir n’est pas écrit à ta naissance",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/ecoliers",
+          "kind": "programme",
+          "date": "2026-09-04"
+        },
+        {
+          "id": "npolony-2026-12-12-discours-premier-meeting",
+          "title": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "kind": "discours",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "npolony-nd-15-mesures-pour-changer-la-france",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Site de campagne de Natacha Polony",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-09-04",
+          "type": "ajout",
+          "sourceIds": [
+            "npolony-2026-09-04-projet-ecoliers",
+            "npolony-2026-12-12-discours-premier-meeting",
+            "npolony-nd-15-mesures-pour-changer-la-france"
           ]
         }
       ]
