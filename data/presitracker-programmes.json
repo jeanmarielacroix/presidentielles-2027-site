@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16",
-  "source_updated_at": "2026-12-16T05:34:53Z",
-  "source_commit": "20991c0ca79e925b572e142ae6adb8a09be6bd48",
+  "updated_at": "2026-12-17",
+  "source_updated_at": "2026-12-17T05:37:40Z",
+  "source_commit": "3b58db9b5eb70f13e1fcab01f14d512d43574f3a",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — mesures programmatiques mesure par mesure",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -3763,6 +3763,53 @@
           "type": "ajout",
           "sourceIds": [
             "melenchon2027-2026-01-22-laec-ch13-s5-souverainete-alimentaire"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "melenchon-agr-outre-mer-posei",
+      "candidate_id": "melenchon",
+      "candidate": "Jean-Luc Mélenchon",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "agr",
+      "theme": "Agriculture et alimentation",
+      "subtheme_key": "agr-revenus",
+      "title": "Maintien et revalorisation du POSEI",
+      "detail": "Jean-Luc Mélenchon propose de maintenir le programme européen d'aide à l'agriculture ultramarine (POSEI) comme programme spécifique, d'en revaloriser le budget et de maintenir au minimum, en euros constants, les enveloppes des régions ultrapériphériques. Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "source_ids": [
+        "melenchon2027-2026-12-10-plan-outre-mer",
+        "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+      ],
+      "sources": [
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+          "kind": "programme",
+          "date": "2026-12-10"
+        },
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer-pdf",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique, version PDF)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-OUTRE-MER_version-web.pdf",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "type": "ajout",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
           ]
         }
       ]
@@ -31293,6 +31340,53 @@
       ]
     },
     {
+      "id": "melenchon-imm-mayotte-fin-regime-exception",
+      "candidate_id": "melenchon",
+      "candidate": "Jean-Luc Mélenchon",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "imm",
+      "theme": "Immigration",
+      "subtheme_key": "imm-nationalite",
+      "title": "Fin du régime d'exception à Mayotte et garantie du droit du sol",
+      "detail": "Jean-Luc Mélenchon propose de mettre fin à l'état d'exception à Mayotte, qui concentre selon le plan 96 % des placements en rétention des Outre-mer, et d'y garantir le droit du sol. Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "source_ids": [
+        "melenchon2027-2026-12-10-plan-outre-mer",
+        "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+      ],
+      "sources": [
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+          "kind": "programme",
+          "date": "2026-12-10"
+        },
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer-pdf",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique, version PDF)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-OUTRE-MER_version-web.pdf",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "type": "ajout",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+          ]
+        }
+      ]
+    },
+    {
       "id": "melenchon-imm-garantir-ame",
       "candidate_id": "melenchon",
       "candidate": "Jean-Luc Mélenchon",
@@ -37750,6 +37844,53 @@
           "type": "ajout",
           "sourceIds": [
             "melenchon2027-2026-01-22-laec-ch4-s1-une-nouvelle-etape-des"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "melenchon-inst-outre-mer-conference-avenir-institutionnel",
+      "candidate_id": "melenchon",
+      "candidate": "Jean-Luc Mélenchon",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "inst",
+      "theme": "Institutions et démocratie",
+      "subtheme_key": "inst-decentralisation",
+      "title": "Conférence sur l'avenir institutionnel des Outre-mer",
+      "detail": "Jean-Luc Mélenchon propose d'organiser « une conférence sur l'avenir institutionnel des territoires insulaires et éloignés » et de respecter le degré d'autonomie que chaque population exige, « selon le calendrier qu'elles décident ». Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "source_ids": [
+        "melenchon2027-2026-12-10-plan-outre-mer",
+        "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+      ],
+      "sources": [
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+          "kind": "programme",
+          "date": "2026-12-10"
+        },
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer-pdf",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique, version PDF)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-OUTRE-MER_version-web.pdf",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "type": "ajout",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
           ]
         }
       ]
@@ -44567,7 +44708,8 @@
       "first_seen": "2026-01-22",
       "last_changed": "2026-01-22",
       "source_ids": [
-        "melenchon2027-2026-01-22-laec-ch7-s2-en-finir-avec-labandon-des"
+        "melenchon2027-2026-01-22-laec-ch7-s2-en-finir-avec-labandon-des",
+        "melenchon2027-2026-12-10-plan-outre-mer"
       ],
       "sources": [
         {
@@ -44577,6 +44719,14 @@
           "url": "https://web.archive.org/web/20260829203336/https://melenchon2027.fr/programme2025/livre/chapitre7/s2/",
           "kind": "programme",
           "date": "2026-01-22"
+        },
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+          "kind": "programme",
+          "date": "2026-12-10"
         }
       ],
       "history": [
@@ -44604,7 +44754,8 @@
       "first_seen": "2026-01-22",
       "last_changed": "2026-01-22",
       "source_ids": [
-        "melenchon2027-2026-01-22-laec-ch14-s3-le-droit-a-leau-dans-les"
+        "melenchon2027-2026-01-22-laec-ch14-s3-le-droit-a-leau-dans-les",
+        "melenchon2027-2026-12-10-plan-outre-mer"
       ],
       "sources": [
         {
@@ -44614,6 +44765,14 @@
           "url": "https://web.archive.org/web/20260606164258/https://melenchon2027.fr/programme2025/livre/chapitre14/s3/",
           "kind": "programme",
           "date": "2026-01-22"
+        },
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+          "kind": "programme",
+          "date": "2026-12-10"
         }
       ],
       "history": [
@@ -44622,6 +44781,53 @@
           "type": "ajout",
           "sourceIds": [
             "melenchon2027-2026-01-22-laec-ch14-s3-le-droit-a-leau-dans-les"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "melenchon-log-outre-mer-annulation-dettes-eau",
+      "candidate_id": "melenchon",
+      "candidate": "Jean-Luc Mélenchon",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-outre-mer",
+      "title": "Annulation des dettes d'eau liées aux défaillances des opérateurs dans les Outre-mer",
+      "detail": "Jean-Luc Mélenchon propose d'annuler la « dette citoyenne » liée aux erreurs de facturation des anciens opérateurs de l'eau ou aux impayés pour service non rendu, d'arrêter le recouvrement forcé et, en cas de pénurie, de distribuer de l'eau en bouteille (plan ORSEC-eau) en plafonnant son prix là où le service est défaillant. Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "source_ids": [
+        "melenchon2027-2026-12-10-plan-outre-mer",
+        "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+      ],
+      "sources": [
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+          "kind": "programme",
+          "date": "2026-12-10"
+        },
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer-pdf",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique, version PDF)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-OUTRE-MER_version-web.pdf",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "type": "ajout",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
           ]
         }
       ]
@@ -44696,6 +44902,53 @@
           "type": "ajout",
           "sourceIds": [
             "melenchon2027-2026-10-09-plan-thematique-ruralites"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "melenchon-log-outre-mer-prix-billets-avion",
+      "candidate_id": "melenchon",
+      "candidate": "Jean-Luc Mélenchon",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-outre-mer",
+      "title": "Contrôle des prix des billets d'avion entre les Outre-mer et l'Hexagone",
+      "detail": "Jean-Luc Mélenchon propose de contrôler, « et bloquer si nécessaire », le prix des billets d'avion entre les Outre-mer et l'Hexagone, et de lancer un audit de l'oligopole du secteur aérien. Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "source_ids": [
+        "melenchon2027-2026-12-10-plan-outre-mer",
+        "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+      ],
+      "sources": [
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+          "kind": "programme",
+          "date": "2026-12-10"
+        },
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer-pdf",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique, version PDF)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-OUTRE-MER_version-web.pdf",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "type": "ajout",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
           ]
         }
       ]
@@ -44826,7 +45079,8 @@
       "first_seen": "2026-01-22",
       "last_changed": "2026-01-22",
       "source_ids": [
-        "melenchon2027-2026-01-22-laec-ch7-s2-en-finir-avec-labandon-des"
+        "melenchon2027-2026-01-22-laec-ch7-s2-en-finir-avec-labandon-des",
+        "melenchon2027-2026-12-10-plan-outre-mer"
       ],
       "sources": [
         {
@@ -44836,6 +45090,14 @@
           "url": "https://web.archive.org/web/20260829203336/https://melenchon2027.fr/programme2025/livre/chapitre7/s2/",
           "kind": "programme",
           "date": "2026-01-22"
+        },
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+          "kind": "programme",
+          "date": "2026-12-10"
         }
       ],
       "history": [
@@ -45030,7 +45292,8 @@
       "first_seen": "2026-01-22",
       "last_changed": "2026-01-22",
       "source_ids": [
-        "melenchon2027-2026-01-22-laec-ch12-s3-les-outre-mer-avant-postes"
+        "melenchon2027-2026-01-22-laec-ch12-s3-les-outre-mer-avant-postes",
+        "melenchon2027-2026-12-10-plan-outre-mer"
       ],
       "sources": [
         {
@@ -45040,6 +45303,14 @@
           "url": "https://web.archive.org/web/20260905143519/https://melenchon2027.fr/programme2025/livre/chapitre12/s3/",
           "kind": "programme",
           "date": "2026-01-22"
+        },
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+          "kind": "programme",
+          "date": "2026-12-10"
         }
       ],
       "history": [
@@ -45095,6 +45366,110 @@
           "sourceIds": [
             "melenchon2027-2026-01-22-laec-ch7-s5-garantir-le-droit-au",
             "melenchon2027-2026-09-28-plan-investissement-btp-logement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "melenchon-log-outre-mer-plan-investissement-2-md",
+      "candidate_id": "melenchon",
+      "candidate": "Jean-Luc Mélenchon",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-outre-mer",
+      "title": "Plan d'investissement de 2 Md€ par an pour les Outre-mer",
+      "detail": "Jean-Luc Mélenchon propose d'engager 2 milliards d'euros par an, soit 10 milliards sur le quinquennat, dans un plan pluriannuel d'investissement pour les Outre-mer (canalisations, énergies renouvelables, agriculture, services publics). Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "source_ids": [
+        "melenchon2027-2026-12-10-plan-outre-mer",
+        "melenchon2027-2026-12-10-plan-outre-mer-pdf",
+        "outremers360-2026-12-13-lfi-plan-outre-mer"
+      ],
+      "sources": [
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+          "kind": "programme",
+          "date": "2026-12-10"
+        },
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer-pdf",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique, version PDF)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-OUTRE-MER_version-web.pdf",
+          "kind": "programme",
+          "date": ""
+        },
+        {
+          "id": "outremers360-2026-12-13-lfi-plan-outre-mer",
+          "title": "Présidentielle 2027 : LFI souhaite « faire des dits Outre-mer les avant-postes du progrès humain »",
+          "publisher": "Outremers 360",
+          "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-lfi-souhaite-faire-des-dits-outre-mer-les-avant-postes-du-progres-humain",
+          "kind": "presse",
+          "date": "2026-12-13"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "type": "ajout",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf",
+            "outremers360-2026-12-13-lfi-plan-outre-mer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "melenchon-log-outre-mer-colis-postaux",
+      "candidate_id": "melenchon",
+      "candidate": "Jean-Luc Mélenchon",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-outre-mer",
+      "title": "Prix des colis postaux vers les Outre-mer aligné sur le tarif intra-Hexagone",
+      "detail": "Jean-Luc Mélenchon propose d'aligner le prix des colis postaux à destination des Outre-mer sur le tarif pratiqué à l'intérieur de l'Hexagone. Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "source_ids": [
+        "melenchon2027-2026-12-10-plan-outre-mer",
+        "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+      ],
+      "sources": [
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+          "kind": "programme",
+          "date": "2026-12-10"
+        },
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer-pdf",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique, version PDF)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-OUTRE-MER_version-web.pdf",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "type": "ajout",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
           ]
         }
       ]
@@ -62115,6 +62490,53 @@
           "type": "ajout",
           "sourceIds": [
             "melenchon2027-2026-03-23-laec-ch11-s2-le-sport-et-les-corps"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "melenchon-san-outre-mer-coefficient-geographique",
+      "candidate_id": "melenchon",
+      "candidate": "Jean-Luc Mélenchon",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "san",
+      "theme": "Santé",
+      "subtheme_key": "san-hopital",
+      "title": "Revalorisation du coefficient géographique des hôpitaux d'Outre-mer",
+      "detail": "Jean-Luc Mélenchon propose de revaloriser le coefficient géographique des établissements de santé de La Réunion, de Mayotte, de la Guadeloupe, de la Martinique et de la Guyane, et de constituer une réserve médicale stratégique. Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "source_ids": [
+        "melenchon2027-2026-12-10-plan-outre-mer",
+        "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+      ],
+      "sources": [
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+          "kind": "programme",
+          "date": "2026-12-10"
+        },
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer-pdf",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique, version PDF)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-OUTRE-MER_version-web.pdf",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "type": "ajout",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
           ]
         }
       ]
@@ -79158,6 +79580,53 @@
       ]
     },
     {
+      "id": "melenchon-eco-outre-mer-prime-vie-chere",
+      "candidate_id": "melenchon",
+      "candidate": "Jean-Luc Mélenchon",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "eco",
+      "theme": "Économie et pouvoir d'achat",
+      "subtheme_key": "eco-prestations",
+      "title": "Extension de la prime de vie chère dans les Outre-mer",
+      "detail": "Jean-Luc Mélenchon propose d'étendre la prime de vie chère aux bénéficiaires des minima sociaux et aux personnes vivant sous le seuil de pauvreté dans les Outre-mer. Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "source_ids": [
+        "melenchon2027-2026-12-10-plan-outre-mer",
+        "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+      ],
+      "sources": [
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+          "kind": "programme",
+          "date": "2026-12-10"
+        },
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer-pdf",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique, version PDF)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-OUTRE-MER_version-web.pdf",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "type": "ajout",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+          ]
+        }
+      ]
+    },
+    {
       "id": "melenchon-eco-garantie-autonomie-seuil-pauvrete",
       "candidate_id": "melenchon",
       "candidate": "Jean-Luc Mélenchon",
@@ -79319,6 +79788,53 @@
           "type": "ajout",
           "sourceIds": [
             "melenchon2027-2026-01-22-laec-ch7-s4-eradiquer-la-pauvrete"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "melenchon-eco-outre-mer-distribution-25-pourcent",
+      "candidate_id": "melenchon",
+      "candidate": "Jean-Luc Mélenchon",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "eco",
+      "theme": "Économie et pouvoir d'achat",
+      "subtheme_key": "eco-prix",
+      "title": "Plafond de 25 % de parts de marché pour les groupes de distribution dans les Outre-mer",
+      "detail": "Jean-Luc Mélenchon propose d'interdire aux groupes de distribution de détenir plus de 25 % de parts de marché dans les Outre-mer et de durcir le plafonnement des marges arrière. Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+      "kind": "programme",
+      "status": "active",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "source_ids": [
+        "melenchon2027-2026-12-10-plan-outre-mer",
+        "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+      ],
+      "sources": [
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+          "kind": "programme",
+          "date": "2026-12-10"
+        },
+        {
+          "id": "melenchon2027-2026-12-10-plan-outre-mer-pdf",
+          "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique, version PDF)",
+          "publisher": "La France insoumise (melenchon2027.fr)",
+          "url": "https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-OUTRE-MER_version-web.pdf",
+          "kind": "programme",
+          "date": ""
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "type": "ajout",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
           ]
         }
       ]
