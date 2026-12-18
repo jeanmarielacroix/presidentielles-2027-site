@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17",
-  "source_updated_at": "2026-12-17T05:37:40Z",
-  "source_commit": "3b58db9b5eb70f13e1fcab01f14d512d43574f3a",
+  "updated_at": "2026-12-18",
+  "source_updated_at": "2026-12-18T05:40:40Z",
+  "source_commit": "e1ce95aa8a2efca0e8310e25883d691bbd1046a9",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — candidatures et statuts sourcés",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -38,14 +38,6 @@
       "status_date": "2026-05-19",
       "party": "La Convention",
       "source_url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-fait-part-de-sa-volonte-pleine-et-entiere-d-etre"
-    },
-    {
-      "name": "Bruno Le Maire",
-      "status": "Candidature pressentie",
-      "withdrawal_date": null,
-      "status_date": "2026-06-02",
-      "party": "Renaissance",
-      "source_url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373"
     },
     {
       "name": "Bruno Retailleau",
@@ -422,6 +414,14 @@
       "status_date": "2026-08-27",
       "party": "Parti socialiste",
       "source_url": "https://lcp.fr/actualites/presidentielle-2027-qui-sera-sur-la-ligne-de-depart-de-la-primaire-sociale-democrate-en"
+    },
+    {
+      "name": "Bruno Le Maire",
+      "status": "Candidature retirée",
+      "withdrawal_date": null,
+      "status_date": "2026-12-01",
+      "party": "Renaissance",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373"
     },
     {
       "name": "Christine Lagarde",

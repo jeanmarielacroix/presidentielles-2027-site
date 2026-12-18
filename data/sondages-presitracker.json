@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17",
-  "source_updated_at": "2026-12-17T05:37:40Z",
-  "source_commit": "3b58db9b5eb70f13e1fcab01f14d512d43574f3a",
+  "updated_at": "2026-12-18",
+  "source_updated_at": "2026-12-18T05:40:40Z",
+  "source_commit": "e1ce95aa8a2efca0e8310e25883d691bbd1046a9",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — sondages publiés, hypothèses séparées",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -15758,6 +15758,982 @@
       ],
       "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
       "report_url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+    },
+    {
+      "id": "opinionway-2026-12-15-cnews",
+      "institute": "OpinionWay",
+      "sponsors": [
+        "CNews"
+      ],
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-15",
+      "published_at": "2026-12-15",
+      "round": 1,
+      "hypothesis": "Hypothèse unique (moins de 1 % : Nathalie Arthaud)",
+      "results": [
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 19
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 1
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 12
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 2
+        },
+        {
+          "candidate": "Gabriel Attal",
+          "value": 2
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 7
+        },
+        {
+          "candidate": "Teddy Riner",
+          "value": 1
+        },
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 3
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 18
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 1
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 2
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 32
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+      "report_url": "https://www.opinion-way.com/wp-content/uploads/2026/12/OpinionWay-pour-CNEWS-Intentions-de-vote-presidentielle-2027-vague-6-15-decembre-2026.pdf"
+    },
+    {
+      "id": "opinionway-2026-12-15-cnews-t2",
+      "institute": "OpinionWay",
+      "sponsors": [
+        "CNews"
+      ],
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-15",
+      "published_at": "2026-12-15",
+      "round": 2,
+      "hypothesis": "Hypothèse 1 : Jean-Luc Mélenchon contre Marine Le Pen",
+      "results": [
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 32
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 68
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+      "report_url": "https://www.opinion-way.com/wp-content/uploads/2026/12/OpinionWay-pour-CNEWS-Intentions-de-vote-presidentielle-2027-vague-6-15-decembre-2026.pdf"
+    },
+    {
+      "id": "opinionway-2026-12-15-cnews-t2",
+      "institute": "OpinionWay",
+      "sponsors": [
+        "CNews"
+      ],
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-15",
+      "published_at": "2026-12-15",
+      "round": 2,
+      "hypothesis": "Hypothèse 2 du rapport (hypothèse 3 de la notice) : David Lisnard contre Marine Le Pen",
+      "results": [
+        {
+          "candidate": "David Lisnard",
+          "value": 51
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 49
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+      "report_url": "https://www.opinion-way.com/wp-content/uploads/2026/12/OpinionWay-pour-CNEWS-Intentions-de-vote-presidentielle-2027-vague-6-15-decembre-2026.pdf"
+    },
+    {
+      "id": "opinionway-2026-12-15-cnews-t2",
+      "institute": "OpinionWay",
+      "sponsors": [
+        "CNews"
+      ],
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-15",
+      "published_at": "2026-12-15",
+      "round": 2,
+      "hypothesis": "Hypothèse 3 du rapport (hypothèse 2 de la notice) : Raphaël Glucksmann contre Marine Le Pen",
+      "results": [
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 45
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 55
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+      "report_url": "https://www.opinion-way.com/wp-content/uploads/2026/12/OpinionWay-pour-CNEWS-Intentions-de-vote-presidentielle-2027-vague-6-15-decembre-2026.pdf"
+    },
+    {
+      "id": "ifop-2026-12-16",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Le Figaro",
+        "Sud Radio"
+      ],
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-16",
+      "published_at": "2026-12-16",
+      "round": 1,
+      "hypothesis": "Hypothèse offre élargie",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 0.5
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 19
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 2
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 11.5
+        },
+        {
+          "candidate": "Gabriel Attal",
+          "value": 3
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 6
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 1.5
+        },
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 2.5
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 17
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 1
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 31.5
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 2.5
+        },
+        {
+          "candidate": "Natacha Polony",
+          "value": 1
+        },
+        {
+          "candidate": "Teddy Riner",
+          "value": 1
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "report_url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf"
+    },
+    {
+      "id": "ifop-2026-12-16",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Le Figaro",
+        "Sud Radio"
+      ],
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-16",
+      "published_at": "2026-12-16",
+      "round": 1,
+      "hypothesis": "Hypothèse Édouard Philippe et David Lisnard (Nathalie Arthaud : tiret dans le rapport)",
+      "results": [
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 20
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 2.5
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 12
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 2
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 8
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 18.5
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 1
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 33
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "report_url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf"
+    },
+    {
+      "id": "ifop-2026-12-16",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Le Figaro",
+        "Sud Radio"
+      ],
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-16",
+      "published_at": "2026-12-16",
+      "round": 1,
+      "hypothesis": "Édouard Philippe candidat unique de la droite et du centre",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 0.5
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 21.5
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 3
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 15.5
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 16.5
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 2.5
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 35.5
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 5
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "report_url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf"
+    },
+    {
+      "id": "ifop-2026-12-16",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Le Figaro",
+        "Sud Radio"
+      ],
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-16",
+      "published_at": "2026-12-16",
+      "round": 1,
+      "hypothesis": "David Lisnard candidat unique de la droite et du centre (Nathalie Arthaud : tiret dans le rapport)",
+      "results": [
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 21.5
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 3
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 15
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 23
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 2
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 33
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 2.5
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "report_url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf"
+    },
+    {
+      "id": "ifop-2026-12-16-t2",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Le Figaro",
+        "Sud Radio"
+      ],
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-16",
+      "published_at": "2026-12-16",
+      "round": 2,
+      "hypothesis": "2nd tour – Mélenchon / Le Pen",
+      "results": [
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 34
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 66
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "report_url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf"
+    },
+    {
+      "id": "ifop-2026-12-16-t2",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Le Figaro",
+        "Sud Radio"
+      ],
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-16",
+      "published_at": "2026-12-16",
+      "round": 2,
+      "hypothesis": "2nd tour – Glucksmann / Le Pen",
+      "results": [
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 45
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 55
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "report_url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf"
+    },
+    {
+      "id": "ifop-2026-12-16-t2",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Le Figaro",
+        "Sud Radio"
+      ],
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-16",
+      "published_at": "2026-12-16",
+      "round": 2,
+      "hypothesis": "2nd tour – Philippe / Le Pen",
+      "results": [
+        {
+          "candidate": "Édouard Philippe",
+          "value": 43
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 57
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "report_url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf"
+    },
+    {
+      "id": "ifop-2026-12-16-t2",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Le Figaro",
+        "Sud Radio"
+      ],
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-16",
+      "published_at": "2026-12-16",
+      "round": 2,
+      "hypothesis": "2nd tour – Lisnard / Le Pen",
+      "results": [
+        {
+          "candidate": "David Lisnard",
+          "value": 49
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 51
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "report_url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf"
+    },
+    {
+      "id": "yougov-2026-12-15",
+      "institute": "YouGov",
+      "sponsors": [
+        "Le HuffPost"
+      ],
+      "fieldwork_start": "2026-12-09",
+      "fieldwork_end": "2026-12-15",
+      "published_at": "2026-12-16",
+      "round": 1,
+      "hypothesis": "Hypothèse 1 (Édouard Philippe et Gabriel Attal candidats)",
+      "results": [
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 4
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 5
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 3
+        },
+        {
+          "candidate": "Gabriel Attal",
+          "value": 4
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 15
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 31
+        },
+        {
+          "candidate": "Marine Tondelier",
+          "value": 2
+        },
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 2
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 3
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 12
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 15
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 2
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "report_url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf"
+    },
+    {
+      "id": "yougov-2026-12-15",
+      "institute": "YouGov",
+      "sponsors": [
+        "Le HuffPost"
+      ],
+      "fieldwork_start": "2026-12-09",
+      "fieldwork_end": "2026-12-15",
+      "published_at": "2026-12-16",
+      "round": 1,
+      "hypothesis": "Hypothèse 2 – G. Attal",
+      "results": [
+        {
+          "candidate": "Éric Zemmour",
+          "value": 4
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 3
+        },
+        {
+          "candidate": "Gabriel Attal",
+          "value": 5
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 15
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 34
+        },
+        {
+          "candidate": "Marine Tondelier",
+          "value": 3
+        },
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 2
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 12
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 18
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 3
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "report_url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf"
+    },
+    {
+      "id": "yougov-2026-12-15",
+      "institute": "YouGov",
+      "sponsors": [
+        "Le HuffPost"
+      ],
+      "fieldwork_start": "2026-12-09",
+      "fieldwork_end": "2026-12-15",
+      "published_at": "2026-12-16",
+      "round": 1,
+      "hypothesis": "Hypothèse 3 – E. Philippe",
+      "results": [
+        {
+          "candidate": "Éric Zemmour",
+          "value": 4
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 3
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 7
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 14
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 33
+        },
+        {
+          "candidate": "Marine Tondelier",
+          "value": 2
+        },
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 2
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 2
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 12
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 17
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 4
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "report_url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf"
+    },
+    {
+      "id": "yougov-2026-12-15",
+      "institute": "YouGov",
+      "sponsors": [
+        "Le HuffPost"
+      ],
+      "fieldwork_start": "2026-12-09",
+      "fieldwork_end": "2026-12-15",
+      "published_at": "2026-12-16",
+      "round": 1,
+      "hypothesis": "Hypothèse 4 – D. Lisnard (sans Gabriel Attal, Édouard Philippe, Bruno Retailleau ni Marine Tondelier)",
+      "results": [
+        {
+          "candidate": "Éric Zemmour",
+          "value": 4
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 3
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 16
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 35
+        },
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 3
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 14
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 20
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 5
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "report_url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf"
+    },
+    {
+      "id": "yougov-2026-12-15",
+      "institute": "YouGov",
+      "sponsors": [
+        "Le HuffPost"
+      ],
+      "fieldwork_start": "2026-12-09",
+      "fieldwork_end": "2026-12-15",
+      "published_at": "2026-12-16",
+      "round": 1,
+      "hypothesis": "Hypothèse 5 – E. Philippe (sans David Lisnard, Gabriel Attal, Bruno Retailleau ni Marine Tondelier)",
+      "results": [
+        {
+          "candidate": "Éric Zemmour",
+          "value": 5
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 3
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 12
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 16
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 39
+        },
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 2
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 4
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 15
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 5
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "report_url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf"
+    },
+    {
+      "id": "yougov-2026-12-15",
+      "institute": "YouGov",
+      "sponsors": [
+        "Le HuffPost"
+      ],
+      "fieldwork_start": "2026-12-09",
+      "fieldwork_end": "2026-12-15",
+      "published_at": "2026-12-16",
+      "round": 1,
+      "hypothesis": "Hypothèse 6 (avec Teddy Riner et Natacha Polony)",
+      "results": [
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 4
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 6
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 4
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 2
+        },
+        {
+          "candidate": "Gabriel Attal",
+          "value": 3
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 13
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 32
+        },
+        {
+          "candidate": "Marine Tondelier",
+          "value": 2
+        },
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 2
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 12
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 14
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 2
+        },
+        {
+          "candidate": "Teddy Riner",
+          "value": 1
+        },
+        {
+          "candidate": "Natacha Polony",
+          "value": 1
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "report_url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf"
+    },
+    {
+      "id": "yougov-2026-12-15-t2",
+      "institute": "YouGov",
+      "sponsors": [
+        "Le HuffPost"
+      ],
+      "fieldwork_start": "2026-12-09",
+      "fieldwork_end": "2026-12-15",
+      "published_at": "2026-12-16",
+      "round": 2,
+      "hypothesis": "Hypothèse 1 : Philippe / Le Pen",
+      "results": [
+        {
+          "candidate": "Édouard Philippe",
+          "value": 42
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 58
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "report_url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf"
+    },
+    {
+      "id": "yougov-2026-12-15-t2",
+      "institute": "YouGov",
+      "sponsors": [
+        "Le HuffPost"
+      ],
+      "fieldwork_start": "2026-12-09",
+      "fieldwork_end": "2026-12-15",
+      "published_at": "2026-12-16",
+      "round": 2,
+      "hypothesis": "Hypothèse 2 : Glucksmann / Le Pen",
+      "results": [
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 44
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 56
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "report_url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf"
+    },
+    {
+      "id": "yougov-2026-12-15-t2",
+      "institute": "YouGov",
+      "sponsors": [
+        "Le HuffPost"
+      ],
+      "fieldwork_start": "2026-12-09",
+      "fieldwork_end": "2026-12-15",
+      "published_at": "2026-12-16",
+      "round": 2,
+      "hypothesis": "Hypothèse 3 : Mélenchon / Le Pen",
+      "results": [
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 33
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 67
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "report_url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf"
+    },
+    {
+      "id": "yougov-2026-12-15-t2",
+      "institute": "YouGov",
+      "sponsors": [
+        "Le HuffPost"
+      ],
+      "fieldwork_start": "2026-12-09",
+      "fieldwork_end": "2026-12-15",
+      "published_at": "2026-12-16",
+      "round": 2,
+      "hypothesis": "Hypothèse 4 : Attal / Le Pen",
+      "results": [
+        {
+          "candidate": "Gabriel Attal",
+          "value": 40
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 60
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "report_url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf"
+    },
+    {
+      "id": "yougov-2026-12-15-t2",
+      "institute": "YouGov",
+      "sponsors": [
+        "Le HuffPost"
+      ],
+      "fieldwork_start": "2026-12-09",
+      "fieldwork_end": "2026-12-15",
+      "published_at": "2026-12-16",
+      "round": 2,
+      "hypothesis": "Hypothèse 5 : Philippe / Mélenchon",
+      "results": [
+        {
+          "candidate": "Édouard Philippe",
+          "value": 62
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 38
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "report_url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf"
+    },
+    {
+      "id": "yougov-2026-12-15-t2",
+      "institute": "YouGov",
+      "sponsors": [
+        "Le HuffPost"
+      ],
+      "fieldwork_start": "2026-12-09",
+      "fieldwork_end": "2026-12-15",
+      "published_at": "2026-12-16",
+      "round": 2,
+      "hypothesis": "Hypothèse 6 : Lisnard / Le Pen",
+      "results": [
+        {
+          "candidate": "David Lisnard",
+          "value": 47
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 53
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "report_url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf"
     }
   ]
 }
