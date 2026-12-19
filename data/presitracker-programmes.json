@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18",
-  "source_updated_at": "2026-12-18T05:40:40Z",
-  "source_commit": "e1ce95aa8a2efca0e8310e25883d691bbd1046a9",
+  "updated_at": "2026-12-19",
+  "source_updated_at": "2026-12-19T05:40:28Z",
+  "source_commit": "6e020994580f10d6af661a700cc3e74853cd752a",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — mesures programmatiques mesure par mesure",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -125,8 +125,8 @@
     {
       "id": "cazeneuve",
       "name": "Bernard Cazeneuve",
-      "status": "Candidature pressentie",
-      "status_date": "2026-05-19"
+      "status": "Candidature retirée",
+      "status_date": "2026-12-18"
     },
     {
       "id": "couchon",
@@ -534,7 +534,7 @@
       "id": "cazeneuve-agr-prix-dignes-producteurs",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "agr",
       "theme": "Agriculture et alimentation",
       "subtheme_key": "agr-revenus",
@@ -571,7 +571,7 @@
       "id": "cazeneuve-agr-preservation-foncier",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "agr",
       "theme": "Agriculture et alimentation",
       "subtheme_key": "agr-installation",
@@ -7018,7 +7018,7 @@
       "id": "cazeneuve-def-maintien-otan",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "def",
       "theme": "Défense",
       "subtheme_key": "def-otan",
@@ -7055,7 +7055,7 @@
       "id": "cazeneuve-def-preference-europeenne",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "def",
       "theme": "Défense",
       "subtheme_key": "def-industrie",
@@ -7092,7 +7092,7 @@
       "id": "cazeneuve-def-rearmement-proportionne",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "def",
       "theme": "Défense",
       "subtheme_key": "def-budget",
@@ -7129,7 +7129,7 @@
       "id": "cazeneuve-def-dialogue-dissuasion-royaume-uni",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "def",
       "theme": "Défense",
       "subtheme_key": "def-europe",
@@ -7166,7 +7166,7 @@
       "id": "cazeneuve-def-reserve-citoyenne",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "def",
       "theme": "Défense",
       "subtheme_key": "def-service",
@@ -7271,6 +7271,43 @@
             "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar"
           ],
           "note": "Source non datée : date d'entrée dans le fichier."
+        }
+      ]
+    },
+    {
+      "id": "lisnard-def-reserve-zone-defense",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "def",
+      "theme": "Défense",
+      "subtheme_key": "def-service",
+      "title": "Création d'une réserve entraînée dans chaque zone de défense",
+      "detail": "David Lisnard propose la création, « dans chaque zone de défense », d'une « réserve d'unité entraînée » qui « sera prête à répondre aux crises simultanées ». Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_changed": "2026-12-13",
+      "source_ids": [
+        "lcp-2026-12-14-que-propose-david-lisnard"
+      ],
+      "sources": [
+        {
+          "id": "lcp-2026-12-14-que-propose-david-lisnard",
+          "title": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+          "publisher": "LCP - Assemblée nationale",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "kind": "presse",
+          "date": "2026-12-14"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "ajout",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
+          ]
         }
       ]
     },
@@ -9941,7 +9978,7 @@
       "id": "cazeneuve-ent-cdi-norme-jeunes",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "ent",
       "theme": "Entreprises, travail et emploi",
       "subtheme_key": "ent-droit-travail",
@@ -9978,7 +10015,7 @@
       "id": "cazeneuve-ent-plan-industriel-10-ans",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "ent",
       "theme": "Entreprises, travail et emploi",
       "subtheme_key": "ent-industrie",
@@ -10015,7 +10052,7 @@
       "id": "cazeneuve-ent-emploi-seniors",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "ent",
       "theme": "Entreprises, travail et emploi",
       "subtheme_key": "ent-chomage",
@@ -10862,6 +10899,43 @@
           "type": "ajout",
           "sourceIds": [
             "davidlisnard-2026-07-04-grand-meeting-saint-raphael"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lisnard-ent-sortie-35-heures",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ent",
+      "theme": "Entreprises, travail et emploi",
+      "subtheme_key": "ent-temps-travail",
+      "title": "Sortie des 35 heures",
+      "detail": "David Lisnard propose la sortie du « carcan rigide » des 35 heures. Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_changed": "2026-12-13",
+      "source_ids": [
+        "lcp-2026-12-14-que-propose-david-lisnard"
+      ],
+      "sources": [
+        {
+          "id": "lcp-2026-12-14-que-propose-david-lisnard",
+          "title": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+          "publisher": "LCP - Assemblée nationale",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "kind": "presse",
+          "date": "2026-12-14"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "ajout",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
           ]
         }
       ]
@@ -16201,7 +16275,7 @@
       "id": "cazeneuve-eur-vote-majorite",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "eur",
       "theme": "Europe",
       "subtheme_key": "eur-institutions",
@@ -16238,7 +16312,7 @@
       "id": "cazeneuve-eur-politique-industrielle-commune",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "eur",
       "theme": "Europe",
       "subtheme_key": "eur-commerce",
@@ -19267,7 +19341,7 @@
       "id": "cazeneuve-fin-deux-normes-supprimees",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "fin",
       "theme": "Finances publiques et dette",
       "subtheme_key": "fin-etat",
@@ -19304,7 +19378,7 @@
       "id": "cazeneuve-fin-regle-or-sociale",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "fin",
       "theme": "Finances publiques et dette",
       "subtheme_key": "fin-regles",
@@ -20043,6 +20117,43 @@
       ]
     },
     {
+      "id": "lisnard-fin-droit-a-l-erreur-effectif",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "fin",
+      "theme": "Finances publiques et dette",
+      "subtheme_key": "fin-etat",
+      "title": "Droit à l'erreur effectif face à l'administration",
+      "detail": "David Lisnard propose un droit à l'erreur « effectif », la preuve de la faute revenant à l'administration. Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_changed": "2026-12-13",
+      "source_ids": [
+        "lcp-2026-12-14-que-propose-david-lisnard"
+      ],
+      "sources": [
+        {
+          "id": "lcp-2026-12-14-que-propose-david-lisnard",
+          "title": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+          "publisher": "LCP - Assemblée nationale",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "kind": "presse",
+          "date": "2026-12-14"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "ajout",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
+          ]
+        }
+      ]
+    },
+    {
       "id": "lisnard-fin-depense-sous-50-pib",
       "candidate_id": "lisnard",
       "candidate": "David Lisnard",
@@ -20094,7 +20205,8 @@
       "first_seen": "2026-12-13",
       "last_changed": "2026-12-13",
       "source_ids": [
-        "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+        "lyonmag-2026-12-13-lisnard-candidature-de-rupture",
+        "lcp-2026-12-14-que-propose-david-lisnard"
       ],
       "sources": [
         {
@@ -20104,6 +20216,14 @@
           "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
           "kind": "presse",
           "date": "2026-12-13"
+        },
+        {
+          "id": "lcp-2026-12-14-que-propose-david-lisnard",
+          "title": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+          "publisher": "LCP - Assemblée nationale",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "kind": "presse",
+          "date": "2026-12-14"
         }
       ],
       "history": [
@@ -23812,7 +23932,7 @@
       "id": "cazeneuve-fis-baisse-impots-production",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "fis",
       "theme": "Fiscalité",
       "subtheme_key": "fis-entreprises",
@@ -23849,7 +23969,7 @@
       "id": "cazeneuve-fis-contribution-tres-grandes-fortunes",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "fis",
       "theme": "Fiscalité",
       "subtheme_key": "fis-patrimoine",
@@ -23886,7 +24006,7 @@
       "id": "cazeneuve-fis-revision-flat-tax",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "fis",
       "theme": "Fiscalité",
       "subtheme_key": "fis-revenu",
@@ -24600,6 +24720,43 @@
           "type": "ajout",
           "sourceIds": [
             "nouvelleenergie-2026-08-31-discours-de-la-gagne"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lisnard-fis-liberation-succession-donation",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "fis",
+      "theme": "Fiscalité",
+      "subtheme_key": "fis-patrimoine",
+      "title": "« Libération » des droits de succession et de donation",
+      "detail": "David Lisnard propose la « libération » des droits de succession et des droits de donation du vivant. Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_changed": "2026-12-13",
+      "source_ids": [
+        "lcp-2026-12-14-que-propose-david-lisnard"
+      ],
+      "sources": [
+        {
+          "id": "lcp-2026-12-14-que-propose-david-lisnard",
+          "title": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+          "publisher": "LCP - Assemblée nationale",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "kind": "presse",
+          "date": "2026-12-14"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "ajout",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
           ]
         }
       ]
@@ -29448,7 +29605,7 @@
       "id": "cazeneuve-imm-accueil-integration",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "imm",
       "theme": "Immigration",
       "subtheme_key": "imm-integration",
@@ -29485,7 +29642,7 @@
       "id": "cazeneuve-imm-fermete-irregulier",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "imm",
       "theme": "Immigration",
       "subtheme_key": "imm-frontieres",
@@ -29846,6 +30003,43 @@
       ]
     },
     {
+      "id": "lisnard-imm-asile-combattants-liberte",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "imm",
+      "theme": "Immigration",
+      "subtheme_key": "imm-asile",
+      "title": "Droit d'asile réservé aux « combattants de la liberté »",
+      "detail": "David Lisnard propose de réserver le droit d'asile aux « combattants de la liberté ». Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_changed": "2026-12-13",
+      "source_ids": [
+        "lcp-2026-12-14-que-propose-david-lisnard"
+      ],
+      "sources": [
+        {
+          "id": "lcp-2026-12-14-que-propose-david-lisnard",
+          "title": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+          "publisher": "LCP - Assemblée nationale",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "kind": "presse",
+          "date": "2026-12-14"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "ajout",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
+          ]
+        }
+      ]
+    },
+    {
       "id": "lisnard-imm-decheance-nationalite-binationaux",
       "candidate_id": "lisnard",
       "candidate": "David Lisnard",
@@ -30122,6 +30316,43 @@
           "sourceIds": [
             "unenouvelleenergie-nd-immigration-le-projet-de-david-lisnard",
             "unenouvelleenergie-nd-reussir-une-nouvelle-ambition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lisnard-imm-retrait-titre-six-mois-chomage",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "imm",
+      "theme": "Immigration",
+      "subtheme_key": "imm-regularisation",
+      "title": "Retrait du titre de séjour après six mois de chômage",
+      "detail": "David Lisnard propose le retrait du titre de séjour après six mois de chômage. Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_changed": "2026-12-13",
+      "source_ids": [
+        "lcp-2026-12-14-que-propose-david-lisnard"
+      ],
+      "sources": [
+        {
+          "id": "lcp-2026-12-14-que-propose-david-lisnard",
+          "title": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+          "publisher": "LCP - Assemblée nationale",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "kind": "presse",
+          "date": "2026-12-14"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "ajout",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
           ]
         }
       ]
@@ -34460,7 +34691,7 @@
       "id": "cazeneuve-inst-encadrement-49-3",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "inst",
       "theme": "Institutions et démocratie",
       "subtheme_key": "inst-parlement",
@@ -34497,7 +34728,7 @@
       "id": "cazeneuve-inst-responsabilite-premier-ministre",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "inst",
       "theme": "Institutions et démocratie",
       "subtheme_key": "inst-parlement",
@@ -34534,7 +34765,7 @@
       "id": "cazeneuve-inst-dose-proportionnelle",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "inst",
       "theme": "Institutions et démocratie",
       "subtheme_key": "inst-scrutin",
@@ -34571,7 +34802,7 @@
       "id": "cazeneuve-inst-concentration-medias",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "inst",
       "theme": "Institutions et démocratie",
       "subtheme_key": "inst-ethique",
@@ -34608,7 +34839,7 @@
       "id": "cazeneuve-inst-septennat",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "inst",
       "theme": "Institutions et démocratie",
       "subtheme_key": "inst-constitution",
@@ -35262,6 +35493,43 @@
           "type": "ajout",
           "sourceIds": [
             "solutiondemocratique-nd-parrainage-2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lisnard-inst-fin-nominations-complaisance",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "inst",
+      "theme": "Institutions et démocratie",
+      "subtheme_key": "inst-ethique",
+      "title": "Fin des « nominations de complaisance » dans les hautes juridictions",
+      "detail": "David Lisnard propose la fin des « nominations de complaisance » au Conseil constitutionnel, à la Cour des comptes et au Conseil d'État. Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_changed": "2026-12-13",
+      "source_ids": [
+        "lcp-2026-12-14-que-propose-david-lisnard"
+      ],
+      "sources": [
+        {
+          "id": "lcp-2026-12-14-que-propose-david-lisnard",
+          "title": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+          "publisher": "LCP - Assemblée nationale",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "kind": "presse",
+          "date": "2026-12-14"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "ajout",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
           ]
         }
       ]
@@ -41809,7 +42077,7 @@
       "id": "cazeneuve-log-plan-logement",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "log",
       "theme": "Logement et territoires",
       "subtheme_key": "log-construction",
@@ -42603,6 +42871,43 @@
           "type": "ajout",
           "sourceIds": [
             "unenouvelleenergie-nd-generer-un-renouveau-civique"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lisnard-log-expulsion-immediate-squatteurs",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-locatif",
+      "title": "Expulsion immédiate des squatteurs",
+      "detail": "David Lisnard propose l'expulsion immédiate des squatteurs, « sans délai ni procédure dilatoire », et l'inversion de la charge de la preuve, l'occupant illicite devant justifier de son maintien dans les lieux. Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_changed": "2026-12-13",
+      "source_ids": [
+        "lcp-2026-12-14-que-propose-david-lisnard"
+      ],
+      "sources": [
+        {
+          "id": "lcp-2026-12-14-que-propose-david-lisnard",
+          "title": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+          "publisher": "LCP - Assemblée nationale",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "kind": "presse",
+          "date": "2026-12-14"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "ajout",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
           ]
         }
       ]
@@ -48963,7 +49268,7 @@
       "id": "cazeneuve-num-donnees-droit-europeen",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "num",
       "theme": "Numérique, IA et souveraineté technologique",
       "subtheme_key": "num-souverainete",
@@ -49000,7 +49305,7 @@
       "id": "cazeneuve-num-recours-humain-algorithmes",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "num",
       "theme": "Numérique, IA et souveraineté technologique",
       "subtheme_key": "num-etat",
@@ -49037,7 +49342,7 @@
       "id": "cazeneuve-num-inesia-autorite",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "num",
       "theme": "Numérique, IA et souveraineté technologique",
       "subtheme_key": "num-ia",
@@ -52512,7 +52817,7 @@
       "id": "cazeneuve-etr-partenariat-afrique",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "etr",
       "theme": "Politique étrangère",
       "subtheme_key": "etr-diplomatie",
@@ -52549,7 +52854,7 @@
       "id": "cazeneuve-etr-reforme-conseil-securite",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "etr",
       "theme": "Politique étrangère",
       "subtheme_key": "etr-diplomatie",
@@ -55336,7 +55641,7 @@
       "id": "cazeneuve-ret-loi-veil-compensation",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "ret",
       "theme": "Retraites et protection sociale",
       "subtheme_key": "ret-secu",
@@ -55373,7 +55678,7 @@
       "id": "cazeneuve-ret-pas-de-relevement-age",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "ret",
       "theme": "Retraites et protection sociale",
       "subtheme_key": "ret-age",
@@ -55410,7 +55715,7 @@
       "id": "cazeneuve-ret-retablissement-penibilite",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "ret",
       "theme": "Retraites et protection sociale",
       "subtheme_key": "ret-age",
@@ -56095,6 +56400,43 @@
       ]
     },
     {
+      "id": "lisnard-ret-libre-choix-age-depart",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ret",
+      "theme": "Retraites et protection sociale",
+      "subtheme_key": "ret-age",
+      "title": "Libre choix de l'âge de départ en fonction des cotisations",
+      "detail": "David Lisnard propose que chacun puisse choisir librement son âge de départ à la retraite en fonction de ce qu'il aura cotisé. Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_changed": "2026-12-13",
+      "source_ids": [
+        "lcp-2026-12-14-que-propose-david-lisnard"
+      ],
+      "sources": [
+        {
+          "id": "lcp-2026-12-14-que-propose-david-lisnard",
+          "title": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+          "publisher": "LCP - Assemblée nationale",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "kind": "presse",
+          "date": "2026-12-14"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "ajout",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
+          ]
+        }
+      ]
+    },
+    {
       "id": "lisnard-ret-minimum-vieillesse-1000",
       "candidate_id": "lisnard",
       "candidate": "David Lisnard",
@@ -56191,6 +56533,43 @@
           "type": "ajout",
           "sourceIds": [
             "nouvelleenergie-2026-08-31-discours-de-la-gagne"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lisnard-ret-part-transmissible",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "ret",
+      "theme": "Retraites et protection sociale",
+      "subtheme_key": "ret-financement",
+      "title": "Part de la retraite transmissible aux enfants",
+      "detail": "David Lisnard propose qu'une part de la retraite soit « transmissible à ses enfants ». Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_changed": "2026-12-13",
+      "source_ids": [
+        "lcp-2026-12-14-que-propose-david-lisnard"
+      ],
+      "sources": [
+        {
+          "id": "lcp-2026-12-14-que-propose-david-lisnard",
+          "title": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+          "publisher": "LCP - Assemblée nationale",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "kind": "presse",
+          "date": "2026-12-14"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "ajout",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
           ]
         }
       ]
@@ -60732,7 +61111,7 @@
       "id": "cazeneuve-san-sante-mentale",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "san",
       "theme": "Santé",
       "subtheme_key": "san-prevention",
@@ -60911,6 +61290,43 @@
             "unenouvelleenergie-nd-sante-le-projet-de-david-lisnard"
           ],
           "note": "Source non datée : date d'entrée dans le fichier."
+        }
+      ]
+    },
+    {
+      "id": "lisnard-san-acces-direct-specialistes",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "san",
+      "theme": "Santé",
+      "subtheme_key": "san-acces",
+      "title": "Accès direct aux médecins spécialistes",
+      "detail": "David Lisnard propose l'ouverture de « l'accès direct aux spécialistes ». Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_changed": "2026-12-13",
+      "source_ids": [
+        "lcp-2026-12-14-que-propose-david-lisnard"
+      ],
+      "sources": [
+        {
+          "id": "lcp-2026-12-14-que-propose-david-lisnard",
+          "title": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+          "publisher": "LCP - Assemblée nationale",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "kind": "presse",
+          "date": "2026-12-14"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "ajout",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
+          ]
         }
       ]
     },
@@ -64533,7 +64949,7 @@
       "id": "cazeneuve-sec-police-proximite",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "sec",
       "theme": "Sécurité et justice",
       "subtheme_key": "sec-police",
@@ -64570,7 +64986,7 @@
       "id": "cazeneuve-sec-rappel-magistrats-retraites",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "sec",
       "theme": "Sécurité et justice",
       "subtheme_key": "sec-justice",
@@ -64607,7 +65023,7 @@
       "id": "cazeneuve-sec-moins-prison-par-defaut",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "sec",
       "theme": "Sécurité et justice",
       "subtheme_key": "sec-peines",
@@ -64644,7 +65060,7 @@
       "id": "cazeneuve-sec-unites-crime-organise",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "sec",
       "theme": "Sécurité et justice",
       "subtheme_key": "sec-criminalite",
@@ -65044,6 +65460,43 @@
           "type": "ajout",
           "sourceIds": [
             "europe1-2026-10-27-lisnard-objectif-elysee-2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lisnard-sec-doublement-juridictions-correctionnelles",
+      "candidate_id": "lisnard",
+      "candidate": "David Lisnard",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "sec",
+      "theme": "Sécurité et justice",
+      "subtheme_key": "sec-justice",
+      "title": "Doublement des effectifs des juridictions correctionnelles",
+      "detail": "David Lisnard propose de doubler les effectifs des juridictions correctionnelles. Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_changed": "2026-12-13",
+      "source_ids": [
+        "lcp-2026-12-14-que-propose-david-lisnard"
+      ],
+      "sources": [
+        {
+          "id": "lcp-2026-12-14-que-propose-david-lisnard",
+          "title": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+          "publisher": "LCP - Assemblée nationale",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "kind": "presse",
+          "date": "2026-12-14"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "type": "ajout",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
           ]
         }
       ]
@@ -70772,7 +71225,7 @@
       "id": "cazeneuve-ecol-datar-climat",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "ecol",
       "theme": "Écologie et énergie",
       "subtheme_key": "ecol-climat",
@@ -70809,7 +71262,7 @@
       "id": "cazeneuve-ecol-nucleaire-pilier",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "ecol",
       "theme": "Écologie et énergie",
       "subtheme_key": "ecol-nucleaire",
@@ -70846,7 +71299,7 @@
       "id": "cazeneuve-ecol-renouvelables",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "ecol",
       "theme": "Écologie et énergie",
       "subtheme_key": "ecol-renouvelables",
@@ -77339,7 +77792,7 @@
       "id": "cazeneuve-eco-aides-automatisees",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "eco",
       "theme": "Économie et pouvoir d'achat",
       "subtheme_key": "eco-prestations",
@@ -82232,7 +82685,7 @@
       "id": "cazeneuve-edu-apprentissage-premier-cycle",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "edu",
       "theme": "Éducation et enseignement supérieur",
       "subtheme_key": "edu-pro",
@@ -82269,7 +82722,7 @@
       "id": "cazeneuve-edu-boursiers-2000",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "edu",
       "theme": "Éducation et enseignement supérieur",
       "subtheme_key": "edu-sup",
@@ -82306,7 +82759,7 @@
       "id": "cazeneuve-edu-avance-jeunesse",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "edu",
       "theme": "Éducation et enseignement supérieur",
       "subtheme_key": "edu-jeunesse",
@@ -82343,7 +82796,7 @@
       "id": "cazeneuve-edu-enseignants-mieux-payes",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "edu",
       "theme": "Éducation et enseignement supérieur",
       "subtheme_key": "edu-enseignants",
@@ -82380,7 +82833,7 @@
       "id": "cazeneuve-edu-philosophie-seconde",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "edu",
       "theme": "Éducation et enseignement supérieur",
       "subtheme_key": "edu-ecole",
@@ -82417,7 +82870,7 @@
       "id": "cazeneuve-edu-plan-ecole-climat-solidarite",
       "candidate_id": "cazeneuve",
       "candidate": "Bernard Cazeneuve",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "edu",
       "theme": "Éducation et enseignement supérieur",
       "subtheme_key": "edu-ecole",

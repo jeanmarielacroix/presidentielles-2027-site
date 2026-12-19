@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18",
-  "source_updated_at": "2026-12-18T05:40:40Z",
-  "source_commit": "e1ce95aa8a2efca0e8310e25883d691bbd1046a9",
+  "updated_at": "2026-12-19",
+  "source_updated_at": "2026-12-19T05:40:28Z",
+  "source_commit": "6e020994580f10d6af661a700cc3e74853cd752a",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — candidatures et statuts sourcés",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -30,14 +30,6 @@
       "status_date": "2026-03-30",
       "party": "Sans étiquette",
       "source_url": "https://www.sudradio.fr/sud-radio/presidentielle-2027-un-professeur-sillonne-la-france-a-velo-en-quete-des-500-parrainages"
-    },
-    {
-      "name": "Bernard Cazeneuve",
-      "status": "Candidature pressentie",
-      "withdrawal_date": null,
-      "status_date": "2026-05-19",
-      "party": "La Convention",
-      "source_url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-fait-part-de-sa-volonte-pleine-et-entiere-d-etre"
     },
     {
       "name": "Bruno Retailleau",
@@ -406,6 +398,14 @@
       "status_date": "2026-07-07",
       "party": "Génération.s",
       "source_url": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/amiens/ma-candidature-a-la-primaire-n-a-plus-de-sens-le-depute-benjamin-lucas-originaire-d-amiens-retire-sa-candidature-a-la-primaire-unitaire-de-la-gauche-3382807.html"
+    },
+    {
+      "name": "Bernard Cazeneuve",
+      "status": "Candidature retirée",
+      "withdrawal_date": null,
+      "status_date": "2026-12-18",
+      "party": "La Convention",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-fait-part-de-sa-volonte-pleine-et-entiere-d-etre"
     },
     {
       "name": "Boris Vallaud",
