@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19",
-  "source_updated_at": "2026-12-19T05:40:28Z",
-  "source_commit": "6e020994580f10d6af661a700cc3e74853cd752a",
+  "updated_at": "2026-12-20",
+  "source_updated_at": "2026-12-20T05:34:54Z",
+  "source_commit": "a5e6c7f36cb37513093a335625165b94c72a4149",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — mesures programmatiques mesure par mesure",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -19744,7 +19744,8 @@
       "source_ids": [
         "avecretailleau-nd-projet-de-bruno-retailleau-comptes-publics",
         "publicsenat-2026-10-12-presidentielle-2027-bruno-retailleau",
-        "publicsenat-2026-11-12-grand-oral-services-publics"
+        "publicsenat-2026-11-12-grand-oral-services-publics",
+        "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer"
       ],
       "sources": [
         {
@@ -19770,6 +19771,14 @@
           "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
           "kind": "presse",
           "date": "2026-11-12"
+        },
+        {
+          "id": "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer",
+          "title": "Bruno Retailleau : “Je veux supprimer 400 000 postes dans la fonction publique, sans aucun licenciement”",
+          "publisher": "Acteurs publics",
+          "url": "https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/",
+          "kind": "presse",
+          "date": "2026-12-16"
         }
       ],
       "history": [
@@ -19826,6 +19835,43 @@
           "sourceIds": [
             "publicsenat-2026-10-12-presidentielle-2027-bruno-retailleau",
             "avecretailleau-nd-projet-de-bruno-retailleau-comptes-publics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retailleau-fin-contrat-engagement",
+      "candidate_id": "retailleau",
+      "candidate": "Bruno Retailleau",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "fin",
+      "theme": "Finances publiques et dette",
+      "subtheme_key": "fin-etat",
+      "title": "Création d'un « contrat d'engagement » pour les recrutements publics hors fonctions à « devoirs et contraintes particulières »",
+      "detail": "Bruno Retailleau propose de conserver le statut de fonctionnaire pour les fonctions comportant des « devoirs et contraintes particulières » et de recruter les autres agents sous « un contrat d'engagement » ; les agents en poste bénéficieraient d'« une clause de sauvegarde » leur permettant de conserver leur statut ou d'opter pour ce contrat. Entretien à Acteurs publics publié le 16 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-16",
+      "last_changed": "2026-12-16",
+      "source_ids": [
+        "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer"
+      ],
+      "sources": [
+        {
+          "id": "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer",
+          "title": "Bruno Retailleau : “Je veux supprimer 400 000 postes dans la fonction publique, sans aucun licenciement”",
+          "publisher": "Acteurs publics",
+          "url": "https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/",
+          "kind": "presse",
+          "date": "2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "type": "ajout",
+          "sourceIds": [
+            "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer"
           ]
         }
       ]
@@ -49588,14 +49634,15 @@
       "theme_key": "num",
       "theme": "Numérique, IA et souveraineté technologique",
       "subtheme_key": "num-etat",
-      "title": "Environ 250 000 emplois publics redéployés ou non remplacés grâce à l'IA d'ici 2032",
-      "detail": "Bruno Retailleau propose de simplifier les démarches grâce à l'IA ; son projet chiffre à environ 250 000 les emplois publics concernés à l'horizon 2032 (125 000 agents redéployés et 125 000 départs à la retraite non remplacés), sans licenciement. Figure dans le projet publié sur son site de campagne (page consultée le 19 octobre 2026).",
+      "title": "Environ 300 000 postes publics économisés grâce à l'IA, dont 150 000 rendus au terrain",
+      "detail": "Bruno Retailleau propose de simplifier les démarches grâce à l'IA ; son projet publié sur son site de campagne (page consultée le 19 octobre 2026) chiffrait à environ 250 000 les emplois publics concernés à l'horizon 2032 (125 000 agents redéployés et 125 000 départs à la retraite non remplacés), sans licenciement. Dans un entretien à Acteurs publics publié le 16 décembre 2026, il indique que l'IA « peut permettre de réaliser 300 000 économies de postes », dont 150 000 non remplacés lors des départs à la retraite et 150 000 « rendus au terrain », sans préciser d'horizon.",
       "kind": "programme",
       "status": "active",
       "first_seen": "2026-10-19",
-      "last_changed": "2026-10-19",
+      "last_changed": "2026-12-20",
       "source_ids": [
-        "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar"
+        "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar",
+        "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer"
       ],
       "sources": [
         {
@@ -49605,6 +49652,14 @@
           "url": "https://www.avecretailleau.fr/projet/theme/l-ia",
           "kind": "programme",
           "date": ""
+        },
+        {
+          "id": "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer",
+          "title": "Bruno Retailleau : “Je veux supprimer 400 000 postes dans la fonction publique, sans aucun licenciement”",
+          "publisher": "Acteurs publics",
+          "url": "https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/",
+          "kind": "presse",
+          "date": "2026-12-16"
         }
       ],
       "history": [
@@ -49613,6 +49668,16 @@
           "type": "ajout",
           "sourceIds": [
             "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar"
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "type": "modification",
+          "before": "Environ 250 000 emplois publics redéployés ou non remplacés grâce à l'IA d'ici 2032 — Bruno Retailleau propose de simplifier les démarches grâce à l'IA ; son projet chiffre à environ 250 000 les emplois publics concernés à l'horizon 2032 (125 000 agents redéployés et 125 000 départs à la retraite non remplacés), sans licenciement. Figure dans le projet publié sur son site de campagne (page consultée le 19 octobre 2026).",
+          "after": "Environ 300 000 postes publics économisés grâce à l'IA, dont 150 000 rendus au terrain — Bruno Retailleau propose de simplifier les démarches grâce à l'IA ; son projet publié sur son site de campagne (page consultée le 19 octobre 2026) chiffrait à environ 250 000 les emplois publics concernés à l'horizon 2032 (125 000 agents redéployés et 125 000 départs à la retraite non remplacés), sans licenciement. Dans un entretien à Acteurs publics publié le 16 décembre 2026, il indique que l'IA « peut permettre de réaliser 300 000 économies de postes », dont 150 000 non remplacés lors des départs à la retraite et 150 000 « rendus au terrain », sans préciser d'horizon.",
+          "note": "Chiffrage porté de 250 000 à 300 000 postes (150 000 non remplacés et 150 000 rendus au terrain), sans horizon précisé.",
+          "sourceIds": [
+            "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer"
           ]
         }
       ]
