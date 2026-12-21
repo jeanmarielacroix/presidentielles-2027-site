@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20",
-  "source_updated_at": "2026-12-20T05:34:54Z",
-  "source_commit": "a5e6c7f36cb37513093a335625165b94c72a4149",
+  "updated_at": "2026-12-21",
+  "source_updated_at": "2026-12-21T05:39:35Z",
+  "source_commit": "88b28632ea4094327aed550445907d5a1689a3f9",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — candidatures et statuts sourcés",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -230,14 +230,6 @@
       "status_date": "2026-11-24",
       "party": "Répop2027",
       "source_url": "https://www.laprovence.com/article/region/19524222326924/presidentielle-2027-ce-candidat-vauclusien-qui-veut-etre-le-dernier-des-presidents-de-la-republique"
-    },
-    {
-      "name": "Matthieu Pigasse",
-      "status": "Candidature pressentie",
-      "withdrawal_date": null,
-      "status_date": "2026-01-14",
-      "party": "Sans étiquette",
-      "source_url": "https://lcp.fr/actualites/presidentielle-2027-qui-sera-sur-la-ligne-de-depart-de-la-primaire-sociale-democrate-en"
     },
     {
       "name": "Mira Markovic",
@@ -534,6 +526,14 @@
       "status_date": "2026-11-30",
       "party": "Les Écologistes",
       "source_url": "https://www.brut.media/fr/articles/marine-tondelier-la-patronne-des-ecologistes-officiellement-candidate-a-la-presidentielle-de-2027"
+    },
+    {
+      "name": "Matthieu Pigasse",
+      "status": "Candidature retirée",
+      "withdrawal_date": null,
+      "status_date": "2026-12-20",
+      "party": "Sans étiquette",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-qui-sera-sur-la-ligne-de-depart-de-la-primaire-sociale-democrate-en"
     },
     {
       "name": "Olivier Faure",

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20",
-  "source_updated_at": "2026-12-20T05:34:54Z",
-  "source_commit": "a5e6c7f36cb37513093a335625165b94c72a4149",
+  "updated_at": "2026-12-21",
+  "source_updated_at": "2026-12-21T05:39:35Z",
+  "source_commit": "88b28632ea4094327aed550445907d5a1689a3f9",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -3845,6 +3845,36 @@
       "excerpt": "Dominique de Villepin indique que sa « préférence va à un système plus souple » qui supprimerait l'âge légal et reposerait sur une règle de durée de cotisation, avec une prise en compte de la pénibilité des métiers. Proposé dans son discours « Le moment français » à la Sorbonne le 27 mars 2026.",
       "source_url": "https://lafrancehumaniste.fr/articles/le-moment-francais-sorbonne.html",
       "theme": "ret"
+    },
+    {
+      "candidate": "Dominique de Villepin",
+      "media": "RCI",
+      "programme": "Rattachement de la politique des Outre-mer à l'Élysée",
+      "date": "2026-12-18",
+      "timestamp": "",
+      "excerpt": "Dominique de Villepin propose de rattacher un secrétariat général aux Outre-mer à la présidence de la République et de réunir un conseil des Outre-mer une fois par mois (« Je veux remettre les Outre-mer au cœur »). Entretien au journal de 13 heures de RCI (Martinique), le 18 décembre 2026.",
+      "source_url": "https://rci.fm/martinique/infos/Politique/Video-Presidentielle-2027-Dominique-de-Villepin-veut-rattacher-les-Outre-mer",
+      "theme": "log"
+    },
+    {
+      "candidate": "Dominique de Villepin",
+      "media": "RCI",
+      "programme": "Création de trois préfectures maritimes outre-mer",
+      "date": "2026-12-18",
+      "timestamp": "",
+      "excerpt": "Dominique de Villepin propose trois préfets maritimes outre-mer, à Fort-de-France, Saint-Denis de La Réunion et Papeete (« Un préfet maritime ici aurait la responsabilité des enjeux de souveraineté, de sécurité et de protection »). Entretien au journal de 13 heures de RCI (Martinique), le 18 décembre 2026.",
+      "source_url": "https://rci.fm/martinique/infos/Politique/Video-Presidentielle-2027-Dominique-de-Villepin-veut-rattacher-les-Outre-mer",
+      "theme": "log"
+    },
+    {
+      "candidate": "Dominique de Villepin",
+      "media": "RCI",
+      "programme": "Création d'un tarif résident pour les vols entre les Outre-mer et l'Hexagone",
+      "date": "2026-12-18",
+      "timestamp": "",
+      "excerpt": "Dominique de Villepin propose un tarif résident pour les vols entre la Martinique et l'Hexagone (« Nous devons avoir un tarif résident qui permette d'aller et venir plus facilement. »). Entretien au journal de 13 heures de RCI (Martinique), le 18 décembre 2026.",
+      "source_url": "https://rci.fm/martinique/infos/Politique/Video-Presidentielle-2027-Dominique-de-Villepin-veut-rattacher-les-Outre-mer",
+      "theme": "log"
     },
     {
       "candidate": "Éric Zemmour",

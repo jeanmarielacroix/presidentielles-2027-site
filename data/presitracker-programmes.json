@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20",
-  "source_updated_at": "2026-12-20T05:34:54Z",
-  "source_commit": "a5e6c7f36cb37513093a335625165b94c72a4149",
+  "updated_at": "2026-12-21",
+  "source_updated_at": "2026-12-21T05:39:35Z",
+  "source_commit": "88b28632ea4094327aed550445907d5a1689a3f9",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — mesures programmatiques mesure par mesure",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -347,8 +347,8 @@
     {
       "id": "pigasse",
       "name": "Matthieu Pigasse",
-      "status": "Candidature pressentie",
-      "status_date": "2026-01-14"
+      "status": "Candidature retirée",
+      "status_date": "2026-12-20"
     },
     {
       "id": "platret",
@@ -39614,6 +39614,43 @@
       ]
     },
     {
+      "id": "lepen-inst-rip-deux-millions-signatures",
+      "candidate_id": "lepen",
+      "candidate": "Marine Le Pen",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "inst",
+      "theme": "Institutions et démocratie",
+      "subtheme_key": "inst-referendum",
+      "title": "Référendum d'initiative populaire à partir de deux millions de signatures",
+      "detail": "Marine Le Pen propose un référendum d'initiative populaire déclenché à partir de deux millions de signatures (« deux millions de signatures paraissent un seuil acceptable pour déclencher un référendum »), qui ne pourrait pas modifier la Constitution, la révision constitutionnelle restant à l'initiative du président de la République. Entretien au Grand Continent du 9 décembre 2026, rapporté par La Gazette France d'après l'AFP.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-09",
+      "last_changed": "2026-12-09",
+      "source_ids": [
+        "lagazettefrance-2026-12-09-le-pen-rip-2-millions"
+      ],
+      "sources": [
+        {
+          "id": "lagazettefrance-2026-12-09-le-pen-rip-2-millions",
+          "title": "Le Pen toujours pour le \"référendum d'initiative populaire\", mais à partir de 2 millions de signatures",
+          "publisher": "La Gazette France (AFP)",
+          "url": "https://www.lagazettefrance.fr/article/le-pen-toujours-pour-le-referendum-d-initiative-populaire-mais-a-partir-de-2-millions-de-signatures",
+          "kind": "presse",
+          "date": "2026-12-09"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "type": "ajout",
+          "sourceIds": [
+            "lagazettefrance-2026-12-09-le-pen-rip-2-millions"
+          ]
+        }
+      ]
+    },
+    {
       "id": "lepen-inst-referendum-retraites",
       "candidate_id": "lepen",
       "candidate": "Marine Le Pen",
@@ -43356,6 +43393,80 @@
       ]
     },
     {
+      "id": "villepin-log-outre-mer-tarif-resident-aerien",
+      "candidate_id": "villepin",
+      "candidate": "Dominique de Villepin",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-outre-mer",
+      "title": "Création d'un tarif résident pour les vols entre les Outre-mer et l'Hexagone",
+      "detail": "Dominique de Villepin propose un tarif résident pour les vols entre la Martinique et l'Hexagone (« Nous devons avoir un tarif résident qui permette d'aller et venir plus facilement. »). Entretien au journal de 13 heures de RCI (Martinique), le 18 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-18",
+      "last_changed": "2026-12-18",
+      "source_ids": [
+        "rci-2026-12-18-villepin-outre-mer-elysee"
+      ],
+      "sources": [
+        {
+          "id": "rci-2026-12-18-villepin-outre-mer-elysee",
+          "title": "[Vidéo] Présidentielle 2027 : Dominique de Villepin veut rattacher les Outre-mer directement à l’Élysée",
+          "publisher": "RCI",
+          "url": "https://rci.fm/martinique/infos/Politique/Video-Presidentielle-2027-Dominique-de-Villepin-veut-rattacher-les-Outre-mer",
+          "kind": "entretien",
+          "date": "2026-12-18"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "type": "ajout",
+          "sourceIds": [
+            "rci-2026-12-18-villepin-outre-mer-elysee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "villepin-log-outre-mer-prefets-maritimes",
+      "candidate_id": "villepin",
+      "candidate": "Dominique de Villepin",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-outre-mer",
+      "title": "Création de trois préfectures maritimes outre-mer",
+      "detail": "Dominique de Villepin propose trois préfets maritimes outre-mer, à Fort-de-France, Saint-Denis de La Réunion et Papeete (« Un préfet maritime ici aurait la responsabilité des enjeux de souveraineté, de sécurité et de protection »). Entretien au journal de 13 heures de RCI (Martinique), le 18 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-18",
+      "last_changed": "2026-12-18",
+      "source_ids": [
+        "rci-2026-12-18-villepin-outre-mer-elysee"
+      ],
+      "sources": [
+        {
+          "id": "rci-2026-12-18-villepin-outre-mer-elysee",
+          "title": "[Vidéo] Présidentielle 2027 : Dominique de Villepin veut rattacher les Outre-mer directement à l’Élysée",
+          "publisher": "RCI",
+          "url": "https://rci.fm/martinique/infos/Politique/Video-Presidentielle-2027-Dominique-de-Villepin-veut-rattacher-les-Outre-mer",
+          "kind": "entretien",
+          "date": "2026-12-18"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "type": "ajout",
+          "sourceIds": [
+            "rci-2026-12-18-villepin-outre-mer-elysee"
+          ]
+        }
+      ]
+    },
+    {
       "id": "villepin-log-garantie-locative-universelle",
       "candidate_id": "villepin",
       "candidate": "Dominique de Villepin",
@@ -43388,6 +43499,43 @@
           "type": "ajout",
           "sourceIds": [
             "lafrancehumaniste-nd-programme-economique-20-propositions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "villepin-log-outre-mer-secretariat-elysee",
+      "candidate_id": "villepin",
+      "candidate": "Dominique de Villepin",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-outre-mer",
+      "title": "Rattachement de la politique des Outre-mer à l'Élysée",
+      "detail": "Dominique de Villepin propose de rattacher un secrétariat général aux Outre-mer à la présidence de la République et de réunir un conseil des Outre-mer une fois par mois (« Je veux remettre les Outre-mer au cœur »). Entretien au journal de 13 heures de RCI (Martinique), le 18 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-18",
+      "last_changed": "2026-12-18",
+      "source_ids": [
+        "rci-2026-12-18-villepin-outre-mer-elysee"
+      ],
+      "sources": [
+        {
+          "id": "rci-2026-12-18-villepin-outre-mer-elysee",
+          "title": "[Vidéo] Présidentielle 2027 : Dominique de Villepin veut rattacher les Outre-mer directement à l’Élysée",
+          "publisher": "RCI",
+          "url": "https://rci.fm/martinique/infos/Politique/Video-Presidentielle-2027-Dominique-de-Villepin-veut-rattacher-les-Outre-mer",
+          "kind": "entretien",
+          "date": "2026-12-18"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "type": "ajout",
+          "sourceIds": [
+            "rci-2026-12-18-villepin-outre-mer-elysee"
           ]
         }
       ]
@@ -81393,7 +81541,7 @@
       "id": "pigasse-eco-smic-plus-20",
       "candidate_id": "pigasse",
       "candidate": "Matthieu Pigasse",
-      "candidate_status": "Candidature pressentie",
+      "candidate_status": "Candidature retirée",
       "theme_key": "eco",
       "theme": "Économie et pouvoir d'achat",
       "subtheme_key": "eco-salaires",
