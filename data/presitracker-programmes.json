@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21",
-  "source_updated_at": "2026-12-21T05:39:35Z",
-  "source_commit": "88b28632ea4094327aed550445907d5a1689a3f9",
+  "updated_at": "2026-12-22",
+  "source_updated_at": "2026-12-22T06:13:36Z",
+  "source_commit": "52e2dde9bd5fe8ddee2f1ea94d9ccc95636f1f28",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — mesures programmatiques mesure par mesure",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -41087,6 +41087,43 @@
       ]
     },
     {
+      "id": "glucksmann-inst-motion-censure-constructive",
+      "candidate_id": "glucksmann",
+      "candidate": "Raphaël Glucksmann",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "inst",
+      "theme": "Institutions et démocratie",
+      "subtheme_key": "inst-parlement",
+      "title": "Création d'une motion de censure constructive",
+      "detail": "Raphaël Glucksmann propose d'instaurer une « motion de censure constructive », c'est-à-dire « l'impossibilité de renverser un gouvernement si l'on n'a pas une majorité alternative à proposer », allant de pair avec la suppression de l'article 49.3. Entretien au Grand Continent publié le 18 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-18",
+      "last_changed": "2026-12-18",
+      "source_ids": [
+        "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
+      ],
+      "sources": [
+        {
+          "id": "legrandcontinent-2026-12-18-glucksmann-presider-la-france",
+          "title": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+          "publisher": "Le Grand Continent",
+          "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+          "kind": "entretien",
+          "date": "2026-12-18"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "type": "ajout",
+          "sourceIds": [
+            "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
+          ]
+        }
+      ]
+    },
+    {
       "id": "glucksmann-inst-dissolution-assemblee",
       "candidate_id": "glucksmann",
       "candidate": "Raphaël Glucksmann",
@@ -41291,6 +41328,43 @@
       ]
     },
     {
+      "id": "glucksmann-inst-referendum-proportionnelle",
+      "candidate_id": "glucksmann",
+      "candidate": "Raphaël Glucksmann",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "inst",
+      "theme": "Institutions et démocratie",
+      "subtheme_key": "inst-referendum",
+      "title": "Référendum sur la proportionnelle à défaut d'accord du Parlement",
+      "detail": "Raphaël Glucksmann indique que, si les parlementaires ne se mettent pas d'accord sur le passage à la proportionnelle, « il y aura de toute façon un référendum », par la voie de l'article 11 de la Constitution, immédiatement après l'élection et avant toute élection législative ; il situe l'aboutissement de la réforme à « la fin de l'été ». Entretien au Grand Continent publié le 18 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-18",
+      "last_changed": "2026-12-18",
+      "source_ids": [
+        "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
+      ],
+      "sources": [
+        {
+          "id": "legrandcontinent-2026-12-18-glucksmann-presider-la-france",
+          "title": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+          "publisher": "Le Grand Continent",
+          "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+          "kind": "entretien",
+          "date": "2026-12-18"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "type": "ajout",
+          "sourceIds": [
+            "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
+          ]
+        }
+      ]
+    },
+    {
       "id": "glucksmann-inst-proportionnelle-legislatives",
       "candidate_id": "glucksmann",
       "candidate": "Raphaël Glucksmann",
@@ -41298,14 +41372,15 @@
       "theme_key": "inst",
       "theme": "Institutions et démocratie",
       "subtheme_key": "inst-scrutin",
-      "title": "Scrutin proportionnel aux élections législatives",
-      "detail": "Raphaël Glucksmann propose d'établir la proportionnelle aux élections législatives, avant de dissoudre l'Assemblée nationale s'il est élu. Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat ; le programme doit être présenté en début d'année 2027.",
+      "title": "Scrutin proportionnel régional aux élections législatives",
+      "detail": "Raphaël Glucksmann propose d'établir la proportionnelle aux élections législatives, avant de dissoudre l'Assemblée nationale s'il est élu. Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat. Dans un entretien au Grand Continent publié le 18 décembre 2026, il précise vouloir « aller vers un scrutin régional », avec des « circonscriptions infrarégionales à définir, pour garantir la représentation des territoires ». Le programme doit être présenté en début d'année 2027.",
       "kind": "declaration",
       "status": "active",
       "first_seen": "2026-12-06",
-      "last_changed": "2026-12-06",
+      "last_changed": "2026-12-22",
       "source_ids": [
-        "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+        "publicsenat-2026-12-06-glucksmann-premier-grand-meeting",
+        "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
       ],
       "sources": [
         {
@@ -41315,6 +41390,14 @@
           "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
           "kind": "presse",
           "date": "2026-12-06"
+        },
+        {
+          "id": "legrandcontinent-2026-12-18-glucksmann-presider-la-france",
+          "title": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+          "publisher": "Le Grand Continent",
+          "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+          "kind": "entretien",
+          "date": "2026-12-18"
         }
       ],
       "history": [
@@ -41323,6 +41406,16 @@
           "type": "ajout",
           "sourceIds": [
             "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "type": "modification",
+          "before": "Scrutin proportionnel aux élections législatives — Raphaël Glucksmann propose d'établir la proportionnelle aux élections législatives, avant de dissoudre l'Assemblée nationale s'il est élu. Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat ; le programme doit être présenté en début d'année 2027.",
+          "after": "Scrutin proportionnel régional aux élections législatives — Raphaël Glucksmann propose d'établir la proportionnelle aux élections législatives, avant de dissoudre l'Assemblée nationale s'il est élu. Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat. Dans un entretien au Grand Continent publié le 18 décembre 2026, il précise vouloir « aller vers un scrutin régional », avec des « circonscriptions infrarégionales à définir, pour garantir la représentation des territoires ». Le programme doit être présenté en début d'année 2027.",
+          "note": "Mode de scrutin précisé : scrutin proportionnel à l'échelle régionale, avec des circonscriptions infrarégionales à définir.",
+          "sourceIds": [
+            "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
           ]
         }
       ]
@@ -41342,7 +41435,8 @@
       "first_seen": "2026-12-06",
       "last_changed": "2026-12-06",
       "source_ids": [
-        "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+        "publicsenat-2026-12-06-glucksmann-premier-grand-meeting",
+        "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
       ],
       "sources": [
         {
@@ -41352,6 +41446,14 @@
           "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
           "kind": "presse",
           "date": "2026-12-06"
+        },
+        {
+          "id": "legrandcontinent-2026-12-18-glucksmann-presider-la-france",
+          "title": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+          "publisher": "Le Grand Continent",
+          "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+          "kind": "entretien",
+          "date": "2026-12-18"
         }
       ],
       "history": [
@@ -41360,6 +41462,43 @@
           "type": "ajout",
           "sourceIds": [
             "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glucksmann-inst-vote-confiance-obligatoire",
+      "candidate_id": "glucksmann",
+      "candidate": "Raphaël Glucksmann",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "inst",
+      "theme": "Institutions et démocratie",
+      "subtheme_key": "inst-parlement",
+      "title": "Vote de confiance obligatoire pour tout nouveau gouvernement",
+      "detail": "Raphaël Glucksmann propose de rendre obligatoire le vote de confiance de l'Assemblée nationale pour tout nouveau gouvernement, aujourd'hui optionnel, dans un « paquet de réformes » accompagnant le passage à la proportionnelle. Entretien au Grand Continent publié le 18 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-18",
+      "last_changed": "2026-12-18",
+      "source_ids": [
+        "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
+      ],
+      "sources": [
+        {
+          "id": "legrandcontinent-2026-12-18-glucksmann-presider-la-france",
+          "title": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+          "publisher": "Le Grand Continent",
+          "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+          "kind": "entretien",
+          "date": "2026-12-18"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "type": "ajout",
+          "sourceIds": [
+            "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
           ]
         }
       ]

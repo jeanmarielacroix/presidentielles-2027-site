@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21",
-  "source_updated_at": "2026-12-21T05:39:35Z",
-  "source_commit": "88b28632ea4094327aed550445907d5a1689a3f9",
+  "updated_at": "2026-12-22",
+  "source_updated_at": "2026-12-22T06:13:36Z",
+  "source_commit": "52e2dde9bd5fe8ddee2f1ea94d9ccc95636f1f28",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — sondages publiés, hypothèses séparées",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -16734,6 +16734,260 @@
       ],
       "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
       "report_url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf"
+    },
+    {
+      "id": "toluna-harris-interactive-2026-12-17",
+      "institute": "Toluna Harris Interactive",
+      "sponsors": [
+        "M6",
+        "RTL",
+        "L'Express"
+      ],
+      "fieldwork_start": "2026-12-15",
+      "fieldwork_end": "2026-12-17",
+      "published_at": "2026-12-20",
+      "round": 1,
+      "hypothesis": "Hypothèse Gabriel Attal et Édouard Philippe",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 19
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 1
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 10
+        },
+        {
+          "candidate": "Gabriel Attal",
+          "value": 5
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 6
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 2
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 17
+        },
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 3
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 1
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 31
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 3
+        },
+        {
+          "candidate": "Teddy Riner",
+          "value": 1
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+      "report_url": null
+    },
+    {
+      "id": "toluna-harris-interactive-2026-12-17",
+      "institute": "Toluna Harris Interactive",
+      "sponsors": [
+        "M6",
+        "RTL",
+        "L'Express"
+      ],
+      "fieldwork_start": "2026-12-15",
+      "fieldwork_end": "2026-12-17",
+      "published_at": "2026-12-20",
+      "round": 1,
+      "hypothesis": "Hypothèse Édouard Philippe candidat unique du centre",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 19
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 2
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 10
+        },
+        {
+          "candidate": "Édouard Philippe",
+          "value": 8
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 2
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 18
+        },
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 3
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 1
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 31
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 4
+        },
+        {
+          "candidate": "Teddy Riner",
+          "value": 1
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+      "report_url": null
+    },
+    {
+      "id": "toluna-harris-interactive-2026-12-17",
+      "institute": "Toluna Harris Interactive",
+      "sponsors": [
+        "M6",
+        "RTL",
+        "L'Express"
+      ],
+      "fieldwork_start": "2026-12-15",
+      "fieldwork_end": "2026-12-17",
+      "published_at": "2026-12-20",
+      "round": 1,
+      "hypothesis": "Hypothèse Gabriel Attal candidat unique du centre",
+      "results": [
+        {
+          "candidate": "Nathalie Arthaud",
+          "value": 1
+        },
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 18
+        },
+        {
+          "candidate": "Fabien Roussel",
+          "value": 2
+        },
+        {
+          "candidate": "Raphaël Glucksmann",
+          "value": 11
+        },
+        {
+          "candidate": "Gabriel Attal",
+          "value": 6
+        },
+        {
+          "candidate": "Dominique de Villepin",
+          "value": 2
+        },
+        {
+          "candidate": "David Lisnard",
+          "value": 18
+        },
+        {
+          "candidate": "Bruno Retailleau",
+          "value": 4
+        },
+        {
+          "candidate": "Nicolas Dupont-Aignan",
+          "value": 1
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 32
+        },
+        {
+          "candidate": "Éric Zemmour",
+          "value": 4
+        },
+        {
+          "candidate": "Teddy Riner",
+          "value": 1
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+      "report_url": null
+    },
+    {
+      "id": "toluna-harris-interactive-2026-12-17-t2",
+      "institute": "Toluna Harris Interactive",
+      "sponsors": [
+        "M6",
+        "RTL",
+        "L'Express"
+      ],
+      "fieldwork_start": "2026-12-15",
+      "fieldwork_end": "2026-12-17",
+      "published_at": "2026-12-20",
+      "round": 2,
+      "hypothesis": "Hypothèse Marine Le Pen et Jean-Luc Mélenchon",
+      "results": [
+        {
+          "candidate": "Jean-Luc Mélenchon",
+          "value": 34
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 66
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+      "report_url": null
+    },
+    {
+      "id": "toluna-harris-interactive-2026-12-17-t2",
+      "institute": "Toluna Harris Interactive",
+      "sponsors": [
+        "M6",
+        "RTL",
+        "L'Express"
+      ],
+      "fieldwork_start": "2026-12-15",
+      "fieldwork_end": "2026-12-17",
+      "published_at": "2026-12-20",
+      "round": 2,
+      "hypothesis": "Hypothèse Marine Le Pen et David Lisnard",
+      "results": [
+        {
+          "candidate": "David Lisnard",
+          "value": 50
+        },
+        {
+          "candidate": "Marine Le Pen",
+          "value": 50
+        }
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+      "report_url": null
     }
   ]
 }
