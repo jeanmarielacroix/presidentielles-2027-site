@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22",
-  "source_updated_at": "2026-12-22T06:13:36Z",
-  "source_commit": "52e2dde9bd5fe8ddee2f1ea94d9ccc95636f1f28",
+  "updated_at": "2026-12-23",
+  "source_updated_at": "2026-12-23T05:38:52Z",
+  "source_commit": "dfd1129727c6b2ee362e5cd43e6708241a301361",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — mesures programmatiques mesure par mesure",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -38714,7 +38714,8 @@
       "first_seen": "2026-01-22",
       "last_changed": "2026-01-22",
       "source_ids": [
-        "melenchon2027-2026-01-22-laec-frc-s4-une-republique-permettant"
+        "melenchon2027-2026-01-22-laec-frc-s4-une-republique-permettant",
+        "legrandcontinent-2026-12-21-melenchon-presider-la-france"
       ],
       "sources": [
         {
@@ -38724,6 +38725,14 @@
           "url": "https://web.archive.org/web/20260829200513/https://melenchon2027.fr/programme2025/livre/faire-la-revolution-citoyenne/s4/",
           "kind": "programme",
           "date": "2026-01-22"
+        },
+        {
+          "id": "legrandcontinent-2026-12-21-melenchon-presider-la-france",
+          "title": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+          "publisher": "Le Grand Continent",
+          "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+          "kind": "entretien",
+          "date": "2026-12-21"
         }
       ],
       "history": [
@@ -38899,7 +38908,8 @@
       "first_seen": "2026-03-23",
       "last_changed": "2026-03-23",
       "source_ids": [
-        "melenchon2027-2026-03-23-laec-ch1-s1-reunir-une-assemblee"
+        "melenchon2027-2026-03-23-laec-ch1-s1-reunir-une-assemblee",
+        "legrandcontinent-2026-12-21-melenchon-presider-la-france"
       ],
       "sources": [
         {
@@ -38909,6 +38919,14 @@
           "url": "https://web.archive.org/web/20260829200304/https://melenchon2027.fr/programme2025/livre/chapitre1/s1/",
           "kind": "programme",
           "date": "2026-03-23"
+        },
+        {
+          "id": "legrandcontinent-2026-12-21-melenchon-presider-la-france",
+          "title": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+          "publisher": "Le Grand Continent",
+          "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+          "kind": "entretien",
+          "date": "2026-12-21"
         }
       ],
       "history": [
