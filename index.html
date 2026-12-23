@@ -597,18 +597,36 @@ function drawPoll(){
  ordered.filter(s=>chosen.has(s.candidate)).forEach((s,index)=>{
   const color=candidateColor(s.candidate),pts=s.points.filter(p=>p.value!==null&&p.value!==undefined&&p.date>=graphStart).sort((a,b)=>a.date.localeCompare(b.date));
   if(!pts.length)return;
-  // Filtre de Kalman scalaire : marche aléatoire, bruit de mesure indicatif (sigma 1,5 pt).
-  let state=Number(pts[0].value),variance=Math.pow(Number(pts[0].margin||3)/1.96,2),filtered=[{date:pts[0].date,value:state,variance}];
-  for(let i=1;i<pts.length;i++){const days=Math.max(1,(parse(pts[i].date)-parse(pts[i-1].date))/86400000),predVar=variance+0.012*days,R=Math.pow(Number(pts[i].margin||3)/1.96,2),K=predVar/(predVar+R);state=state+K*(Number(pts[i].value)-state);variance=(1-K)*predVar;filtered.push({date:pts[i].date,value:state,variance});}
-  // La projection repart de la dernière mesure brute réellement observée,
-  // jamais de l'estimation lissée ni d'une ancienne valeur projetée.
+  // Random-walk Kalman filter. Estimate daily process variance from this
+  // candidate's observed increments after subtracting both polls' sampling
+  // variances; use the median to limit the influence of outliers.
+  const measurementVariance=p=>Math.pow(Math.max(0.1,Number(p.margin)||3)/1.96,2);
+  const processVarianceRates=[];
+  for(let i=1;i<pts.length;i++){
+   const days=Math.max(1,(parse(pts[i].date)-parse(pts[i-1].date))/86400000);
+   const delta=Number(pts[i].value)-Number(pts[i-1].value);
+   processVarianceRates.push(Math.max(0,(delta*delta-measurementVariance(pts[i-1])-measurementVariance(pts[i]))/days));
+  }
+  processVarianceRates.sort((a,b)=>a-b);
+  const middle=Math.floor(processVarianceRates.length/2);
+  const processVariancePerDay=processVarianceRates.length
+   ? (processVarianceRates.length%2 ? processVarianceRates[middle] : (processVarianceRates[middle-1]+processVarianceRates[middle])/2)
+   : 0;
+  let state=Number(pts[0].value),variance=measurementVariance(pts[0]),filtered=[{date:pts[0].date,value:state,variance}];
+  for(let i=1;i<pts.length;i++){
+   const days=Math.max(1,(parse(pts[i].date)-parse(pts[i-1].date))/86400000);
+   const predVar=variance+processVariancePerDay*days,R=measurementVariance(pts[i]);
+   const K=predVar/(predVar+R);
+   state=state+K*(Number(pts[i].value)-state);
+   variance=(1-K)*predVar;
+   filtered.push({date:pts[i].date,value:state,variance});
+  }
+  // No future polling observations are available: show the last observed
+  // level only, and do not draw a synthetic electoral forecast.
   const lastObserved=pts[pts.length-1];
   const observedState=Number(lastObserved.value);
-  const observedVariance=Math.pow(Number(lastObserved.margin||3)/1.96,2);
-  const futureDates=[]; // L’ancienne série historique ne reçoit pas les nouveaux scores : hypothèses et vagues non comparables.
-  let prev=parse(lastObserved.date),v=observedVariance;
-  const forecast=[{date:lastObserved.date,value:observedState,variance:v}];
-  futureDates.forEach(d=>{const days=Math.max(1,(parse(d)-prev)/86400000);v+=0.012*days;activeEvents.filter(e=>parse(e.date)>prev&&parse(e.date)<=parse(d)).forEach(e=>{v+=e.q;});forecast.push({date:d,value:observedState,variance:v});prev=parse(d);});
+  const observedVariance=measurementVariance(lastObserved);
+  const forecast=[{date:lastObserved.date,value:observedState,variance:observedVariance}];
   const bandUpper=forecast.map(p=>x(p.date)+','+y(p.value+1.96*Math.sqrt(p.variance))).join(' '),bandLower=[...forecast].reverse().map(p=>x(p.date)+','+y(p.value-1.96*Math.sqrt(p.variance))).join(' ');
   out+='<polygon points="'+bandUpper+' '+bandLower+'" fill="'+color+'" opacity=".09"><title>Intervalle indicatif à 95 % — '+esc(s.candidate)+'</title></polygon>';
   if(pts.length>1)out+='<polyline points="'+pts.map(p=>x(p.date)+','+y(p.value)).join(' ')+'" fill="none" stroke="'+color+'" stroke-width="0.9" opacity=".55" stroke-linecap="round" stroke-linejoin="round"><title>Intentions Ipsos BVA observées reliées — '+esc(s.candidate)+'</title></polyline>';
@@ -616,7 +634,7 @@ function drawPoll(){
   out+='<polyline points="'+forecast.map(p=>x(p.date)+','+y(p.value)).join(' ')+'" fill="none" stroke="'+color+'" stroke-width="1.3" stroke-linecap="round"/>';
   forecast.slice(1).forEach(p=>{out+='<circle cx="'+x(p.date)+'" cy="'+y(p.value)+'" r="4.2" fill="#0b1220" stroke="'+color+'" stroke-width="2"><title>'+esc(s.candidate)+' · '+fmt(p.date)+' : '+p.value.toFixed(1)+' % (point projeté par extrapolation de Kalman, non observé)</title></circle>';});
   pts.forEach(p=>{out+='<circle cx="'+x(p.date)+'" cy="'+y(p.value)+'" r="5" fill="'+color+'" stroke="#0b1220" stroke-width="2"><title>'+esc(s.candidate)+' · '+fmt(p.date)+' : '+p.value+' % · marge ±'+Number(p.margin||0).toFixed(1)+' pt · base '+Number(p.sample_size||0).toLocaleString("fr-FR")+' · '+esc(p.scenario||"Scénario non précisé")+' · '+esc(p.source_label||"Source Ipsos BVA") +'</title></circle>';});
-  filtered.forEach(p=>{const lo=p.value-1.96*Math.sqrt(p.variance),hi=p.value+1.96*Math.sqrt(p.variance);out+='<circle cx="'+x(p.date)+'" cy="'+y(p.value)+'" r="2.8" fill="#fff" stroke="'+color+'" stroke-width="1.5"><title>Estimation filtrée Kalman · '+esc(s.candidate)+' · '+fmt(p.date)+' : '+p.value.toFixed(2)+' % · intervalle indicatif à 95 % : ['+lo.toFixed(2)+' ; '+hi.toFixed(2)+'] % · variance du modèle : '+p.variance.toFixed(4)+'</title></circle>';});
+  filtered.forEach(p=>{const lo=p.value-1.96*Math.sqrt(p.variance),hi=p.value+1.96*Math.sqrt(p.variance);out+='<circle cx="'+x(p.date)+'" cy="'+y(p.value)+'" r="2.8" fill="#fff" stroke="'+color+'" stroke-width="1.5"><title>Estimation filtrée Kalman · '+esc(s.candidate)+' · '+fmt(p.date)+' : '+p.value.toFixed(2)+' % · intervalle indicatif à 95 % : ['+lo.toFixed(2)+' ; '+hi.toFixed(2)+'] % · variance estimée du filtre : '+p.variance.toFixed(4)+'</title></circle>';});
  });
  // Historique d'archives par scénario : un marqueur par mesure, sans lissage ni liaison entre hypothèses.
  const archiveGroups=new Map();
