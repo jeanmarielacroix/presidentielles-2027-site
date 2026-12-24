@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-24T15:45:39.071384+00:00",
+  "status": "withheld",
+  "published_results": 0,
+  "policy": "Aucun score d'intention de vote n'est publié sans licence ouverte explicitement applicable aux résultats ou autorisation écrite conservée.",
+  "removed_files": [
+    "polls-elabe.json",
+    "polls-ifop.json",
+    "polls-ipsos.json",
+    "polls-odoxa.json",
+    "polls-presitrack.json",
+    "polls-yougov.json",
+    "presitracker-data.json",
+    "sondages-archives.json",
+    "sondages-presitracker.json"
+  ]
+}
