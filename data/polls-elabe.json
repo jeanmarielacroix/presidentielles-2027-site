@@ -1,0 +1,323 @@
+{
+  "updated_at": "2026-12-14",
+  "source_id": "elabe-presidentielle-2026-12-12",
+  "source_name": "Elabe pour BFMTV et La Tribune Dimanche — présidentielle 2027, cinq hypothèses de premier tour",
+  "source_url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+  "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+  "published_at": "2026-12-12",
+  "fieldwork_start": "2026-12-10",
+  "fieldwork_end": "2026-12-11",
+  "total_sample": 1506,
+  "sample_size": 1420,
+  "methodology": "Enquête Elabe pour BFMTV et La Tribune Dimanche. Terrain 10–11 décembre 2026, 1 506 adultes dont 1 420 inscrits. Les cinq hypothèses de premier tour sont conservées indépendamment. Effectifs utiles exprimés : scénario 1 1 109 ; scénario 3 1 082 ; scénario 4 1 078 ; scénario 5 1 057 ; scénario 2 non renseigné et laissé null. Marges à 95 % annoncées entre ±1,1 et ±3,4 points selon score et effectif utile.",
+  "margin": "Notice Commission des sondages n°10430 : ±1,1 à ±3,4 points selon le score/effectif utile ; aucune marge individuelle extrapolée.",
+  "attribution": "Sondage ELABE pour BFMTV / La Tribune Dimanche",
+  "scenarios": [
+    {
+      "id": "elabe-2026-12-s1",
+      "type": "1er tour",
+      "label": "Scénario 1 — offre large (15 candidats)",
+      "expressed_base": 1109,
+      "results": [
+        [
+          "Marine Le Pen",
+          30
+        ],
+        [
+          "Jean-Luc Mélenchon",
+          17
+        ],
+        [
+          "David Lisnard",
+          14.5
+        ],
+        [
+          "Raphaël Glucksmann",
+          11.5
+        ],
+        [
+          "Édouard Philippe",
+          6.5
+        ],
+        [
+          "Gabriel Attal",
+          3
+        ],
+        [
+          "Nicolas Dupont-Aignan",
+          3
+        ],
+        [
+          "Éric Zemmour",
+          3
+        ],
+        [
+          "Bruno Retailleau",
+          2.5
+        ],
+        [
+          "Dominique de Villepin",
+          2
+        ],
+        [
+          "Fabien Roussel",
+          1.5
+        ],
+        [
+          "Marine Tondelier",
+          1.5
+        ],
+        [
+          "Natacha Polony",
+          1.5
+        ],
+        [
+          "Teddy Riner",
+          1.5
+        ],
+        [
+          "Nathalie Arthaud",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "elabe-2026-12-s2",
+      "type": "1er tour",
+      "label": "Scénario 2 — Glucksmann, Philippe et Lisnard",
+      "expressed_base": null,
+      "results": [
+        [
+          "Marine Le Pen",
+          31
+        ],
+        [
+          "Jean-Luc Mélenchon",
+          18.5
+        ],
+        [
+          "David Lisnard",
+          18
+        ],
+        [
+          "Raphaël Glucksmann",
+          13
+        ],
+        [
+          "Édouard Philippe",
+          9.5
+        ],
+        [
+          "Éric Zemmour",
+          3.5
+        ],
+        [
+          "Nicolas Dupont-Aignan",
+          3
+        ],
+        [
+          "Fabien Roussel",
+          2
+        ],
+        [
+          "Nathalie Arthaud",
+          1.5
+        ]
+      ]
+    },
+    {
+      "id": "elabe-2026-12-s3",
+      "type": "1er tour",
+      "label": "Scénario 3 — Hollande, Philippe et Lisnard",
+      "expressed_base": 1082,
+      "results": [
+        [
+          "Marine Le Pen",
+          32
+        ],
+        [
+          "Jean-Luc Mélenchon",
+          20
+        ],
+        [
+          "David Lisnard",
+          19.5
+        ],
+        [
+          "Édouard Philippe",
+          10.5
+        ],
+        [
+          "François Hollande",
+          8
+        ],
+        [
+          "Éric Zemmour",
+          3
+        ],
+        [
+          "Nicolas Dupont-Aignan",
+          3
+        ],
+        [
+          "Fabien Roussel",
+          3
+        ],
+        [
+          "Nathalie Arthaud",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "elabe-2026-12-s4",
+      "type": "1er tour",
+      "label": "Scénario 4 — Glucksmann, Lisnard seul droite-centre",
+      "expressed_base": 1078,
+      "results": [
+        [
+          "Marine Le Pen",
+          33
+        ],
+        [
+          "David Lisnard",
+          21
+        ],
+        [
+          "Jean-Luc Mélenchon",
+          19
+        ],
+        [
+          "Raphaël Glucksmann",
+          17
+        ],
+        [
+          "Nicolas Dupont-Aignan",
+          3.5
+        ],
+        [
+          "Éric Zemmour",
+          3
+        ],
+        [
+          "Fabien Roussel",
+          2.5
+        ],
+        [
+          "Nathalie Arthaud",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "elabe-2026-12-s5",
+      "type": "1er tour",
+      "label": "Scénario 5 — Glucksmann, Philippe seul droite-centre",
+      "expressed_base": 1057,
+      "results": [
+        [
+          "Marine Le Pen",
+          38.5
+        ],
+        [
+          "Jean-Luc Mélenchon",
+          19
+        ],
+        [
+          "Raphaël Glucksmann",
+          15.5
+        ],
+        [
+          "Édouard Philippe",
+          15.5
+        ],
+        [
+          "Éric Zemmour",
+          4
+        ],
+        [
+          "Nicolas Dupont-Aignan",
+          3.5
+        ],
+        [
+          "Fabien Roussel",
+          3
+        ],
+        [
+          "Nathalie Arthaud",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "elabe-2026-12-t2-melenchon-lepen",
+      "label": "2nd tour — Jean-Luc Mélenchon face à Marine Le Pen",
+      "results": [
+        [
+          "Jean-Luc Mélenchon",
+          32.5
+        ],
+        [
+          "Marine Le Pen",
+          67.5
+        ]
+      ],
+      "type": "2nd tour",
+      "expressed_base": null
+    },
+    {
+      "id": "elabe-2026-12-t2-glucksmann-lepen",
+      "label": "2nd tour — Raphaël Glucksmann face à Marine Le Pen",
+      "results": [
+        [
+          "Raphaël Glucksmann",
+          44
+        ],
+        [
+          "Marine Le Pen",
+          56
+        ]
+      ],
+      "type": "2nd tour",
+      "expressed_base": null
+    },
+    {
+      "id": "elabe-2026-12-t2-philippe-lepen",
+      "label": "2nd tour — Édouard Philippe face à Marine Le Pen",
+      "results": [
+        [
+          "Édouard Philippe",
+          44
+        ],
+        [
+          "Marine Le Pen",
+          56
+        ]
+      ],
+      "type": "2nd tour",
+      "expressed_base": null
+    },
+    {
+      "id": "elabe-2026-12-t2-lisnard-lepen",
+      "label": "2nd tour — David Lisnard face à Marine Le Pen",
+      "results": [
+        [
+          "David Lisnard",
+          50.5
+        ],
+        [
+          "Marine Le Pen",
+          49.5
+        ]
+      ],
+      "type": "2nd tour",
+      "expressed_base": null
+    }
+  ],
+  "publication_url": "https://elabe.fr/presidentielle-2027-decembre/",
+  "license": "Aucune licence ouverte identifiée ; reprise limitée selon les conditions explicites du rapport primaire.",
+  "rights_status": "conditional_reuse",
+  "rights_checked_at": "2026-12-24",
+  "publication_conditions": "Toute publication totale ou partielle doit utiliser la mention complète « Sondage ELABE pour BFMTV / La Tribune Dimanche » et faire figurer la méthodologie et les marges d’erreur (±1,1 à ±3,4 points selon le score et la base utile).",
+  "default_scenario": "elabe-2026-12-s1"
+}

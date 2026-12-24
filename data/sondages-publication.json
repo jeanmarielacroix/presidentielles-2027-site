@@ -1,17 +1,59 @@
 {
-  "generated_at": "2026-12-24T15:57:18.180141+00:00",
-  "status": "withheld",
-  "published_results": 0,
-  "policy": "Aucun score d'intention de vote n'est publié sans licence ouverte explicitement applicable aux résultats ou autorisation écrite conservée.",
+  "generated_at": "2026-12-24T16:38:05.566157+00:00",
+  "status": "limited",
+  "rights_status": "conditions_de_reprise",
+  "published_results": 57,
+  "published_scenarios": 9,
+  "policy": "Affichage limité de l'enquête Elabe du 12 décembre 2026 selon les conditions explicites de son rapport primaire : attribution complète, méthodologie et marges d'erreur. Les enquêtes plus récentes exigeant une autorisation préalable restent sans chiffres.",
+  "latest_displayed_survey": {
+    "source_id": "elabe-presidentielle-2026-12-12",
+    "institute": "Elabe",
+    "commissioner": "BFMTV / La Tribune Dimanche",
+    "publication_date": "2026-12-12",
+    "fieldwork_start": "2026-12-10",
+    "fieldwork_end": "2026-12-11",
+    "source_url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+    "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+    "required_attribution": "Sondage ELABE pour BFMTV / La Tribune Dimanche",
+    "required_methodology": "Enquête Elabe pour BFMTV et La Tribune Dimanche. Terrain 10–11 décembre 2026, 1 506 adultes dont 1 420 inscrits. Les cinq hypothèses de premier tour sont conservées indépendamment. Effectifs utiles exprimés : scénario 1 1 109 ; scénario 3 1 082 ; scénario 4 1 078 ; scénario 5 1 057 ; scénario 2 non renseigné et laissé null. Marges à 95 % annoncées entre ±1,1 et ±3,4 points selon score et effectif utile.",
+    "required_margin": "Notice Commission des sondages n°10430 : ±1,1 à ±3,4 points selon le score/effectif utile ; aucune marge individuelle extrapolée.",
+    "reuse_status": "Reprise limitée selon les conditions du rapport primaire ; aucune licence ouverte indépendante identifiée."
+  },
+  "newer_unpublished_surveys": [
+    {
+      "institute": "Toluna Harris Interactive",
+      "commissioner": "M6, RTL et L'Express",
+      "publication_date": "2026-12-20",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+      "rights_status": "authorization_required",
+      "reason": "La notice reproduit une clause interdisant la reproduction, le stockage automatisé et la mise à disposition électronique sans consentement écrit de Toluna."
+    },
+    {
+      "institute": "YouGov",
+      "commissioner": "Le HuffPost",
+      "publication_date": "2026-12-17",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "rights_status": "authorization_required",
+      "reason": "Les conditions de la source exigent une autorisation écrite préalable pour la reproduction ou la diffusion des résultats."
+    },
+    {
+      "institute": "Ifop-Fiducial",
+      "commissioner": "LCI, Le Figaro et Sud Radio",
+      "publication_date": "2026-12-16",
+      "source_url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "rights_status": "authorization_required",
+      "reason": "Le rapport indique qu'aucune publication totale ou partielle ne peut être faite sans l'accord exprès de l'Ifop."
+    }
+  ],
+  "display_notice": "Les chiffres affichés proviennent du sondage ELABE pour BFMTV / La Tribune Dimanche. La reprise respecte la mention complète, la méthodologie et les marges d'erreur exigées par le rapport. Les droits de réutilisation ne sont pas couverts par une licence ouverte indépendante. Les enquêtes plus récentes soumises à autorisation préalable sont référencées sans reproduction de leurs chiffres.",
   "removed_files": [
-    "polls-elabe.json",
     "polls-ifop.json",
     "polls-ipsos.json",
     "polls-odoxa.json",
     "polls-presitrack.json",
     "polls-yougov.json",
     "presitracker-data.json",
-    "sondages-archives.json",
     "sondages-presitracker.json"
   ]
 }
