@@ -1046,7 +1046,7 @@
       "hypothesis": "Cinq scénarios de premier tour et quatre duels de second tour, conservés séparément.",
       "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
       "report_url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
-      "methodology": "Enquête internet par quotas, 1 506 personnes dont 1 420 inscrits ; terrain 10–11 décembre 2026. Pour l'intention de vote, inscrits déclarant une intention de vote 8–10/10.",
+      "methodology": "Échantillon de 1 506 personnes représentatif de la population résidente de France hexagonale âgée de 18 ans et plus, dont 1 420 inscrits. Interrogation par internet les 10 et 11 décembre 2026 ; quotas selon sexe, âge, catégorie socioprofessionnelle, région et catégorie d’agglomération. Pour les intentions de vote, seuls les inscrits ayant l’intention d’aller voter (probabilité de vote de 8 à 10) sont pris en compte.",
       "margin": "Marge d'erreur globale 95 % de ±1,1 à ±3,4 points selon score et base utile.",
       "scope": "Résultats nationaux publiés : cinq hypothèses de premier tour et quatre duels de second tour.",
       "limitations": "Ne jamais fusionner les hypothèses. Les bases exprimées propres aux scénarios de premier tour sont conservées ; les bases exprimées des duels ne sont pas renseignées ici et restent null.",
@@ -1057,5 +1057,5 @@
     }
   ],
   "refresh_note": "Actualisation ciblée 14/12/2026 : intégration complète du bloc Odoxa 08/12 depuis polls-odoxa.json et sélection explicite de configurations du sondage Elabe 12/12 (scénarios 1,4,5 et duel Lisnard/Le Pen), sans agréger les scénarios.",
-  "retrieved_at": "2026-12-24T16:38:04.911956+00:00"
+  "retrieved_at": "2026-12-24T16:41:02.782750+00:00"
 }

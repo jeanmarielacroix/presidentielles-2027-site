@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:38:05.566157+00:00",
+  "generated_at": "2026-12-24T16:41:03.406077+00:00",
   "status": "limited",
   "rights_status": "conditions_de_reprise",
   "published_results": 57,
@@ -15,7 +15,7 @@
     "source_url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
     "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
     "required_attribution": "Sondage ELABE pour BFMTV / La Tribune Dimanche",
-    "required_methodology": "Enquête Elabe pour BFMTV et La Tribune Dimanche. Terrain 10–11 décembre 2026, 1 506 adultes dont 1 420 inscrits. Les cinq hypothèses de premier tour sont conservées indépendamment. Effectifs utiles exprimés : scénario 1 1 109 ; scénario 3 1 082 ; scénario 4 1 078 ; scénario 5 1 057 ; scénario 2 non renseigné et laissé null. Marges à 95 % annoncées entre ±1,1 et ±3,4 points selon score et effectif utile.",
+    "required_methodology": "Échantillon de 1 506 personnes représentatif de la population résidente de France hexagonale âgée de 18 ans et plus, dont 1 420 inscrits. Interrogation par internet les 10 et 11 décembre 2026 ; quotas selon sexe, âge, catégorie socioprofessionnelle, région et catégorie d’agglomération. Pour les intentions de vote, seuls les inscrits ayant l’intention d’aller voter (probabilité de vote de 8 à 10) sont pris en compte.",
     "required_margin": "Notice Commission des sondages n°10430 : ±1,1 à ±3,4 points selon le score/effectif utile ; aucune marge individuelle extrapolée.",
     "reuse_status": "Reprise limitée selon les conditions du rapport primaire ; aucune licence ouverte indépendante identifiée."
   },
@@ -46,7 +46,7 @@
       "reason": "Le rapport indique qu'aucune publication totale ou partielle ne peut être faite sans l'accord exprès de l'Ifop."
     }
   ],
-  "display_notice": "Les chiffres affichés proviennent du sondage ELABE pour BFMTV / La Tribune Dimanche. La reprise respecte la mention complète, la méthodologie et les marges d'erreur exigées par le rapport. Les droits de réutilisation ne sont pas couverts par une licence ouverte indépendante. Les enquêtes plus récentes soumises à autorisation préalable sont référencées sans reproduction de leurs chiffres.",
+  "display_notice": "Sondage ELABE pour BFMTV / La Tribune Dimanche. Échantillon de 1 506 personnes représentatif de la population résidente de France hexagonale âgée de 18 ans et plus, dont 1 420 inscrits. Interrogation par internet les 10 et 11 décembre 2026 ; quotas selon sexe, âge, catégorie socioprofessionnelle, région et catégorie d’agglomération. Pour les intentions de vote, seuls les inscrits ayant l’intention d’aller voter (probabilité de vote de 8 à 10) sont pris en compte. Marge d’erreur à 95 % comprise entre ±1,1 et ±3,4 points selon le score et la base utile. Aucune licence ouverte indépendante identifiée ; les enquêtes plus récentes soumises à autorisation préalable sont référencées sans reproduction de leurs chiffres.",
   "removed_files": [
     "polls-ifop.json",
     "polls-ipsos.json",

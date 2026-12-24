@@ -9,7 +9,7 @@
   "fieldwork_end": "2026-12-11",
   "total_sample": 1506,
   "sample_size": 1420,
-  "methodology": "Enquête Elabe pour BFMTV et La Tribune Dimanche. Terrain 10–11 décembre 2026, 1 506 adultes dont 1 420 inscrits. Les cinq hypothèses de premier tour sont conservées indépendamment. Effectifs utiles exprimés : scénario 1 1 109 ; scénario 3 1 082 ; scénario 4 1 078 ; scénario 5 1 057 ; scénario 2 non renseigné et laissé null. Marges à 95 % annoncées entre ±1,1 et ±3,4 points selon score et effectif utile.",
+  "methodology": "Échantillon de 1 506 personnes représentatif de la population résidente de France hexagonale âgée de 18 ans et plus, dont 1 420 inscrits. Interrogation par internet les 10 et 11 décembre 2026 ; quotas selon sexe, âge, catégorie socioprofessionnelle, région et catégorie d’agglomération. Pour les intentions de vote, seuls les inscrits ayant l’intention d’aller voter (probabilité de vote de 8 à 10) sont pris en compte.",
   "margin": "Notice Commission des sondages n°10430 : ±1,1 à ±3,4 points selon le score/effectif utile ; aucune marge individuelle extrapolée.",
   "attribution": "Sondage ELABE pour BFMTV / La Tribune Dimanche",
   "scenarios": [
