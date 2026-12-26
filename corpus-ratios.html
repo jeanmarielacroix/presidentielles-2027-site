@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Consultation lisible du corpus des propositions de programmes de Ratio 2027.">
+<meta name="theme-color" content="#101827">
+<title>Corpus des propositions — Présidentielle 2027</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#142238;--panel2:#1b2d45;--line:#344b67;--text:#edf3fb;--muted:#a9b8ca;--accent:#69d5d0;--gold:#e8c77a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#1d3550 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.6 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:var(--accent)}header{border-bottom:1px solid var(--line);padding:22px max(20px,calc((100vw - 1180px)/2));display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-weight:850;letter-spacing:.02em}.brand span{color:var(--accent)}nav a{text-decoration:none;font-size:13px;color:var(--muted)}
+main{max-width:1180px;margin:auto;padding:30px 20px 70px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:var(--accent);font-weight:850}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.08;letter-spacing:-.04em;margin:10px 0 12px}.intro{max-width:820px;color:var(--muted);font-size:16px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.pill{border:1px solid var(--line);border-radius:999px;padding:6px 11px;color:var(--muted);font-size:12px}
+.filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:16px;border:1px solid var(--line);border-radius:14px;background:#142238;margin:24px 0}
+label{display:grid;gap:5px;color:var(--muted);font-size:12px;font-weight:700}input,select{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:11px 12px;color:var(--text);font:inherit}
+.summary{color:var(--muted);font-size:12px;margin:12px 0 16px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.measure{border:1px solid var(--line);border-radius:15px;padding:18px;background:linear-gradient(145deg,#172b43,#101b2c);min-width:0}
+.meta{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}.tag{border:1px solid #69d5d066;background:#69d5d014;color:#9ce7df;border-radius:999px;padding:4px 9px;font-size:11px;font-weight:750}
+.tag.secondary{border-color:var(--line);background:#ffffff08;color:var(--muted)}
+h2{font-size:18px;line-height:1.3;margin:0 0 10px}.field{padding:12px 13px;border-left:3px solid var(--accent);border-radius:0 9px 9px 0;background:#69d5d00d;margin:10px 0}
+.field h3{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);margin:0 0 5px}.field p{margin:0;white-space:pre-line}
+.field.effect{border-left-color:var(--gold);background:#e8c77a0c}.field.effect h3{color:var(--gold)}
+.source{font-size:11px;color:var(--muted);margin-top:13px;overflow-wrap:anywhere}.source a{margin-right:8px}
+.empty{padding:28px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center}
+footer{border-top:1px solid var(--line);padding:20px max(20px,calc((100vw - 1180px)/2));color:var(--muted);font-size:12px}
+@media(max-width:850px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:1fr}}
+@media(max-width:480px){.filters{grid-template-columns:1fr}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+</style>
+</head>
+<body>
+<header><div class="brand">PRÉSIDENTIELLE <span>2027</span></div><nav aria-label="Navigation principale"><a href="index.html#comparateur">← Retour à la carte 7</a></nav></header>
+<main>
+<section><div class="eyebrow">Corpus documentaire · Ratio 2027</div><h1>Les propositions, expliquées clairement</h1>
+<p class="intro">Consultez les mesures recensées dans le corpus Ratio 2027 sous forme de fiches. Chaque cartouche reprend les informations disponibles dans la source : candidat, thème, formulation de la proposition, effet annoncé et référence documentaire. Les champs absents ne sont pas complétés par supposition.</p>
+<div class="stats"><span class="pill" id="count">Chargement du corpus…</span><span class="pill">Source : Ratio 2027 · Licence Ouverte 2.0</span></div></section>
+<section class="filters" aria-label="Filtres du corpus">
+<label>Candidat<select id="candidate"><option value="">Tous les candidats</option></select></label>
+<label>Thème<select id="theme"><option value="">Tous les thèmes</option></select></label>
+<label>Année du programme<select id="year"><option value="">Toutes les années</option></select></label>
+<label>Recherche<input id="search" type="search" placeholder="Rechercher une proposition…"></label>
+</section>
+<p class="summary" id="summary" aria-live="polite"></p>
+<section class="cards" id="cards" aria-live="polite"><div class="empty">Chargement des propositions…</div></section>
+</main>
+<footer>Exercice de programmation indépendant et non officiel. Source du corpus : <a href="https://www.ratio2027.fr/donnees/programmes-2027.csv" target="_blank" rel="noopener">Ratio 2027 — export des programmes</a> · <a href="https://www.data.gouv.fr/datasets/programmes-de-lelection-presidentielle-francaise-2027" target="_blank" rel="noopener">Fiche du jeu de données</a>. La présence d’une proposition dans le corpus ne constitue ni une validation de faisabilité ni une estimation de son impact.</footer>
+<script>
+const $=id=>document.getElementById(id);
+const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const clean=value=>String(value??"").trim();
+const unique=values=>[...new Set(values.map(clean).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"fr"));
+let records=[];
+function render(){
+ const candidate=$("candidate").value,theme=$("theme").value,year=$("year").value,q=$("search").value.trim().toLocaleLowerCase("fr");
+ const filtered=records.filter(x=>(!candidate||x.candidate===candidate)&&(!theme||x.theme===theme)&&(!year||x.year===year)&&(!q||[x.candidate,x.theme,x.title,x.proposal,x.text,x.effect,x.party,x.reference].join(" ").toLocaleLowerCase("fr").includes(q)));
+ $("summary").textContent=filtered.length.toLocaleString("fr-FR")+" proposition(s) affichée(s) sur "+records.length.toLocaleString("fr-FR")+". Les formulations sont reprises du jeu de données ; elles ne sont pas des évaluations indépendantes.";
+ $("cards").innerHTML=filtered.length?filtered.slice(0,500).map((x,i)=>{
+  const heading=x.title||"Proposition sans intitulé distinct";
+  const proposal=x.text||x.proposal||"Le corpus ne fournit pas de formulation détaillée pour cette entrée.";
+  const effect=x.effect?'<div class="field effect"><h3>Effet annoncé par la source</h3><p>'+esc(x.effect)+'</p></div>':'<div class="field effect"><h3>Effet annoncé</h3><p>Aucun effet distinct n’est renseigné dans cette entrée du corpus.</p></div>';
+  const source=x.source&&/^https?:\/\//i.test(x.source)?'<a href="'+esc(x.source)+'" target="_blank" rel="noopener">Consulter la référence</a>':'';
+  const page=x.page?'<span>Repère : '+esc(x.page)+'</span>':'';
+  return '<article class="measure"><div class="meta"><span class="tag">'+esc(x.candidate)+'</span><span class="tag secondary">'+esc(x.theme)+'</span>'+(x.year?'<span class="tag secondary">'+esc(x.year)+'</span>':'')+'</div><h2>'+esc(heading)+'</h2><div class="field"><h3>Proposition recensée</h3><p>'+esc(proposal)+'</p></div>'+effect+'<div class="source">'+esc(x.party||"Parti non renseigné")+(page?' · '+page:'')+(x.date?' · Contrôle : '+esc(x.date):'')+'<br>'+source+'<a href="https://www.data.gouv.fr/datasets/programmes-de-lelection-presidentielle-francaise-2027" target="_blank" rel="noopener">Jeu de données et licence</a></div></article>';
+ }).join(""):'<div class="empty">Aucune proposition ne correspond à ces filtres.</div>';
+ if(filtered.length>500)$("summary").textContent+=" Seules les 500 premières fiches sont rendues ; affinez les filtres pour réduire la liste.";
+}
+async function load(){
+ try{
+  const response=await fetch("data/programmes-2027.json",{cache:"no-store"});
+  if(!response.ok)throw new Error("HTTP "+response.status);
+  const data=await response.json();
+  if(!Array.isArray(data)||!data.length)throw new Error("Le corpus est vide ou son format est inattendu.");
+  records=data.filter(x=>x&&x.candidate&&x.theme&&(x.proposal||x.text||x.effect)).map(x=>({...x,candidate:clean(x.candidate),theme:clean(x.theme),year:clean(x.year)}));
+  $("candidate").innerHTML='<option value="">Tous les candidats</option>'+unique(records.map(x=>x.candidate)).map(v=>'<option>'+esc(v)+'</option>').join("");
+  $("theme").innerHTML='<option value="">Tous les thèmes</option>'+unique(records.map(x=>x.theme)).map(v=>'<option>'+esc(v)+'</option>').join("");
+  $("year").innerHTML='<option value="">Toutes les années</option>'+unique(records.map(x=>x.year)).map(v=>'<option>'+esc(v)+'</option>').join("");
+  $("count").textContent=records.length.toLocaleString("fr-FR")+" propositions disponibles";
+  render();
+ }catch(error){$("count").textContent="Corpus indisponible";$("summary").textContent="Impossible de charger le corpus Ratio 2027 : "+error.message;$("cards").innerHTML='<div class="empty">Les fiches ne peuvent pas être affichées pour le moment. Aucune donnée fictive n’est présentée.</div>';}
+}
+["candidate","theme","year"].forEach(id=>$(id).addEventListener("change",render));$("search").addEventListener("input",render);load();
+</script>
+</body></html>
