@@ -3,83 +3,196 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Consultation lisible du corpus des propositions de programmes de Ratio 2027.">
+<meta name="description" content="Synthèses comparatives et analyse des conséquences des propositions recensées par Ratio 2027.">
 <meta name="theme-color" content="#101827">
-<title>Corpus des propositions — Présidentielle 2027</title>
+<title>Programmes 2027 — Synthèses et conséquences</title>
 <style>
-:root{color-scheme:dark;--bg:#0b1220;--panel:#142238;--panel2:#1b2d45;--line:#344b67;--text:#edf3fb;--muted:#a9b8ca;--accent:#69d5d0;--gold:#e8c77a}
+:root{color-scheme:dark;--bg:#0b1220;--panel:#142238;--panel2:#1b2d45;--line:#344b67;--text:#edf3fb;--muted:#a9b8ca;--accent:#69d5d0;--gold:#e8c77a;--blue:#8eb8ff;--red:#f29b9b}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#1d3550 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.6 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
-a{color:var(--accent)}header{border-bottom:1px solid var(--line);padding:22px max(20px,calc((100vw - 1180px)/2));display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+a{color:var(--accent)}header{border-bottom:1px solid var(--line);padding:20px max(20px,calc((100vw - 1200px)/2));display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
 .brand{font-weight:850;letter-spacing:.02em}.brand span{color:var(--accent)}nav a{text-decoration:none;font-size:13px;color:var(--muted)}
-main{max-width:1180px;margin:auto;padding:30px 20px 70px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:var(--accent);font-weight:850}
-h1{font-size:clamp(30px,5vw,48px);line-height:1.08;letter-spacing:-.04em;margin:10px 0 12px}.intro{max-width:820px;color:var(--muted);font-size:16px}
-.stats{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.pill{border:1px solid var(--line);border-radius:999px;padding:6px 11px;color:var(--muted);font-size:12px}
-.filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:16px;border:1px solid var(--line);border-radius:14px;background:#142238;margin:24px 0}
+main{max-width:1200px;margin:auto;padding:28px 20px 70px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:var(--accent);font-weight:850}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.08;letter-spacing:-.04em;margin:10px 0 12px}h2{font-size:22px;line-height:1.25;margin:0 0 12px}h3{font-size:15px;margin:0 0 8px}
+.intro{max-width:900px;color:var(--muted);font-size:16px}.section{margin:28px 0}.section-head{display:flex;justify-content:space-between;gap:15px;align-items:end;flex-wrap:wrap;margin-bottom:14px}
+.stats{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}.pill,.tag{border:1px solid var(--line);border-radius:999px;padding:5px 10px;color:var(--muted);font-size:12px}
+.panel{border:1px solid var(--line);border-radius:15px;padding:18px;background:linear-gradient(145deg,#172b43,#101b2c);min-width:0}
+.notice{border-left:3px solid var(--gold);padding:12px 14px;background:#e8c77a0c;color:#e8dfc7;border-radius:0 9px 9px 0;font-size:13px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:13px}.span12{grid-column:span 12}.span6{grid-column:span 6}.span4{grid-column:span 4}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.metric{padding:14px;border:1px solid var(--line);border-radius:11px;background:#ffffff06}.metric strong{display:block;font-size:25px;line-height:1.2}.metric span{color:var(--muted);font-size:11px}
+.barlist{display:grid;gap:8px}.barrow{display:grid;grid-template-columns:minmax(125px,1fr) minmax(100px,2fr) 40px;gap:9px;align-items:center;font-size:12px}.bar{height:9px;border-radius:99px;background:#ffffff12;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:15px;border:1px solid var(--line);border-radius:14px;background:#142238;margin:16px 0}
 label{display:grid;gap:5px;color:var(--muted);font-size:12px;font-weight:700}input,select{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:11px 12px;color:var(--text);font:inherit}
-.summary{color:var(--muted);font-size:12px;margin:12px 0 16px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.measure{border:1px solid var(--line);border-radius:15px;padding:18px;background:linear-gradient(145deg,#172b43,#101b2c);min-width:0}
-.meta{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}.tag{border:1px solid #69d5d066;background:#69d5d014;color:#9ce7df;border-radius:999px;padding:4px 9px;font-size:11px;font-weight:750}
-.tag.secondary{border-color:var(--line);background:#ffffff08;color:var(--muted)}
-h2{font-size:18px;line-height:1.3;margin:0 0 10px}.field{padding:12px 13px;border-left:3px solid var(--accent);border-radius:0 9px 9px 0;background:#69d5d00d;margin:10px 0}
-.field h3{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);margin:0 0 5px}.field p{margin:0;white-space:pre-line}
-.field.effect{border-left-color:var(--gold);background:#e8c77a0c}.field.effect h3{color:var(--gold)}
-.source{font-size:11px;color:var(--muted);margin-top:13px;overflow-wrap:anywhere}.source a{margin-right:8px}
-.empty{padding:28px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center}
-footer{border-top:1px solid var(--line);padding:20px max(20px,calc((100vw - 1180px)/2));color:var(--muted);font-size:12px}
-@media(max-width:850px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:1fr}}
-@media(max-width:480px){.filters{grid-template-columns:1fr}}
+.theme-card{padding:15px;border:1px solid var(--line);border-radius:12px;background:#ffffff05}.theme-card p{color:var(--muted);font-size:13px;margin:8px 0}.theme-card .mini{font-size:11px;color:var(--accent)}
+.candidate-line{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid #ffffff12;font-size:12px}.candidate-line:last-child{border:0}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.measure{border:1px solid var(--line);border-radius:14px;padding:17px;background:linear-gradient(145deg,#172b43,#101b2c);min-width:0}
+.meta{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:10px}.tag.primary{border-color:#69d5d066;background:#69d5d014;color:#9ce7df}.tag.status{border-color:#e8c77a55;color:#f0d99c}
+.measure h3{font-size:16px;line-height:1.35}.field{padding:11px 12px;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;background:#69d5d00d;margin:9px 0}
+.field.gold{border-left-color:var(--gold);background:#e8c77a0c}.field.blue{border-left-color:var(--blue);background:#8eb8ff0c}.field h4{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);margin:0 0 5px}.field.gold h4{color:var(--gold)}.field.blue h4{color:var(--blue)}.field p{margin:0;font-size:13px;white-space:pre-line}
+.source{font-size:11px;color:var(--muted);margin-top:11px;overflow-wrap:anywhere}.source a{margin-right:8px}
+.empty{padding:25px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center}
+details{border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:#ffffff04}summary{cursor:pointer;font-weight:750;color:#dce8f5}
+footer{border-top:1px solid var(--line);padding:20px max(20px,calc((100vw - 1200px)/2));color:var(--muted);font-size:12px}
+@media(max-width:850px){.span6,.span4{grid-column:span 12}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:1fr}}
+@media(max-width:520px){.filters{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.barrow{grid-template-columns:110px 1fr 32px}}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
 <header><div class="brand">PRÉSIDENTIELLE <span>2027</span></div><nav aria-label="Navigation principale"><a href="index.html#comparateur">← Retour à la carte 7</a></nav></header>
 <main>
-<section><div class="eyebrow">Corpus documentaire · Ratio 2027</div><h1>Les propositions, expliquées clairement</h1>
-<p class="intro">Consultez les mesures recensées dans le corpus Ratio 2027 sous forme de fiches. Chaque cartouche distingue la formulation recensée et les précisions de statut disponibles. Une mesure issue d’un programme antérieur n’est pas présentée comme un engagement confirmé pour 2027. Les champs absents ne sont pas complétés par supposition.</p>
-<div class="stats"><span class="pill" id="count">Chargement du corpus…</span><span class="pill">Source : Ratio 2027 · Licence Ouverte 2.0</span></div></section>
-<section class="filters" aria-label="Filtres du corpus">
-<label>Candidat<select id="candidate"><option value="">Tous les candidats</option></select></label>
-<label>Thème<select id="theme"><option value="">Tous les thèmes</option></select></label>
-
-<label>Recherche<input id="search" type="search" placeholder="Rechercher une proposition…"></label>
+<section>
+<div class="eyebrow">Analyse comparative · Corpus documentaire Ratio 2027</div>
+<h1>Ce que proposent les candidats — et ce que cela pourrait changer</h1>
+<p class="intro">Une lecture structurée des propositions : synthèse générale, comparaison par thème, fiches par candidat et conséquences possibles par rapport à la situation actuelle. Le JSON brut reste une donnée technique ; cette page en présente une lecture accessible.</p>
+<div class="stats"><span class="pill" id="count">Chargement des données…</span><span class="pill" id="pollref">Référence de classement : chargement…</span><span class="pill">15 thèmes documentaires</span></div>
+<div class="notice"><strong>Précaution essentielle.</strong> Le corpus rassemble des propositions de statuts différents. Une mesure ancienne, une annonce orale ou une proposition publiée n’est pas automatiquement un engagement présidentiel 2027. Les conséquences présentées sont des analyses conditionnelles de premier niveau, pas des chiffrages budgétaires ni des prévisions certaines. Les coûts, effets distributifs et contraintes juridiques doivent être confirmés par des études et des sources datées.</div>
 </section>
-<p class="summary" id="summary" aria-live="polite"></p>
+<section class="section">
+<div class="section-head"><div><div class="eyebrow">01 · Vue d’ensemble</div><h2>Synthèse générale des cinq candidats de référence</h2></div></div>
+<div class="metrics" id="metrics"><div class="metric"><strong>—</strong><span>Propositions examinées</span></div></div>
+<div class="grid" style="margin-top:13px">
+<div class="panel span6"><h3>Les thèmes les plus présents</h3><div id="globalThemes" class="barlist"><div class="empty">Calcul en cours…</div></div></div>
+<div class="panel span6"><h3>Statut documentaire du corpus</h3><div id="statusSummary" class="barlist"><div class="empty">Calcul en cours…</div></div></div>
+</div>
+<p class="intro" id="globalText"></p><h3 style="margin-top:18px">Profil documentaire par candidat</h3><div id="candidateSynthesis" class="grid"><div class="empty span12">Préparation des profils…</div></div>
+</section>
+<section class="section">
+<div class="section-head"><div><div class="eyebrow">02 · Comparaison thématique</div><h2>Synthèse et conséquences par thème</h2></div></div>
+<p class="intro">Chaque thème résume les axes réellement présents dans les fiches des cinq candidats de référence. Les conséquences décrivent les principaux mécanismes à examiner : bénéficiaires, finances publiques, effets indirects et conditions de réussite.</p>
+<div id="themeSynthesis" class="grid"><div class="empty span12">Préparation des synthèses…</div></div>
+</section>
+<section class="section">
+<div class="section-head"><div><div class="eyebrow">03 · Fiches détaillées</div><h2>Propositions et analyse de leurs effets possibles</h2></div></div>
+<div class="filters" aria-label="Filtres des propositions">
+<label>Candidat<select id="candidate"><option value="">Les cinq candidats de référence</option></select></label>
+<label>Thème<select id="theme"><option value="">Tous les thèmes</option></select></label>
+<label>Recherche<input id="search" type="search" placeholder="Rechercher une proposition…"></label>
+</div>
+<p class="intro" id="summary" aria-live="polite"></p>
 <section class="cards" id="cards" aria-live="polite"><div class="empty">Chargement des propositions…</div></section>
+</section>
+<section class="section">
+<div class="eyebrow">04 · Sources et méthode</div>
+<h2>Comment lire les statuts et les conséquences</h2>
+<div class="grid">
+<div class="panel span6"><h3>Statut de la proposition</h3><p class="intro">Le statut est repris du champ documentaire Ratio 2027 : mesure publiée, mesure issue d’un programme antérieur, annonce hors programme ou intitulé de section. Il n’est pas réinterprété comme une promesse officielle. Quand le statut n’est pas renseigné, il est indiqué comme inconnu.</p></div>
+<div class="panel span6"><h3>Analyse des conséquences</h3><p class="intro">L’analyse distingue le changement annoncé, les publics susceptibles d’être concernés, les effets possibles sur les dépenses ou recettes, les risques d’exécution et les informations manquantes. Elle reste conditionnelle lorsque le corpus ne donne ni calendrier, ni financement, ni texte juridique, ni étude d’impact.</p></div>
+</div>
+<details style="margin-top:13px"><summary>Consulter les données brutes (JSON) — usage technique uniquement</summary><p class="intro">Le fichier JSON est le jeu de données structuré utilisé par cette page. Il n’est pas destiné à une lecture humaine. Pour consulter les propositions, utiliser les synthèses et les fiches ci-dessus.</p><p><a href="data/programmes-2027.json" target="_blank" rel="noopener">Ouvrir le JSON publié sur ce site</a> · <a href="https://www.ratio2027.fr/donnees/programmes-2027.json" target="_blank" rel="noopener">JSON brut de Ratio 2027</a> · <a href="https://www.data.gouv.fr/datasets/programmes-de-lelection-presidentielle-francaise-2027" target="_blank" rel="noopener">Fiche du jeu de données</a></p></details>
+<p class="source">Source documentaire : <a href="https://www.ratio2027.fr/" target="_blank" rel="noopener">Ratio 2027</a> · <a href="https://www.data.gouv.fr/datasets/programmes-de-lelection-presidentielle-francaise-2027" target="_blank" rel="noopener">Jeu de données et licence</a>. Les liens individuels ne sont affichés que lorsqu’ils sont effectivement présents dans les données.</p>
+</section>
 </main>
-<footer>Exercice de programmation indépendant et non officiel. Source du corpus : <a href="https://www.ratio2027.fr/donnees/programmes-2027.csv" target="_blank" rel="noopener">Ratio 2027 — export des programmes</a> · <a href="https://www.data.gouv.fr/datasets/programmes-de-lelection-presidentielle-francaise-2027" target="_blank" rel="noopener">Fiche du jeu de données</a>. La présence d’une proposition dans le corpus ne constitue ni une validation de faisabilité ni une estimation de son impact.</footer>
+<footer>Exercice de programmation indépendant et non officiel. La présence d’une proposition dans le corpus ne constitue ni une validation de faisabilité, ni une estimation de son impact, ni une confirmation de candidature. Données consultées à la génération de cette version ; vérifier les sources primaires avant toute conclusion.</footer>
 <script>
 const $=id=>document.getElementById(id);
 const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const clean=value=>String(value??"").trim();
 const unique=values=>[...new Set(values.map(clean).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"fr"));
-let records=[];
+const REF_NAMES=["Marine Le Pen","Jean-Luc Mélenchon / LFI","David Lisnard","Raphaël Glucksmann","Édouard Philippe"];
+const REF_LABELS={"Marine Le Pen":"Marine Le Pen","Jean-Luc Mélenchon / LFI":"Jean-Luc Mélenchon","David Lisnard":"David Lisnard","Raphaël Glucksmann":"Raphaël Glucksmann","Édouard Philippe":"Édouard Philippe"};
+const THEME_ANALYSIS=[
+["Pouvoir d’achat, salaires & prix","Les mesures peuvent agir sur le revenu disponible, les prix, les prestations ou le coût du travail.","Les ménages ciblés, salariés, familles et consommateurs peuvent en bénéficier selon les critères retenus.","Les baisses de taxes ou exonérations réduisent des recettes ; les aides et revalorisations augmentent les dépenses. Une baisse de prix dépend aussi de sa répercussion effective.","Risque d’effet d’aubaine, de ciblage imparfait ou de hausse de prix absorbant le gain. Il faut chiffrer le coût net, les bénéficiaires et la durée."],
+["Fiscalité, budget & dette publique","Les propositions modifient les prélèvements, les dépenses ou les règles de financement public.","Les contribuables, entreprises et bénéficiaires des services publics sont concernés différemment.","Une baisse d’impôt réduit les recettes sauf compensation ; une dépense nouvelle doit être financée par recettes, économies ou dette.","Le risque principal est un financement incomplet ou des économies surestimées. Vérifier rendement, calendrier, comportement des agents et trajectoire de dette."],
+["Écologie, climat & transition agricole","Les mesures peuvent modifier les normes, les investissements, les usages énergétiques et les pratiques agricoles.","Ménages, agriculteurs, entreprises, territoires exposés et filières de la transition peuvent être concernés.","La transition peut demander des investissements publics et privés, mais aussi réduire certains coûts futurs et créer des activités.","Les effets dépendent du rythme, des alternatives disponibles et de l’accompagnement. Risques : coûts de transition, inégalités territoriales et effets rebond."],
+["Santé, hôpital public & déserts médicaux","Les propositions touchent à l’offre de soins, aux personnels, à l’organisation et au financement du système de santé.","Patients, soignants, établissements et territoires sous-dotés sont les premiers concernés.","Des recrutements, revalorisations ou ouvertures de structures peuvent accroître les dépenses ; la prévention et la coordination peuvent éviter certains coûts à terme.","Le résultat dépend des personnels disponibles, des délais de formation, de l’organisation et de la répartition territoriale."],
+["Éducation nationale & école républicaine","Les mesures peuvent modifier les moyens scolaires, les programmes, les rythmes, le recrutement ou l’autorité éducative.","Élèves, familles, enseignants, personnels et collectivités sont concernés.","Les créations de postes, revalorisations et rénovations ont un coût récurrent ou d’investissement ; certaines réorganisations déplacent plutôt les coûts.","Les effets sur les apprentissages ne sont pas automatiques. Il faut préciser les moyens, le calendrier, les indicateurs et l’évaluation."],
+["Jeunesse, vie étudiante & insertion","Les propositions agissent sur les transferts, la formation, le logement, l’accès à l’emploi et l’autonomie.","Jeunes, étudiants, apprentis, familles et employeurs peuvent être concernés.","Les aides et garanties publiques coûtent au budget ; la formation et l’insertion peuvent produire des gains différés si elles améliorent durablement l’emploi.","Risques de non-recours, d’effets de seuil et d’aubaine. Vérifier ciblage, financement et articulation avec les dispositifs existants."],
+["Retraites, travail & durée de cotisation","Les mesures changent potentiellement l’âge de départ, la durée de cotisation, les droits ou les conditions de travail.","Actifs, retraités, employeurs et régimes sociaux sont directement concernés.","Les changements affectent les cotisations, les pensions, l’emploi des seniors et les transferts entre générations.","Les effets dépendent de la démographie, de l’emploi, des carrières et des règles transitoires. Une projection actuarielle est indispensable."],
+["Justice, peines, prisons & magistrature","Les propositions peuvent modifier les peines, les procédures, les moyens judiciaires ou les capacités pénitentiaires.","Victimes, justiciables, magistrats, personnels pénitentiaires et collectivités sont concernés.","Recrutements, tribunaux et places de prison demandent des crédits et des délais ; la prévention et les alternatives peuvent modifier les coûts à long terme.","Risques de saturation, d’atteinte aux garanties procédurales ou d’application inégale. Vérifier constitutionnalité et capacité opérationnelle."],
+["Défense nationale, armées & stratégie militaire","Les mesures touchent aux effectifs, équipements, stocks, alliances et capacités industrielles.","Forces armées, industriels, contribuables et partenaires internationaux sont concernés.","Les équipements et personnels créent des engagements pluriannuels ; les achats peuvent soutenir certaines filières mais mobilisent des ressources publiques.","Les résultats dépendent des délais industriels, de la disponibilité des personnels et des choix stratégiques. Chiffrer coûts complets et maintenance."],
+["Union européenne, souveraineté & traités","Les propositions peuvent déplacer les compétences entre niveau national et européen ou modifier les règles communes.","Citoyens, entreprises exportatrices, administrations et partenaires européens sont concernés.","Les effets passent par le commerce, les normes, les financements européens et les marges de décision nationales.","Le principal point de vigilance est la compatibilité avec les traités et le rapport de force de négociation. Distinguer décision nationale et accord européen."],
+["Sécurité intérieure, police & ordre public","Les mesures peuvent modifier les effectifs, les pouvoirs, les équipements, la prévention ou les sanctions.","Habitants, victimes, forces de sécurité et personnes contrôlées sont concernés.","Renforts et équipements augmentent les dépenses ; prévention et meilleure coordination peuvent réduire certains coûts sociaux.","L’efficacité dépend des effectifs, de la formation, du contrôle et de l’évaluation. Risques pour les libertés et contentieux juridiques."],
+["Énergie, relance nucléaire & électricité","Les propositions modifient le mix énergétique, les réseaux, la production, les prix ou la sécurité d’approvisionnement.","Ménages, industriels, producteurs et territoires accueillant les infrastructures sont concernés.","Les investissements sont lourds et de long terme ; tarifs et fiscalité peuvent transférer les coûts entre consommateurs et contribuables.","Les résultats dépendent des délais, du réseau, des matières premières, du financement et de la disponibilité des installations."],
+["Immigration, frontières & intégration","Les mesures peuvent agir sur les conditions d’entrée, de séjour, d’éloignement, d’intégration et d’accès aux droits.","Étrangers, employeurs, administrations, collectivités et secteurs en tension sont concernés.","Contrôles, procédures et éloignements mobilisent des moyens ; l’emploi et l’intégration influencent aussi recettes et besoins de services.","Risques de contentieux, de pénurie de main-d’œuvre et de difficultés diplomatiques. Vérifier droit constitutionnel, européen et international."],
+["Référendum d’Initiative Citoyenne (RIC) & démocratie directe","Les propositions changent les voies de décision et la participation directe aux choix publics.","Électeurs, Parlement, gouvernement et autorités de contrôle sont concernés.","L’impact budgétaire direct peut être limité, mais l’organisation des consultations et la mise en œuvre des décisions ont un coût.","Préciser seuils, sujets recevables, contrôle constitutionnel, quorum et articulation avec les institutions représentatives."],
+["Institutions de la Ve République & Parlement","Les mesures peuvent modifier l’équilibre exécutif-législatif, les modes de scrutin ou les procédures de décision.","Électeurs, Parlement, gouvernement, collectivités et autorités indépendantes sont concernés.","Les coûts directs sont variables ; les effets indirects concernent stabilité gouvernementale, délais de décision et organisation administrative.","Toute réforme doit préciser la voie constitutionnelle, les règles transitoires et les contre-pouvoirs préservés."]
+];
+const analyses=Object.fromEntries(THEME_ANALYSIS.map(x=>[x[0],x]));
+let records=[],topCandidates=[],pollDate="",pollSource="",activeCandidate="",activeTheme="";
+function statusKind(x){const s=clean(x.effect);if(!s)return "Statut non renseigné";if(s.includes("programme 2022"))return "Programme 2022 — non confirmé pour 2027";if(s.includes("programme 2024"))return "Programme 2024 — non confirmé pour 2027";if(s.includes("hors programme"))return "Annonce hors programme";if(s.includes("Intitulé d’une section"))return "Intitulé de section";if(s.includes("Mesure publiée par le candidat"))return "Mesure publiée — date de confirmation à vérifier";return "Précision documentaire";}
+function makeImpact(x){
+ const t=x.theme||"",p=(x.title||x.text||x.proposal||"").toLocaleLowerCase("fr"),base=analyses[t]||[t,"La proposition vise à modifier une politique publique dans ce domaine.","Les personnes et organisations directement visées par la mesure sont les premières concernées.","Le coût dépend du dispositif, de son ampleur et de son financement ; aucune estimation fiable n’est fournie dans cette fiche.","Il faut préciser le calendrier, le droit applicable, les moyens et les indicateurs avant de conclure."];
+ let change="La proposition décrit un changement de règle, de dispositif ou de priorité dans ce thème. Le corpus ne donne pas toujours le détail opérationnel.";
+ if(/supprim|abol|mettre fin|interdire|sortie de|retrait de/.test(p))change="La mesure prévoit une suppression, une interdiction ou un retrait. Par rapport au droit actuel, il faut identifier précisément les règles abrogées et les dispositifs de remplacement.";
+ else if(/créer|création|instaur|mettre en place|développer|construire|recruter|augmenter|revaloris|renforcer|étendre/.test(p))change="La mesure prévoit une création, une extension ou un renforcement d’un dispositif existant. Son effet réel dépendra du niveau de moyens et de la montée en charge.";
+ else if(/baisser|réduire|diminuer|exonér|alléger|supprimer.*taxe|baisse/.test(p))change="La mesure vise une réduction de prélèvement, de prix ou de contrainte. Le gain annoncé dépend du champ retenu et de sa répercussion effective.";
+ else if(/nationalis|privatis/.test(p))change="La mesure change le mode de propriété ou de contrôle d’une activité. Elle implique une transition juridique, financière et organisationnelle.";
+ const people=base[2];
+ let cost=base[3];
+ if(/tva|impôt|taxe|cotisation|exonér|fiscal|prélèvement/.test(p))cost="Effet budgétaire à chiffrer : perte ou hausse de recettes selon le taux et l’assiette, effets de comportement et éventuelle compensation. Le corpus ne fournit pas de chiffrage consolidé.";
+ else if(/gratuit|prime|allocation|aide|subvention|revenu|pension|salaire|revaloris/.test(p))cost="Effet budgétaire à chiffrer : nombre de bénéficiaires × montant × durée, moins les économies éventuelles. Il faut préciser les critères d’éligibilité et le financement.";
+ else if(/construire|rénov|invest|équipement|infrastructure|nucléaire|hôpital|école/.test(p))cost="Coût à chiffrer en investissement et en fonctionnement, avec calendrier pluriannuel, maintenance, personnel et capacité réelle de réalisation.";
+ let risk=base[4];
+ if(/interdire|obliger|sanction|contrôle|peine|expulser|frontière/.test(p))risk="Risques d’application : contrôle effectif, contentieux, proportionnalité, libertés publiques et moyens administratifs. Vérifier la compatibilité juridique et les capacités d’exécution.";
+ const status=statusKind(x);
+ return {change,people,cost,risk,status};
+}
+function renderMeasure(x){
+ const impact=makeImpact(x),proposal=clean(x.text||x.proposal||x.title)||"Formulation détaillée absente du corpus.";
+ const src=x.source&&/^https?:\/\//i.test(x.source)?'<a href="'+esc(x.source)+'" target="_blank" rel="noopener">Source individuelle</a>':'';
+ return '<article class="measure"><div class="meta"><span class="tag primary">'+esc(REF_LABELS[x.candidate]||x.candidate)+'</span><span class="tag">'+esc(x.theme)+'</span><span class="tag status">'+esc(impact.status)+'</span></div><h3>'+esc(x.title||"Proposition sans intitulé distinct")+'</h3><div class="field"><h4>Ce qui est proposé</h4><p>'+esc(proposal)+'</p></div><div class="field blue"><h4>Changement par rapport à la situation actuelle</h4><p>'+esc(impact.change)+'</p></div><div class="field"><h4>Qui pourrait en bénéficier ou être concerné ?</h4><p>'+esc(impact.people)+'</p></div><div class="field gold"><h4>Coûts, financement et effets indirects</h4><p>'+esc(impact.cost)+'</p></div><div class="field gold"><h4>Risques et incertitudes</h4><p>'+esc(impact.risk)+'</p></div><div class="source">'+esc(x.party||"Parti non renseigné")+(x.page?' · Repère : '+esc(x.page):'')+(x.date?' · Date de contrôle : '+esc(x.date):'')+'<br>'+src+' <a href="https://www.data.gouv.fr/datasets/programmes-de-lelection-presidentielle-francaise-2027" target="_blank" rel="noopener">Source du corpus et licence</a></div></article>';
+}
+function renderCandidateSummaries(){
+ const html=topCandidates.map(candidate=>{
+  const rows=records.filter(x=>x.candidate===candidate);
+  const themes={};rows.forEach(x=>themes[x.theme]=(themes[x.theme]||0)+1);
+  const top=Object.entries(themes).sort((a,b)=>b[1]-a[1]).slice(0,3);
+  const statuses={};rows.forEach(x=>{const s=statusKind(x);statuses[s]=(statuses[s]||0)+1;});
+  const mainStatus=Object.entries(statuses).sort((a,b)=>b[1]-a[1])[0];
+  return '<article class="theme-card span4"><div class="mini">'+rows.length.toLocaleString("fr-FR")+' propositions dans le corpus</div><h3>'+esc(REF_LABELS[candidate]||candidate)+'</h3><p><strong>Thèmes les plus documentés</strong></p>'+top.map(x=>'<div class="candidate-line"><span>'+esc(x[0])+'</span><strong>'+x[1]+'</strong></div>').join("")+'<p><strong>Statut le plus fréquent :</strong> '+esc(mainStatus?mainStatus[0]:"Non renseigné")+' ('+(mainStatus?mainStatus[1]:0)+').</p><p class="mini">Ce profil décrit le contenu disponible, pas un classement des priorités politiques ni la solidité des engagements.</p></article>';
+ }).join("");
+ $("candidateSynthesis").innerHTML=html||'<div class="empty span12">Aucun profil disponible.</div>';
+}
+function renderThemes(){
+ const themes=unique(records.filter(x=>topCandidates.includes(x.candidate)).map(x=>x.theme));
+ const html=themes.map(theme=>{
+  const rows=records.filter(x=>topCandidates.includes(x.candidate)&&x.theme===theme);
+  const a=analyses[theme]||[theme,"Les propositions de ce thème modifient les politiques publiques correspondantes.","Les publics directement visés sont concernés en premier lieu.","Les coûts dépendent des modalités et du financement.","Le calendrier, le droit applicable et les indicateurs restent à préciser."];
+  const by=topCandidates.map(c=>({name:c,n:rows.filter(x=>x.candidate===c).length})).filter(x=>x.n).sort((a,b)=>b.n-a.n);
+  const max=Math.max(1,...by.map(x=>x.n));
+  return '<article class="theme-card span4"><div class="mini">'+rows.length.toLocaleString("fr-FR")+' propositions recensées</div><h3>'+esc(theme)+'</h3><p><strong>Lecture des mesures.</strong> '+esc(a[1])+'</p><p><strong>Personnes concernées.</strong> '+esc(a[2])+'</p><p><strong>Conséquences et financement.</strong> '+esc(a[3])+'</p><p><strong>Risques à examiner.</strong> '+esc(a[4])+'</p><div>'+by.map(x=>'<div class="candidate-line"><span>'+esc(REF_LABELS[x.name]||x.name)+'</span><strong>'+x.n+'</strong></div>').join("")+'</div><p class="mini">Le nombre de lignes mesure la présence dans le corpus, pas l’importance politique ni la faisabilité.</p></article>';
+ }).join("");
+ $("themeSynthesis").innerHTML=html||'<div class="empty span12">Aucune proposition disponible pour les candidats de référence.</div>';
+}
+function renderOverview(){
+ const subset=records.filter(x=>topCandidates.includes(x.candidate));
+ const themes={};subset.forEach(x=>themes[x.theme]=(themes[x.theme]||0)+1);
+ const statuses={};subset.forEach(x=>{const s=statusKind(x);statuses[s]=(statuses[s]||0)+1;});
+ const themeRows=Object.entries(themes).sort((a,b)=>b[1]-a[1]).slice(0,8),statusRows=Object.entries(statuses).sort((a,b)=>b[1]-a[1]);
+ const max=Math.max(1,...themeRows.map(x=>x[1]));
+ $("metrics").innerHTML='<div class="metric"><strong>'+subset.length.toLocaleString("fr-FR")+'</strong><span>Propositions des cinq candidats</span></div><div class="metric"><strong>'+unique(subset.map(x=>x.theme)).length+'</strong><span>Thèmes couverts</span></div><div class="metric"><strong>'+unique(subset.map(x=>x.candidate)).length+'</strong><span>Candidats présents dans le corpus</span></div><div class="metric"><strong>'+subset.filter(x=>x.source&&/^https?:\/\//i.test(x.source)).length.toLocaleString("fr-FR")+'</strong><span>Fiches avec lien source individuel</span></div>';
+ $("globalThemes").innerHTML=themeRows.map(x=>'<div class="barrow"><span>'+esc(x[0])+'</span><div class="bar"><i style="width:'+Math.round(x[1]/max*100)+'%"></i></div><strong>'+x[1]+'</strong></div>').join("");
+ $("statusSummary").innerHTML=statusRows.map(x=>'<div class="candidate-line"><span>'+esc(x[0])+'</span><strong>'+x[1].toLocaleString("fr-FR")+'</strong></div>').join("");
+ $("globalText").textContent="La base de comparaison retient les cinq premiers candidats du scénario de référence du sondage Elabe du 12 décembre 2026 : "+topCandidates.map(x=>REF_LABELS[x]||x).join(", ")+". Les thèmes les plus fournis dans le corpus sont "+themeRows.slice(0,3).map(x=>x[0]).join(", ")+". Cette répartition décrit la structure des données disponibles ; elle ne permet pas, à elle seule, de conclure qu’un candidat accorde plus d’importance à un thème, car la granularité et le nombre de mesures publiées varient selon les sources.";
+}
 function render(){
  const candidate=$("candidate").value,theme=$("theme").value,q=$("search").value.trim().toLocaleLowerCase("fr");
- const filtered=records.filter(x=>(!candidate||x.candidate===candidate)&&(!theme||x.theme===theme)&&(!q||[x.candidate,x.theme,x.title,x.proposal,x.text,x.effect,x.party,x.reference].join(" ").toLocaleLowerCase("fr").includes(q)));
- $("summary").textContent=filtered.length.toLocaleString("fr-FR")+" proposition(s) affichée(s) sur "+records.length.toLocaleString("fr-FR")+". Les formulations sont reprises du jeu de données ; elles ne sont pas des évaluations indépendantes.";
- $("cards").innerHTML=filtered.length?filtered.slice(0,500).map((x,i)=>{
-  const heading=x.title||"Proposition sans intitulé distinct";
-  const proposal=x.text||x.proposal||"Le corpus ne fournit pas de formulation détaillée pour cette entrée.";
-  const effect=x.effect?'<div class="field effect"><h3>Précision et statut dans le corpus</h3><p>'+esc(x.effect)+'</p></div>':'<div class="field effect"><h3>Précision et statut</h3><p>Aucune précision de statut distincte n’est renseignée dans cette entrée du corpus.</p></div>';
-  const source=x.source&&/^https?:\/\//i.test(x.source)?'<a href="'+esc(x.source)+'" target="_blank" rel="noopener">Consulter la référence</a>':'';
-  const page=x.page?'<span>Repère : '+esc(x.page)+'</span>':'';
-  return '<article class="measure"><div class="meta"><span class="tag">'+esc(x.candidate)+'</span><span class="tag secondary">'+esc(x.theme)+'</span>'++'</div><h2>'+esc(heading)+'</h2><div class="field"><h3>Proposition recensée</h3><p>'+esc(proposal)+'</p></div>'+effect+'<div class="source">'+esc(x.party||"Parti non renseigné")+(page?' · '+page:'')+(x.date?' · Contrôle : '+esc(x.date):'')+'<br>'+source+'<a href="https://www.data.gouv.fr/datasets/programmes-de-lelection-presidentielle-francaise-2027" target="_blank" rel="noopener">Jeu de données et licence</a></div></article>';
- }).join(""):'<div class="empty">Aucune proposition ne correspond à ces filtres.</div>';
- if(filtered.length>500)$("summary").textContent+=" Seules les 500 premières fiches sont rendues ; affinez les filtres pour réduire la liste.";
+ const filtered=records.filter(x=>topCandidates.includes(x.candidate)&&(!candidate||x.candidate===candidate)&&(!theme||x.theme===theme)&&(!q||[x.candidate,x.theme,x.title,x.proposal,x.text,x.effect,x.party].join(" ").toLocaleLowerCase("fr").includes(q)));
+ $("summary").textContent=filtered.length.toLocaleString("fr-FR")+" proposition(s) affichée(s) sur "+records.filter(x=>topCandidates.includes(x.candidate)).length.toLocaleString("fr-FR")+" pour les cinq candidats de référence. Les conséquences sont conditionnelles et non chiffrées.";
+ $("cards").innerHTML=filtered.length?filtered.slice(0,300).map(renderMeasure).join(""):'<div class="empty">Aucune proposition ne correspond à ces filtres.</div>';
+ if(filtered.length>300)$("summary").textContent+=" Seules les 300 premières fiches sont affichées ; utilisez les filtres pour affiner.";
 }
 async function load(){
  try{
-  const response=await fetch("data/programmes-2027.json",{cache:"no-store"});
-  if(!response.ok)throw new Error("HTTP "+response.status);
-  const data=await response.json();
-  if(!Array.isArray(data)||!data.length)throw new Error("Le corpus est vide ou son format est inattendu.");
-  records=data.filter(x=>x&&x.candidate&&x.theme&&(x.proposal||x.text||x.effect)).map(x=>({...x,candidate:clean(x.candidate),theme:clean(x.theme)}));
-  $("candidate").innerHTML='<option value="">Tous les candidats</option>'+unique(records.map(x=>x.candidate)).map(v=>'<option>'+esc(v)+'</option>').join("");
-  $("theme").innerHTML='<option value="">Tous les thèmes</option>'+unique(records.map(x=>x.theme)).map(v=>'<option>'+esc(v)+'</option>').join("");
-  $("count").textContent=records.length.toLocaleString("fr-FR")+" propositions disponibles";
-  render();
- }catch(error){$("count").textContent="Corpus indisponible";$("summary").textContent="Impossible de charger le corpus Ratio 2027 : "+error.message;$("cards").innerHTML='<div class="empty">Les fiches ne peuvent pas être affichées pour le moment. Aucune donnée fictive n’est présentée.</div>';}
+  const [dataResponse,pollResponse]=await Promise.all([fetch("data/programmes-2027.json",{cache:"no-store"}),fetch("data/sondages-archives.json",{cache:"no-store"})]);
+  if(!dataResponse.ok)throw new Error("Corpus indisponible (HTTP "+dataResponse.status+").");
+  records=await dataResponse.json();if(!Array.isArray(records)||!records.length)throw new Error("Format du corpus inattendu.");
+  let pollItems=[];if(pollResponse.ok){const poll=await pollResponse.json();pollItems=(poll.items||[]).filter(x=>x.source_id==="elabe-presidentielle-2026-12-12"&&x.scenario_type==="1er tour"&&x.hypothesis==="Premier tour — Scénario 1 — offre large (15 candidats)");}
+  if(pollItems.length){
+   const ranked=pollItems.filter(x=>Number(x.value)>=1).sort((a,b)=>b.value-a.value);
+   topCandidates=ranked.slice(0,5).map(x=>x.candidate==="Jean-Luc Mélenchon"?"Jean-Luc Mélenchon / LFI":x.candidate);
+   pollDate=pollItems[0].date||"2026-12-12";pollSource=pollItems[0].institute||"Elabe";
+  }else{topCandidates=REF_NAMES;pollDate="12 décembre 2026";pollSource="Elabe";}
+  topCandidates=topCandidates.filter(c=>records.some(x=>x.candidate===c));
+  $("pollref").textContent="Classement : "+pollSource+" · "+pollDate+" · scénario 1";
+  $("count").textContent=records.length.toLocaleString("fr-FR")+" propositions dans le corpus complet · "+unique(records.map(x=>x.candidate)).length+" candidats";
+  $("candidate").innerHTML='<option value="">Les cinq candidats de référence</option>'+topCandidates.map(c=>'<option value="'+esc(c)+'">'+esc(REF_LABELS[c]||c)+'</option>').join("");
+  const themeOptions=unique(records.filter(x=>topCandidates.includes(x.candidate)).map(x=>x.theme));
+  $("theme").innerHTML='<option value="">Tous les thèmes</option>'+themeOptions.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join("");
+  renderOverview();renderCandidateSummaries();renderThemes();render();
+ }catch(error){$("count").textContent="Données indisponibles";$("summary").textContent=error.message;$("cards").innerHTML='<div class="empty">Impossible de charger les données. Aucune synthèse fictive n’est affichée.</div>';}
 }
-["candidate","theme"].forEach(id=>$(id).addEventListener("change",render));$("search").addEventListener("input",render);load();
+$("candidate").addEventListener("change",render);$("theme").addEventListener("change",render);$("search").addEventListener("input",render);load();
 </script>
 </body></html>
