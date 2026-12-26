@@ -1674,13 +1674,10 @@ window.initBudgetTreemap=function(){
   const card=document.getElementById(id);
   if(!card||!number)return;
   card.dataset.tocNumber=number;
-  const title=card.querySelector('h2');
-  if(title&&!title.querySelector('.card-title-index')){
-   const badge=document.createElement('span');
-   badge.className='card-title-index';
-   badge.textContent=number;
-   badge.setAttribute('aria-label','Rubrique '+number);
-   title.insertBefore(badge,title.firstChild);
+  const badge=card.querySelector('.card-number');
+  if(badge){
+   badge.setAttribute('aria-label','Carte '+number);
+   card.insertBefore(badge,card.firstChild);
   }
  });
  const svg=document.getElementById('frBudgetSankey');
