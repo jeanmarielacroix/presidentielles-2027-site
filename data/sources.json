@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:11:53.480524+00:00",
+  "generated_at": "2026-12-26T01:25:09.395117+00:00",
   "sources": [
     {
       "id": "presitracker2027",
@@ -9,7 +9,7 @@
       "data": "https://raw.githubusercontent.com/fcroiseaux/presitracker2027-data/main/presitracker-data.json",
       "publication_date": null,
       "publication_date_status": "Date de publication distincte non fournie dans le flux",
-      "retrieved_at": "2026-12-26T01:11:53.480524+00:00",
+      "retrieved_at": "2026-12-26T01:25:09.395117+00:00",
       "last_updated_at": "2026-12-25",
       "max_age_days": 7,
       "freshness_policy": "Actualisation fréquente",
@@ -34,7 +34,7 @@
       "data": "https://www.ratio2027.fr/donnees/programmes-2027.csv",
       "publication_date": null,
       "publication_date_status": "Date de publication distincte non fournie dans l'export CSV",
-      "retrieved_at": "2026-12-26T01:11:53.480524+00:00",
+      "retrieved_at": "2026-12-26T01:25:09.395117+00:00",
       "last_updated_at": null,
       "max_age_days": 30,
       "freshness_policy": "Actualisation périodique",
@@ -57,7 +57,7 @@
       "notice": "https://www.budget.gouv.fr/documentation/file-download/34607#page=3",
       "publication_date": "2026-12-02",
       "publication_date_status": "Date de publication du rapport SMB au 31 octobre 2026",
-      "retrieved_at": "2026-12-26T01:11:53.480524+00:00",
+      "retrieved_at": "2026-12-26T01:25:09.395117+00:00",
       "last_updated_at": "2026-12-02",
       "max_age_days": 45,
       "freshness_policy": "Actualisation à chaque nouvelle situation mensuelle budgétaire",
@@ -79,7 +79,7 @@
       "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
       "publication_date": "2026-12-12",
       "publication_date_status": "Publication et notice officielle",
-      "retrieved_at": "2026-12-26T01:11:53.480524+00:00",
+      "retrieved_at": "2026-12-26T01:25:09.395117+00:00",
       "last_updated_at": "2026-12-12",
       "freshness_policy": "Archive datée; chaque configuration doit rester séparée",
       "freshness_status": "Sélection partielle des scénarios 1, 4, 5 et duel Lisnard/Le Pen; scénarios 2 et 3 à compléter",
