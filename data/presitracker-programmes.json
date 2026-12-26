@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25",
-  "source_updated_at": "2026-12-25T05:33:04Z",
-  "source_commit": "86441755bb8fa38d346bc01be5bb4ebb64b2a719",
+  "updated_at": "2026-12-26",
+  "source_updated_at": "2026-12-26T05:33:34Z",
+  "source_commit": "6a2a7b286d85e8c3090ff43d6ecd194d06855a69",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — mesures programmatiques mesure par mesure",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -1665,6 +1665,43 @@
           "type": "ajout",
           "sourceIds": [
             "lappelaupeuple-nd-souverainete-economique-et-agricole"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batho-agr-interdiction-pesticides-cancerogenes",
+      "candidate_id": "batho",
+      "candidate": "Delphine Batho",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "agr",
+      "theme": "Agriculture et alimentation",
+      "subtheme_key": "agr-normes",
+      "title": "Interdiction des pesticides cancérogènes",
+      "detail": "Interrogée sur sa première mesure en cas d'élection, Delphine Batho promet « l'interdiction des pesticides cancérogènes ». Position rapportée par l'AFP d'après un entretien sur Sud Radio le 24 décembre 2026.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-24",
+      "last_changed": "2026-12-24",
+      "source_ids": [
+        "boursedirect-2026-12-24-batho-parrainages-avancent-pas-mal"
+      ],
+      "sources": [
+        {
+          "id": "boursedirect-2026-12-24-batho-parrainages-avancent-pas-mal",
+          "title": "\"Seule candidate\" écologiste, Batho assure que ses parrainages \"avancent pas mal\"",
+          "publisher": "Bourse Direct (AFP)",
+          "url": "https://www.boursedirect.fr/fr/actualites/categorie/politique/seule-candidate-ecologiste-batho-assure-que-ses-parrainages-avancent-pas-mal-afp-3015994aafa0cf137716f90ffa9eb32798f50a2d",
+          "kind": "presse",
+          "date": "2026-12-24"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-24",
+          "type": "ajout",
+          "sourceIds": [
+            "boursedirect-2026-12-24-batho-parrainages-avancent-pas-mal"
           ]
         }
       ]
