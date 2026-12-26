@@ -1674,8 +1674,12 @@ window.initBudgetTreemap=function(){
   const card=document.getElementById(id);
   if(!card||!number)return;
   card.dataset.tocNumber=number;
-  const badge=card.querySelector('.card-number');
+  const badges=[...card.querySelectorAll('.card-number')];
+  const badge=badges.shift()||null;
+  badges.forEach(duplicate=>duplicate.remove());
+  card.querySelectorAll('.card-title-index').forEach(duplicate=>duplicate.remove());
   if(badge){
+   badge.textContent=number;
    badge.setAttribute('aria-label','Carte '+number);
    card.insertBefore(badge,card.firstChild);
   }
