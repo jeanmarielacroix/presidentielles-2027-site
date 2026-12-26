@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "source_id": "verian-presidentielle-2025-12",
   "source_name": "Verian pour L’Hémicycle — notice officielle de la Commission des sondages",
   "source_url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
@@ -1057,5 +1057,5 @@
     }
   ],
   "refresh_note": "Actualisation ciblée 14/12/2026 : intégration complète du bloc Odoxa 08/12 depuis polls-odoxa.json et sélection explicite de configurations du sondage Elabe 12/12 (scénarios 1,4,5 et duel Lisnard/Le Pen), sans agréger les scénarios.",
-  "retrieved_at": "2026-12-25T23:03:55.154549+00:00"
+  "retrieved_at": "2026-12-26T00:14:07.134920+00:00"
 }
