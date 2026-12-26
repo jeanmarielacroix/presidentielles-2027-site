@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:25:09.395117+00:00",
+  "generated_at": "2026-12-26T01:30:20.716308+00:00",
   "sources": [
     {
       "id": "presitracker2027",
@@ -9,7 +9,7 @@
       "data": "https://raw.githubusercontent.com/fcroiseaux/presitracker2027-data/main/presitracker-data.json",
       "publication_date": null,
       "publication_date_status": "Date de publication distincte non fournie dans le flux",
-      "retrieved_at": "2026-12-26T01:25:09.395117+00:00",
+      "retrieved_at": "2026-12-26T01:30:20.716308+00:00",
       "last_updated_at": "2026-12-25",
       "max_age_days": 7,
       "freshness_policy": "Actualisation fréquente",
@@ -34,7 +34,7 @@
       "data": "https://www.ratio2027.fr/donnees/programmes-2027.csv",
       "publication_date": null,
       "publication_date_status": "Date de publication distincte non fournie dans l'export CSV",
-      "retrieved_at": "2026-12-26T01:25:09.395117+00:00",
+      "retrieved_at": "2026-12-26T01:30:20.716308+00:00",
       "last_updated_at": null,
       "max_age_days": 30,
       "freshness_policy": "Actualisation périodique",
@@ -57,7 +57,7 @@
       "notice": "https://www.budget.gouv.fr/documentation/file-download/34607#page=3",
       "publication_date": "2026-12-02",
       "publication_date_status": "Date de publication du rapport SMB au 31 octobre 2026",
-      "retrieved_at": "2026-12-26T01:25:09.395117+00:00",
+      "retrieved_at": "2026-12-26T01:30:20.716308+00:00",
       "last_updated_at": "2026-12-02",
       "max_age_days": 45,
       "freshness_policy": "Actualisation à chaque nouvelle situation mensuelle budgétaire",
@@ -71,6 +71,29 @@
       "limitations": "Ne couvre pas l’ensemble des administrations publiques. Les cumuls mensuels ne sont pas des flux du mois ; comparer les exercices à date identique."
     },
     {
+      "id": "odoxa-presidentielle-2026-12-08",
+      "name": "Odoxa — présidentielle 2027, vague du 8 décembre 2026",
+      "provider": "Odoxa / Presse régionale / Public Sénat / Le Nouvel Obs",
+      "dataset": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "data": "data/polls-odoxa.json",
+      "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "publication_date": "2026-12-08",
+      "publication_date_status": "Publication et notice officielle",
+      "retrieved_at": "2026-12-26T01:30:20.716308+00:00",
+      "last_updated_at": "2026-12-08",
+      "freshness_policy": "Archive datée; conserver chaque scénario distinct",
+      "freshness_status": "39 observations historisées",
+      "license": "Données factuelles avec attribution et référence à la notice",
+      "attribution": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
+      "scope": "3 configurations de premier tour et 4 duels de second tour",
+      "evidence_types": [
+        "sondage",
+        "hypothèse de premier tour",
+        "duel de second tour"
+      ],
+      "limitations": "Ne pas fusionner les hypothèses ni extrapoler à des listes non testées."
+    },
+    {
       "id": "elabe-presidentielle-2026-12-12",
       "name": "Elabe — présidentielle 2027, vague du 12 décembre 2026",
       "provider": "Elabe / BFMTV / La Tribune Dimanche",
@@ -79,7 +102,7 @@
       "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
       "publication_date": "2026-12-12",
       "publication_date_status": "Publication et notice officielle",
-      "retrieved_at": "2026-12-26T01:25:09.395117+00:00",
+      "retrieved_at": "2026-12-26T01:30:20.716308+00:00",
       "last_updated_at": "2026-12-12",
       "freshness_policy": "Archive datée; chaque configuration doit rester séparée",
       "freshness_status": "Sélection partielle des scénarios 1, 4, 5 et duel Lisnard/Le Pen; scénarios 2 et 3 à compléter",

@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-26T01:25:10.034584+00:00",
+  "generated_at": "2026-12-26T01:30:21.291662+00:00",
   "status": "limited",
   "rights_status": "conditions_de_reprise",
-  "published_results": 57,
-  "published_scenarios": 9,
-  "policy": "Affichage limité de l'enquête Elabe du 12 décembre 2026 selon les conditions explicites de son rapport primaire : attribution complète, méthodologie et marges d'erreur. Les enquêtes plus récentes exigeant une autorisation préalable restent sans chiffres.",
+  "published_results": 96,
+  "published_scenarios": 16,
+  "policy": "Affichage des enquêtes Elabe du 12 décembre 2026 et Odoxa du 8 décembre 2026 avec attribution, liens vers rapports et notices, méthodologie et marges d’erreur. Les enquêtes plus récentes exigeant une autorisation préalable restent sans chiffres.",
   "latest_displayed_survey": {
-    "source_id": "elabe-presidentielle-2026-12-12",
-    "institute": "Elabe",
-    "commissioner": "BFMTV / La Tribune Dimanche",
-    "publication_date": "2026-12-12",
-    "fieldwork_start": "2026-12-10",
-    "fieldwork_end": "2026-12-11",
-    "source_url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
-    "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
-    "required_attribution": "Sondage ELABE pour BFMTV / La Tribune Dimanche",
-    "required_methodology": "Échantillon de 1 506 personnes représentatif de la population résidente de France hexagonale âgée de 18 ans et plus, dont 1 420 inscrits. Interrogation par internet les 10 et 11 décembre 2026 ; quotas selon sexe, âge, catégorie socioprofessionnelle, région et catégorie d’agglomération. Pour les intentions de vote, seuls les inscrits ayant l’intention d’aller voter (probabilité de vote de 8 à 10) sont pris en compte.",
-    "required_margin": "Notice Commission des sondages n°10430 : ±1,1 à ±3,4 points selon le score/effectif utile ; aucune marge individuelle extrapolée.",
-    "reuse_status": "Reprise limitée selon les conditions du rapport primaire ; aucune licence ouverte indépendante identifiée."
+    "source_id": "odoxa-presidentielle-2026-12-08",
+    "institute": "Odoxa",
+    "commissioner": "Public Sénat / presse régionale / Le Nouvel Obs",
+    "publication_date": "2026-12-08",
+    "fieldwork_start": "2026-12-02",
+    "fieldwork_end": "2026-12-03",
+    "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+    "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+    "required_attribution": "Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs. Les résultats sont reproduits avec attribution et liens vers le rapport et la notice officiels.",
+    "required_methodology": "Enquête en ligne réalisée les 2 et 3 décembre 2026 auprès de 1 302 personnes représentatives de la population française âgée de 18 ans et plus, dont 1 202 inscrits sur les listes électorales. Méthode des quotas (sexe, âge, profession), après stratification par région et catégorie d’agglomération. Résultats de premier tour établis parmi les inscrits comptant aller voter et ayant exprimé un choix ; bases exprimées propres à chaque hypothèse : 929, 881 et 889. Second tour : bases 841, 770, 774 et 868.",
+    "required_margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme.",
+    "reuse_status": "Résultats factuels affichés avec attribution et liens vers le rapport et la notice ; aucune licence ouverte indépendante identifiée."
   },
   "newer_unpublished_surveys": [
     {
@@ -46,11 +46,10 @@
       "reason": "Le rapport indique qu'aucune publication totale ou partielle ne peut être faite sans l'accord exprès de l'Ifop."
     }
   ],
-  "display_notice": "Sondage ELABE pour BFMTV / La Tribune Dimanche. Échantillon de 1 506 personnes représentatif de la population résidente de France hexagonale âgée de 18 ans et plus, dont 1 420 inscrits. Interrogation par internet les 10 et 11 décembre 2026 ; quotas selon sexe, âge, catégorie socioprofessionnelle, région et catégorie d’agglomération. Pour les intentions de vote, seuls les inscrits ayant l’intention d’aller voter (probabilité de vote de 8 à 10) sont pris en compte. Marge d’erreur à 95 % comprise entre ±1,1 et ±3,4 points selon le score et la base utile. Aucune licence ouverte indépendante identifiée ; les enquêtes plus récentes soumises à autorisation préalable sont référencées sans reproduction de leurs chiffres.",
+  "display_notice": "Les résultats Elabe et Odoxa sont présentés séparément, sans moyenne entre hypothèses. Pour Odoxa : enquête réalisée les 2 et 3 décembre 2026 auprès de 1 302 personnes, dont 1 202 inscrits ; intentions calculées parmi les inscrits comptant voter et ayant exprimé un choix, avec bases propres à chaque scénario. Les marges indiquées par Odoxa et la Commission des sondages varient selon le score et la base utile. Les enquêtes plus récentes soumises à autorisation préalable sont référencées sans reproduction de leurs chiffres.",
   "removed_files": [
     "polls-ifop.json",
     "polls-ipsos.json",
-    "polls-odoxa.json",
     "polls-presitrack.json",
     "polls-yougov.json",
     "presitracker-data.json",
