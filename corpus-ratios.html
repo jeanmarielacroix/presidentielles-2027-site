@@ -24,7 +24,7 @@ h1{font-size:clamp(30px,5vw,48px);line-height:1.08;letter-spacing:-.04em;margin:
 label{display:grid;gap:5px;color:var(--muted);font-size:12px;font-weight:700}input,select{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:11px 12px;color:var(--text);font:inherit}
 .theme-card{padding:15px;border:1px solid var(--line);border-radius:12px;background:#ffffff05}.theme-card p{color:var(--muted);font-size:13px;margin:8px 0}.theme-card .mini{font-size:11px;color:var(--accent)}
 .candidate-line{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid #ffffff12;font-size:12px}.candidate-line:last-child{border:0}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.measure{border:1px solid var(--line);border-radius:14px;padding:17px;background:linear-gradient(145deg,#172b43,#101b2c);min-width:0}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.measure{border:1px solid var(--line);border-radius:14px;padding:17px;background:linear-gradient(145deg,#172b43,#101b2c);min-width:0;scroll-margin-top:20px}
 .meta{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:10px}.tag.primary{border-color:#69d5d066;background:#69d5d014;color:#9ce7df}.tag.status{border-color:#e8c77a55;color:#f0d99c}
 .measure h3{font-size:16px;line-height:1.35}.field{padding:11px 12px;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;background:#69d5d00d;margin:9px 0}
 .field.gold{border-left-color:var(--gold);background:#e8c77a0c}.field.blue{border-left-color:var(--blue);background:#8eb8ff0c}.field h4{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);margin:0 0 5px}.field.gold h4{color:var(--gold)}.field.blue h4{color:var(--blue)}.field p{margin:0;font-size:13px;white-space:pre-line}
@@ -85,6 +85,7 @@ footer{border-top:1px solid var(--line);padding:20px max(20px,calc((100vw - 1200
 </main>
 <footer>Exercice de programmation indépendant et non officiel. La présence d’une proposition dans le corpus ne constitue ni une validation de faisabilité, ni une estimation de son impact, ni une confirmation de candidature. Données consultées à la génération de cette version ; vérifier les sources primaires avant toute conclusion.</footer>
 <script>
+const ratioRecordId=x=>{const slug=v=>String(v??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("fr").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,90);return [x.candidate,x.theme,x.title||x.text||x.proposal].map(slug).join("--");};
 const $=id=>document.getElementById(id);
 const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const clean=value=>String(value??"").trim();
@@ -130,8 +131,8 @@ function makeImpact(x){
 }
 function renderMeasure(x){
  const impact=makeImpact(x),proposal=clean(x.text||x.proposal||x.title)||"Formulation détaillée absente du corpus.";
- const src=x.source&&/^https?:\/\//i.test(x.source)?'<a href="'+esc(x.source)+'" target="_blank" rel="noopener">Source individuelle</a>':'';
- return '<article class="measure"><div class="meta"><span class="tag primary">'+esc(REF_LABELS[x.candidate]||x.candidate)+'</span><span class="tag">'+esc(x.theme)+'</span><span class="tag status">'+esc(impact.status)+'</span></div><h3>'+esc(x.title||"Proposition sans intitulé distinct")+'</h3><div class="field"><h4>Ce qui est proposé</h4><p>'+esc(proposal)+'</p></div><div class="field blue"><h4>Changement par rapport à la situation actuelle</h4><p>'+esc(impact.change)+'</p></div><div class="field"><h4>Qui pourrait en bénéficier ou être concerné ?</h4><p>'+esc(impact.people)+'</p></div><div class="field gold"><h4>Coûts, financement et effets indirects</h4><p>'+esc(impact.cost)+'</p></div><div class="field gold"><h4>Risques et incertitudes</h4><p>'+esc(impact.risk)+'</p></div><div class="source">'+esc(x.party||"Parti non renseigné")+(x.page?' · Repère : '+esc(x.page):'')+(x.date?' · Date de contrôle : '+esc(x.date):'')+'<br>'+src+' <a href="https://www.data.gouv.fr/datasets/programmes-de-lelection-presidentielle-francaise-2027" target="_blank" rel="noopener">Source du corpus et licence</a></div></article>';
+ const src=x.source&&/^https?:\/\//i.test(x.source)&&!/(?:ratio2027\.fr\/donnees\/programmes-2027\.json|(?:^|\/)data\/programmes-2027\.json)(?:[?#]|$)/i.test(x.source)?'<a href="'+esc(x.source)+'" target="_blank" rel="noopener">Source individuelle</a>':'';
+ return '<article class="measure" id="measure-'+ratioRecordId(x)+'"><div class="meta"><span class="tag primary">'+esc(REF_LABELS[x.candidate]||x.candidate)+'</span><span class="tag">'+esc(x.theme)+'</span><span class="tag status">'+esc(impact.status)+'</span></div><h3>'+esc(x.title||"Proposition sans intitulé distinct")+'</h3><div class="field"><h4>Ce qui est proposé</h4><p>'+esc(proposal)+'</p></div><div class="field blue"><h4>Changement par rapport à la situation actuelle</h4><p>'+esc(impact.change)+'</p></div><div class="field"><h4>Qui pourrait en bénéficier ou être concerné ?</h4><p>'+esc(impact.people)+'</p></div><div class="field gold"><h4>Coûts, financement et effets indirects</h4><p>'+esc(impact.cost)+'</p></div><div class="field gold"><h4>Risques et incertitudes</h4><p>'+esc(impact.risk)+'</p></div><div class="source">'+esc(x.party||"Parti non renseigné")+(x.page?' · Repère : '+esc(x.page):'')+(x.date?' · Date de contrôle : '+esc(x.date):'')+'<br>'+src+' <a href="https://www.data.gouv.fr/datasets/programmes-de-lelection-presidentielle-francaise-2027" target="_blank" rel="noopener">Source du corpus et licence</a></div></article>';
 }
 function renderCandidateSummaries(){
  const html=topCandidates.map(candidate=>{
@@ -185,12 +186,20 @@ async function load(){
    pollDate=pollItems[0].date||"2026-12-12";pollSource=pollItems[0].institute||"Elabe";
   }else{topCandidates=REF_NAMES;pollDate="12 décembre 2026";pollSource="Elabe";}
   topCandidates=topCandidates.filter(c=>records.some(x=>x.candidate===c));
+  const deepLink=new URLSearchParams(location.search),deepCandidate=deepLink.get("candidate");
+  if(deepCandidate&&records.some(x=>x.candidate===deepCandidate)&&!topCandidates.includes(deepCandidate))topCandidates.unshift(deepCandidate);
   $("pollref").textContent="Classement : "+pollSource+" · "+pollDate+" · scénario 1";
   $("count").textContent=records.length.toLocaleString("fr-FR")+" propositions dans le corpus complet · "+unique(records.map(x=>x.candidate)).length+" candidats";
   $("candidate").innerHTML='<option value="">Les cinq candidats de référence</option>'+topCandidates.map(c=>'<option value="'+esc(c)+'">'+esc(REF_LABELS[c]||c)+'</option>').join("");
   const themeOptions=unique(records.filter(x=>topCandidates.includes(x.candidate)).map(x=>x.theme));
   $("theme").innerHTML='<option value="">Tous les thèmes</option>'+themeOptions.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join("");
-  renderOverview();renderCandidateSummaries();renderThemes();render();
+  renderOverview();renderCandidateSummaries();renderThemes();
+  if(deepCandidate) $("candidate").value=deepCandidate;
+  const deepTheme=deepLink.get("theme"),deepQuery=deepLink.get("q");
+  if(deepTheme&&themeOptions.includes(deepTheme)) $("theme").value=deepTheme;
+  if(deepQuery) $("search").value=deepQuery;
+  render();
+  if(location.hash)setTimeout(()=>{const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(target)target.scrollIntoView({behavior:"smooth",block:"start"});},80);
  }catch(error){$("count").textContent="Données indisponibles";$("summary").textContent=error.message;$("cards").innerHTML='<div class="empty">Impossible de charger les données. Aucune synthèse fictive n’est affichée.</div>';}
 }
 $("candidate").addEventListener("change",render);$("theme").addEventListener("change",render);$("search").addEventListener("input",render);load();
