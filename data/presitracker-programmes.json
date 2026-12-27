@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26",
-  "source_updated_at": "2026-12-26T05:33:34Z",
-  "source_commit": "6a2a7b286d85e8c3090ff43d6ecd194d06855a69",
+  "updated_at": "2026-12-27",
+  "source_updated_at": "2026-12-27T05:34:28Z",
+  "source_commit": "08d8c10ecd045fb83d9341208ccc213128e76191",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — mesures programmatiques mesure par mesure",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -29298,6 +29298,43 @@
       ]
     },
     {
+      "id": "riner-fis-baisse-impots-production",
+      "candidate_id": "riner",
+      "candidate": "Teddy Riner",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "fis",
+      "theme": "Fiscalité",
+      "subtheme_key": "fis-entreprises",
+      "title": "Baisse des impôts de production",
+      "detail": "Présentant son « pacte jeunesse-industrie » dans une vidéo publiée sur Instagram, Teddy Riner indique : « Il va y avoir aussi moins d'impôts de production. ». Aucun montant ni calendrier n'est précisé. Propos rapportés par RCI.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-26",
+      "last_changed": "2026-12-26",
+      "source_ids": [
+        "rci-2026-12-26-teddy-riner-en-guadeloupe"
+      ],
+      "sources": [
+        {
+          "id": "rci-2026-12-26-teddy-riner-en-guadeloupe",
+          "title": "Présidentielle 2027 : Teddy Riner en Guadeloupe, ses propositions et le déroulé de sa visite qui s'ouvre ce samedi",
+          "publisher": "RCI",
+          "url": "https://rci.fm/guadeloupe/infos/Politique/Presidentielle-2027-Teddy-Riner-en-Guadeloupe-ses-propositions-et-le-deroule-de-sa",
+          "kind": "presse",
+          "date": "2026-12-26"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-26",
+          "type": "ajout",
+          "sourceIds": [
+            "rci-2026-12-26-teddy-riner-en-guadeloupe"
+          ]
+        }
+      ]
+    },
+    {
       "id": "bertrand-fis-pas-de-taxe-voitures-electriques",
       "candidate_id": "bertrand",
       "candidate": "Xavier Bertrand",
@@ -38242,6 +38279,43 @@
           "sourceIds": [
             "melenchon2027-2026-12-10-plan-outre-mer",
             "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "melenchon-inst-autorite-electorale-independante",
+      "candidate_id": "melenchon",
+      "candidate": "Jean-Luc Mélenchon",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "inst",
+      "theme": "Institutions et démocratie",
+      "subtheme_key": "inst-scrutin",
+      "title": "Création d'une autorité électorale indépendante",
+      "detail": "Réagissant sur X le 23 décembre 2026 au changement des dates de l'élection présidentielle, Jean-Luc Mélenchon écrit : « Nous créerons une autorité électorale indépendante dès le début de notre mandat en 2027 ! ». Message rapporté par Ouest-France.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-23",
+      "last_changed": "2026-12-23",
+      "source_ids": [
+        "ouestfrance-2026-12-23-elysee-avance-dates-scrutin"
+      ],
+      "sources": [
+        {
+          "id": "ouestfrance-2026-12-23-elysee-avance-dates-scrutin",
+          "title": "Présidentielle 2027 : l'Élysée a avancé les dates du scrutin aux 11 et 25 avril, Jean-Luc Mélenchon dénonce « une situation insupportable »",
+          "publisher": "Ouest-France",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lelysee-a-avance-les-dates-du-scrutin-aux-11-et-25-avril-jean-luc-melenchon-denonce-une-situation-insupportable-8393151d-a7db-45e3-9e4b-7c72cbc202e8",
+          "kind": "presse",
+          "date": "2026-12-23"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-23",
+          "type": "ajout",
+          "sourceIds": [
+            "ouestfrance-2026-12-23-elysee-avance-dates-scrutin"
           ]
         }
       ]
