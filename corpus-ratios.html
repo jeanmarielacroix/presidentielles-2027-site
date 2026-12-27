@@ -44,12 +44,12 @@ footer{border-top:1px solid var(--line);padding:20px max(20px,calc((100vw - 1200
 <section>
 <div class="eyebrow">Analyse comparative · Corpus documentaire Ratio 2027</div>
 <h1>Ce que proposent les candidats — et ce que cela pourrait changer</h1>
-<p class="intro">Une lecture structurée des propositions : synthèse générale, comparaison par thème, fiches par candidat et conséquences possibles par rapport à la situation actuelle. Le JSON brut reste une donnée technique ; cette page en présente une lecture accessible.</p>
+<p class="intro">Une lecture structurée des propositions recensées pour chaque candidat présent dans le corpus : axes documentés, mesures illustratives, comparaison par thème et conséquences possibles. Les synthèses ne déduisent pas une priorité politique du seul nombre de propositions. Le JSON brut reste une donnée technique ; cette page en présente une lecture accessible.</p>
 <div class="stats"><span class="pill" id="count">Chargement des données…</span><span class="pill" id="pollref">Référence de classement : chargement…</span><span class="pill">15 thèmes documentaires</span></div>
 <div class="notice"><strong>Précaution essentielle.</strong> Le corpus rassemble des propositions de statuts différents. Une mesure ancienne, une annonce orale ou une proposition publiée n’est pas automatiquement un engagement présidentiel 2027. Les conséquences présentées sont des analyses conditionnelles de premier niveau, pas des chiffrages budgétaires ni des prévisions certaines. Les coûts, effets distributifs et contraintes juridiques doivent être confirmés par des études et des sources datées.</div>
 </section>
 <section class="section">
-<div class="section-head"><div><div class="eyebrow">01 · Vue d’ensemble</div><h2>Synthèse générale des cinq candidats de référence</h2></div></div>
+<div class="section-head"><div><div class="eyebrow">01 · Vue d’ensemble</div><h2>Synthèse générale par candidat</h2></div></div>
 <div class="metrics" id="metrics"><div class="metric"><strong>—</strong><span>Propositions examinées</span></div></div>
 <div class="grid" style="margin-top:13px">
 <div class="panel span6"><h3>Les thèmes les plus présents</h3><div id="globalThemes" class="barlist"><div class="empty">Calcul en cours…</div></div></div>
@@ -59,7 +59,7 @@ footer{border-top:1px solid var(--line);padding:20px max(20px,calc((100vw - 1200
 </section>
 <section class="section">
 <div class="section-head"><div><div class="eyebrow">02 · Comparaison thématique</div><h2>Synthèse et conséquences par thème</h2></div></div>
-<p class="intro">Chaque thème résume les axes réellement présents dans les fiches des cinq candidats de référence. Les conséquences décrivent les principaux mécanismes à examiner : bénéficiaires, finances publiques, effets indirects et conditions de réussite.</p>
+<p class="intro">Cette comparaison transversale reste limitée aux cinq candidats du scénario de référence du sondage indiqué ci-dessus. Les fiches individuelles de la section précédente couvrent tous les candidats présents dans le corpus.</p>
 <div id="themeSynthesis" class="grid"><div class="empty span12">Préparation des synthèses…</div></div>
 </section>
 <section class="section">
@@ -110,7 +110,7 @@ const THEME_ANALYSIS=[
 ["Institutions de la Ve République & Parlement","Les mesures peuvent modifier l’équilibre exécutif-législatif, les modes de scrutin ou les procédures de décision.","Électeurs, Parlement, gouvernement, collectivités et autorités indépendantes sont concernés.","Les coûts directs sont variables ; les effets indirects concernent stabilité gouvernementale, délais de décision et organisation administrative.","Toute réforme doit préciser la voie constitutionnelle, les règles transitoires et les contre-pouvoirs préservés."]
 ];
 const analyses=Object.fromEntries(THEME_ANALYSIS.map(x=>[x[0],x]));
-let records=[],topCandidates=[],pollDate="",pollSource="",activeCandidate="",activeTheme="";
+let records=[],topCandidates=[],allCandidates=[],pollDate="",pollSource="",activeCandidate="",activeTheme="";
 function statusKind(x){const s=clean(x.effect);if(!s)return "Statut non renseigné";if(s.includes("programme 2022"))return "Programme 2022 — non confirmé pour 2027";if(s.includes("programme 2024"))return "Programme 2024 — non confirmé pour 2027";if(s.includes("hors programme"))return "Annonce hors programme";if(s.includes("Intitulé d’une section"))return "Intitulé de section";if(s.includes("Mesure publiée par le candidat"))return "Mesure publiée — date de confirmation à vérifier";return "Précision documentaire";}
 function makeImpact(x){
  const t=x.theme||"",p=(x.title||x.text||x.proposal||"").toLocaleLowerCase("fr"),base=analyses[t]||[t,"La proposition vise à modifier une politique publique dans ce domaine.","Les personnes et organisations directement visées par la mesure sont les premières concernées.","Le coût dépend du dispositif, de son ampleur et de son financement ; aucune estimation fiable n’est fournie dans cette fiche.","Il faut préciser le calendrier, le droit applicable, les moyens et les indicateurs avant de conclure."];
@@ -135,16 +135,42 @@ function renderMeasure(x){
  return '<article class="measure" id="measure-'+ratioRecordId(x)+'"><div class="meta"><span class="tag primary">'+esc(REF_LABELS[x.candidate]||x.candidate)+'</span><span class="tag">'+esc(x.theme)+'</span><span class="tag status">'+esc(impact.status)+'</span></div><h3>'+esc(x.title||"Proposition sans intitulé distinct")+'</h3><div class="field"><h4>Ce qui est proposé</h4><p>'+esc(proposal)+'</p></div><div class="field blue"><h4>Changement par rapport à la situation actuelle</h4><p>'+esc(impact.change)+'</p></div><div class="field"><h4>Qui pourrait en bénéficier ou être concerné ?</h4><p>'+esc(impact.people)+'</p></div><div class="field gold"><h4>Coûts, financement et effets indirects</h4><p>'+esc(impact.cost)+'</p></div><div class="field gold"><h4>Risques et incertitudes</h4><p>'+esc(impact.risk)+'</p></div><div class="source">'+esc(x.party||"Parti non renseigné")+(x.page?' · Repère : '+esc(x.page):'')+(x.date?' · Date de contrôle : '+esc(x.date):'')+'<br>'+src+' <a href="https://www.data.gouv.fr/datasets/programmes-de-lelection-presidentielle-francaise-2027" target="_blank" rel="noopener">Source du corpus et licence</a></div></article>';
 }
 function renderCandidateSummaries(){
- const html=topCandidates.map(candidate=>{
+ const names=allCandidates.length?allCandidates:unique(records.map(x=>x.candidate));
+ const html=names.map(candidate=>{
   const rows=records.filter(x=>x.candidate===candidate);
-  const themes={};rows.forEach(x=>themes[x.theme]=(themes[x.theme]||0)+1);
-  const top=Object.entries(themes).sort((a,b)=>b[1]-a[1]).slice(0,3);
-  const statuses={};rows.forEach(x=>{const s=statusKind(x);statuses[s]=(statuses[s]||0)+1;});
-  const mainStatus=Object.entries(statuses).sort((a,b)=>b[1]-a[1])[0];
-  return '<article class="theme-card span4"><div class="mini">'+rows.length.toLocaleString("fr-FR")+' propositions dans le corpus</div><h3>'+esc(REF_LABELS[candidate]||candidate)+'</h3><p><strong>Thèmes les plus documentés</strong></p>'+top.map(x=>'<div class="candidate-line"><span>'+esc(x[0])+'</span><strong>'+x[1]+'</strong></div>').join("")+'<p><strong>Statut le plus fréquent :</strong> '+esc(mainStatus?mainStatus[0]:"Non renseigné")+' ('+(mainStatus?mainStatus[1]:0)+').</p><p class="mini">Ce profil décrit le contenu disponible, pas un classement des priorités politiques ni la solidité des engagements.</p></article>';
+  const groups=new Map();
+  rows.forEach(x=>{
+   const theme=clean(x.theme)||"Thème non renseigné";
+   if(!groups.has(theme))groups.set(theme,{items:[],keys:new Set(),occurrences:0});
+   const group=groups.get(theme);group.occurrences++;
+   const key=[x.title||"",x.text||x.proposal||"",x.effect||"",x.party||"",x.year||""].map(v=>clean(v).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("fr")).join("|");
+   if(!group.keys.has(key)){group.keys.add(key);group.items.push(x);}
+  });
+  const byTheme=[...groups.entries()].map(([theme,g])=>({theme,items:g.items,occurrences:g.occurrences})).sort((a,b)=>b.items.length-a.items.length||a.theme.localeCompare(b.theme,"fr"));
+  const documented=byTheme;
+  const mainThemes=documentedNames(documented);
+  const overview=mainThemes.length
+   ?"Les propositions recensées documentent notamment "+mainThemes.slice(0,4).join(", ")+"."
+   :"Aucune proposition exploitable n’est disponible dans le corpus.";
+  const themeHtml=documented.map(group=>{
+   const examples=group.items.slice().sort((a,b)=>(a.title||a.text||"").localeCompare(b.title||b.text||"","fr")).slice(0,3);
+   const sampleHtml=examples.map(x=>{
+    const title=clean(x.title||x.text||x.proposal)||"Proposition sans intitulé";
+    const detail=clean(x.text||x.proposal||x.effect);
+    const excerpt=detail&&detail!==title?'<p>'+esc(detail.length>280?detail.slice(0,277)+'…':detail)+'</p>':'';
+    const source=x.source&&/^https?:\/\//i.test(x.source)?'<a href="'+esc(x.source)+'" target="_blank" rel="noopener">Source individuelle</a>':'';
+    return '<li><strong>'+esc(title)+'</strong>'+excerpt+(source?'<div class="source">'+source+'</div>':'')+'</li>';
+   }).join("");
+   return '<details><summary>'+esc(group.theme)+' · '+group.items.length.toLocaleString("fr-FR")+' mesures distinctes ('+group.occurrences.toLocaleString("fr-FR")+' occurrences)</summary><ul>'+sampleHtml+'</ul></details>';
+  }).join("");
+  const statusCounts={};rows.forEach(x=>{const s=statusKind(x);statusCounts[s]=(statusCounts[s]||0)+1;});
+  const statusLabels=Object.entries(statusCounts).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([label,n])=>label+' ('+n+')').join(" · ");
+  return '<article class="theme-card span6"><div class="mini">'+rows.length.toLocaleString("fr-FR")+' occurrences · '+byTheme.length+' thèmes documentés</div><h3>'+esc(REF_LABELS[candidate]||candidate)+'</h3><p><strong>Synthèse des axes documentés.</strong> '+esc(overview)+'</p><p class="mini">Les thèmes sont présentés selon le volume de mesures distinctes dans le corpus, pas selon leur importance politique. Tous les thèmes documentés sont consultables ; les exemples ci-dessous sont des propositions effectivement recensées. Un thème absent du corpus ne signifie pas que le candidat n’a aucune position sur ce sujet.</p>'+themeHtml+'<p class="mini">Statuts documentaires les plus fréquents : '+esc(statusLabels||"non renseignés")+'. La présence d’une ligne ne confirme pas à elle seule un engagement présidentiel 2027.</p></article>';
  }).join("");
  $("candidateSynthesis").innerHTML=html||'<div class="empty span12">Aucun profil disponible.</div>';
 }
+function documentedNames(groups){return groups.map(x=>x.theme);}
+
 function renderThemes(){
  const themes=unique(records.filter(x=>topCandidates.includes(x.candidate)).map(x=>x.theme));
  const html=themes.map(theme=>{
@@ -169,8 +195,8 @@ function renderOverview(){
 }
 function render(){
  const candidate=$("candidate").value,theme=$("theme").value,q=$("search").value.trim().toLocaleLowerCase("fr");
- const filtered=records.filter(x=>topCandidates.includes(x.candidate)&&(!candidate||x.candidate===candidate)&&(!theme||x.theme===theme)&&(!q||[x.candidate,x.theme,x.title,x.proposal,x.text,x.effect,x.party].join(" ").toLocaleLowerCase("fr").includes(q)));
- $("summary").textContent=filtered.length.toLocaleString("fr-FR")+" proposition(s) affichée(s) sur "+records.filter(x=>topCandidates.includes(x.candidate)).length.toLocaleString("fr-FR")+" pour les cinq candidats de référence. Les conséquences sont conditionnelles et non chiffrées.";
+ const filtered=records.filter(x=>(!candidate||x.candidate===candidate)&&(!theme||x.theme===theme)&&(!q||[x.candidate,x.theme,x.title,x.proposal,x.text,x.effect,x.party].join(" ").toLocaleLowerCase("fr").includes(q)));
+ $("summary").textContent=filtered.length.toLocaleString("fr-FR")+" proposition(s) affichée(s) sur "+records.length.toLocaleString("fr-FR")+" dans le corpus complet. Les conséquences sont conditionnelles et non chiffrées.";
  $("cards").innerHTML=filtered.length?filtered.slice(0,300).map(renderMeasure).join(""):'<div class="empty">Aucune proposition ne correspond à ces filtres.</div>';
  if(filtered.length>300)$("summary").textContent+=" Seules les 300 premières fiches sont affichées ; utilisez les filtres pour affiner.";
 }
@@ -190,8 +216,9 @@ async function load(){
   if(deepCandidate&&records.some(x=>x.candidate===deepCandidate)&&!topCandidates.includes(deepCandidate))topCandidates.unshift(deepCandidate);
   $("pollref").textContent="Classement : "+pollSource+" · "+pollDate+" · scénario 1";
   $("count").textContent=records.length.toLocaleString("fr-FR")+" propositions dans le corpus complet · "+unique(records.map(x=>x.candidate)).length+" candidats";
-  $("candidate").innerHTML='<option value="">Les cinq candidats de référence</option>'+topCandidates.map(c=>'<option value="'+esc(c)+'">'+esc(REF_LABELS[c]||c)+'</option>').join("");
-  const themeOptions=unique(records.filter(x=>topCandidates.includes(x.candidate)).map(x=>x.theme));
+  allCandidates=unique(records.map(x=>x.candidate));
+  $("candidate").innerHTML='<option value="">Tous les candidats du corpus</option>'+allCandidates.map(c=>'<option value="'+esc(c)+'">'+esc(REF_LABELS[c]||c)+'</option>').join("");
+  const themeOptions=unique(records.map(x=>x.theme));
   $("theme").innerHTML='<option value="">Tous les thèmes</option>'+themeOptions.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join("");
   renderOverview();renderCandidateSummaries();renderThemes();
   if(deepCandidate) $("candidate").value=deepCandidate;
