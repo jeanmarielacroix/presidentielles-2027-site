@@ -465,7 +465,7 @@ article.item.proof-non_qualifie{background:#46546624;border-left-color:#91a2b7}
 <div class="card span12" id="differences-fondamentales">
 <div class="eyebrow">Lecture politique transversale</div>
 <h2><span class="card-number" aria-hidden="true">08</span>Les différences fondamentales entre candidats</h2>
-<p class="sub">Comparer les visions politiques générales à partir des propositions documentées. Cette synthèse distingue les engagements écrits, les déclarations et les mesures recensées par PresiTracker ; une absence de mesure n’est jamais interprétée comme une opposition.</p>
+<p class="sub">Comparer les visions politiques générales des cinq premiers candidats du dernier scénario d’intentions de vote chargé. Le classement suit les scores publiés dans ce scénario. Cette synthèse distingue les engagements écrits, les déclarations et les mesures recensées par PresiTracker ; une absence de mesure n’est jamais interprétée comme une opposition.</p>
 <div class="candidate-policy-summary" id="fundamentalOverview"><h3>Les grandes lignes de fracture</h3><p>Chargement des corpus documentaires. La synthèse générale sera construite à partir des thèmes et propositions effectivement disponibles, sans attribuer de position non sourcée.</p></div>
 <div class="toolbar"><label>Premier candidat <select id="fundamentalCandidateA"><option value="">Choisir un candidat</option></select></label><label>Second candidat <select id="fundamentalCandidateB"><option value="">Choisir un candidat</option></select></label></div>
 <div id="fundamentalPairSummary" class="notice">Sélectionnez deux candidats pour afficher leurs différences documentées.</div>
@@ -1336,7 +1336,7 @@ function initFundamentalDifferences(){
  const ratio=(rows||[]).filter(x=>x.candidate&&x.proposal).map(x=>({...x,origin:"Ratio 2027"}));
  const tracker=presi.map(x=>({candidate:x.candidate||"",theme:x.theme||"Thème non précisé",title:x.title||"",text:x.detail||x.description||"",proposal:[x.title,x.detail||x.description].filter(Boolean).join(" — "),source:x.source_url||x.url||"",sourceLabel:x.source_name||"PresiTracker2027",kind:x.status||"Mesure recensée",origin:"PresiTracker2027"})).filter(x=>x.candidate&&x.proposal);
  const items=[...ratio,...tracker];
- const names=sortCandidates([...new Set(items.map(x=>x.candidate))]);
+ const names=sortCandidates([...new Set(items.map(x=>x.candidate))]).filter(name=>pollScore(name)>=0).slice(0,5);
  if(!names.length){overview.innerHTML="<h3>Synthèse indisponible</h3><p>Aucune proposition candidate n’a été reconnue dans les corpus chargés. Vérifiez le chargement de Ratio 2027 et de PresiTracker2027.</p>";summary.textContent="Données comparatives indisponibles.";return;}
  const options='<option value="">Choisir un candidat</option>'+names.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join("");
  if(!a.dataset.ready){a.innerHTML=options;b.innerHTML=options;a.dataset.ready="true";b.dataset.ready="true";a.value=names[0]||"";b.value=names.find(n=>candidateKey(n)!==candidateKey(names[0]))||"";}
@@ -1350,7 +1350,7 @@ function initFundamentalDifferences(){
   const samples=ordered.slice(0,5).map(([theme,list])=>{const x=list[0];return '<li><strong>'+esc(theme)+'</strong> — '+excerpt(x)+' <small>('+evidence(x)+')</small> '+sourceLink(x)+'</li>';}).join("");
   return '<article class="candidate-policy-theme"><h4>'+esc(name)+'</h4><p>'+perCandidate(name).length+' proposition(s) indexée(s), réparties sur '+grouped.size+' thème(s). Ce portrait résume les éléments retrouvés ; il ne constitue ni un programme exhaustif ni une étiquette idéologique.</p><ul>'+samples+'</ul></article>';
  }).join("");
- overview.innerHTML='<h3>Synthèse générale par candidat</h3><p>Les portraits ci-dessous présentent les thèmes les plus documentés pour chaque candidat et un exemple de proposition par thème. Les mesures de Ratio 2027 et PresiTracker2027 sont identifiées séparément. Le nombre de mesures reflète la couverture des corpus, pas le poids politique accordé au sujet.</p><div class="candidate-policy-themes">'+profiles+'</div>';
+ overview.innerHTML='<h3>Synthèse générale par candidat</h3><p>Les portraits ci-dessous sont limités aux cinq candidats les mieux classés dans le dernier scénario d’intentions de vote chargé. Ils présentent les thèmes les plus documentés et un exemple de proposition par thème. Les mesures de Ratio 2027 et PresiTracker2027 sont identifiées séparément. Le nombre de mesures reflète la couverture des corpus, pas le poids politique accordé au sujet.</p><div class="candidate-policy-themes">'+profiles+'</div>';
  function draw(){
   const ca=a.value,cb=b.value;if(!ca||!cb||candidateKey(ca)===candidateKey(cb)){summary.textContent="Choisissez deux candidats différents pour comparer leurs propositions.";host.innerHTML="";return;}
   const ga=themesFor(ca),gb=themesFor(cb),all=[...new Set([...ga.keys(),...gb.keys()])].sort((x,y)=>x.localeCompare(y,"fr"));
