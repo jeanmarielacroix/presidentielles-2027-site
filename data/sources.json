@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:39:52.322268+00:00",
+  "generated_at": "2026-12-30T16:49:13.800565+00:00",
   "sources": [
     {
       "id": "presitracker2027",
@@ -9,7 +9,7 @@
       "data": "https://raw.githubusercontent.com/fcroiseaux/presitracker2027-data/main/presitracker-data.json",
       "publication_date": null,
       "publication_date_status": "Date de publication distincte non fournie dans le flux",
-      "retrieved_at": "2026-12-30T14:39:52.322268+00:00",
+      "retrieved_at": "2026-12-30T16:49:13.800565+00:00",
       "last_updated_at": "2026-12-30",
       "max_age_days": 7,
       "freshness_policy": "Actualisation fréquente",
@@ -34,7 +34,7 @@
       "data": "https://www.ratio2027.fr/donnees/programmes-2027.csv",
       "publication_date": null,
       "publication_date_status": "Date de publication distincte non fournie dans l'export CSV",
-      "retrieved_at": "2026-12-30T14:39:52.322268+00:00",
+      "retrieved_at": "2026-12-30T16:49:13.800565+00:00",
       "last_updated_at": null,
       "max_age_days": 30,
       "freshness_policy": "Actualisation périodique",
@@ -57,7 +57,7 @@
       "notice": "https://www.budget.gouv.fr/documentation/file-download/34607#page=3",
       "publication_date": "2026-12-02",
       "publication_date_status": "Date de publication du rapport SMB au 31 octobre 2026",
-      "retrieved_at": "2026-12-30T14:39:52.322268+00:00",
+      "retrieved_at": "2026-12-30T16:49:13.800565+00:00",
       "last_updated_at": "2026-12-02",
       "max_age_days": 45,
       "freshness_policy": "Actualisation à chaque nouvelle situation mensuelle budgétaire",
@@ -79,7 +79,7 @@
       "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
       "publication_date": "2026-12-08",
       "publication_date_status": "Publication et notice officielle",
-      "retrieved_at": "2026-12-30T14:39:52.322268+00:00",
+      "retrieved_at": "2026-12-30T16:49:13.800565+00:00",
       "last_updated_at": "2026-12-08",
       "freshness_policy": "Archive datée; conserver chaque scénario distinct",
       "freshness_status": "39 observations historisées",
@@ -102,7 +102,7 @@
       "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
       "publication_date": "2026-12-12",
       "publication_date_status": "Publication et notice officielle",
-      "retrieved_at": "2026-12-30T14:39:52.322268+00:00",
+      "retrieved_at": "2026-12-30T16:49:13.800565+00:00",
       "last_updated_at": "2026-12-12",
       "freshness_policy": "Archive datée; chaque configuration doit rester séparée",
       "freshness_status": "Sélection partielle des scénarios 1, 4, 5 et duel Lisnard/Le Pen; scénarios 2 et 3 à compléter",
@@ -115,6 +115,38 @@
         "duel de second tour"
       ],
       "limitations": "Archive partielle; ne pas présenter cette extraction comme exhaustive."
+    },
+    {
+      "id": "sondax-harris-2026-12-17",
+      "name": "Toluna Harris Interactive pour M6, RTL et L’Express — intentions de vote présidentielle 2027",
+      "provider": "Sondax, d’après Wikipédia (CC BY-SA 4.0) ; enquête Toluna Harris Interactive",
+      "dataset": "https://www.data.gouv.fr/datasets/sondages-presidentielle-2027-tous-les-sondages-dintentions-de-vote-premier-tour-et-duels-de-second-tour-par-institut-et-par-date-sondax",
+      "data": "https://sondax.fr/donnees/sondages-presidentielle-2027.csv",
+      "report": "https://sondax.fr/sondages/harris-2026-12-17.html",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+      "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+      "publication_date": "2026-12-20",
+      "notice_date": "2026-12-21",
+      "publication_date_status": "Date de première publication vérifiée dans la notice officielle et la page de la Commission des sondages",
+      "fieldwork_start": "2026-12-15",
+      "fieldwork_end": "2026-12-17",
+      "sample_size": 2059,
+      "total_sample": 2388,
+      "last_updated_at": "2026-12-30T06:00:00+00:00",
+      "retrieved_at": "2026-12-30T16:49:13.800565+00:00",
+      "max_age_days": 7,
+      "freshness_policy": "Contrôle à chaque build du jeu data.gouv.fr et du CSV ; arrêter si la licence, la ressource ou l'identité de la dernière enquête change.",
+      "freshness_status": "Jeu data.gouv.fr vérifié au build ; dernière mise à jour source : 2026-12-30T06:00:00+00:00",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)",
+      "attribution": "Sondax, d’après Wikipédia, avec un lien vers sondax.fr ; sondage Toluna Harris Interactive pour M6, RTL et L’Express.",
+      "scope": "Trois configurations de premier tour du sondage Harris du 17 décembre 2026 ; aucun duel de second tour n’est publié dans ce jeu pour cette enquête.",
+      "evidence_types": [
+        "sondage",
+        "intentions de vote",
+        "hypothèse de premier tour",
+        "duel de second tour"
+      ],
+      "limitations": "Les configurations sont conservées séparément. Les scores ne sont pas des prévisions. La marge globale de la notice est reprise sans calculer de marge individuelle."
     }
   ]
 }

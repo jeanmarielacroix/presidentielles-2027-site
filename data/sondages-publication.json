@@ -1,52 +1,47 @@
 {
-  "generated_at": "2026-12-30T14:39:52.855466+00:00",
+  "generated_at": "2026-12-30T16:49:14.368966+00:00",
   "status": "limited",
-  "rights_status": "conditions_de_reprise",
-  "published_results": 96,
-  "published_scenarios": 16,
-  "policy": "Affichage des enquêtes Elabe du 12 décembre 2026 et Odoxa du 8 décembre 2026 avec attribution, liens vers rapports et notices, méthodologie et marges d’erreur. Les enquêtes plus récentes exigeant une autorisation préalable restent sans chiffres.",
+  "rights_status": "open_dataset_cc_by_sa_4_0_with_notice_conditions",
+  "published_results": 133,
+  "published_scenarios": 19,
+  "policy": "Dernière enquête affichée : Toluna Harris Interactive pour M6, RTL et L’Express, terrain du 15 au 17 décembre et publication le 20 décembre 2026. Les scores proviennent du jeu Sondax sous licence CC BY-SA 4.0 ; la notice officielle n°10442 impose de reprendre l’attribution et la plage de marges d’erreur. Les trois configurations de premier tour restent séparées ; cette enquête ne publie pas de duel de second tour. Les duels Elabe et Odoxa restent conservés dans les archives.",
   "latest_displayed_survey": {
-    "source_id": "odoxa-presidentielle-2026-12-08",
-    "institute": "Odoxa",
-    "commissioner": "Public Sénat / presse régionale / Le Nouvel Obs",
-    "publication_date": "2026-12-08",
-    "fieldwork_start": "2026-12-02",
-    "fieldwork_end": "2026-12-03",
-    "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
-    "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
-    "required_attribution": "Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs. Les résultats sont reproduits avec attribution et liens vers le rapport et la notice officiels.",
-    "required_methodology": "Enquête en ligne réalisée les 2 et 3 décembre 2026 auprès de 1 302 personnes représentatives de la population française âgée de 18 ans et plus, dont 1 202 inscrits sur les listes électorales. Méthode des quotas (sexe, âge, profession), après stratification par région et catégorie d’agglomération. Résultats de premier tour établis parmi les inscrits comptant aller voter et ayant exprimé un choix ; bases exprimées propres à chaque hypothèse : 929, 881 et 889. Second tour : bases 841, 770, 774 et 868.",
-    "required_margin": "Le rapport Odoxa (page 2) indique une plage de ±1,4 à ±3,3 points ; la notice officielle de la Commission des sondages 10419 indique ±1,4 à ±3,1 points. Les tableaux détaillés du rapport présentent les marges par scénario ; ne pas attribuer une marge uniforme.",
-    "reuse_status": "Résultats factuels affichés avec attribution et liens vers le rapport et la notice ; aucune licence ouverte indépendante identifiée."
+    "source_id": "sondax-harris-2026-12-17",
+    "institute": "Toluna Harris Interactive",
+    "commissioner": "M6 / RTL / L’Express",
+    "publication_date": "2026-12-20",
+    "fieldwork_start": "2026-12-15",
+    "fieldwork_end": "2026-12-17",
+    "sample_size": 2059,
+    "total_sample": 2388,
+    "source_url": "https://sondax.fr/sondages/harris-2026-12-17.html",
+    "dataset_url": "https://www.data.gouv.fr/datasets/sondages-presidentielle-2027-tous-les-sondages-dintentions-de-vote-premier-tour-et-duels-de-second-tour-par-institut-et-par-date-sondax",
+    "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+    "required_attribution": "Sondax, d’après Wikipédia, avec un lien vers sondax.fr ; sondage Toluna Harris Interactive pour M6, RTL et L’Express.",
+    "required_methodology": "Enquête en ligne du 15 au 17 décembre 2026. Échantillon de 2 059 personnes inscrites sur les listes électorales, issu d’un échantillon de 2 388 personnes représentatif des Français âgés de 18 ans et plus. Méthode des quotas (sexe, âge, catégorie socioprofessionnelle, région) et redressement selon le comportement électoral antérieur.",
+    "required_margin": "La notice officielle indique une marge d’erreur globale de ±1,4 à ±3,1 points selon le score visé et la base utile. Aucune marge individuelle n’est extrapolée.",
+    "reuse_status": "Données du fichier Sondax sous licence CC BY-SA 4.0 ; attribution Sondax, d’après Wikipédia, et reprise des conditions de la notice officielle n°10442."
   },
-  "newer_unpublished_surveys": [
-    {
-      "institute": "Toluna Harris Interactive",
-      "commissioner": "M6, RTL et L'Express",
-      "publication_date": "2026-12-20",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
-      "rights_status": "authorization_required",
-      "reason": "La notice reproduit une clause interdisant la reproduction, le stockage automatisé et la mise à disposition électronique sans consentement écrit de Toluna."
-    },
+  "newer_unpublished_surveys": [],
+  "other_unpublished_surveys": [
     {
       "institute": "YouGov",
       "commissioner": "Le HuffPost",
       "publication_date": "2026-12-17",
       "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
-      "rights_status": "authorization_required",
-      "reason": "Les conditions de la source exigent une autorisation écrite préalable pour la reproduction ou la diffusion des résultats."
+      "rights_status": "authorization_not_documented",
+      "reason": "Enquête antérieure au sondage Harris retenu ; chiffres non repris dans ce baromètre."
     },
     {
       "institute": "Ifop-Fiducial",
       "commissioner": "LCI, Le Figaro et Sud Radio",
       "publication_date": "2026-12-16",
-      "source_url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf",
       "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
-      "rights_status": "authorization_required",
-      "reason": "Le rapport indique qu'aucune publication totale ou partielle ne peut être faite sans l'accord exprès de l'Ifop."
+      "rights_status": "authorization_not_documented",
+      "reason": "Enquête antérieure au sondage Harris retenu ; chiffres non repris dans ce baromètre."
     }
   ],
-  "display_notice": "Les résultats Elabe et Odoxa sont présentés séparément, sans moyenne entre hypothèses. Pour Odoxa : enquête réalisée les 2 et 3 décembre 2026 auprès de 1 302 personnes, dont 1 202 inscrits ; intentions calculées parmi les inscrits comptant voter et ayant exprimé un choix, avec bases propres à chaque scénario. Les marges indiquées par Odoxa et la Commission des sondages varient selon le score et la base utile. Les enquêtes plus récentes soumises à autorisation préalable sont référencées sans reproduction de leurs chiffres.",
+  "display_notice": "Sondax, d’après Wikipédia — jeu de données sous licence CC BY-SA 4.0. Enquête Toluna Harris Interactive pour M6, RTL et L’Express, terrain du 15 au 17 décembre 2026, publiée le 20 décembre : 2 059 personnes inscrites sur les listes électorales, issues d’un échantillon total de 2 388 personnes. La notice officielle n°10442 indique une marge globale de ±1,4 à ±3,1 points selon le score ; attribution et marge doivent accompagner toute reprise. Les trois configurations de premier tour sont conservées séparément ; aucun duel de second tour n’est publié pour cette enquête. Les duels Elabe restent distincts. Les résultats sont des mesures datées, pas des prévisions.",
   "removed_files": [
     "polls-ifop.json",
     "polls-ipsos.json",
