@@ -55,7 +55,7 @@ footer{border-top:1px solid var(--line);padding:20px max(20px,calc((100vw - 1200
 <div class="panel span6"><h3>Les thèmes les plus présents</h3><div id="globalThemes" class="barlist"><div class="empty">Calcul en cours…</div></div></div>
 <div class="panel span6"><h3>Statut documentaire du corpus</h3><div id="statusSummary" class="barlist"><div class="empty">Calcul en cours…</div></div></div>
 </div>
-<p class="intro" id="globalText"></p><h3 style="margin-top:18px">Profil documentaire par candidat</h3><div id="candidateSynthesis" class="grid"><div class="empty span12">Préparation des profils…</div></div>
+<p class="intro" id="globalText"></p><div class="section-head" style="margin-top:18px"><h3>Profil documentaire par candidat — sélection d’un seul profil</h3><label style="min-width:min(100%,320px)">Choisir un candidat<select id="profileCandidate" aria-label="Choisir le candidat à afficher"><option value="">Chargement des candidats…</option></select></label></div><div id="candidateSynthesis" class="grid" aria-live="polite"><div class="empty span12">Préparation du profil…</div></div>
 </section>
 <section class="section">
 <div class="section-head"><div><div class="eyebrow">02 · Comparaison thématique</div><h2>Synthèse et conséquences par thème</h2></div></div>
@@ -136,7 +136,9 @@ function renderMeasure(x){
 }
 function renderCandidateSummaries(){
  const names=allCandidates.length?allCandidates:unique(records.map(x=>x.candidate));
- const html=names.map(candidate=>{
+ const selected=$("profileCandidate").value||topCandidates[0]||names[0]||"";
+ const candidate=names.includes(selected)?selected:names[0];
+ const html=candidate?[candidate].map(candidate=>{
   const rows=records.filter(x=>x.candidate===candidate);
   const groups=new Map();
   rows.forEach(x=>{
@@ -165,8 +167,8 @@ function renderCandidateSummaries(){
   }).join("");
   const statusCounts={};rows.forEach(x=>{const s=statusKind(x);statusCounts[s]=(statusCounts[s]||0)+1;});
   const statusLabels=Object.entries(statusCounts).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([label,n])=>label+' ('+n+')').join(" · ");
-  return '<article class="theme-card span6"><div class="mini">'+rows.length.toLocaleString("fr-FR")+' occurrences · '+byTheme.length+' thèmes documentés</div><h3>'+esc(REF_LABELS[candidate]||candidate)+'</h3><p><strong>Synthèse des axes documentés.</strong> '+esc(overview)+'</p><p class="mini">Les thèmes sont présentés selon le volume de mesures distinctes dans le corpus, pas selon leur importance politique. Tous les thèmes documentés sont consultables ; les exemples ci-dessous sont des propositions effectivement recensées. Un thème absent du corpus ne signifie pas que le candidat n’a aucune position sur ce sujet.</p>'+themeHtml+'<p class="mini">Statuts documentaires les plus fréquents : '+esc(statusLabels||"non renseignés")+'. La présence d’une ligne ne confirme pas à elle seule un engagement présidentiel 2027.</p></article>';
- }).join("");
+  return '<article class="theme-card span12"><div class="mini">'+rows.length.toLocaleString("fr-FR")+' occurrences · '+byTheme.length+' thèmes documentés</div><h3>'+esc(REF_LABELS[candidate]||candidate)+'</h3><p><strong>Synthèse des axes documentés.</strong> '+esc(overview)+'</p><p class="mini">Les thèmes sont présentés selon le volume de mesures distinctes dans le corpus, pas selon leur importance politique. Tous les thèmes documentés sont consultables ; les exemples ci-dessous sont des propositions effectivement recensées. Un thème absent du corpus ne signifie pas que le candidat n’a aucune position sur ce sujet.</p>'+themeHtml+'<p class="mini">Statuts documentaires les plus fréquents : '+esc(statusLabels||"non renseignés")+'. La présence d’une ligne ne confirme pas à elle seule un engagement présidentiel 2027.</p></article>';
+ }):""
  $("candidateSynthesis").innerHTML=html||'<div class="empty span12">Aucun profil disponible.</div>';
 }
 function documentedNames(groups){return groups.map(x=>x.theme);}
@@ -217,10 +219,17 @@ async function load(){
   $("pollref").textContent="Classement : "+pollSource+" · "+pollDate+" · scénario 1";
   $("count").textContent=records.length.toLocaleString("fr-FR")+" propositions dans le corpus complet · "+unique(records.map(x=>x.candidate)).length+" candidats";
   allCandidates=unique(records.map(x=>x.candidate));
+  const profileOptions=allCandidates.slice().sort((a,b)=>{
+   const ia=topCandidates.indexOf(a),ib=topCandidates.indexOf(b);
+   return (ia<0?999:ia)-(ib<0?999:ib)||a.localeCompare(b,"fr");
+  });
+  $("profileCandidate").innerHTML=profileOptions.map(c=>'<option value="'+esc(c)+'">'+esc(REF_LABELS[c]||c)+'</option>').join("");
+  $("profileCandidate").value=topCandidates[0]||profileOptions[0]||"";
   $("candidate").innerHTML='<option value="">Tous les candidats du corpus</option>'+allCandidates.map(c=>'<option value="'+esc(c)+'">'+esc(REF_LABELS[c]||c)+'</option>').join("");
   const themeOptions=unique(records.map(x=>x.theme));
   $("theme").innerHTML='<option value="">Tous les thèmes</option>'+themeOptions.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join("");
   renderOverview();renderCandidateSummaries();renderThemes();
+  $("profileCandidate").addEventListener("change",renderCandidateSummaries);
   if(deepCandidate) $("candidate").value=deepCandidate;
   const deepTheme=deepLink.get("theme"),deepQuery=deepLink.get("q");
   if(deepTheme&&themeOptions.includes(deepTheme)) $("theme").value=deepTheme;
