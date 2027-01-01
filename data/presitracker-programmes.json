@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31",
-  "source_updated_at": "2026-12-31T05:32:49Z",
-  "source_commit": "460edb85ddd42153eb27726df24aba941b3b6d76",
+  "updated_at": "2027-01-01",
+  "source_updated_at": "2027-01-01T05:34:11Z",
+  "source_commit": "e6a787ff57df0b0b3fa88a617871ce51356de178",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — mesures programmatiques mesure par mesure",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
@@ -49616,6 +49616,43 @@
       ]
     },
     {
+      "id": "riner-log-outre-mer-plan-eau-cinq-ans",
+      "candidate_id": "riner",
+      "candidate": "Teddy Riner",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "log",
+      "theme": "Logement et territoires",
+      "subtheme_key": "log-outre-mer",
+      "title": "Outre-mer : plan de l'eau sur cinq ans en partenariat public-privé",
+      "detail": "Teddy Riner annonce : « Dès le début de mon quinquennat, je lancerai un grand plan de l'eau sur cinq ans, avec un partenariat public-privé », présenté comme sa priorité « pour les territoires ultramarins, et particulièrement ici en Guadeloupe ». Il en a estimé le coût à environ 2 à 2,5 milliards d'euros dans un entretien à Guadeloupe la 1ère le 27 décembre. Annoncé lors de son meeting des Abymes (Guadeloupe) le 26 décembre 2026, rapporté par LCP avec l'AFP.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-26",
+      "last_changed": "2026-12-26",
+      "source_ids": [
+        "lcp-2026-12-28-riner-premieres-mesures-guadeloupe"
+      ],
+      "sources": [
+        {
+          "id": "lcp-2026-12-28-riner-premieres-mesures-guadeloupe",
+          "title": "Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+          "publisher": "LCP",
+          "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+          "kind": "presse",
+          "date": "2026-12-28"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-26",
+          "type": "ajout",
+          "sourceIds": [
+            "lcp-2026-12-28-riner-premieres-mesures-guadeloupe"
+          ]
+        }
+      ]
+    },
+    {
       "id": "bertrand-log-competence-logement-territoires",
       "candidate_id": "bertrand",
       "candidate": "Xavier Bertrand",
@@ -70701,6 +70738,43 @@
       ]
     },
     {
+      "id": "riner-sec-outre-mer-controles-narcotrafic",
+      "candidate_id": "riner",
+      "candidate": "Teddy Riner",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "sec",
+      "theme": "Sécurité et justice",
+      "subtheme_key": "sec-criminalite",
+      "title": "Outre-mer : renforcement des contrôles contre le narcotrafic",
+      "detail": "Pour la Guadeloupe et les Outre-mer, Teddy Riner propose de « renforcer les contrôles sur terre, dans les airs et mers » contre le narcotrafic et de « taper ce monde au portefeuille », sans moyens chiffrés ni calendrier précisés par la source. Annoncé lors de son meeting des Abymes (Guadeloupe) le 26 décembre 2026 et sur Guadeloupe la 1ère, rapporté par LCP avec l'AFP.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-26",
+      "last_changed": "2026-12-26",
+      "source_ids": [
+        "lcp-2026-12-28-riner-premieres-mesures-guadeloupe"
+      ],
+      "sources": [
+        {
+          "id": "lcp-2026-12-28-riner-premieres-mesures-guadeloupe",
+          "title": "Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+          "publisher": "LCP",
+          "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+          "kind": "presse",
+          "date": "2026-12-28"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-26",
+          "type": "ajout",
+          "sourceIds": [
+            "lcp-2026-12-28-riner-premieres-mesures-guadeloupe"
+          ]
+        }
+      ]
+    },
+    {
       "id": "bertrand-sec-majorite-penale-15",
       "candidate_id": "bertrand",
       "candidate": "Xavier Bertrand",
@@ -82979,6 +83053,43 @@
           "type": "ajout",
           "sourceIds": [
             "dhnet-2026-11-09-des-tatamis-a-l-elysee-teddy-riner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "riner-eco-prix-fixe-dix-produits-essentiels",
+      "candidate_id": "riner",
+      "candidate": "Teddy Riner",
+      "candidate_status": "Candidature déclarée",
+      "theme_key": "eco",
+      "theme": "Économie et pouvoir d'achat",
+      "subtheme_key": "eco-prix",
+      "title": "Prix fixe sur dix produits essentiels choisis par les associations de consommateurs",
+      "detail": "Teddy Riner propose de demander « aux associations de consommateurs de choisir dix produits essentiels », dont les préfets devraient limiter les prix en négociant avec les enseignes de distribution : « Je veux qu'on s'engage sur le prix du litre de lait, du paquet de riz ou de pâtes, ou de la boîte d'oeufs, sans dépasser un prix fixe ». Aucun montant ni périmètre géographique n'est précisé par la source. Annoncé lors de son meeting des Abymes (Guadeloupe) le 26 décembre 2026, rapporté par LCP avec l'AFP.",
+      "kind": "declaration",
+      "status": "active",
+      "first_seen": "2026-12-26",
+      "last_changed": "2026-12-26",
+      "source_ids": [
+        "lcp-2026-12-28-riner-premieres-mesures-guadeloupe"
+      ],
+      "sources": [
+        {
+          "id": "lcp-2026-12-28-riner-premieres-mesures-guadeloupe",
+          "title": "Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+          "publisher": "LCP",
+          "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+          "kind": "presse",
+          "date": "2026-12-28"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-26",
+          "type": "ajout",
+          "sourceIds": [
+            "lcp-2026-12-28-riner-premieres-mesures-guadeloupe"
           ]
         }
       ]
