@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01",
-  "source_updated_at": "2027-01-01T05:34:11Z",
-  "source_commit": "e6a787ff57df0b0b3fa88a617871ce51356de178",
+  "updated_at": "2027-01-02",
+  "source_updated_at": "2027-01-02T05:32:53Z",
+  "source_commit": "763477b88b49ecc6e44967ba67b9859c7ecfb90d",
   "source_id": "presitracker2027",
   "source_name": "PresiTracker2027 — mesures programmatiques mesure par mesure",
   "source_url": "https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027",
